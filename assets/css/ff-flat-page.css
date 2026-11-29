@@ -146,3 +146,10 @@
 /* 19 Nov 2026 (Arun): photos from a low-quality video (listing photoFit "whole") are shown whole on a plain background, never enlarged */
 .ffp-gal.land .ffp-stage.whole{background:#f3f1ed}
 .ffp-gal.land .ffp-stage.whole img,.ffp-gal.land .ffp-stage.whole.tall img{object-fit:contain}
+
+/* 29 Nov 2026: the photo strip scrolls inside the gallery, never widens the page (300px phones with large text) */
+.ffp-gal,.ffp-main,.ffp-thumbs{min-width:0;max-width:100%}
+.ffp > div,.ffp > div > *,.ffp-sec,.ffp-side{min-width:0}
+.ffp-facts{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:900px){.ffp-facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:360px){.ffp-facts{grid-template-columns:minmax(0,1fr)}}
