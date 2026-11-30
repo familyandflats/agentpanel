@@ -20,7 +20,7 @@
   var cr = /cr/i.test(item.price || "") ? num(item.price) * 1e7 : 0;
   var psf = cr && size ? "₹" + (Math.round(cr / size / 100) * 100).toLocaleString("en-IN") + " per sq. ft." : "";
   var kindTxt = (item.bhk || "") + " " + (item.title || "");
-  var kind = /penthouse/i.test(kindTxt) ? bhk + " BHK " + (/duplex/i.test(kindTxt) ? "Duplex " : "") + "Penthouse" : bhk + " BHK " + (/furnished/i.test(item.furnishing || "") ? item.furnishing + " " : "") + "Flat";  // 18 Nov 2026 (Arun): "2 BHK Fully Furnished Flat for Rent"
+  var kind = /penthouse/i.test(kindTxt) ? bhk + " BHK " + (/duplex/i.test(kindTxt) ? "Duplex " : "") + "Penthouse" : bhk + " BHK " + (/furnished/i.test(item.furnishing || "") ? item.furnishing + " " : "") + (/duplex/i.test(kindTxt) ? "Duplex" : "Flat");  // 30 Nov 2026 (Arun): a duplex says Duplex  // 18 Nov 2026 (Arun): "2 BHK Fully Furnished Flat for Rent"
   var h1 = kind + " " + (isLease ? "for Rent" : "for Sale") + " in " + item.project;
   var pid = item.ref || item.id;  // 18 Nov 2026 (Arun): shown as "Property ID: 14257"; the internal FF-... code is never shown
   var msg = "Hi Family&Flats, I am interested in Property ID " + pid + " (" + bhk + " BHK, " + item.project + "). Please share details and a visit slot.";
