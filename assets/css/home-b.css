@@ -247,5 +247,3 @@
 .hb-vbadges .hb-vid{gap:6px}
 @container (max-width:340px){.hb-vbadges{gap:4px;left:8px;right:8px;bottom:8px}.hb-vbadges>*{padding:0 8px!important}.hb-vbadges .t{display:none}.hb-vbadges .hb-vid{gap:0}.hb-vbadges .hb-badge{letter-spacing:.03em}}
 .hb-count .t{margin-left:4px}
-.hb-vline:not(#ff-none){text-overflow:clip;line-height:1.15}
-.hb-vphoto.voice:before{height:40%}

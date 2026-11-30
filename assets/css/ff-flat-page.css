@@ -218,8 +218,3 @@
 #ffp-lbvoice.ffp-lbvoice,#ffp-lbvoice .pill{font-family:"Baloo 2",Manrope,sans-serif!important}
 @media(max-width:640px){.ffp-lbvoice{font-size:18px;padding:12px 14px 30px}.ffp-lbvoice .pill{font-size:10px}}
 .ffp-lb .arrow,.ffp-lb .x{z-index:2}
-
-/* 30 Nov 2026 19:12 (Arun): bigger voice lines (size set by fitLine so the line fills one line) */
-.ffp-gal.voice .ffp-cap{line-height:1.1;padding-top:16px;padding-bottom:50px;text-overflow:clip}
-.ffp-gal.voice .ffp-cap .pill{font-size:12px}
-.ffp-lbvoice{line-height:1.1;text-overflow:clip}

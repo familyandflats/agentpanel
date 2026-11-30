@@ -96,20 +96,10 @@
       '<div class="hb-vbody"><div class="hb-vprice">' + esc(price(i)) + "</div><h3>" + esc(label(i)) + (size ? " · " + esc(size.toLocaleString("en-IN")) + " sq ft" : "") + "</h3>" +
       "<p>" + esc([i.project, i.floor, i.furnishing].filter(Boolean).join(" · ")) + "</p>" + socialRow(i) + "</div></article>";
   }
-  // 30 Nov 2026 19:12 (Arun): the card's voice line is big and always one line
-  function fitLines() {
-    $$(".hb-vline", grid).forEach(function (el) {
-      var sz = 26; el.style.fontSize = sz + "px";
-      while (el.scrollWidth > el.clientWidth + 1 && sz > 14) { sz -= 1; el.style.fontSize = sz + "px"; }
-    });
-  }
-  if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { fitLines(); });
-  window.addEventListener("resize", function () { fitLines(); });
   function draw(type) {
     if (!grid) return;
     var list = all.filter(function (i) { return i.type === type; }).sort(function (a, b) { return (b.gallery || []).length - (a.gallery || []).length; }).slice(0, 3);
     grid.innerHTML = list.length ? list.map(card).join("") : '<p class="hb-empty">New verified homes are added every week. <a href="https://wa.me/919899273673">Ask us on WhatsApp</a>.</p>';
-    fitLines();
     if (more) { more.href = type === "Lease" ? "/lease.html" : "/sale.html"; more.textContent = type === "Lease" ? "See all homes for rent" : "See all homes for sale"; }
   }
   $$("[data-vtype]").forEach(function (b) { b.addEventListener("click", function () { seg(b.parentNode, b); draw(b.getAttribute("data-vtype")); }); });

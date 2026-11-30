@@ -66,13 +66,6 @@
       '<div class="ffs-txt"><h2>' + (yt ? "Watch this home" : "See this home on social") + '</h2><p>' + (yt ? "A short video tour. This flat is also on our social pages:" : "This flat is on our social pages:") + '</p></div>' +
       '<div class="ffs-btns">' + links.map(function (k) { return '<a class="ffs-btn" href="' + esc(soc[k[0]]) + '" target="_blank" rel="noopener"><i class="fa-brands ' + k[1] + '" aria-hidden="true"></i>' + k[2] + "</a>"; }).join("") + "</div></section>";
   }
-  // 30 Nov 2026 19:12 (Arun): voice lines are big and always ONE line: start large, shrink only as much as needed to fit
-  function fitLine(el, max, min) {
-    if (!el || el.hidden || typeof el.clientWidth !== "number" || !el.clientWidth) return;
-    var sz = max; el.style.fontSize = sz + "px";
-    while (el.scrollWidth > el.clientWidth + 1 && sz > min) { sz -= 1; el.style.fontSize = sz + "px"; }
-  }
-  function lineMax(el, big, small) { return (el && typeof el.clientWidth === "number" && el.clientWidth < 420) ? small : big; }
   root.innerHTML =
     '<nav class="ffp-crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>›</span><a href="' + esc(item.projectUrl) + '">' + esc(item.project) + '</a><span>›</span>' + esc(bhk + " BHK for " + (isLease ? "rent" : "sale")) + '</nav>' +
     '<div class="ffp-top"><div><span class="ffp-badge">✓ Verified by Family&amp;Flats' + (hasPhotos ? ' · real photos' : '') + '</span><h1>' + esc(h1) + '</h1><p class="ffp-loc">' + esc(item.location) + '</p>' + (item.story && (item.story.card || item.story.line) ? '<p class="ffp-voice"><span class="ffp-voice-who">This flat says</span>“' + esc(item.story.card || item.story.line) + '”</p>' : "") + '</div></div>' +
@@ -270,7 +263,6 @@
     var lbv = document.getElementById("ffp-lbvoice"), vlab = item.story && item.story.labels ? item.story.labels[cur] : "";
     if (item.story && caps[cur]) {
       lbv.innerHTML = (vlab ? '<span class="pill">' + esc(vlab) + "</span>" : "") + esc(caps[cur]); lbv.hidden = false;
-      if (lb.classList.contains("on")) fitLine(lbv, lineMax(lbv, 36, 24), 15);
       document.getElementById("ffp-lbcap").textContent = (cur + 1) + " / " + gallery.length;
     } else {
       lbv.hidden = true;
@@ -280,11 +272,10 @@
     var cap = document.getElementById("ffp-cap"), lab = item.story && item.story.labels ? item.story.labels[cur] : "";
     if (lab && caps[cur]) { cap.innerHTML = '<span class="pill">' + esc(lab) + "</span>" + esc(caps[cur]); } else { cap.textContent = caps[cur] || ""; }
     cap.style.display = caps[cur] ? "" : "none";
-    if (item.story && caps[cur]) fitLine(cap, lineMax(cap, 34, 24), 15);
     Array.prototype.forEach.call(root.querySelectorAll(".ffp-thumb"), function (t, i) { t.classList.toggle("on", i === cur); if (i === cur) t.setAttribute("aria-current", "true"); else t.removeAttribute("aria-current"); });
     var on = root.querySelector(".ffp-thumb.on"); if (on && on.scrollIntoView) on.scrollIntoView({ block: "nearest", inline: "center" });
   }
-  function openLb() { opener = document.activeElement; lb.classList.add("on"); var lv = document.getElementById("ffp-lbvoice"); if (lv && !lv.hidden) fitLine(lv, lineMax(lv, 36, 24), 15); lb.querySelector(".x").focus(); }
+  function openLb() { opener = document.activeElement; lb.classList.add("on"); lb.querySelector(".x").focus(); }
   function closeLb() { lb.classList.remove("on"); if (opener && opener.focus) opener.focus(); }
   root.addEventListener("click", function (e) {
     var t = e.target.closest("button, #ffp-main"); if (!t) return;
@@ -317,6 +308,4 @@
     if (!galSet && galBox) { galSet = true; galBox.classList.toggle("up", tall); }
   });
   show(0);
-  if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { show(cur); });
-  if (window.addEventListener) window.addEventListener("resize", function () { show(cur); });
 })();
