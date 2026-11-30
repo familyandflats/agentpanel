@@ -1,4 +1,4 @@
-/* IREO Skyon: agent advertisements read by Family&Flats from agents' WhatsApp offers (124 for sale, 95 for rent), generated 2026-11-16 21:02 by publish_project_ads.py. Contains no agent identity. Do not edit by hand. */
+/* IREO Skyon: agent advertisements read by Family&Flats from agents' WhatsApp offers (124 for sale, 94 for rent), generated 2026-11-30 21:11 by publish_project_ads.py. Contains no agent identity. Do not edit by hand. */
 window.FF_AGENT_ADS = (window.FF_AGENT_ADS || []).concat([
   {"id":"SK-5AEA0","projectSlug":"ireo-skyon","type":"Sale","bhk":2,"price":29500000,"tags":["Servant room","Semi-furnished"],"advertisedOn":"2026-08-04","agents":["SK-43"],"agent":"SK-43"},
   {"id":"SK-FB2C9","projectSlug":"ireo-skyon","type":"Sale","bhk":2,"size":1365,"price":24500000,"tags":["Ground floor","Semi-furnished"],"advertisedOn":"2026-07-18","unit":"1,200–1,400 sq. ft.","agents":["SK-162"],"agent":"SK-162"},
@@ -125,7 +125,6 @@ window.FF_AGENT_ADS = (window.FF_AGENT_ADS || []).concat([
   {"id":"SK-B37EE","projectSlug":"ireo-skyon","type":"Sale","bhk":5,"size":4900,"price":97500000,"tags":["Penthouse","Duplex","Semi-furnished"],"advertisedOn":"2026-09-04","unit":"4,800–4,900 sq. ft. · penthouse","agents":["SK-42"],"agent":"SK-42"},
   {"id":"SK-E921B","projectSlug":"ireo-skyon","type":"Sale","bhk":5,"size":4900,"price":100000000,"tags":["Penthouse","Duplex","Servant room","Semi-furnished"],"advertisedOn":"2026-10-11","unit":"4,800–4,900 sq. ft. · penthouse","agents":["SK-90","SK-159"],"agent":"SK-90"},
   {"id":"SK-2EB17","projectSlug":"ireo-skyon","type":"Lease","bhk":2,"price":null,"tags":["Aravalli view","Fully furnished"],"advertisedOn":"2026-10-30","agents":["SK-175"],"agent":"SK-175","refRange":[60000,75000]},
-  {"id":"SK-DC591","projectSlug":"ireo-skyon","type":"Lease","bhk":2,"price":null,"tags":[],"advertisedOn":"2026-10-01","agents":["SK-113"],"agent":"SK-113","refRange":[60000,75000]},
   {"id":"SK-03430","projectSlug":"ireo-skyon","type":"Lease","bhk":2,"price":52000,"tags":["Plus maintenance","Semi-furnished"],"advertisedOn":"2026-08-02","unit":"1,200–1,400 sq. ft.","agents":["SK-64"],"agent":"SK-64"},
   {"id":"SK-A7FD7","projectSlug":"ireo-skyon","type":"Lease","bhk":2,"price":60000,"tags":["Semi-furnished"],"advertisedOn":"2026-10-31","agents":["SK-28","SK-41","SK-43","SK-109","SK-110","SK-111","SK-112"],"agent":"SK-28"},
   {"id":"SK-F6B1E","projectSlug":"ireo-skyon","type":"Lease","bhk":2,"price":60000,"tags":["Plus maintenance","Semi-furnished"],"advertisedOn":"2026-08-02","agents":["SK-64"],"agent":"SK-64"},
