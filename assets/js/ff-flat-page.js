@@ -129,7 +129,8 @@
     var dayWord = function (d) { var t = new Date(d); return isNaN(t) ? "" : "Listed " + t.getDate() + " " + ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"][t.getMonth()]; };
     var ourCard = function (o) {
       var img = (o.gallery && o.gallery[0]) || o.image || "";
-      var feats = [o.furnishing, o.availability].filter(Boolean).slice(0, 2);
+      // 30 Nov 2026 (Arun): "Available From 1 Dec 2026" was cut on tablets; the card chip says "From 1 Dec 2026"
+      var feats = [o.furnishing, o.availability && String(o.availability).replace(/^available from\s+/i, "From ")].filter(Boolean).slice(0, 2);
       return '<a class="ffx-card ffx-ours" href="' + esc(o.detailUrl) + '">' + (img ? '<span class="ffx-img"><img src="' + esc(img) + '" alt="" loading="lazy"></span>' : '<span class="ffx-img ffx-none">Photos on request</span>') +
         '<span class="ffx-badge ok">' + (slugOf(o) === mySlug ? "Verified" : esc((PROJ[slugOf(o)] || { name: o.project }).name.replace(/^IREO\s+/, "")) + " · Verified") + (o.photoCount ? " · " + o.photoCount + " photos" : "") + '</span>' +
         '<b class="ffx-price">' + esc(String(o.price || "").replace(/^Rs\.?\s*/i, "₹").replace(/\/month/, "")) + (isLease ? '<small> /month</small>' : "") + '</b>' +
