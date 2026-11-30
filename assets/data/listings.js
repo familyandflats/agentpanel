@@ -224,6 +224,7 @@ window.FF_LISTINGS = [
     project: "IREO Grand Arch",
     location: "Sector 58, Golf Course Extension Road, Gurugram",
     detailUrl: "/rent/ireo-grand-arch-2-bhk-14263",
+    social: {"youtube": "https://youtube.com/shorts/FiAj_8E9kRE", "instagram": "https://www.instagram.com/p/DgW5yjuDeS9/", "facebook": "https://www.facebook.com/797986116735320_122159892777048801", "x": "https://x.com/familyandflats/status/2127366845824950540", "threads": "https://www.threads.com/@family_and_flats/post/DgXCD8AFV4f", "telegram": "https://t.me/family_and_flats/4"},
     priceNote: "Plus maintenance. Confirm before visit.",
     furnishing: "",
     highlights: ["2 BHK", "Duplex", "2 car parkings", "Available now", "Sector 58"],

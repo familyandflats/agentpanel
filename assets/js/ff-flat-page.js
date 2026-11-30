@@ -47,12 +47,24 @@
   // T0190 (Arun 18 Nov 2026, design D): replaced by the two sections below (our verified flats first, then agent listings)
   others = [];
 
+  // 30 Nov 2026 (Arun): "Watch this home": the flat's own Short (plays on the page) and its own posts on each handle.
+  function socialBox() {
+    var soc = item.social || {}, SOC = [["youtube", "fa-youtube", "YouTube"], ["instagram", "fa-instagram", "Instagram"], ["facebook", "fa-facebook", "Facebook"], ["x", "fa-x-twitter", "X"], ["threads", "fa-threads", "Threads"], ["telegram", "fa-telegram", "Telegram"], ["pinterest", "fa-pinterest", "Pinterest"], ["linkedin", "fa-linkedin", "LinkedIn"]];
+    var links = SOC.filter(function (k) { return /^https:\/\//.test(soc[k[0]] || ""); });
+    if (!links.length) return "";
+    var yt = String(soc.youtube || "").match(/(?:shorts\/|v=|youtu\.be\/)([\w-]{11})/), cover = gallery[0] || item.image;
+    return '<section class="ffs" aria-label="Watch this home">' +
+      (yt ? '<button type="button" class="ffs-vid" data-yt="' + esc(yt[1]) + '" aria-label="Play the video of this flat">' + (cover ? '<img src="' + esc(cover) + '" alt="" loading="lazy">' : "") + '<span class="ffs-play" aria-hidden="true"><span></span></span><span class="ffs-len">Video</span></button>' : "") +
+      '<div class="ffs-txt"><h2>' + (yt ? "Watch this home" : "See this home on social") + '</h2><p>' + (yt ? "A short video tour. This flat is also on our social pages:" : "This flat is on our social pages:") + '</p></div>' +
+      '<div class="ffs-btns">' + links.map(function (k) { return '<a class="ffs-btn" href="' + esc(soc[k[0]]) + '" target="_blank" rel="noopener"><i class="fa-brands ' + k[1] + '" aria-hidden="true"></i>' + k[2] + "</a>"; }).join("") + "</div></section>";
+  }
   root.innerHTML =
     '<nav class="ffp-crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>›</span><a href="' + esc(item.projectUrl) + '">' + esc(item.project) + '</a><span>›</span>' + esc(bhk + " BHK for " + (isLease ? "rent" : "sale")) + '</nav>' +
     '<div class="ffp-top"><div><span class="ffp-badge">✓ Verified by Family&amp;Flats' + (hasPhotos ? ' · real photos' : '') + '</span><h1>' + esc(h1) + '</h1><p class="ffp-loc">' + esc(item.location) + '</p></div></div>' +
     (!hasPhotos ? '<div class="ffp-nophoto"><div><b>Photos on request</b><p>This flat is checked by Family&amp;Flats. Ask us and we share current photos or a video of the actual flat on WhatsApp.</p><a class="ffp-btn wa" href="' + esc(waPhotos) + '" target="_blank" rel="noopener">Request photos on WhatsApp</a></div></div>' :
     '<div class="ffp-gal land"><div class="ffp-stage' + (item.photoFit === "whole" ? ' whole' : '') + '"><img id="ffp-main" alt=""><button class="ffp-arrow prev" aria-label="Previous photo">‹</button><button class="ffp-arrow next" aria-label="Next photo">›</button><span class="ffp-cap" id="ffp-cap"></span><span class="ffp-count" id="ffp-count"></span></div>' +
     '<div class="ffp-thumbs">' + gallery.map(function (src, n) { return '<button type="button" class="ffp-thumb" data-n="' + n + '" aria-label="Show photo ' + (n + 1) + '"><img src="' + esc(src) + '" alt="" loading="lazy"></button>'; }).join("") + '</div></div>') +
+    socialBox() +
     '<div class="ffp-grid"><div>' +
       '<section class="ffp-sec"><h2>Key details</h2><dl class="ffp-facts">' + facts.map(function (f) { return '<div class="ffp-fact"><dt>' + esc(f[0]) + '</dt><dd>' + esc(f[1]) + '</dd></div>'; }).join("") + '</dl></section>' +
       '<section class="ffp-sec"><h2>About this flat</h2><p>' + esc(item.description) + '</p></section>' +
@@ -249,6 +261,12 @@
   function closeLb() { lb.classList.remove("on"); if (opener && opener.focus) opener.focus(); }
   root.addEventListener("click", function (e) {
     var t = e.target.closest("button, #ffp-main"); if (!t) return;
+    if (t.classList.contains("ffs-vid")) {
+      var f = document.createElement("iframe");
+      f.src = "https://www.youtube-nocookie.com/embed/" + t.getAttribute("data-yt") + "?autoplay=1&playsinline=1&rel=0";
+      f.title = "Video of this flat"; f.allow = "autoplay; encrypted-media; picture-in-picture"; f.allowFullscreen = true; f.className = "ffs-frame";
+      t.replaceWith(f); return;
+    }
     if (t.classList.contains("prev")) show(cur - 1);
     else if (t.classList.contains("next")) show(cur + 1);
     else if (t.classList.contains("ffp-thumb")) { show(+t.dataset.n); openLb(); }

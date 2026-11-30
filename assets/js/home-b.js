@@ -64,12 +64,28 @@
     if (/cr/i.test(t)) return "₹" + n.toFixed(2).replace(/\.00$/, "") + " Cr";
     return "₹" + Math.round(n).toLocaleString("en-IN") + (i.type === "Lease" ? "/month" : "");
   }
+  // 30 Nov 2026 (Arun): each card shows the Google rating (whole business) and, when the flat has been posted,
+  // a Video badge and small icons to its own social posts. The card is an <article>; one stretched link opens the
+  // flat page, and the badge and icons are their own links on top of it (no link inside a link).
+  var REV = window.FF_REVIEWS || null;
+  var SOC = [["youtube", "fa-youtube", "YouTube"], ["instagram", "fa-instagram", "Instagram"], ["facebook", "fa-facebook", "Facebook"], ["x", "fa-x-twitter", "X"], ["threads", "fa-threads", "Threads"], ["telegram", "fa-telegram", "Telegram"], ["pinterest", "fa-pinterest", "Pinterest"], ["linkedin", "fa-linkedin", "LinkedIn"]];
+  function socialRow(i) {
+    var s = i.social || {}, links = SOC.filter(function (k) { return /^https:\/\//.test(s[k[0]] || ""); });
+    if (!links.length) return "";
+    return '<div class="hb-soc"><small>Watch on</small>' + links.map(function (k) {
+      return '<a href="' + esc(s[k[0]]) + '" target="_blank" rel="noopener" aria-label="' + esc(label(i) + " in " + i.project + " on " + k[2]) + '"><i class="fa-brands ' + k[1] + '" aria-hidden="true"></i></a>';
+    }).join("") + "</div>";
+  }
   function card(i) {
-    var n = (i.gallery || [i.image]).filter(Boolean).length;
-    return '<a class="hb-vcard" href="' + esc(i.detailUrl) + '">' +
-      '<div class="hb-vphoto"><img src="' + esc(i.image) + '" alt="' + esc(label(i) + " in " + i.project) + '" loading="lazy"><span class="hb-badge">Verified</span>' + (n > 1 ? '<span class="hb-count">' + n + " photos</span>" : "") + "</div>" +
-      '<div class="hb-vbody"><div class="hb-vprice">' + esc(price(i)) + "</div><h3>" + esc(label(i)) + (num(i.size) ? " · " + esc(num(i.size).toLocaleString("en-IN")) + " sq ft" : "") + "</h3>" +
-      "<p>" + esc([i.project, i.floor, i.furnishing].filter(Boolean).join(" · ")) + "</p></div></a>";
+    var n = (i.gallery || [i.image]).filter(Boolean).length, size = num(i.size), name = label(i) + " in " + i.project;
+    var vid = i.social && /^https:\/\//.test(i.social.youtube || "");
+    return '<article class="hb-vcard"><a class="hb-vlink" href="' + esc(i.detailUrl) + '" aria-label="' + esc(name + ", " + price(i)) + '"></a>' +
+      '<div class="hb-vphoto"><img src="' + esc(i.image) + '" alt="' + esc(name) + '" loading="lazy"><span class="hb-badge">Verified</span>' +
+      (vid ? '<span class="hb-vid">Video</span>' : "") +
+      (REV ? '<a class="hb-rev" href="' + esc(REV.readUrl) + '" target="_blank" rel="noopener" aria-label="Family&amp;Flats Google rating ' + REV.rating.toFixed(1) + ' from ' + REV.count + ' reviews"><em aria-hidden="true">★</em>' + REV.rating.toFixed(1) + " <span>Google</span></a>" : "") +
+      (n > 1 ? '<span class="hb-count">' + n + " photos</span>" : "") + "</div>" +
+      '<div class="hb-vbody"><div class="hb-vprice">' + esc(price(i)) + "</div><h3>" + esc(label(i)) + (size ? " · " + esc(size.toLocaleString("en-IN")) + " sq ft" : "") + "</h3>" +
+      "<p>" + esc([i.project, i.floor, i.furnishing].filter(Boolean).join(" · ")) + "</p>" + socialRow(i) + "</div></article>";
   }
   function draw(type) {
     if (!grid) return;
@@ -79,6 +95,20 @@
   }
   $$("[data-vtype]").forEach(function (b) { b.addEventListener("click", function () { seg(b.parentNode, b); draw(b.getAttribute("data-vtype")); }); });
   draw("Sale");
+
+  // 30 Nov 2026 (Arun): Google reviews section (real reviews from our Google Business Profile)
+  var rv = document.getElementById("hb-reviews");
+  if (rv && REV) {
+    var stars = "★★★★★";
+    rv.innerHTML = '<div class="hb-wrap"><div class="gr-box"><p class="hb-eyebrow">What our clients say on Google</p>' +
+      '<div class="gr-head"><div><div class="gr-score"><span class="gr-num">' + REV.rating.toFixed(1) + '</span> <span class="gr-stars" aria-label="' + REV.rating.toFixed(1) + ' out of 5 stars">' + stars + "</span></div>" +
+      '<div class="gr-sub">' + REV.count + " Google reviews · " + REV.five + " of them 5-star</div></div>" +
+      '<div class="gr-act"><a class="p" href="' + esc(REV.readUrl) + '" target="_blank" rel="noopener">Read all reviews</a><a class="s" href="' + esc(REV.writeUrl) + '" target="_blank" rel="noopener">Write a review</a></div></div>' +
+      '<div class="gr-list">' + REV.quotes.map(function (q) {
+        return '<figure class="gr-card"><div class="st" aria-hidden="true">' + stars + "</div><blockquote>“" + esc(q.text) + "”</blockquote><figcaption><b>" + esc(q.name) + "</b><small>Google review · " + esc(q.when) + "</small></figcaption></figure>";
+      }).join("") + "</div></div></div>";
+    rv.hidden = false;
+  }
 })();
 /* featured communities: rotate every 6 s, pause on hover/focus or the pause button; no autoplay for reduced motion */
 (function () {
