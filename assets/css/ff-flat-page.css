@@ -179,3 +179,23 @@
 .ffs-btn .fa-youtube{color:#c4302b}.ffs-btn .fa-instagram{color:#c13584}.ffs-btn .fa-facebook{color:#1877f2}.ffs-btn .fa-x-twitter,.ffs-btn .fa-threads{color:#000}.ffs-btn .fa-telegram{color:#229ED9}.ffs-btn .fa-pinterest{color:#E60023}.ffs-btn .fa-linkedin{color:#0A66C2}
 @media(max-width:640px){.ffs{grid-template-columns:96px minmax(0,1fr);column-gap:14px;padding:14px}.ffs h2{font-size:18px}.ffs p{font-size:14px}
  .ffs-vid,.ffs-frame{grid-row:1}.ffs-txt{align-self:center}.ffs-btns{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:8px}.ffs-btn{justify-content:center;padding:0 10px}}
+
+/* 30 Nov 2026 (Arun): the flat's own line (as on Instagram) under the title, and its story pictures beside the video */
+.ffp-voice{position:relative;display:inline-block;max-width:720px;margin:14px 0 0;padding:12px 16px;border-radius:14px 14px 14px 4px;background:#FFF6D6;color:#0B1B33;font-size:16px;font-weight:700;line-height:1.45}
+.ffp-voice-who{display:block;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#7A5C00;margin-bottom:2px}
+.ffs.ffs-story{display:block}
+.ffs-story .ffs-txt{margin-bottom:12px}
+.ffs-tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.ffs-story .ffs-vid,.ffs-story .ffs-frame{aspect-ratio:4/5;grid-row:auto}
+.ffs-slide{display:block;aspect-ratio:4/5;border-radius:12px;overflow:hidden;background:#EEF1F5}
+.ffs-slide img{width:100%;height:100%;object-fit:cover;display:block}
+.ffs-story .ffs-btns{margin-top:14px;align-items:center}
+.ffs-btns small{font-size:13px;font-weight:700;color:#64748B;margin-right:2px}
+@media(max-width:640px){.ffp-voice{font-size:15px}
+ .ffs-tiles{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;padding-bottom:4px}
+ .ffs-tiles>*{flex:0 0 62%;scroll-snap-align:start}
+ .ffs-story .ffs-btns small{grid-column:1/-1}}
+
+/* 30 Nov 2026 (Arun): a flat with its own voice gets a line on every photo, as a caption strip (photo itself stays clean) */
+.ffp-gal.voice .ffp-cap{right:86px;max-width:none;border-radius:12px;padding:9px 14px;background:rgba(255,246,214,.96);color:#0B1B33;font-size:15px;line-height:1.4;font-weight:700;box-shadow:0 4px 14px rgba(11,27,51,.18)}
+@media(max-width:640px){.ffp-gal.voice .ffp-cap{left:10px;right:10px;bottom:52px;font-size:13.5px;padding:8px 12px}}

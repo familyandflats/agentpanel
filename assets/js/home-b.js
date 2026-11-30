@@ -85,7 +85,7 @@
       (REV ? '<a class="hb-rev" href="' + esc(REV.readUrl) + '" target="_blank" rel="noopener" aria-label="Family&amp;Flats Google rating ' + REV.rating.toFixed(1) + ' from ' + REV.count + ' reviews"><em aria-hidden="true">★</em>' + REV.rating.toFixed(1) + " <span>Google</span></a>" : "") +
       (n > 1 ? '<span class="hb-count">' + n + " photos</span>" : "") + "</div>" +
       '<div class="hb-vbody"><div class="hb-vprice">' + esc(price(i)) + "</div><h3>" + esc(label(i)) + (size ? " · " + esc(size.toLocaleString("en-IN")) + " sq ft" : "") + "</h3>" +
-      "<p>" + esc([i.project, i.floor, i.furnishing].filter(Boolean).join(" · ")) + "</p>" + socialRow(i) + "</div></article>";
+      "<p>" + esc([i.project, i.floor, i.furnishing].filter(Boolean).join(" · ")) + "</p>" + (i.story && i.story.line ? '<p class="hb-voice">“' + esc(i.story.line) + '”</p>' : "") + socialRow(i) + "</div></article>";
   }
   function draw(type) {
     if (!grid) return;

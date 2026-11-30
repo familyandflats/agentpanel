@@ -53,6 +53,14 @@
     var links = SOC.filter(function (k) { return /^https:\/\//.test(soc[k[0]] || ""); });
     if (!links.length) return "";
     var yt = String(soc.youtube || "").match(/(?:shorts\/|v=|youtu\.be\/)([\w-]{11})/), cover = gallery[0] || item.image;
+    var slides = (item.story && item.story.slides) || [];
+    if (slides.length) {
+      return '<section class="ffs ffs-story" aria-label="This home in its own words"><div class="ffs-txt"><h2>This home, in its own words</h2><p>' + (yt ? "Its video and the story we posted. Tap to open." : "The story we posted. Tap to open.") + '</p></div>' +
+        '<div class="ffs-tiles">' +
+        (yt ? '<button type="button" class="ffs-vid" data-yt="' + esc(yt[1]) + '" aria-label="Play the video of this flat">' + (cover ? '<img src="' + esc(cover) + '" alt="" loading="lazy">' : "") + '<span class="ffs-play" aria-hidden="true"><span></span></span><span class="ffs-len">Video</span></button>' : "") +
+        slides.map(function (src, n) { return '<a class="ffs-slide" href="' + esc(src) + '" target="_blank" rel="noopener"><img src="' + esc(src) + '" alt="' + esc("Story picture " + (n + 1) + " of " + slides.length + " for this flat") + '" loading="lazy"></a>'; }).join("") +
+        '</div><div class="ffs-btns"><small>Also on</small>' + links.map(function (k) { return '<a class="ffs-btn" href="' + esc(soc[k[0]]) + '" target="_blank" rel="noopener"><i class="fa-brands ' + k[1] + '" aria-hidden="true"></i>' + k[2] + "</a>"; }).join("") + "</div></section>";
+    }
     return '<section class="ffs" aria-label="Watch this home">' +
       (yt ? '<button type="button" class="ffs-vid" data-yt="' + esc(yt[1]) + '" aria-label="Play the video of this flat">' + (cover ? '<img src="' + esc(cover) + '" alt="" loading="lazy">' : "") + '<span class="ffs-play" aria-hidden="true"><span></span></span><span class="ffs-len">Video</span></button>' : "") +
       '<div class="ffs-txt"><h2>' + (yt ? "Watch this home" : "See this home on social") + '</h2><p>' + (yt ? "A short video tour. This flat is also on our social pages:" : "This flat is on our social pages:") + '</p></div>' +
@@ -60,9 +68,9 @@
   }
   root.innerHTML =
     '<nav class="ffp-crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>›</span><a href="' + esc(item.projectUrl) + '">' + esc(item.project) + '</a><span>›</span>' + esc(bhk + " BHK for " + (isLease ? "rent" : "sale")) + '</nav>' +
-    '<div class="ffp-top"><div><span class="ffp-badge">✓ Verified by Family&amp;Flats' + (hasPhotos ? ' · real photos' : '') + '</span><h1>' + esc(h1) + '</h1><p class="ffp-loc">' + esc(item.location) + '</p></div></div>' +
+    '<div class="ffp-top"><div><span class="ffp-badge">✓ Verified by Family&amp;Flats' + (hasPhotos ? ' · real photos' : '') + '</span><h1>' + esc(h1) + '</h1><p class="ffp-loc">' + esc(item.location) + '</p>' + (item.story && item.story.line ? '<p class="ffp-voice"><span class="ffp-voice-who">This flat says</span>“' + esc(item.story.line) + '”</p>' : "") + '</div></div>' +
     (!hasPhotos ? '<div class="ffp-nophoto"><div><b>Photos on request</b><p>This flat is checked by Family&amp;Flats. Ask us and we share current photos or a video of the actual flat on WhatsApp.</p><a class="ffp-btn wa" href="' + esc(waPhotos) + '" target="_blank" rel="noopener">Request photos on WhatsApp</a></div></div>' :
-    '<div class="ffp-gal land"><div class="ffp-stage' + (item.photoFit === "whole" ? ' whole' : '') + '"><img id="ffp-main" alt=""><button class="ffp-arrow prev" aria-label="Previous photo">‹</button><button class="ffp-arrow next" aria-label="Next photo">›</button><span class="ffp-cap" id="ffp-cap"></span><span class="ffp-count" id="ffp-count"></span></div>' +
+    '<div class="ffp-gal land' + (item.story ? ' voice' : '') + '"><div class="ffp-stage' + (item.photoFit === "whole" ? ' whole' : '') + '"><img id="ffp-main" alt=""><button class="ffp-arrow prev" aria-label="Previous photo">‹</button><button class="ffp-arrow next" aria-label="Next photo">›</button><span class="ffp-cap" id="ffp-cap"></span><span class="ffp-count" id="ffp-count"></span></div>' +
     '<div class="ffp-thumbs">' + gallery.map(function (src, n) { return '<button type="button" class="ffp-thumb" data-n="' + n + '" aria-label="Show photo ' + (n + 1) + '"><img src="' + esc(src) + '" alt="" loading="lazy"></button>'; }).join("") + '</div></div>') +
     socialBox() +
     '<div class="ffp-grid"><div>' +
