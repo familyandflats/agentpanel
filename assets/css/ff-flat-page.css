@@ -206,3 +206,7 @@
 
 /* Site font is frozen to Manrope (typography.css, !important); the flat's voice lines use Baloo 2 like Instagram (Arun 30 Nov 18:37) */
 #ffp-cap.ffp-cap,#ffp-cap .pill,.hb-vline:not(#ff-none),.hb-vline:not(#ff-none) *{font-family:"Baloo 2",Manrope,sans-serif!important}
+
+/* 30 Nov 2026 18:51 (Arun): every voice line fits ONE line (people look at photos, not read) */
+.ffp-gal.voice .ffp-cap{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-right:22px}
+.ffp-gal.voice .ffp-cap .pill{white-space:nowrap}

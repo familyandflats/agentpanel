@@ -86,11 +86,13 @@
     var n = (i.gallery || [i.image]).filter(Boolean).length, size = num(i.size), name = label(i) + " in " + i.project;
     var vid = i.social && /^https:\/\//.test(i.social.youtube || "");
     return '<article class="hb-vcard"><a class="hb-vlink" href="' + esc(i.detailUrl) + '" aria-label="' + esc(name + ", " + price(i)) + '"></a>' +
-      '<div class="hb-vphoto' + (cardLine(i) ? " voice" : "") + '"><img src="' + esc(i.image) + '" alt="' + esc(name) + '" loading="lazy"><span class="hb-badge">Verified</span>' +
+      '<div class="hb-vphoto' + (cardLine(i) ? " voice" : "") + '"><img src="' + esc(i.image) + '" alt="' + esc(name) + '" loading="lazy">' +
       (cardLine(i) ? '<p class="hb-vline">' + esc(cardLine(i)) + "</p>" : "") +
-      (vid ? '<span class="hb-vid">Video</span>' : "") +
+      // 30 Nov 2026 (Arun): one row, in this order: Verified, Google reviews, Video, Photos
+      '<div class="hb-vbadges"><span class="hb-badge">Verified</span>' +
       (REV ? '<a class="hb-rev" href="' + esc(REV.readUrl) + '" target="_blank" rel="noopener" aria-label="Family&amp;Flats Google rating ' + REV.rating.toFixed(1) + ' from ' + REV.count + ' reviews"><em aria-hidden="true">★</em>' + REV.rating.toFixed(1) + " <span>Google</span></a>" : "") +
-      (n > 1 ? '<span class="hb-count">' + n + " photos</span>" : "") + "</div>" +
+      (vid ? '<span class="hb-vid"><span class="t">Video</span></span>' : "") +
+      (n > 1 ? '<span class="hb-count" aria-label="' + n + ' photos"><i class="fa-solid fa-camera" aria-hidden="true"></i>' + n + '<span class="t">photos</span></span>' : "") + "</div></div>" +
       '<div class="hb-vbody"><div class="hb-vprice">' + esc(price(i)) + "</div><h3>" + esc(label(i)) + (size ? " · " + esc(size.toLocaleString("en-IN")) + " sq ft" : "") + "</h3>" +
       "<p>" + esc([i.project, i.floor, i.furnishing].filter(Boolean).join(" · ")) + "</p>" + socialRow(i) + "</div></article>";
   }

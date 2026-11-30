@@ -233,3 +233,17 @@
 .hb-vphoto.voice .hb-badge{top:auto;bottom:48px}
 .hb-vphoto.voice .hb-vid{top:auto;bottom:48px}
 @media(max-width:640px){.hb-vline:not(#ff-none){font-size:16px;top:10px}}
+
+/* 30 Nov 2026 18:51 (Arun): badges in one row at the bottom, in this order: Verified, Google reviews, Video, Photos */
+.hb-vphoto.voice .hb-badge,.hb-vphoto.voice .hb-vid,.hb-vphoto .hb-rev,.hb-vphoto .hb-count{position:static}
+.hb-vbadges{position:absolute;left:10px;right:10px;bottom:10px;z-index:2;display:flex;align-items:center;gap:6px;flex-wrap:nowrap}
+.hb-vbadges>*{flex:0 0 auto;white-space:nowrap;height:26px;display:inline-flex;align-items:center;padding:0 9px!important;border-radius:999px;font-size:11.5px!important;box-sizing:border-box}
+.hb-vbadges .hb-badge{letter-spacing:.06em}
+.hb-vbadges .hb-count{margin-left:auto}
+@media(max-width:400px){.hb-vbadges{gap:4px;left:8px;right:8px}.hb-vbadges>*{padding:0 7px!important;font-size:10.5px!important;height:24px}.hb-vbadges .hb-badge{letter-spacing:.03em}}
+.hb-vbadges>*{position:static!important}
+.hb-vphoto{container-type:inline-size}
+.hb-vbadges .hb-count i{font-size:11px;margin-right:5px}
+.hb-vbadges .hb-vid{gap:6px}
+@container (max-width:340px){.hb-vbadges{gap:4px;left:8px;right:8px;bottom:8px}.hb-vbadges>*{padding:0 8px!important}.hb-vbadges .t{display:none}.hb-vbadges .hb-vid{gap:0}.hb-vbadges .hb-badge{letter-spacing:.03em}}
+.hb-count .t{margin-left:4px}
