@@ -68,7 +68,7 @@
     var n = (i.gallery || [i.image]).filter(Boolean).length;
     return '<a class="hb-vcard" href="' + esc(i.detailUrl) + '">' +
       '<div class="hb-vphoto"><img src="' + esc(i.image) + '" alt="' + esc(label(i) + " in " + i.project) + '" loading="lazy"><span class="hb-badge">Verified</span>' + (n > 1 ? '<span class="hb-count">' + n + " photos</span>" : "") + "</div>" +
-      '<div class="hb-vbody"><div class="hb-vprice">' + esc(price(i)) + "</div><h3>" + esc(label(i)) + " · " + esc(num(i.size).toLocaleString("en-IN")) + " sq ft</h3>" +
+      '<div class="hb-vbody"><div class="hb-vprice">' + esc(price(i)) + "</div><h3>" + esc(label(i)) + (num(i.size) ? " · " + esc(num(i.size).toLocaleString("en-IN")) + " sq ft" : "") + "</h3>" +
       "<p>" + esc([i.project, i.floor, i.furnishing].filter(Boolean).join(" · ")) + "</p></div></a>";
   }
   function draw(type) {
