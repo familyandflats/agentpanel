@@ -226,3 +226,10 @@
 #ffp-cap.ffp-cap,#ffp-cap .pill,.hb-vline:not(#ff-none),.hb-vline:not(#ff-none) *{font-family:"Baloo 2",Manrope,sans-serif!important}
 @media(max-width:640px){.hb-vline{font-size:14px;top:44px;-webkit-line-clamp:2}}
 .hb-vphoto.voice:before{z-index:1}.hb-vline,.hb-vphoto .hb-badge,.hb-vphoto .hb-vid,.hb-vphoto .hb-count{z-index:2}.hb-vphoto .hb-rev{z-index:3}
+
+/* 30 Nov 2026 18:48 (Arun): one line at the very top; Verified + Video move down to sit above Google + photos */
+.hb-vphoto.voice:before{height:34%}
+.hb-vline:not(#ff-none){top:12px;left:14px;right:14px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;-webkit-line-clamp:unset;font-size:18px}
+.hb-vphoto.voice .hb-badge{top:auto;bottom:48px}
+.hb-vphoto.voice .hb-vid{top:auto;bottom:48px}
+@media(max-width:640px){.hb-vline:not(#ff-none){font-size:16px;top:10px}}

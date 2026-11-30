@@ -76,12 +76,18 @@
       return '<a href="' + esc(s[k[0]]) + '" target="_blank" rel="noopener" aria-label="' + esc(label(i) + " in " + i.project + " on " + k[2]) + '"><i class="fa-brands ' + k[1] + '" aria-hidden="true"></i></a>';
     }).join("") + "</div>";
   }
+  // Rule (Arun 30 Nov 2026): the card shows ONE short line of the flat's voice at the very top (story.card, else the
+  // first sentence of story.line), never more than one line.
+  function cardLine(i) {
+    var st = i.story || {}; if (st.card) return st.card;
+    var m = String(st.line || "").match(/^[^.?!]+[.?!]/); return m ? m[0] : "";
+  }
   function card(i) {
     var n = (i.gallery || [i.image]).filter(Boolean).length, size = num(i.size), name = label(i) + " in " + i.project;
     var vid = i.social && /^https:\/\//.test(i.social.youtube || "");
     return '<article class="hb-vcard"><a class="hb-vlink" href="' + esc(i.detailUrl) + '" aria-label="' + esc(name + ", " + price(i)) + '"></a>' +
-      '<div class="hb-vphoto' + (i.story && i.story.line ? " voice" : "") + '"><img src="' + esc(i.image) + '" alt="' + esc(name) + '" loading="lazy"><span class="hb-badge">Verified</span>' +
-      (i.story && i.story.line ? '<p class="hb-vline">' + esc(i.story.line) + "</p>" : "") +
+      '<div class="hb-vphoto' + (cardLine(i) ? " voice" : "") + '"><img src="' + esc(i.image) + '" alt="' + esc(name) + '" loading="lazy"><span class="hb-badge">Verified</span>' +
+      (cardLine(i) ? '<p class="hb-vline">' + esc(cardLine(i)) + "</p>" : "") +
       (vid ? '<span class="hb-vid">Video</span>' : "") +
       (REV ? '<a class="hb-rev" href="' + esc(REV.readUrl) + '" target="_blank" rel="noopener" aria-label="Family&amp;Flats Google rating ' + REV.rating.toFixed(1) + ' from ' + REV.count + ' reviews"><em aria-hidden="true">★</em>' + REV.rating.toFixed(1) + " <span>Google</span></a>" : "") +
       (n > 1 ? '<span class="hb-count">' + n + " photos</span>" : "") + "</div>" +
