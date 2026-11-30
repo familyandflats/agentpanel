@@ -262,8 +262,13 @@
   });
   // 19 Nov 2026 (Arun): a flat whose photos come from a low-quality video has photoFit "whole": each photo is shown whole
   // at its own size on a plain background, never enlarged to fill the box.
+  // 30 Nov 2026 (Arun, design C): a flat whose first photo is upright gets the upright gallery: a tall 3:4 photo
+  // with all photos in a grid beside it on a computer, and a tall 3:4 box on a phone (no zoomed-in crop).
+  var galBox = root.querySelector(".ffp-gal"), galSet = false;
   main.addEventListener("load", function () {
-    main.parentNode.classList.toggle("tall", main.naturalHeight > main.naturalWidth * 1.05);
+    var tall = main.naturalHeight > main.naturalWidth * 1.05;
+    main.parentNode.classList.toggle("tall", tall);
+    if (!galSet && galBox) { galSet = true; galBox.classList.toggle("up", tall); }
   });
   show(0);
 })();
