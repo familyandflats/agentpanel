@@ -224,7 +224,7 @@ window.FF_LISTINGS = [
     project: "IREO Grand Arch",
     location: "Sector 58, Golf Course Extension Road, Gurugram",
     detailUrl: "/rent/ireo-grand-arch-2-bhk-14263",
-    captions: ["Poori deewar ki wardrobe.", "Badi khidki, bahar greenery.", "Climbing wall andar hi hai.", "Chhota kona, bada kaam.", "Granite counter, bada mirror.", "Saaf tiles, apni khidki.", "Neeche greenery wala rasta.", "Yeh view mera hai.", "Mera main darwaza. Andar aao."],
+    captions: ["Poori deewar ki wardrobe.", "Yahan lagegi family ki photo.", "Climbing wall andar hi hai.", "Chhota kona, bada kaam.", "Granite counter, bada mirror.", "Saaf tiles, apni khidki.", "Neeche greenery wala rasta.", "Yeh view mera hai.", "Mera main darwaza. Andar aao."],
     story: {"card": "Main ek duplex hoon.", "labels": ["Bedroom", "Bedroom", "Kids' room", "Utility corner", "Bathroom", "Bathroom", "View", "View", "Entrance"], "line": "Main ek duplex hoon. Mera commute? Bas ek floor upar, aur office aa gaya.", "slides": ["/projects/ireograndarch/images/14263-story-1.jpg", "/projects/ireograndarch/images/14263-story-2.jpg", "/projects/ireograndarch/images/14263-story-3.jpg"]},
     social: {"youtube": "https://youtube.com/shorts/FiAj_8E9kRE", "instagram": "https://www.instagram.com/p/DgW5yjuDeS9/", "facebook": "https://www.facebook.com/797986116735320_122159892777048801", "x": "https://x.com/familyandflats/status/2127366845824950540", "threads": "https://www.threads.com/@family_and_flats/post/DgXCD8AFV4f", "telegram": "https://t.me/family_and_flats/4"},
     priceNote: "Plus maintenance. Confirm before visit.",
