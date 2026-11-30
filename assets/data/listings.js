@@ -219,19 +219,6 @@ window.FF_LISTINGS = [
     type: "Lease",
     floor: "",
     price: "Rs. 75,000/month",
-    image: "/projects/ireograndarch/images/14263-v2-01-wm2.jpg",
-    photoCount: 9,
-    gallery: [
-      "/projects/ireograndarch/images/14263-v2-01-wm2.jpg",
-      "/projects/ireograndarch/images/14263-v2-02-wm2.jpg",
-      "/projects/ireograndarch/images/14263-v2-03-wm2.jpg",
-      "/projects/ireograndarch/images/14263-v2-04-wm2.jpg",
-      "/projects/ireograndarch/images/14263-v2-05-wm2.jpg",
-      "/projects/ireograndarch/images/14263-v2-06-wm2.jpg",
-      "/projects/ireograndarch/images/14263-v2-07-wm2.jpg",
-      "/projects/ireograndarch/images/14263-v2-08-wm2.jpg",
-      "/projects/ireograndarch/images/14263-v2-09-wm2.jpg",
-    ],
     title: "2 BHK Duplex for Rent in IREO Grand Arch",
     status: "Verified",
     project: "IREO Grand Arch",
@@ -244,6 +231,8 @@ window.FF_LISTINGS = [
     description: "A 2 BHK duplex for rent in IREO Grand Arch, Sector 58, Golf Course Extension Road, Gurugram. Available now. 2 car parkings.",
     projectSlug: "ireograndarch",
     availability: "Available now",
+    image: "/projects/ireograndarch/images/14263-v2-01-wm2.jpg",
+    gallery: ["/projects/ireograndarch/images/14263-v2-01-wm2.jpg", "/projects/ireograndarch/images/14263-v2-02-wm2.jpg", "/projects/ireograndarch/images/14263-v2-03-wm2.jpg", "/projects/ireograndarch/images/14263-v2-04-wm2.jpg", "/projects/ireograndarch/images/14263-v2-05-wm2.jpg", "/projects/ireograndarch/images/14263-v2-06-wm2.jpg", "/projects/ireograndarch/images/14263-v2-07-wm2.jpg", "/projects/ireograndarch/images/14263-v2-08-wm2.jpg", "/projects/ireograndarch/images/14263-v2-09-wm2.jpg"],
     photoCount: 0
   }
 ];
