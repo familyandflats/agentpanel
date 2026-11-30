@@ -1,3 +1,5 @@
+@font-face{font-family:"Baloo 2";font-weight:700;font-display:swap;src:url(/assets/fonts/baloo-2-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Baloo 2";font-weight:800;font-display:swap;src:url(/assets/fonts/baloo-2-latin-800-normal.woff2) format("woff2")}
 /* Family&Flats home page, design B (matches the IREO Victory Valley pages) */
 .hb{--ink:#0B1B33;--mut:#5A6B82;--line:#E6EAF0;--green:#13804A;--green-d:#0C5E36;--soft:#F6F8FB;--gold:#D8BC82;color:var(--ink);font-family:Manrope,Arial,sans-serif;background:#fff}
 .hb *{box-sizing:border-box}
@@ -215,5 +217,12 @@
 .gr-card b{display:block;font-size:13px;color:var(--ink)}.gr-card small{display:block;font-size:12px;color:#64748B}
 @media(max-width:760px){.gr-list{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:4px}.gr-card{flex:0 0 82%;scroll-snap-align:start}.gr-box{padding:18px}.gr-act{width:100%}.gr-act a{flex:1}}
 
-/* 30 Nov 2026 (Arun): the flat's own line on its card (2 lines at most) */
-.hb-vbody p.hb-voice{margin:10px 0 0;padding:8px 10px;border-radius:10px 10px 10px 3px;background:#FFF6D6;color:#0B1B33;font-size:13.5px;font-weight:700;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+/* 30 Nov 2026 (Arun): the flat's own line on its card photo, Instagram style, under the Verified / Video badges */
+.hb-vphoto.voice:before{content:"";position:absolute;left:0;right:0;top:0;height:62%;background:linear-gradient(rgba(30,26,23,.72),rgba(30,26,23,0));pointer-events:none}
+.hb-vline{position:absolute;left:14px;right:14px;top:48px;margin:0;color:#fff;font:800 16px/1.15 "Baloo 2",Manrope,sans-serif;text-shadow:0 1px 6px rgba(0,0,0,.35);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;pointer-events:none}
+.hb-badge,.hb-vid{z-index:1}
+
+/* Site font is frozen to Manrope (typography.css, !important); the flat's voice lines use Baloo 2 like Instagram (Arun 30 Nov 18:37) */
+#ffp-cap.ffp-cap,#ffp-cap .pill,.hb-vline:not(#ff-none),.hb-vline:not(#ff-none) *{font-family:"Baloo 2",Manrope,sans-serif!important}
+@media(max-width:640px){.hb-vline{font-size:14px;top:44px;-webkit-line-clamp:2}}
+.hb-vphoto.voice:before{z-index:1}.hb-vline,.hb-vphoto .hb-badge,.hb-vphoto .hb-vid,.hb-vphoto .hb-count{z-index:2}.hb-vphoto .hb-rev{z-index:3}

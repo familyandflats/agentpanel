@@ -1,3 +1,5 @@
+@font-face{font-family:"Baloo 2";font-weight:700;font-display:swap;src:url(/assets/fonts/baloo-2-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Baloo 2";font-weight:800;font-display:swap;src:url(/assets/fonts/baloo-2-latin-800-normal.woff2) format("woff2")}
 /* Family&Flats flat details page */
 .ffp{--ink:#0f172a;--mut:#475569;--line:#e2e8f0;--green:#0b5d3b;max-width:1180px;margin:0 auto;padding:24px 16px 120px;color:var(--ink)}
 .ffp a{color:inherit}
@@ -196,6 +198,11 @@
  .ffs-tiles>*{flex:0 0 62%;scroll-snap-align:start}
  .ffs-story .ffs-btns small{grid-column:1/-1}}
 
-/* 30 Nov 2026 (Arun): a flat with its own voice gets a line on every photo, as a caption strip (photo itself stays clean) */
-.ffp-gal.voice .ffp-cap{right:86px;max-width:none;border-radius:12px;padding:9px 14px;background:rgba(255,246,214,.96);color:#0B1B33;font-size:15px;line-height:1.4;font-weight:700;box-shadow:0 4px 14px rgba(11,27,51,.18)}
-@media(max-width:640px){.ffp-gal.voice .ffp-cap{left:10px;right:10px;bottom:52px;font-size:13.5px;padding:8px 12px}}
+/* 30 Nov 2026 (Arun): a flat with its own voice gets its line on every photo in the Instagram style
+   (Baloo 2, white on a dark fade at the top, yellow label pill); smaller than on Instagram so it never crowds the photo */
+.ffp-gal.voice .ffp-cap{left:0;right:0;top:0;bottom:auto;display:block;max-width:none;border-radius:0;padding:18px 22px 46px;background:linear-gradient(rgba(30,26,23,.78),rgba(30,26,23,0));box-shadow:none;color:#fff;font:800 22px/1.12 "Baloo 2",Manrope,sans-serif;text-shadow:0 1px 6px rgba(0,0,0,.35);pointer-events:none}
+.ffp-gal.voice .ffp-cap .pill{display:table;margin:0 0 8px;background:#F2B705;color:#1E1A17;font:700 11px/1 "Baloo 2",Manrope,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:6px 11px 5px;border-radius:999px;text-shadow:none}
+@media(max-width:640px){.ffp-gal.voice .ffp-cap{padding:12px 14px 34px;font-size:17px}.ffp-gal.voice .ffp-cap .pill{font-size:10px;margin-bottom:6px}}
+
+/* Site font is frozen to Manrope (typography.css, !important); the flat's voice lines use Baloo 2 like Instagram (Arun 30 Nov 18:37) */
+#ffp-cap.ffp-cap,#ffp-cap .pill,.hb-vline:not(#ff-none),.hb-vline:not(#ff-none) *{font-family:"Baloo 2",Manrope,sans-serif!important}

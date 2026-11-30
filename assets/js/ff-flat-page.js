@@ -261,7 +261,9 @@
     var stage = main.parentNode; if (stage && stage.style && stage.style.setProperty) stage.style.setProperty("--ffp-bg", "url(\"" + gallery[cur] + "\")");
     document.getElementById("ffp-lbcap").textContent = (caps[cur] ? caps[cur] + "  \u00B7  " : "") + (cur + 1) + " / " + gallery.length;
     document.getElementById("ffp-count").textContent = (cur + 1) + " / " + gallery.length;
-    var cap = document.getElementById("ffp-cap"); cap.textContent = caps[cur] || ""; cap.style.display = caps[cur] ? "" : "none";
+    var cap = document.getElementById("ffp-cap"), lab = item.story && item.story.labels ? item.story.labels[cur] : "";
+    if (lab && caps[cur]) { cap.innerHTML = '<span class="pill">' + esc(lab) + "</span>" + esc(caps[cur]); } else { cap.textContent = caps[cur] || ""; }
+    cap.style.display = caps[cur] ? "" : "none";
     Array.prototype.forEach.call(root.querySelectorAll(".ffp-thumb"), function (t, i) { t.classList.toggle("on", i === cur); if (i === cur) t.setAttribute("aria-current", "true"); else t.removeAttribute("aria-current"); });
     var on = root.querySelector(".ffp-thumb.on"); if (on && on.scrollIntoView) on.scrollIntoView({ block: "nearest", inline: "center" });
   }

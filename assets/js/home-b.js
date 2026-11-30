@@ -80,12 +80,13 @@
     var n = (i.gallery || [i.image]).filter(Boolean).length, size = num(i.size), name = label(i) + " in " + i.project;
     var vid = i.social && /^https:\/\//.test(i.social.youtube || "");
     return '<article class="hb-vcard"><a class="hb-vlink" href="' + esc(i.detailUrl) + '" aria-label="' + esc(name + ", " + price(i)) + '"></a>' +
-      '<div class="hb-vphoto"><img src="' + esc(i.image) + '" alt="' + esc(name) + '" loading="lazy"><span class="hb-badge">Verified</span>' +
+      '<div class="hb-vphoto' + (i.story && i.story.line ? " voice" : "") + '"><img src="' + esc(i.image) + '" alt="' + esc(name) + '" loading="lazy"><span class="hb-badge">Verified</span>' +
+      (i.story && i.story.line ? '<p class="hb-vline">' + esc(i.story.line) + "</p>" : "") +
       (vid ? '<span class="hb-vid">Video</span>' : "") +
       (REV ? '<a class="hb-rev" href="' + esc(REV.readUrl) + '" target="_blank" rel="noopener" aria-label="Family&amp;Flats Google rating ' + REV.rating.toFixed(1) + ' from ' + REV.count + ' reviews"><em aria-hidden="true">★</em>' + REV.rating.toFixed(1) + " <span>Google</span></a>" : "") +
       (n > 1 ? '<span class="hb-count">' + n + " photos</span>" : "") + "</div>" +
       '<div class="hb-vbody"><div class="hb-vprice">' + esc(price(i)) + "</div><h3>" + esc(label(i)) + (size ? " · " + esc(size.toLocaleString("en-IN")) + " sq ft" : "") + "</h3>" +
-      "<p>" + esc([i.project, i.floor, i.furnishing].filter(Boolean).join(" · ")) + "</p>" + (i.story && i.story.line ? '<p class="hb-voice">“' + esc(i.story.line) + '”</p>' : "") + socialRow(i) + "</div></article>";
+      "<p>" + esc([i.project, i.floor, i.furnishing].filter(Boolean).join(" · ")) + "</p>" + socialRow(i) + "</div></article>";
   }
   function draw(type) {
     if (!grid) return;
