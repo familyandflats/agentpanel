@@ -58,7 +58,7 @@
       return '<section class="ffs ffs-story" aria-label="This home in its own words"><div class="ffs-txt"><h2>This home, in its own words</h2><p>' + (yt ? "Its video and the story we posted. Tap to open." : "The story we posted. Tap to open.") + '</p></div>' +
         '<div class="ffs-tiles">' +
         (yt ? '<button type="button" class="ffs-vid" data-yt="' + esc(yt[1]) + '" aria-label="Play the video of this flat">' + (cover ? '<img src="' + esc(cover) + '" alt="" loading="lazy">' : "") + '<span class="ffs-play" aria-hidden="true"><span></span></span><span class="ffs-len">Video</span></button>' : "") +
-        slides.map(function (src, n) { return '<a class="ffs-slide" href="' + esc(src) + '" target="_blank" rel="noopener"><img src="' + esc(src) + '" alt="' + esc("Story picture " + (n + 1) + " of " + slides.length + " for this flat") + '" loading="lazy"></a>'; }).join("") +
+        slides.map(function (src, n) { return '<a class="ffs-slide" href="' + esc(src) + '" target="_blank" rel="noopener" aria-label="' + esc("Open story picture " + (n + 1) + " of " + slides.length) + '"><img src="' + esc(src) + '" alt="' + esc("Story picture " + (n + 1) + " of " + slides.length + " for this flat") + '" loading="lazy"></a>'; }).join("") +
         '</div><div class="ffs-btns"><small>Also on</small>' + links.map(function (k) { return '<a class="ffs-btn" href="' + esc(soc[k[0]]) + '" target="_blank" rel="noopener"><i class="fa-brands ' + k[1] + '" aria-hidden="true"></i>' + k[2] + "</a>"; }).join("") + "</div></section>";
     }
     return '<section class="ffs" aria-label="Watch this home">' +
