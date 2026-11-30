@@ -83,7 +83,7 @@
       '<a class="ffp-btn wa" href="' + esc(wa) + '" target="_blank" rel="noopener">Enquire on WhatsApp</a><a class="ffp-btn ghost" href="tel:+' + PHONE + '">Call Family&amp;Flats</a><a class="ffp-btn ghost" href="' + esc(item.projectUrl) + '">View all flats in this project</a>' +
       '<p class="ffp-trust">' + esc(item.priceNote || "") + ' Final price, availability and visit timing are confirmed with the owner side through Family&amp;Flats.</p></div></aside></div>' +
     '<div class="ffp-bar"><div><b>' + esc(priceText) + '</b><small>' + esc(bhk + " BHK · " + (size ? size.toLocaleString("en-IN") + " sq. ft." : "")) + '</small></div><a class="ffp-bar-wa" href="' + esc(wa) + '" target="_blank" rel="noopener" aria-label="Enquire on WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a></div>' +
-    '<div class="ffp-lb" id="ffp-lb" role="dialog" aria-modal="true" aria-label="Photo viewer"><button class="x" aria-label="Close photo viewer">×</button><button class="arrow prev" aria-label="Previous photo">‹</button><img id="ffp-lbimg" alt=""><div class="cap" id="ffp-lbcap"></div><button class="arrow next" aria-label="Next photo">›</button></div>';
+    '<div class="ffp-lb" id="ffp-lb" role="dialog" aria-modal="true" aria-label="Photo viewer"><button class="x" aria-label="Close photo viewer">×</button><button class="arrow prev" aria-label="Previous photo">‹</button><div class="ffp-lbfig"><img id="ffp-lbimg" alt=""><div class="ffp-lbvoice" id="ffp-lbvoice" hidden></div></div><div class="cap" id="ffp-lbcap"></div><button class="arrow next" aria-label="Next photo">›</button></div>';
 
   // T0179 client links (Arun 18 Nov 2026): opened as familyandflats.com/f/<Property ID>-<code>, the page tells
   // Family&Flats it was opened, how many photos were seen, whether the price came into view and whether Enquire or
@@ -259,7 +259,15 @@
     main.src = gallery[cur]; main.alt = alt(cur); lbimg.src = gallery[cur]; lbimg.alt = alt(cur);
     // 19 Nov 2026 (Arun): every flat page uses the wide Princeton gallery; an upright photo is shown whole on a soft blurred copy of itself
     var stage = main.parentNode; if (stage && stage.style && stage.style.setProperty) stage.style.setProperty("--ffp-bg", "url(\"" + gallery[cur] + "\")");
-    document.getElementById("ffp-lbcap").textContent = (caps[cur] ? caps[cur] + "  \u00B7  " : "") + (cur + 1) + " / " + gallery.length;
+    // 30 Nov 2026 (Arun): in the full-screen viewer too, the flat's line sits on the photo in the Instagram style
+    var lbv = document.getElementById("ffp-lbvoice"), vlab = item.story && item.story.labels ? item.story.labels[cur] : "";
+    if (item.story && caps[cur]) {
+      lbv.innerHTML = (vlab ? '<span class="pill">' + esc(vlab) + "</span>" : "") + esc(caps[cur]); lbv.hidden = false;
+      document.getElementById("ffp-lbcap").textContent = (cur + 1) + " / " + gallery.length;
+    } else {
+      lbv.hidden = true;
+      document.getElementById("ffp-lbcap").textContent = (caps[cur] ? caps[cur] + "  \u00B7  " : "") + (cur + 1) + " / " + gallery.length;
+    }
     document.getElementById("ffp-count").textContent = (cur + 1) + " / " + gallery.length;
     var cap = document.getElementById("ffp-cap"), lab = item.story && item.story.labels ? item.story.labels[cur] : "";
     if (lab && caps[cur]) { cap.innerHTML = '<span class="pill">' + esc(lab) + "</span>" + esc(caps[cur]); } else { cap.textContent = caps[cur] || ""; }

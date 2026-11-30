@@ -210,3 +210,11 @@
 /* 30 Nov 2026 18:51 (Arun): every voice line fits ONE line (people look at photos, not read) */
 .ffp-gal.voice .ffp-cap{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-right:22px}
 .ffp-gal.voice .ffp-cap .pill{white-space:nowrap}
+
+/* 30 Nov 2026 19:04 (Arun): full-screen viewer shows the line on the photo, same Instagram style, one line */
+.ffp-lbfig{position:relative;display:inline-block;line-height:0}
+.ffp-lbvoice{position:absolute;left:0;right:0;top:0;padding:16px 18px 40px;background:linear-gradient(rgba(30,26,23,.78),rgba(30,26,23,0));color:#fff;font:800 22px/1.15 "Baloo 2",Manrope,sans-serif;text-shadow:0 1px 6px rgba(0,0,0,.35);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;pointer-events:none}
+.ffp-lbvoice .pill{display:table;margin:0 0 8px;background:#F2B705;color:#1E1A17;font:700 11px/1 "Baloo 2",Manrope,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:6px 11px 5px;border-radius:999px;text-shadow:none}
+#ffp-lbvoice.ffp-lbvoice,#ffp-lbvoice .pill{font-family:"Baloo 2",Manrope,sans-serif!important}
+@media(max-width:640px){.ffp-lbvoice{font-size:18px;padding:12px 14px 30px}.ffp-lbvoice .pill{font-size:10px}}
+.ffp-lb .arrow,.ffp-lb .x{z-index:2}
