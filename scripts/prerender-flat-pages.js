@@ -53,7 +53,8 @@ for (const item of all) {
   // Short title (Google shows about 60 characters): type + project + price; size is added only when two flats would share one.
   const size = num(item.size), isLease = item.type === "Lease";
   const pent = /penthouse/i.test((item.bhk || "") + " " + (item.title || ""));
-  const label = pent ? (/duplex/i.test((item.bhk || "") + " " + (item.title || "")) ? "Duplex Penthouse" : "Penthouse") : `${num(item.bhk)} BHK`;
+  const dup = /duplex/i.test((item.bhk || "") + " " + (item.title || ""));
+  const label = pent ? (dup ? "Duplex Penthouse" : "Penthouse") : `${num(item.bhk)} BHK` + (dup ? " Duplex" : "");
   const priceTxt = String(item.price || ""), pn = num(priceTxt);
   const priceVal = !pn ? 0 : /cr/i.test(priceTxt) ? Math.round(pn * 1e7) : /lakh|lac/i.test(priceTxt) ? Math.round(pn * 1e5) : Math.round(pn);
   const priceShow = !priceVal ? "" : isLease ? "₹" + priceVal.toLocaleString("en-IN") + "/month" : "₹" + (priceVal / 1e7).toFixed(2).replace(/\.00$/, "") + " Cr";
@@ -86,6 +87,9 @@ for (const item of all) {
            .replace(/(<meta property="og:title" content=")[^"]*(")/, `$1${tHtml}$2`)
            .replace(/<link rel="canonical" href="\/([^"]*)">/, `<link rel="canonical" href="${SITE}/$1">`)
            .replace(/(<meta property="og:url" content=")\/([^"]*")/, `$1${SITE}/$2`)
+           // 30 Nov 2026 21:21 (Arun): the WhatsApp/Facebook link preview must show THIS flat's own photo 1, never a leftover template photo
+           .replace(/(<meta property="og:image" content=")[^"]*(")/, (m, a, b) => first ? a + SITE + first + b : m)
+           .replace(/(<meta name="twitter:image" content=")[^"]*(")/, (m, a, b) => first ? a + SITE + first + b : m)
            .replace(/ff-flat-page\.js\?v=[A-Za-z0-9_-]+/, "ff-flat-page.js?v=" + ver("assets/js/ff-flat-page.js")).replace(/listings\.js\?v=[A-Za-z0-9_-]+/, "listings.js?v=" + ver("assets/data/listings.js")).replace(/ff-flat-page\.css\?v=[A-Za-z0-9_-]+/, "ff-flat-page.css?v=" + ver("assets/css/ff-flat-page.css"));
   out = out.includes(LDS) ? out.replace(new RegExp(LDS + "[\\s\\S]*?" + LDE), ldBlock) : out.replace("</head>", `  ${ldBlock}\n</head>`);
   out = out.replace(/\n/g, nl);
