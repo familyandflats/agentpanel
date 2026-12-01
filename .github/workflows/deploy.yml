@@ -90,4 +90,9 @@ jobs:
           FTP_SERVER: ${{ secrets.FTP_SERVER }}
           FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
           FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
-        run: python scripts/live-web-drift-audit.py
+        run: |
+          # Two pushes a few minutes apart (photo job, social robot, Chief) overlap: the live site then already has the
+          # NEWER commit and this older run would report false drift. Only the newest push's run compares (1 Dec 2026).
+          git fetch -q --depth 1 origin main
+          if [ "$(git rev-parse FETCH_HEAD)" != "$GITHUB_SHA" ]; then echo "A newer push is on main; its own run does the drift check."; exit 0; fi
+          python scripts/live-web-drift-audit.py
