@@ -15,6 +15,8 @@
   var caps = item.captions || [];
   // 14 Nov 2026 (Arun): a flat can be verified by us before we have photos; it still gets its own page.
   var hasPhotos = gallery.length > 0;
+  // 1 Dec 2026 (Arun, A2): the flat video is the first tile of the gallery, played right here.
+  var vid = item.video && item.video.src ? item.video : null;
   var bhk = num(item.bhk), size = num(item.size);
   var priceText = String(item.price || "").replace(/^Rs\.?\s*/i, "₹");
   var cr = /cr/i.test(item.price || "") ? num(item.price) * 1e7 : 0;
@@ -48,30 +50,29 @@
   others = [];
 
   // 30 Nov 2026 (Arun): "Watch this home": the flat's own Short (plays on the page) and its own posts on each handle.
+  function thumbsHtml() {
+    var tiles = (vid ? ['<button type="button" class="ffp-thumb ffp-vthumb" data-n="-1" aria-label="Play the video of this flat"><img src="' + esc(vid.poster || gallery[0]) + '" alt="" loading="lazy"><span class="ffp-vplay" aria-hidden="true"></span><b>Video</b></button>'] : [])
+      .concat(gallery.map(function (src, n) { return '<button type="button" class="ffp-thumb" data-n="' + n + '" aria-label="Show photo ' + (n + 1) + '"><img src="' + esc(src) + '" alt="" loading="lazy"></button>'; }));
+    // Computer: the grid beside the tall photo shows 8 tiles and a "+N" tile, so it ends level with the photo (no gap).
+    if (tiles.length > 9) { var nextN = 8 - (vid ? 1 : 0); tiles.splice(8, 0, '<button type="button" class="ffp-plus" data-n="' + nextN + '" aria-label="' + esc("See all " + gallery.length + " photos") + '"><img src="' + esc(gallery[nextN]) + '" alt="" loading="lazy"><span>+' + (tiles.length - 8) + '</span></button>'); }
+    return tiles.join("");
+  }
+  // 1 Dec 2026 (Arun, design A2): all media sits in the gallery above; below it only this flat's own posts, one icon
+  // per platform, under "Jahan dekhoge, mujhe hi paoge." Only links we have; no icon when a platform has no post yet.
   function socialBox() {
-    var soc = item.social || {}, SOC = [["youtube", "fa-youtube", "YouTube"], ["instagram", "fa-instagram", "Instagram"], ["facebook", "fa-facebook", "Facebook"], ["x", "fa-x-twitter", "X"], ["threads", "fa-threads", "Threads"], ["telegram", "fa-telegram", "Telegram"], ["pinterest", "fa-pinterest", "Pinterest"], ["linkedin", "fa-linkedin", "LinkedIn"]];
+    var soc = item.social || {}, SOC = [["instagram", "fa-instagram", "Instagram", "#E1306C"], ["youtube", "fa-youtube", "YouTube", "#FF0000"], ["facebook", "fa-facebook-f", "Facebook", "#1877F2"], ["x", "fa-x-twitter", "X", "#000000"], ["threads", "fa-threads", "Threads", "#000000"], ["telegram", "fa-telegram", "Telegram", "#229ED9"], ["pinterest", "fa-pinterest-p", "Pinterest", "#E60023"], ["linkedin", "fa-linkedin-in", "LinkedIn", "#0A66C2"]];
     var links = SOC.filter(function (k) { return /^https:\/\//.test(soc[k[0]] || ""); });
     if (!links.length) return "";
-    var yt = String(soc.youtube || "").match(/(?:shorts\/|v=|youtu\.be\/)([\w-]{11})/), cover = gallery[0] || item.image;
-    var slides = (item.story && item.story.slides) || [];
-    if (slides.length) {
-      return '<section class="ffs ffs-story" aria-label="This home in its own words"><div class="ffs-txt"><h2>This home, in its own words</h2><p>' + (yt ? "Its video and the story we posted. Tap to open." : "The story we posted. Tap to open.") + '</p></div>' +
-        '<div class="ffs-tiles">' +
-        (yt ? '<button type="button" class="ffs-vid" data-yt="' + esc(yt[1]) + '" aria-label="Play the video of this flat">' + (cover ? '<img src="' + esc(cover) + '" alt="" loading="lazy">' : "") + '<span class="ffs-play" aria-hidden="true"><span></span></span><span class="ffs-len">Video</span></button>' : "") +
-        slides.map(function (src, n) { return '<a class="ffs-slide" href="' + esc(src) + '" target="_blank" rel="noopener" aria-label="' + esc("Open story picture " + (n + 1) + " of " + slides.length) + '"><img src="' + esc(src) + '" alt="' + esc("Story picture " + (n + 1) + " of " + slides.length + " for this flat") + '" loading="lazy"></a>'; }).join("") +
-        '</div><div class="ffs-btns"><small>Also on</small>' + links.map(function (k) { return '<a class="ffs-btn" href="' + esc(soc[k[0]]) + '" target="_blank" rel="noopener"><i class="fa-brands ' + k[1] + '" aria-hidden="true"></i>' + k[2] + "</a>"; }).join("") + "</div></section>";
-    }
-    return '<section class="ffs" aria-label="Watch this home">' +
-      (yt ? '<button type="button" class="ffs-vid" data-yt="' + esc(yt[1]) + '" aria-label="Play the video of this flat">' + (cover ? '<img src="' + esc(cover) + '" alt="" loading="lazy">' : "") + '<span class="ffs-play" aria-hidden="true"><span></span></span><span class="ffs-len">Video</span></button>' : "") +
-      '<div class="ffs-txt"><h2>' + (yt ? "Watch this home" : "See this home on social") + '</h2><p>' + (yt ? "A short video tour. This flat is also on our social pages:" : "This flat is on our social pages:") + '</p></div>' +
-      '<div class="ffs-btns">' + links.map(function (k) { return '<a class="ffs-btn" href="' + esc(soc[k[0]]) + '" target="_blank" rel="noopener"><i class="fa-brands ' + k[1] + '" aria-hidden="true"></i>' + k[2] + "</a>"; }).join("") + "</div></section>";
+    return '<section class="ffh" aria-label="This flat on social media"><h2>Jahan dekhoge, mujhe hi paoge.</h2><p>Yeh ghar har jagah hai. Tap karo, wahin milega.</p><div class="ffh-row">' +
+      links.map(function (k) { return '<a class="ffh-ic" href="' + esc(soc[k[0]]) + '" target="_blank" rel="noopener" aria-label="' + esc("This flat on " + k[2]) + '" title="' + esc(k[2]) + '" style="--c:' + k[3] + '"><i class="fa-brands ' + k[1] + '" aria-hidden="true"></i></a>'; }).join("") +
+      "</div></section>";
   }
   root.innerHTML =
     '<nav class="ffp-crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>›</span><a href="' + esc(item.projectUrl) + '">' + esc(item.project) + '</a><span>›</span>' + esc(bhk + " BHK for " + (isLease ? "rent" : "sale")) + '</nav>' +
     '<div class="ffp-top"><div><span class="ffp-badge">✓ Verified by Family&amp;Flats' + (hasPhotos ? ' · real photos' : '') + '</span><h1>' + esc(h1) + '</h1><p class="ffp-loc">' + esc(item.location) + '</p>' + (item.story && (item.story.card || item.story.line) ? '<p class="ffp-voice"><span class="ffp-voice-who">This flat says</span>“' + esc(item.story.card || item.story.line) + '”</p>' : "") + '</div></div>' +
     (!hasPhotos ? '<div class="ffp-nophoto"><div><b>Photos on request</b><p>This flat is checked by Family&amp;Flats. Ask us and we share current photos or a video of the actual flat on WhatsApp.</p><a class="ffp-btn wa" href="' + esc(waPhotos) + '" target="_blank" rel="noopener">Request photos on WhatsApp</a></div></div>' :
-    '<div class="ffp-gal land' + (item.story ? ' voice' : '') + '"><div class="ffp-stage' + (item.photoFit === "whole" ? ' whole' : '') + '"><img id="ffp-main" alt=""><button class="ffp-arrow prev" aria-label="Previous photo">‹</button><button class="ffp-arrow next" aria-label="Next photo">›</button><span class="ffp-cap" id="ffp-cap"></span><span class="ffp-count" id="ffp-count"></span></div>' +
-    '<div class="ffp-thumbs">' + gallery.map(function (src, n) { return '<button type="button" class="ffp-thumb" data-n="' + n + '" aria-label="Show photo ' + (n + 1) + '"><img src="' + esc(src) + '" alt="" loading="lazy"></button>'; }).join("") + '</div></div>') +
+    '<div class="ffp-gal land' + (item.story ? ' voice' : '') + (vid ? ' hasvid' : '') + '"><div class="ffp-stage' + (item.photoFit === "whole" ? ' whole' : '') + '"><img id="ffp-main" alt="">' + (vid ? '<video id="ffp-video" controls playsinline preload="none" poster="' + esc(vid.poster || "") + '" hidden></video>' : "") + '<button class="ffp-arrow prev" aria-label="Previous photo">‹</button><button class="ffp-arrow next" aria-label="Next photo">›</button><span class="ffp-cap" id="ffp-cap"></span><span class="ffp-count" id="ffp-count"></span></div>' +
+    '<div class="ffp-thumbs">' + thumbsHtml() + '</div></div>') +
     socialBox() +
     '<div class="ffp-grid"><div>' +
       '<section class="ffp-sec"><h2>Key details</h2><dl class="ffp-facts">' + facts.map(function (f) { return '<div class="ffp-fact"><dt>' + esc(f[0]) + '</dt><dd>' + esc(f[1]) + '</dd></div>'; }).join("") + '</dl></section>' +
@@ -253,8 +254,22 @@
   if (!hasPhotos) return;   // no slider or photo viewer to wire up
   var cur = 0, main = document.getElementById("ffp-main"), lb = document.getElementById("ffp-lb"), lbimg = document.getElementById("ffp-lbimg"), opener = null;
   function alt(n) { return (caps[n] ? caps[n] + " – " : "") + bhk + " BHK flat in " + item.project + ", photo " + (n + 1) + " of " + gallery.length; }
+  var vbox = document.getElementById("ffp-video");
   function show(n) {
-    cur = (n + gallery.length) % gallery.length;
+    var lo = vid ? -1 : 0, span = gallery.length - lo;
+    cur = ((n - lo) % span + span) % span + lo;
+    if (cur < 0 && lb.classList.contains("on")) cur = n < 0 ? gallery.length - 1 : 0;   // the photo viewer skips the video
+    if (cur < 0) {   // the video
+      main.hidden = true; vbox.hidden = false; main.parentNode.classList.add("isvid");
+      if (!vbox.getAttribute("src")) vbox.setAttribute("src", vid.src);
+      document.getElementById("ffp-count").style.display = "none";
+      document.getElementById("ffp-cap").style.display = "none";
+      Array.prototype.forEach.call(root.querySelectorAll(".ffp-thumb"), function (t) { var on = t.dataset.n === "-1"; t.classList.toggle("on", on); if (on) t.setAttribute("aria-current", "true"); else t.removeAttribute("aria-current"); });
+      var st = main.parentNode; if (st && st.style && st.style.setProperty) st.style.setProperty("--ffp-bg", "url(\"" + (vid.poster || gallery[0]) + "\")");
+      return;
+    }
+    if (vbox) { vbox.hidden = true; if (vbox.pause) vbox.pause(); main.parentNode.classList.remove("isvid"); document.getElementById("ffp-count").style.display = ""; }
+    main.hidden = false;
     notePhoto(cur);
     main.src = gallery[cur]; main.alt = alt(cur); lbimg.src = gallery[cur]; lbimg.alt = alt(cur);
     // 19 Nov 2026 (Arun): every flat page uses the wide Princeton gallery; an upright photo is shown whole on a soft blurred copy of itself
@@ -272,7 +287,7 @@
     var cap = document.getElementById("ffp-cap"), lab = item.story && item.story.labels ? item.story.labels[cur] : "";
     if (lab && caps[cur]) { cap.innerHTML = '<span class="pill">' + esc(lab) + "</span>" + esc(caps[cur]); } else { cap.textContent = caps[cur] || ""; }
     cap.style.display = caps[cur] ? "" : "none";
-    Array.prototype.forEach.call(root.querySelectorAll(".ffp-thumb"), function (t, i) { t.classList.toggle("on", i === cur); if (i === cur) t.setAttribute("aria-current", "true"); else t.removeAttribute("aria-current"); });
+    Array.prototype.forEach.call(root.querySelectorAll(".ffp-thumb"), function (t) { var i = +t.dataset.n; t.classList.toggle("on", i === cur); if (i === cur) t.setAttribute("aria-current", "true"); else t.removeAttribute("aria-current"); });
     var on = root.querySelector(".ffp-thumb.on"); if (on && on.scrollIntoView) on.scrollIntoView({ block: "nearest", inline: "center" });
   }
   function openLb() { opener = document.activeElement; lb.classList.add("on"); lb.querySelector(".x").focus(); }
@@ -287,7 +302,7 @@
     }
     if (t.classList.contains("prev")) show(cur - 1);
     else if (t.classList.contains("next")) show(cur + 1);
-    else if (t.classList.contains("ffp-thumb")) { show(+t.dataset.n); openLb(); }
+    else if (t.classList.contains("ffp-thumb") || t.classList.contains("ffp-plus")) { show(+t.dataset.n); if (cur >= 0) openLb(); else if (vbox && vbox.play) { var pr = vbox.play(); if (pr && pr.catch) pr.catch(function () {}); } }
     else if (t.id === "ffp-main") openLb();
     else if (t.classList.contains("x")) closeLb();
   });
@@ -307,5 +322,6 @@
     main.parentNode.classList.toggle("tall", tall);
     if (!galSet && galBox) { galSet = true; galBox.classList.toggle("up", tall); }
   });
-  show(0);
+  main.src = gallery[0];   // the first photo still decides the tall or wide gallery
+  show(vid ? -1 : 0);
 })();

@@ -218,3 +218,34 @@
 #ffp-lbvoice.ffp-lbvoice,#ffp-lbvoice .pill{font-family:"Baloo 2",Manrope,sans-serif!important}
 @media(max-width:640px){.ffp-lbvoice{font-size:18px;padding:12px 14px 30px}.ffp-lbvoice .pill{font-size:10px}}
 .ffp-lb .arrow,.ffp-lb .x{z-index:2}
+/* 1 Dec 2026 (Arun, design A2): the flat video as the first gallery tile, played in the tall viewer */
+.ffp-stage video{position:relative;z-index:1;width:100%;height:100%;object-fit:contain;background:transparent;display:block}
+/* no dark side bars: the video sits on a soft blur of its own cover, like the Reel */
+.ffp-stage.isvid{overflow:hidden;background:#1f2937}
+.ffp-stage.isvid:before{content:"";position:absolute;inset:-40px;background:var(--ffp-bg) center/cover no-repeat;filter:blur(28px) brightness(.85);z-index:0}
+.ffp-stage.isvid .ffp-arrow{z-index:2}
+.ffp-stage video[hidden],.ffp-stage img[hidden]{display:none}
+.ffp-vthumb{position:relative;border-color:#8a1c1c!important;opacity:1!important}
+.ffp-vthumb b{position:absolute;left:6px;bottom:6px;background:#8a1c1c;color:#fff;font-size:11px;font-weight:700;padding:2px 8px;border-radius:10px;line-height:1.4}
+.ffp-vplay{position:absolute;inset:0;margin:auto;width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.92);box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.ffp-vplay:after{content:"";position:absolute;left:14px;top:10px;border-style:solid;border-width:8px 0 8px 13px;border-color:transparent transparent transparent #0f172a}
+.ffp-plus{display:none}
+/* Computer, tall gallery: 8 tiles + "+N" in a 3 x 3 grid exactly as tall as the photo, no scroll, no gap */
+@media(min-width:901px){
+ .ffp-gal.land.up{align-items:stretch}
+ .ffp-gal.land.up .ffp-thumbs{grid-template-rows:repeat(3,minmax(0,1fr));max-height:none;height:100%;overflow:hidden}
+ .ffp-gal.land.up .ffp-thumb,.ffp-gal.land.up .ffp-plus{aspect-ratio:auto;height:100%;min-height:0;padding:0}
+ .ffp-gal.land.up .ffp-thumbs>:nth-child(n+10){display:none}
+ .ffp-gal.land.up .ffp-plus{display:block;position:relative;border:0;border-radius:12px;overflow:hidden;padding:0;cursor:pointer;background:#0f172a}
+ .ffp-gal.land.up .ffp-plus img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
+ .ffp-gal.land.up .ffp-plus span{position:absolute;inset:0;display:grid;place-items:center;color:#fff;font-weight:800;font-size:24px}
+ .ffp-gal.land.up .ffp-plus:focus-visible{outline:3px solid #facc15;outline-offset:2px}
+}
+/* "Jahan dekhoge, mujhe hi paoge." with this flat's own posts */
+.ffh{margin:18px 0 0;padding:20px 16px;border-radius:16px;background:linear-gradient(135deg,#fff7ed,#fdecec);text-align:center;border:1px solid #f3e3dc}
+.ffh h2{margin:0 0 4px;font-size:22px;font-weight:800;color:#0B1B33}
+.ffh p{margin:0 0 14px;color:#5A6B82;font-size:14px}
+.ffh-row{display:flex;justify-content:center;flex-wrap:wrap;gap:12px}
+.ffh-ic{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:#fff;color:var(--c);font-size:21px;box-shadow:0 2px 8px rgba(11,27,51,.08);border:1px solid #E6EAF0;text-decoration:none}
+.ffh-ic:hover{transform:translateY(-2px)}.ffh-ic:focus-visible{outline:3px solid #facc15;outline-offset:2px}
+@media(max-width:520px){.ffh h2{font-size:19px}.ffh-row{gap:8px}.ffh-ic{width:42px;height:42px;font-size:19px}}
