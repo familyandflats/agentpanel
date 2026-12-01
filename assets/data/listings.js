@@ -234,8 +234,8 @@ window.FF_LISTINGS = [
     description: "A 2 BHK duplex for rent in IREO Grand Arch, Sector 58, Golf Course Extension Road, Gurugram. About 1,632 sq. ft. Available now. 2 car parkings.",
     projectSlug: "ireograndarch",
     availability: "Available now",
-    image: "/projects/ireograndarch/images/14263-v2-01-wm2.jpg",
-    gallery: ["/projects/ireograndarch/images/14263-v2-01-wm2.jpg","/projects/ireograndarch/images/14263-v2-02-wm2.jpg","/projects/ireograndarch/images/14263-v2-03-wm2.jpg","/projects/ireograndarch/images/14263-v2-04-r1-wm2.jpg","/projects/ireograndarch/images/14263-v2-05-wm2.jpg","/projects/ireograndarch/images/14263-v2-07-wm2.jpg","/projects/ireograndarch/images/14263-v2-08-wm2.jpg","/projects/ireograndarch/images/14263-v2-09-wm2.jpg"],
+    image: "/projects/ireograndarch/images/14263-v2-01-r1-wm2.jpg",
+    gallery: ["/projects/ireograndarch/images/14263-v2-01-r1-wm2.jpg","/projects/ireograndarch/images/14263-v2-02-wm2.jpg","/projects/ireograndarch/images/14263-v2-03-wm2.jpg","/projects/ireograndarch/images/14263-v2-04-r1-wm2.jpg","/projects/ireograndarch/images/14263-v2-05-wm2.jpg","/projects/ireograndarch/images/14263-v2-07-wm2.jpg","/projects/ireograndarch/images/14263-v2-08-wm2.jpg","/projects/ireograndarch/images/14263-v2-09-wm2.jpg"],
     photoCount: 0
   }
 ];
