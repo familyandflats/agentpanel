@@ -261,10 +261,12 @@
     vbox.addEventListener("pause", function () { if (cur < 0) vstart.hidden = false; });
   }
   function show(n) {
-    var lo = vid ? -1 : 0, span = gallery.length - lo;
-    cur = ((n - lo) % span + span) % span + lo;
-    if (cur < 0 && lb.classList.contains("on")) cur = n < 0 ? gallery.length - 1 : 0;   // the photo viewer skips the video
-    if (cur < 0) {   // the video
+    // 1 Dec 2026 18:38 (Arun): "keep left only for video and right only for photos": with a video, the big box on the
+    // left is the video alone; the photos (right) move only in the full-screen viewer.
+    if (n < 0 && vid) return showVideo();
+    cur = (n % gallery.length + gallery.length) % gallery.length;
+    if (vid) { photoOnly(); return; }
+    if (false) {   // the video
       main.hidden = true; vbox.hidden = false; main.parentNode.classList.add("isvid"); vtag.hidden = false; vstart.hidden = !vbox.paused; vback.hidden = true;
       if (!vbox.getAttribute("src")) vbox.setAttribute("src", vid.src);
       document.getElementById("ffp-count").style.display = "none";
@@ -295,7 +297,21 @@
     Array.prototype.forEach.call(root.querySelectorAll(".ffp-thumb"), function (t) { var i = +t.dataset.n; t.classList.toggle("on", i === cur); if (i === cur) t.setAttribute("aria-current", "true"); else t.removeAttribute("aria-current"); });
     var on = root.querySelector(".ffp-thumb.on"); if (on && on.scrollIntoView) on.scrollIntoView({ block: "nearest", inline: "center" });
   }
-  function openLb() { opener = document.activeElement; lb.classList.add("on"); lb.querySelector(".x").focus(); }
+  function showVideo() {
+    main.hidden = true; vbox.hidden = false; main.parentNode.classList.add("isvid"); vtag.hidden = false; vstart.hidden = !vbox.paused; vback.hidden = true;
+    if (!vbox.getAttribute("src")) vbox.setAttribute("src", vid.src);
+    document.getElementById("ffp-count").style.display = "none";
+    document.getElementById("ffp-cap").style.display = "none";
+    var st = main.parentNode; if (st && st.style && st.style.setProperty) st.style.setProperty("--ffp-bg", "url(\"" + (vid.poster || gallery[0]) + "\")");
+  }
+  function photoOnly() {
+    notePhoto(cur);
+    lbimg.src = gallery[cur]; lbimg.alt = alt(cur);
+    var lbv = document.getElementById("ffp-lbvoice"), vlab = item.story && item.story.labels ? item.story.labels[cur] : "";
+    if (item.story && caps[cur]) { lbv.innerHTML = (vlab ? '<span class="pill">' + esc(vlab) + "</span>" : "") + esc(caps[cur]); lbv.hidden = false; document.getElementById("ffp-lbcap").textContent = (cur + 1) + " / " + gallery.length; }
+    else { lbv.hidden = true; document.getElementById("ffp-lbcap").textContent = (caps[cur] ? caps[cur] + "  \u00B7  " : "") + (cur + 1) + " / " + gallery.length; }
+  }
+  function openLb() { if (vbox && vbox.pause) vbox.pause(); opener = document.activeElement; lb.classList.add("on"); lb.querySelector(".x").focus(); }
   function closeLb() { lb.classList.remove("on"); if (opener && opener.focus) opener.focus(); }
   root.addEventListener("click", function (e) {
     var t = e.target.closest("button, #ffp-main"); if (!t) return;
@@ -309,15 +325,15 @@
     if (t.id === "ffp-vstart") { if (!vbox.getAttribute("src")) vbox.setAttribute("src", vid.src); var pr0 = vbox.play(); if (pr0 && pr0.catch) pr0.catch(function () {}); return; }
     if (t.classList.contains("prev")) show(cur - 1);
     else if (t.classList.contains("next")) show(cur + 1);
-    else if (t.classList.contains("ffp-thumb") || t.classList.contains("ffp-plus")) { show(+t.dataset.n); if (cur >= 0) openLb(); else if (vbox && vbox.play) { var pr = vbox.play(); if (pr && pr.catch) pr.catch(function () {}); } }
+    else if (t.classList.contains("ffp-thumb") || t.classList.contains("ffp-plus")) { show(+t.dataset.n); if (cur >= 0) openLb(); }
     else if (t.id === "ffp-main") openLb();
     else if (t.classList.contains("x")) closeLb();
   });
   lb.addEventListener("click", function (e) { if (e.target === lb) closeLb(); });
   document.addEventListener("keydown", function (e) {
     if (e.key === "Escape" && lb.classList.contains("on")) closeLb();
-    else if (e.key === "ArrowLeft") show(cur - 1);
-    else if (e.key === "ArrowRight") show(cur + 1);
+    else if (e.key === "ArrowLeft" && (!vid || lb.classList.contains("on"))) show(cur - 1);
+    else if (e.key === "ArrowRight" && (!vid || lb.classList.contains("on"))) show(cur + 1);
   });
   // 19 Nov 2026 (Arun): a flat whose photos come from a low-quality video has photoFit "whole": each photo is shown whole
   // at its own size on a plain background, never enlarged to fill the box.
@@ -330,5 +346,5 @@
     if (!galSet && galBox) { galSet = true; galBox.classList.toggle("up", tall); }
   });
   main.src = gallery[0];   // the first photo still decides the tall or wide gallery
-  show(vid ? -1 : 0);
+  if (vid) { cur = 0; photoOnly(); showVideo(); } else show(0);
 })();

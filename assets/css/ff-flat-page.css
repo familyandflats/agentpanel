@@ -274,3 +274,5 @@
 /* 1 Dec 2026 18:34 (Arun): no dark border on the photo being shown */
 .ffp-gal.land.up .ffp-thumb,.ffp-gal.land.up .ffp-thumb.on{border-color:transparent!important;outline:0}
 .ffp-gal.land.up .ffp-thumb:focus-visible{outline:3px solid #facc15;outline-offset:2px}
+/* 1 Dec 2026 18:38 (Arun): left = the video only (no arrows, no photos), right = photos only */
+.ffp-gal.hasvid .ffp-stage>.ffp-arrow,.ffp-gal.hasvid .ffp-vback{display:none!important}
