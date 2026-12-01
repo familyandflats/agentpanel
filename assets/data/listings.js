@@ -99,10 +99,10 @@ window.FF_LISTINGS = [
     carParkings: 2,
     clubMembership: false,
     features: ["Road-facing"],
-    image: "/projects/ireo-skyon/images/c0311-01-wm2.jpg",
+    image: "/projects/ireo-skyon/images/c0311-01-r1-wm2.jpg",
     photoCount: 10,
     gallery: [
-      "/projects/ireo-skyon/images/c0311-01-wm2.jpg",
+      "/projects/ireo-skyon/images/c0311-01-r1-wm2.jpg",
       "/projects/ireo-skyon/images/c0311-02-wm2.jpg",
       "/projects/ireo-skyon/images/c0311-03-wm2.jpg",
       "/projects/ireo-skyon/images/c0311-04-wm2.jpg",
