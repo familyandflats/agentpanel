@@ -232,7 +232,7 @@ window.FF_LISTINGS = [
     furnishing: "",
     highlights: ["2 BHK", "Duplex", "2 car parkings", "Available now", "Sector 58"],
     projectUrl: "/projects/ireograndarch/",
-    description: "A 2 BHK duplex for rent in IREO Grand Arch, Sector 58, Golf Course Extension Road, Gurugram. About 1,632 sq. ft. Available now. 2 car parkings.",
+    description: "A 2 BHK duplex for rent in IREO Grand Arch, Sector 58, Golf Course Extension Road, Gurugram. About 1,632 sq. ft. Available now. 2 car parkings.\n\nWFH walon, suno. Is duplex mein office jaane ke liye bas ek floor chadhna hai. Upar kaam, neeche chai, beech mein seedhiyan jo tumhara daily cardio bhi hain.",
     projectSlug: "ireograndarch",
     availability: "Available now",
     image: "/projects/ireograndarch/images/14263-v1-01-wm2.jpg",
