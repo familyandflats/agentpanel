@@ -13,6 +13,11 @@ const ROOT = path.resolve(__dirname, "..");
 const SITE = "https://familyandflats.com";
 const liveIdx = process.argv.indexOf("--live");
 const LIVE = liveIdx > -1 ? (process.argv[liveIdx + 1] || SITE).replace(/\/$/, "") : "";
+// --only ID,ID  checks just those flats; --json FILE  writes [{id, url, ok, problems, title, price, size}] (used by the photo job
+// to tell Arun "link ready to send", 1 Dec 2026)
+const argOf = (n) => { const i = process.argv.indexOf(n); return i > -1 ? process.argv[i + 1] || "" : ""; };
+const ONLY = argOf("--only") ? new Set(argOf("--only").split(",").map((x) => x.trim()).filter(Boolean)) : null;
+const JSON_OUT = argOf("--json");
 
 function load(rel) { const ctx = { window: {} }; vm.runInNewContext(fs.readFileSync(path.join(ROOT, rel), "utf8"), ctx); return ctx.window; }
 const all = (load("assets/data/listings.js").FF_LISTINGS || []).concat(load("assets/data/verified-listings.js").FF_VERIFIED_LISTINGS || []);
@@ -31,9 +36,10 @@ async function head(url) {
 }
 
 (async () => {
-  const problems = [], ok = [];
+  const problems = [], ok = [], results = [];
   for (const item of all) {
     if (!item || !item.detailUrl || !/verified/i.test(item.status || "")) continue;
+    if (ONLY && !ONLY.has(item.id)) continue;
     const rel = item.detailUrl.replace(/^\//, "") + (/\.html$|\/$/.test(item.detailUrl) ? "" : ".html");
     const file = path.join(ROOT, rel);
     if (!fs.existsSync(file)) continue;
@@ -65,7 +71,9 @@ async function head(url) {
       if (/\b0 sq/i.test(v)) bad.push(`${name} shows 0 sq ft: ${v}`);
     }
     if (bad.length) problems.push(`${where}: ${bad.join("; ")}`); else ok.push(where);
+    results.push({ id: item.id, url: SITE + item.detailUrl, ok: !bad.length, problems: bad, title: ogt || t, price: item.price || "", size: item.size || "" });
   }
+  if (JSON_OUT) fs.writeFileSync(JSON_OUT, JSON.stringify(results, null, 1));
   console.log(`Flat link check (${LIVE ? "live " + LIVE : "files"}): ${ok.length} OK, ${problems.length} with problems`);
   for (const p of problems) console.log("  PROBLEM " + p);
   if (problems.length) { console.log("FLAT_PREVIEW_CHECK=FAIL"); process.exit(1); }
