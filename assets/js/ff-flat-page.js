@@ -61,7 +61,7 @@
   // 1 Dec 2026 (Arun, design A2): all media sits in the gallery above; below it only this flat's own posts, one icon
   // per platform, under "Jahan dekhoge, mujhe hi paoge." Only links we have; no icon when a platform has no post yet.
   function socialBox() {
-    var soc = item.social || {}, SOC = [["instagram", "fa-instagram", "Instagram", "#E1306C"], ["youtube", "fa-youtube", "YouTube", "#FF0000"], ["facebook", "fa-facebook-f", "Facebook", "#1877F2"], ["x", "fa-x-twitter", "X", "#000000"], ["threads", "fa-threads", "Threads", "#000000"], ["telegram", "fa-telegram", "Telegram", "#229ED9"], ["pinterest", "fa-pinterest-p", "Pinterest", "#E60023"], ["linkedin", "fa-linkedin-in", "LinkedIn", "#0A66C2"], ["bluesky", "fa-bluesky", "Bluesky", "#1185FE"]];
+    var soc = item.social || {}, SOC = [["instagram", "fa-instagram", "Instagram", "#E1306C"], ["youtube", "fa-youtube", "YouTube", "#FF0000"], ["facebook", "fa-facebook-f", "Facebook", "#1877F2"], ["x", "fa-x-twitter", "X", "#000000"], ["threads", "fa-threads", "Threads", "#000000"], ["telegram", "fa-telegram", "Telegram", "#229ED9"], ["pinterest", "fa-pinterest-p", "Pinterest", "#E60023"], ["linkedin", "fa-linkedin-in", "LinkedIn", "#0A66C2"], ["bluesky", "fa-bluesky", "Bluesky", "#1185FE"], ["tumblr", "fa-tumblr", "Tumblr", "#36465D"]];
     var links = SOC.filter(function (k) { return /^https:\/\//.test(soc[k[0]] || ""); });
     if (!links.length) return "";
     return '<section class="ffh" aria-label="This flat on social media"><h2>Jahan dekhoge, mujhe hi paoge.</h2><p>Yeh ghar har jagah hai. Tap karo, wahin milega.</p><div class="ffh-row">' +
