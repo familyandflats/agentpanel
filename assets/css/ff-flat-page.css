@@ -249,3 +249,4 @@
 .ffh-ic{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:#fff;color:var(--c);font-size:21px;box-shadow:0 2px 8px rgba(11,27,51,.08);border:1px solid #E6EAF0;text-decoration:none}
 .ffh-ic:hover{transform:translateY(-2px)}.ffh-ic:focus-visible{outline:3px solid #facc15;outline-offset:2px}
 @media(max-width:520px){.ffh h2{font-size:19px}.ffh-row{gap:8px}.ffh-ic{width:42px;height:42px;font-size:19px}}
+.ffh-ic i,.ffh-ic i:before{color:var(--c)!important}
