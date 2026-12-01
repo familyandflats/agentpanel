@@ -235,7 +235,7 @@ window.FF_LISTINGS = [
     projectSlug: "ireograndarch",
     availability: "Available now",
     image: "/projects/ireograndarch/images/14263-v2-01-c1-r1-wm2.jpg",
-    gallery: ["/projects/ireograndarch/images/14263-v2-01-c1-r1-wm2.jpg","/projects/ireograndarch/images/14263-v2-02-wm2.jpg","/projects/ireograndarch/images/14263-v2-03-c1-wm2.jpg","/projects/ireograndarch/images/14263-v2-05-wm2.jpg","/projects/ireograndarch/images/14263-v2-07-wm2.jpg","/projects/ireograndarch/images/14263-v2-08-wm2.jpg","/projects/ireograndarch/images/14263-v2-09-wm2.jpg"],
+    gallery: ["/projects/ireograndarch/images/14263-v2-01-c1-r1-wm2.jpg","/projects/ireograndarch/images/14263-v2-02-wm2.jpg","/projects/ireograndarch/images/14263-v2-03-c1-r1-wm2.jpg","/projects/ireograndarch/images/14263-v2-05-wm2.jpg","/projects/ireograndarch/images/14263-v2-07-wm2.jpg","/projects/ireograndarch/images/14263-v2-08-wm2.jpg","/projects/ireograndarch/images/14263-v2-09-wm2.jpg"],
     photoCount: 0
   }
 ];
