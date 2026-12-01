@@ -54,7 +54,8 @@
     // 1 Dec 2026 18:25 (Arun): the video plays in the big viewer only; the grid beside it is photos only.
     var tiles = [].concat(gallery.map(function (src, n) { return '<button type="button" class="ffp-thumb" data-n="' + n + '" aria-label="Show photo ' + (n + 1) + '"><img src="' + esc(src) + '" alt="" loading="lazy"></button>'; }));
     // Computer: the grid beside the tall photo shows 8 tiles and a "+N" tile, so it ends level with the photo (no gap).
-    if (tiles.length > 9) { var nextN = 8; tiles.splice(8, 0, '<button type="button" class="ffp-plus" data-n="' + nextN + '" aria-label="' + esc("See all " + gallery.length + " photos") + '"><img src="' + esc(gallery[nextN]) + '" alt="" loading="lazy"><span>+' + (tiles.length - 8) + '</span></button>'); }
+    // 1 Dec 2026 18:31 (Arun): one wide photo on top and two below, the second carrying "+N" (computer).
+    if (tiles.length > 3) { var nextN = 2; tiles.splice(2, 0, '<button type="button" class="ffp-plus" data-n="' + nextN + '" aria-label="' + esc("See all " + gallery.length + " photos") + '"><img src="' + esc(gallery[nextN]) + '" alt="" loading="lazy"><span>+' + (gallery.length - 2) + '</span></button>'); }
     return tiles.join("");
   }
   // 1 Dec 2026 (Arun, design A2): all media sits in the gallery above; below it only this flat's own posts, one icon
@@ -71,7 +72,7 @@
     '<nav class="ffp-crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>›</span><a href="' + esc(item.projectUrl) + '">' + esc(item.project) + '</a><span>›</span>' + esc(bhk + " BHK for " + (isLease ? "rent" : "sale")) + '</nav>' +
     '<div class="ffp-top"><div><span class="ffp-badge">✓ Verified by Family&amp;Flats' + (hasPhotos ? ' · real photos' : '') + '</span><h1>' + esc(h1) + '</h1><p class="ffp-loc">' + esc(item.location) + '</p></div>' + (item.story && (item.story.card || item.story.line) ? '<p class="ffp-voice side"><span class="ffp-voice-who">This flat says</span>“' + esc(item.story.card || item.story.line) + '”</p>' : "") + '</div>' +
     (!hasPhotos ? '<div class="ffp-nophoto"><div><b>Photos on request</b><p>This flat is checked by Family&amp;Flats. Ask us and we share current photos or a video of the actual flat on WhatsApp.</p><a class="ffp-btn wa" href="' + esc(waPhotos) + '" target="_blank" rel="noopener">Request photos on WhatsApp</a></div></div>' :
-    '<div class="ffp-gal land' + (item.story ? ' voice' : '') + (vid ? ' hasvid' : '') + '"><div class="ffp-stage' + (item.photoFit === "whole" ? ' whole' : '') + '"><img id="ffp-main" alt="">' + (vid ? '<video id="ffp-video" controls playsinline preload="none" poster="' + esc(vid.poster || "") + '" hidden></video><button type="button" class="ffp-vstart" id="ffp-vstart" aria-label="Play the video of this flat" hidden><span class="ffp-vplay big" aria-hidden="true"></span></button><span class="ffp-vtag" id="ffp-vtag" hidden>Video</span>' : "") + '<button class="ffp-arrow prev" aria-label="Previous photo">‹</button><button class="ffp-arrow next" aria-label="Next photo">›</button><span class="ffp-cap" id="ffp-cap"></span><span class="ffp-count" id="ffp-count"></span></div>' +
+    '<div class="ffp-gal land' + (item.story ? ' voice' : '') + (vid ? ' hasvid' : '') + '"><div class="ffp-stage' + (item.photoFit === "whole" ? ' whole' : '') + '"><img id="ffp-main" alt="">' + (vid ? '<video id="ffp-video" controls playsinline preload="none" poster="' + esc(vid.poster || "") + '" hidden></video><button type="button" class="ffp-vstart" id="ffp-vstart" aria-label="Play the video of this flat" hidden><span class="ffp-vplay big" aria-hidden="true"></span></button><span class="ffp-vtag" id="ffp-vtag" hidden>Video</span><button type="button" class="ffp-vback" id="ffp-vback" aria-label="Back to the video of this flat" hidden><span aria-hidden="true">▶</span> Video</button>' : "") + '<button class="ffp-arrow prev" aria-label="Previous photo">‹</button><button class="ffp-arrow next" aria-label="Next photo">›</button><span class="ffp-cap" id="ffp-cap"></span><span class="ffp-count" id="ffp-count"></span></div>' +
     '<div class="ffp-thumbs">' + thumbsHtml() + '</div></div>') +
     socialBox() +
     '<div class="ffp-grid"><div>' +
@@ -254,7 +255,7 @@
   if (!hasPhotos) return;   // no slider or photo viewer to wire up
   var cur = 0, main = document.getElementById("ffp-main"), lb = document.getElementById("ffp-lb"), lbimg = document.getElementById("ffp-lbimg"), opener = null;
   function alt(n) { return (caps[n] ? caps[n] + " – " : "") + bhk + " BHK flat in " + item.project + ", photo " + (n + 1) + " of " + gallery.length; }
-  var vbox = document.getElementById("ffp-video"), vtag = document.getElementById("ffp-vtag"), vstart = document.getElementById("ffp-vstart");
+  var vbox = document.getElementById("ffp-video"), vtag = document.getElementById("ffp-vtag"), vstart = document.getElementById("ffp-vstart"), vback = document.getElementById("ffp-vback");
   if (vbox) {
     vbox.addEventListener("play", function () { vstart.hidden = true; });
     vbox.addEventListener("pause", function () { if (cur < 0) vstart.hidden = false; });
@@ -264,7 +265,7 @@
     cur = ((n - lo) % span + span) % span + lo;
     if (cur < 0 && lb.classList.contains("on")) cur = n < 0 ? gallery.length - 1 : 0;   // the photo viewer skips the video
     if (cur < 0) {   // the video
-      main.hidden = true; vbox.hidden = false; main.parentNode.classList.add("isvid"); vtag.hidden = false; vstart.hidden = !vbox.paused;
+      main.hidden = true; vbox.hidden = false; main.parentNode.classList.add("isvid"); vtag.hidden = false; vstart.hidden = !vbox.paused; vback.hidden = true;
       if (!vbox.getAttribute("src")) vbox.setAttribute("src", vid.src);
       document.getElementById("ffp-count").style.display = "none";
       document.getElementById("ffp-cap").style.display = "none";
@@ -272,7 +273,7 @@
       var st = main.parentNode; if (st && st.style && st.style.setProperty) st.style.setProperty("--ffp-bg", "url(\"" + (vid.poster || gallery[0]) + "\")");
       return;
     }
-    if (vbox) { vbox.hidden = true; if (vbox.pause) vbox.pause(); main.parentNode.classList.remove("isvid"); vtag.hidden = true; vstart.hidden = true; document.getElementById("ffp-count").style.display = ""; }
+    if (vbox) { vbox.hidden = true; if (vbox.pause) vbox.pause(); main.parentNode.classList.remove("isvid"); vtag.hidden = true; vstart.hidden = true; vback.hidden = false; document.getElementById("ffp-count").style.display = ""; }
     main.hidden = false;
     notePhoto(cur);
     main.src = gallery[cur]; main.alt = alt(cur); lbimg.src = gallery[cur]; lbimg.alt = alt(cur);
@@ -304,6 +305,7 @@
       f.title = "Video of this flat"; f.allow = "autoplay; encrypted-media; picture-in-picture"; f.allowFullscreen = true; f.className = "ffs-frame";
       t.replaceWith(f); return;
     }
+    if (t.id === "ffp-vback") { show(-1); var pr1 = vbox.play(); if (pr1 && pr1.catch) pr1.catch(function () {}); return; }
     if (t.id === "ffp-vstart") { if (!vbox.getAttribute("src")) vbox.setAttribute("src", vid.src); var pr0 = vbox.play(); if (pr0 && pr0.catch) pr0.catch(function () {}); return; }
     if (t.classList.contains("prev")) show(cur - 1);
     else if (t.classList.contains("next")) show(cur + 1);

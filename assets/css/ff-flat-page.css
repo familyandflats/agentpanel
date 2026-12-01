@@ -260,3 +260,17 @@
 .ffp-vstart:focus-visible{outline:3px solid #facc15;outline-offset:-3px}
 .ffp-vtag{position:absolute;left:14px;top:14px;z-index:3;background:#8a1c1c;color:#fff;font-size:13px;font-weight:800;padding:4px 12px;border-radius:12px;pointer-events:none}
 .ffp-stage.isvid .ffp-arrow{z-index:4}
+/* 1 Dec 2026 18:31 (Arun): beside the viewer one wide photo on top, two below; "Video" button brings the video back */
+@media(min-width:901px){
+ .ffp-gal.land.up .ffp-thumbs{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:minmax(0,1.25fr) minmax(0,1fr);gap:12px}
+ .ffp-gal.land.up .ffp-thumbs>:first-child{grid-column:1 / span 2}
+ .ffp-gal.land.up .ffp-thumbs>:nth-child(n+4){display:none}
+ .ffp-gal.land.up .ffp-plus span{background:rgba(11,27,51,.55);font-size:30px}
+ .ffp-gal.land.up .ffp-plus img{opacity:.8}
+}
+.ffp-vback{position:absolute;right:14px;top:14px;z-index:4;border:0;border-radius:14px;background:#8a1c1c;color:#fff;font:800 13px/1 inherit;padding:7px 12px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.ffp-vback[hidden]{display:none}.ffp-vback:focus-visible{outline:3px solid #facc15;outline-offset:2px}
+.ffp-vback span{font-size:11px;margin-right:4px}
+/* 1 Dec 2026 18:34 (Arun): no dark border on the photo being shown */
+.ffp-gal.land.up .ffp-thumb,.ffp-gal.land.up .ffp-thumb.on{border-color:transparent!important;outline:0}
+.ffp-gal.land.up .ffp-thumb:focus-visible{outline:3px solid #facc15;outline-offset:2px}
