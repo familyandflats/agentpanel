@@ -224,8 +224,8 @@ window.FF_LISTINGS = [
     project: "IREO Grand Arch",
     location: "Sector 58, Golf Course Extension Road, Gurugram",
     detailUrl: "/rent/ireo-grand-arch-2-bhk-14263",
-    captions: ["Poori deewar ki wardrobe, bahut jagah.", "Is deewar pe lagegi family ki photo.", "Climbing wall andar, bachche khush.", "Chhota kona, par kaam bada karta.", "Granite counter aur bada sa mirror.", "Neat tiles, aur sab kuch apni jagah pe.", "Neeche dekho, greenery wala rasta.", "Yeh view mera hai, ab aapka bhi.", "Mera main darwaza. Aao, andar aao."],
-    story: {"card": "Main duplex hoon, do floor ka.", "labels": ["Bedroom", "Bedroom", "Kids' room", "Utility corner", "Bathroom", "Bathroom", "View", "View", "Entrance"], "line": "Main ek duplex hoon. Mera commute? Bas ek floor upar, aur office aa gaya.", "slides": ["/projects/ireograndarch/images/14263-story-1.jpg", "/projects/ireograndarch/images/14263-story-2.jpg", "/projects/ireograndarch/images/14263-story-3.jpg"]},
+    captions: ["Poori deewar ki wardrobe, bahut jagah.","Is deewar pe lagegi family ki photo.","Climbing wall andar, bachche khush.","Chhota kona, par kaam bada karta.","Granite counter aur bada sa mirror.","Neeche dekho, greenery wala rasta.","Yeh view mera hai, ab aapka bhi.","Mera main darwaza. Aao, andar aao."],
+    story: {"card":"Main duplex hoon, do floor ka.","labels":["Bedroom","Bedroom","Kids' room","Utility corner","Bathroom","View","View","Entrance"],"line":"Main ek duplex hoon. Mera commute? Bas ek floor upar, aur office aa gaya.","slides":["/projects/ireograndarch/images/14263-story-1.jpg","/projects/ireograndarch/images/14263-story-2.jpg","/projects/ireograndarch/images/14263-story-3.jpg"]},
     social: {"youtube":"https://www.youtube.com/shorts/bFuFAkAAZf8","instagram":"https://www.instagram.com/p/DgZPSpDlgG2/","facebook":"https://www.facebook.com/reel/4467751280155644","x":"https://x.com/familyandflats/status/2127637694402490570","threads":"https://www.threads.com/@family_and_flats/post/DgZPJH_lsEO","telegram":"https://t.me/family_and_flats/8"},
     priceNote: "Plus maintenance. Confirm before visit.",
     furnishing: "",
@@ -235,7 +235,7 @@ window.FF_LISTINGS = [
     projectSlug: "ireograndarch",
     availability: "Available now",
     image: "/projects/ireograndarch/images/14263-v2-01-wm2.jpg",
-    gallery: ["/projects/ireograndarch/images/14263-v2-01-wm2.jpg", "/projects/ireograndarch/images/14263-v2-02-wm2.jpg", "/projects/ireograndarch/images/14263-v2-03-wm2.jpg", "/projects/ireograndarch/images/14263-v2-04-r1-wm2.jpg", "/projects/ireograndarch/images/14263-v2-05-wm2.jpg", "/projects/ireograndarch/images/14263-v2-06-wm2.jpg", "/projects/ireograndarch/images/14263-v2-07-wm2.jpg", "/projects/ireograndarch/images/14263-v2-08-wm2.jpg", "/projects/ireograndarch/images/14263-v2-09-wm2.jpg"],
+    gallery: ["/projects/ireograndarch/images/14263-v2-01-wm2.jpg","/projects/ireograndarch/images/14263-v2-02-wm2.jpg","/projects/ireograndarch/images/14263-v2-03-wm2.jpg","/projects/ireograndarch/images/14263-v2-04-r1-wm2.jpg","/projects/ireograndarch/images/14263-v2-05-wm2.jpg","/projects/ireograndarch/images/14263-v2-07-wm2.jpg","/projects/ireograndarch/images/14263-v2-08-wm2.jpg","/projects/ireograndarch/images/14263-v2-09-wm2.jpg"],
     photoCount: 0
   }
 ];
