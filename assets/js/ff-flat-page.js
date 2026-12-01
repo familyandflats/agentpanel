@@ -72,7 +72,7 @@
     '<nav class="ffp-crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>›</span><a href="' + esc(item.projectUrl) + '">' + esc(item.project) + '</a><span>›</span>' + esc(bhk + " BHK for " + (isLease ? "rent" : "sale")) + '</nav>' +
     '<div class="ffp-top"><div><span class="ffp-badge">✓ Verified by Family&amp;Flats' + (hasPhotos ? ' · real photos' : '') + '</span><h1>' + esc(h1) + '</h1><p class="ffp-loc">' + esc(item.location) + '</p></div>' + (item.story && (item.story.card || item.story.line) ? '<p class="ffp-voice side"><span class="ffp-voice-who">This flat says</span>“' + esc(item.story.card || item.story.line) + '”</p>' : "") + '</div>' +
     (!hasPhotos ? '<div class="ffp-nophoto"><div><b>Photos on request</b><p>This flat is checked by Family&amp;Flats. Ask us and we share current photos or a video of the actual flat on WhatsApp.</p><a class="ffp-btn wa" href="' + esc(waPhotos) + '" target="_blank" rel="noopener">Request photos on WhatsApp</a></div></div>' :
-    '<div class="ffp-gal land' + (item.story ? ' voice' : '') + (vid ? ' hasvid' : '') + '"><div class="ffp-stage' + (item.photoFit === "whole" ? ' whole' : '') + '"><img id="ffp-main" alt="">' + (vid ? '<video id="ffp-video" controls playsinline preload="none" poster="' + esc(vid.poster || "") + '" hidden></video><button type="button" class="ffp-vstart" id="ffp-vstart" aria-label="Play the video of this flat" hidden><span class="ffp-vplay big" aria-hidden="true"></span></button><span class="ffp-vtag" id="ffp-vtag" hidden>Video</span><button type="button" class="ffp-vback" id="ffp-vback" aria-label="Back to the video of this flat" hidden><span aria-hidden="true">▶</span> Video</button>' : "") + '<button class="ffp-arrow prev" aria-label="Previous photo">‹</button><button class="ffp-arrow next" aria-label="Next photo">›</button><span class="ffp-cap" id="ffp-cap"></span><span class="ffp-count" id="ffp-count"></span></div>' +
+    '<div class="ffp-gal land' + (item.story ? ' voice' : '') + (vid ? ' hasvid' : '') + '"><div class="ffp-stage' + (item.photoFit === "whole" ? ' whole' : '') + '"><img id="ffp-main" alt="">' + (vid ? '<video id="ffp-video" playsinline preload="none" poster="' + esc(vid.poster || "") + '" hidden></video><button type="button" class="ffp-vstart" id="ffp-vstart" aria-label="Play the video of this flat" hidden><span class="ffp-vplay big" aria-hidden="true"></span></button><span class="ffp-vtag" id="ffp-vtag" hidden>Video</span><button type="button" class="ffp-vback" id="ffp-vback" aria-label="Back to the video of this flat" hidden><span aria-hidden="true">▶</span> Video</button>' : "") + '<button class="ffp-arrow prev" aria-label="Previous photo">‹</button><button class="ffp-arrow next" aria-label="Next photo">›</button><span class="ffp-cap" id="ffp-cap"></span><span class="ffp-count" id="ffp-count"></span></div>' +
     '<div class="ffp-thumbs">' + thumbsHtml() + '</div></div>') +
     socialBox() +
     '<div class="ffp-grid"><div>' +
@@ -257,8 +257,11 @@
   function alt(n) { return (caps[n] ? caps[n] + " – " : "") + bhk + " BHK flat in " + item.project + ", photo " + (n + 1) + " of " + gallery.length; }
   var vbox = document.getElementById("ffp-video"), vtag = document.getElementById("ffp-vtag"), vstart = document.getElementById("ffp-vstart"), vback = document.getElementById("ffp-vback");
   if (vbox) {
-    vbox.addEventListener("play", function () { vstart.hidden = true; });
-    vbox.addEventListener("pause", function () { if (cur < 0) vstart.hidden = false; });
+    // 1 Dec 2026 19:34 (a client: "there are 2 play buttons"): before playing and when paused only our play button
+    // shows; the browser's own controls (with their play button) appear only while the video plays.
+    vbox.addEventListener("play", function () { vstart.hidden = true; vbox.controls = true; });
+    vbox.addEventListener("pause", function () { if (!vbox.ended && document.fullscreenElement !== vbox) { vbox.controls = false; vstart.hidden = false; } });
+    vbox.addEventListener("ended", function () { vbox.controls = false; vstart.hidden = false; });
   }
   function show(n) {
     // 1 Dec 2026 18:38 (Arun): "keep left only for video and right only for photos": with a video, the big box on the
