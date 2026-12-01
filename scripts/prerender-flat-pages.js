@@ -62,6 +62,16 @@ for (const item of all) {
   const twin = all.some((o) => o !== item && o.detailUrl && /verified/i.test(o.status || "") && o.type === item.type && o.bhk === item.bhk && o.price === item.price);
   const title = base + (priceShow ? `, ${priceShow}` : "") + (twin && size ? `, ${size.toLocaleString("en-IN")} sq ft` : "");
   const tHtml = title.replace(/&/g, "&amp;");
+  // Link preview (WhatsApp, Facebook, LinkedIn) opens with the flat's hook (Arun 1 Dec 2026 19:45); the <title> Google
+  // shows stays the plain search title above. First sentence(s) as the preview title, the rest + key facts below it.
+  const esc = (t) => String(t).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
+  const hookText = String((item.story && item.story.hook && item.story.hook.text) || "").trim();
+  const hookParts = hookText.match(/[^.!?]+[.!?]+/g) || (hookText ? [hookText] : []);
+  let hookHead = "", k = 0;
+  while (k < hookParts.length && (hookHead + hookParts[k]).trim().length <= 95) { hookHead += hookParts[k]; k++; }
+  if (!hookHead && hookParts.length) { hookHead = hookParts[0]; k = 1; }
+  const shareTitle = hookHead ? esc(hookHead.trim()) : tHtml;
+  const shareDesc = hookHead ? esc((hookParts.slice(k).join("").trim() + " " + title + ".").trim()) : "";
   // Structured data for Google: breadcrumb (project > BHK page > flat) and the listing itself
   const word = isLease ? "rent" : "sale";
   const bhkSlug = pent ? `penthouse-for-${word}` : `${num(item.bhk)}-bhk-for-${word}`;
@@ -84,7 +94,7 @@ for (const item of all) {
   const LDS = "<!-- ff-flat-ld:start -->", LDE = "<!-- ff-flat-ld:end -->";
   const ldBlock = `${LDS}\n  ${ld.map((o) => `<script type="application/ld+json">${JSON.stringify(o)}</script>`).join("\n  ")}\n  ${LDE}`;
   out = out.replace(/<title>[\s\S]*?<\/title>/, `<title>${tHtml}</title>`)
-           .replace(/(<meta property="og:title" content=")[^"]*(")/, `$1${tHtml}$2`)
+           .replace(/(<meta property="og:title" content=")[^"]*(")/, `$1${shareTitle}$2`).replace(/(<meta property="og:description" content=")[^"]*(")/, (m, a, b) => shareDesc ? a + shareDesc + b : m)
            .replace(/<link rel="canonical" href="\/([^"]*)">/, `<link rel="canonical" href="${SITE}/$1">`)
            .replace(/(<meta property="og:url" content=")\/([^"]*")/, `$1${SITE}/$2`)
            // 30 Nov 2026 21:21 (Arun): the WhatsApp/Facebook link preview must show THIS flat's own photo 1, never a leftover template photo
