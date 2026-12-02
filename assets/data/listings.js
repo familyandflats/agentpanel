@@ -1,7 +1,7 @@
 window.FF_LISTINGS = [
   {
     id: "FF-IVV-SALE-002",
-    social: {"youtube":"https://www.youtube.com/shorts/7OVSGSgVZt8","threads":"https://www.threads.com/@family_and_flats/post/Dgbo7QZG0T7","instagram":"https://www.instagram.com/p/DgbpF5Pkjfn/","telegram":"https://t.me/family_and_flats/12","tumblr":"https://www.tumblr.com/family-and-flats/834859383332667392","x":"https://x.com/familyandflats/status/2127975928152330363","facebook":"https://www.facebook.com/reel/1821374172485654"},
+    social: {"youtube": "https://www.youtube.com/shorts/7OVSGSgVZt8", "threads": "https://www.threads.com/@family_and_flats/post/Dgbo7QZG0T7", "instagram": "https://www.instagram.com/p/DgbpF5Pkjfn/", "telegram": "https://t.me/family_and_flats/12", "tumblr": "https://www.tumblr.com/family-and-flats/834859383332667392", "x": "https://x.com/familyandflats/status/2127975928152330363", "facebook": "https://www.facebook.com/reel/1821374172485654", "whatsapp": "https://whatsapp.com/channel/0029VbDqLqFLNSaAai3Eyu0C"},
     ref: "14259",
     flatId: "D15-02-01",
     type: "Sale",
@@ -80,7 +80,7 @@ window.FF_LISTINGS = [
   },
   {
     id: "FF-SKY-RENT-001",
-    social: {"youtube":"https://www.youtube.com/shorts/QGbgVW2tHtU","threads":"https://www.threads.com/@family_and_flats/post/DgbT6UyGI4g","instagram":"https://www.instagram.com/p/DgbUAstEmSm/","telegram":"https://t.me/family_and_flats/11","tumblr":"https://www.tumblr.com/family-and-flats/834847815231488000","x":"https://x.com/familyandflats/status/2127929611577339963","facebook":"https://www.facebook.com/reel/1431489162301611"},
+    social: {"youtube": "https://www.youtube.com/shorts/QGbgVW2tHtU", "threads": "https://www.threads.com/@family_and_flats/post/DgbT6UyGI4g", "instagram": "https://www.instagram.com/p/DgbUAstEmSm/", "telegram": "https://t.me/family_and_flats/11", "tumblr": "https://www.tumblr.com/family-and-flats/834847815231488000", "x": "https://x.com/familyandflats/status/2127929611577339963", "facebook": "https://www.facebook.com/reel/1431489162301611", "whatsapp": "https://whatsapp.com/channel/0029VbDqLqFLNSaAai3Eyu0C"},
     ref: "14257",
     flatId: "C0311",
     type: "Lease",
@@ -219,7 +219,7 @@ window.FF_LISTINGS = [
     detailUrl: "/rent/ireo-grand-arch-2-bhk-14263",
     captions: ["Mera living room, khula aur roshan.", "Neeche living, upar jaati seedhiyan.", "Yahi seedhiyan, do floor ek ghar.", "Seedhiyan jo dono floor jodti hain.", "Poori deewar ki wardrobe, bahut jagah.", "Is deewar pe lagegi family ki photo.", "Badi khidki, bahar greenery.", "Lakdi ka floor, kamra bhara bhara.", "Climbing wall andar, bachche khush.", "Kids' room ka doosra kona.", "Chimney aur hob, kitchen ready.", "Chhota kona, par kaam bada karta.", "Granite counter aur bada sa mirror.", "Glass wala shower area.", "Balcony se khula aasmaan.", "Neeche dekho, greenery wala rasta.", "Yeh view mera hai, ab aapka bhi."],
     story: {"card":"Main duplex hoon, do floor ka.","labels":["Living room", "Living room", "Staircase", "Staircase", "Bedroom", "Bedroom", "Bedroom", "Bedroom", "Kids' room", "Kids' room", "Kitchen", "Utility corner", "Bathroom", "Bathroom", "Balcony", "View", "View"],"line":"Main ek duplex hoon. Mera commute? Bas ek floor upar, aur office aa gaya.","slides":["/projects/ireograndarch/images/14263-story-1.jpg","/projects/ireograndarch/images/14263-story-2.jpg","/projects/ireograndarch/images/14263-story-3.jpg"],"hook":{"label":"WFH walon ke liye","text":"WFH walon, suno. Is duplex mein office jaane ke liye bas ek floor chadhna hai. Upar kaam, neeche chai, beech mein seedhiyan jo tumhara daily cardio bhi hain."}},
-    social: {"instagram":"https://www.instagram.com/p/DgZ1If_DSD6/","facebook":"https://www.facebook.com/reel/2374229726704288","pinterest":"https://in.pinterest.com/pin/1015421047263280071/","linkedin":"https://www.linkedin.com/feed/update/urn:li:activity:7533524917112373248/","bluesky":"https://bsky.app/profile/familyandflats.bsky.social/post/3n3meekrhh226","x":"https://x.com/familyandflats/status/2127761300868780124","telegram":"https://t.me/family_and_flats/10","threads":"https://www.threads.com/@family_and_flats/post/DgaJihvEaVi","tumblr":"https://www.tumblr.com/family-and-flats/834807054006910976","youtube":"https://www.youtube.com/shorts/3VUgH3ZE7WU"},
+    social: {"instagram": "https://www.instagram.com/p/DgZ1If_DSD6/", "facebook": "https://www.facebook.com/reel/2374229726704288", "pinterest": "https://in.pinterest.com/pin/1015421047263280071/", "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7533524917112373248/", "bluesky": "https://bsky.app/profile/familyandflats.bsky.social/post/3n3meekrhh226", "x": "https://x.com/familyandflats/status/2127761300868780124", "telegram": "https://t.me/family_and_flats/10", "threads": "https://www.threads.com/@family_and_flats/post/DgaJihvEaVi", "tumblr": "https://www.tumblr.com/family-and-flats/834807054006910976", "youtube": "https://www.youtube.com/shorts/3VUgH3ZE7WU", "whatsapp": "https://whatsapp.com/channel/0029VbDqLqFLNSaAai3Eyu0C"},
     video: {"src":"/projects/ireograndarch/videos/14263-reel.mp4","poster":"/projects/ireograndarch/videos/14263-reel-poster.jpg"},
     priceNote: "Plus maintenance. Confirm before visit.",
     furnishing: "",
