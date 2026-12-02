@@ -78,6 +78,7 @@ window.FF_LISTINGS = [
   },
   {
     id: "FF-SKY-RENT-001",
+    social: {"youtube":"https://www.youtube.com/shorts/QGbgVW2tHtU","threads":"https://www.threads.com/@family_and_flats/post/DgbT6UyGI4g","instagram":"https://www.instagram.com/p/DgbUAstEmSm/","telegram":"https://t.me/family_and_flats/11","tumblr":"https://www.tumblr.com/family-and-flats/834847815231488000","x":"https://x.com/familyandflats/status/2127929611577339963","facebook":"https://www.facebook.com/reel/1431489162301611"},
     ref: "14257",
     flatId: "C0311",
     type: "Lease",
