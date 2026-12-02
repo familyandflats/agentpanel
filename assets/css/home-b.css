@@ -198,7 +198,7 @@
 .hb-soc small{font-size:12px;font-weight:700;color:#64748B;margin-right:2px}
 .hb-soc a{width:32px;height:32px;border-radius:50%;border:1px solid #E2E8F0;display:grid;place-items:center;background:#fff;text-decoration:none;font-size:15px}
 .hb-soc a:hover{border-color:#0B1B33}
-.hb-soc .fa-youtube{color:#c4302b}.hb-soc .fa-instagram{color:#c13584}.hb-soc .fa-facebook{color:#1877f2}.hb-soc .fa-x-twitter,.hb-soc .fa-threads{color:#000}.hb-soc .fa-telegram{color:#229ED9}.hb-soc .fa-pinterest{color:#E60023}.hb-soc .fa-linkedin{color:#0A66C2}
+.hb-soc .fa-youtube{color:#c4302b}.hb-soc .fa-instagram{color:#c13584}.hb-soc .fa-facebook{color:#1877f2}.hb-soc .fa-x-twitter,.hb-soc .fa-threads{color:#000}.hb-soc .fa-telegram{color:#229ED9}.hb-soc .fa-pinterest{color:#E60023}.hb-soc .fa-linkedin{color:#0A66C2}.hb-soc .fa-bluesky{color:#1185FE}.hb-soc .fa-tumblr{color:#36465D}
 @media(max-width:640px){.hb-soc small{display:none}.hb-soc{gap:6px}}
 .hb-reviews{margin-top:56px}
 .gr-box{border:1px solid var(--line);border-radius:18px;padding:26px;background:#fff}

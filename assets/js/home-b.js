@@ -68,11 +68,11 @@
   // a Video badge and small icons to its own social posts. The card is an <article>; one stretched link opens the
   // flat page, and the badge and icons are their own links on top of it (no link inside a link).
   var REV = window.FF_REVIEWS || null;
-  var SOC = [["youtube", "fa-youtube", "YouTube"], ["instagram", "fa-instagram", "Instagram"], ["facebook", "fa-facebook", "Facebook"], ["x", "fa-x-twitter", "X"], ["threads", "fa-threads", "Threads"], ["telegram", "fa-telegram", "Telegram"], ["pinterest", "fa-pinterest", "Pinterest"], ["linkedin", "fa-linkedin", "LinkedIn"]];
+  var SOC = [["youtube", "fa-youtube", "YouTube"], ["instagram", "fa-instagram", "Instagram"], ["facebook", "fa-facebook", "Facebook"], ["x", "fa-x-twitter", "X"], ["threads", "fa-threads", "Threads"], ["telegram", "fa-telegram", "Telegram"], ["pinterest", "fa-pinterest", "Pinterest"], ["linkedin", "fa-linkedin", "LinkedIn"], ["bluesky", "fa-bluesky", "Bluesky"], ["tumblr", "fa-tumblr", "Tumblr"]];
   function socialRow(i) {
     var s = i.social || {}, links = SOC.filter(function (k) { return /^https:\/\//.test(s[k[0]] || ""); });
     if (!links.length) return "";
-    return '<div class="hb-soc"><small>Watch on</small>' + links.map(function (k) {
+    return '<div class="hb-soc" aria-label="This flat on social media">' + links.map(function (k) {
       return '<a href="' + esc(s[k[0]]) + '" target="_blank" rel="noopener" aria-label="' + esc(label(i) + " in " + i.project + " on " + k[2]) + '"><i class="fa-brands ' + k[1] + '" aria-hidden="true"></i></a>';
     }).join("") + "</div>";
   }
