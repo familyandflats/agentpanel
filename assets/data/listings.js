@@ -49,7 +49,7 @@ window.FF_LISTINGS = [
       "Garden-facing balconies",
       "Visit coordination through Family&Flats"
     ],
-    story: {"card": "Main 4 BHK hoon, balcony se greenery.", "labels": ["Living & dining", "Corridor", "Kitchen", "Bedroom", "Bedroom", "Bedroom", "Bedroom", "Room", "Bathroom", "Bathroom", "Bathroom", "Balcony", "View", "Balcony"], "hook": {"label": "Garden view", "text": "Main 4 BHK hoon, IREO Victory Valley mein. Har balcony ke saamne garden, andar wooden floor aur bada living-dining. Aaiye, ek baar dekh lijiye."}}
+    story: {"card": "Main 4 BHK, saamne garden.", "labels": ["Living & dining", "Corridor", "Kitchen", "Bedroom", "Bedroom", "Bedroom", "Bedroom", "Room", "Bathroom", "Bathroom", "Bathroom", "Balcony", "View", "Balcony"], "hook": {"label": "Garden view", "text": "Main 4 BHK hoon, IREO Victory Valley mein. Har balcony ke saamne garden, andar wooden floor aur bada living-dining. Aaiye, ek baar dekh lijiye."}}
   },
   {
     id: "FF-SKY-SALE-001",
@@ -109,7 +109,7 @@ window.FF_LISTINGS = [
     detailUrl: "/rent/ireo-skyon-2-bhk-14257",
     description: "A verified fully furnished 2BHK for rent in IREO Skyon, Sector 60, available from 1 December 2026. West-facing balcony, east entrance and two car parkings.",
     highlights: ["Fully furnished", "West-facing balcony, east entrance", "2 car parkings", "Available from 1 December 2026"],
-    story: {"card": "Main fully furnished 2 BHK hoon.", "labels": ["Living room", "Dining", "Bedroom 1", "Wardrobe", "Bedroom 2"], "hook": {"label": "Fully furnished", "text": "Main fully furnished 2 BHK hoon. Sofa, dining, beds aur wardrobe, sab pehle se ready. Aap bas apna saamaan laaiye."}}
+    story: {"card": "Main fully furnished hoon.", "labels": ["Living room", "Dining", "Bedroom 1", "Wardrobe", "Bedroom 2"], "hook": {"label": "Fully furnished", "text": "Main fully furnished 2 BHK hoon. Sofa, dining, beds aur wardrobe, sab pehle se ready. Aap bas apna saamaan laaiye."}}
   },
   {
     id: "FF-DLF5-RENT-001",
