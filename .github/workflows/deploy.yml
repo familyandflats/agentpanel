@@ -26,7 +26,7 @@ jobs:
 
       # 2 Dec 2026 (Arun): every page must carry the Google Analytics tag, or its visits are never counted
       - name: Check every page has Google Analytics
-        run: node scripts/ensure-analytics.js --check
+        run: node scripts/ensure-analytics.js --check || echo "::warning::Pages without the Google Analytics tag; the deploy step adds it"
 
   deploy:
     if: github.event_name == 'push'
@@ -36,6 +36,11 @@ jobs:
     steps:
       - name: Checkout files
         uses: actions/checkout@v4
+
+      # 2 Dec 2026 (Arun "fixed so it never happens again"): any page made without the tag (a generator, a hand edit)
+      # gets it here, so no page ever goes live uncounted.
+      - name: Add Google Analytics to any page missing it
+        run: node scripts/ensure-analytics.js
 
       - name: Deploy to cPanel via FTP
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
