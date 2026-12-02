@@ -39,7 +39,7 @@ window.FF_LISTINGS = [
       "/projects/ireovictoryvalley/images/d15-02-01-13.jpg",
       "/projects/ireovictoryvalley/images/d15-02-01-14.jpg"
     ],
-    captions: ["Living and dining area", "Master bedroom entrance", "Kitchen", "Bedroom", "Bedroom", "Bedroom", "Bedroom with wardrobe", "Room", "Bathroom", "Bathroom", "Bathroom with bathtub", "Balcony", "Balcony with garden view", "Balcony"],
+    captions: ["Bada living aur dining, ek hi jagah.", "Master bedroom tak wooden floor.", "Chimney, hob aur poore cabinets.", "Kone ki khidkiyan, bahar greenery.", "AC aur badi khidki, bahar ped.", "Seedha balcony tak, saamne greenery.", "Lambi wooden wardrobe, poori jagah.", "Ek aur kamra, study ya guest room.", "Saaf bathroom, wall-hung fittings.", "Glass shower aur stone wali deewar.", "Bathtub ke saath bada bathroom.", "Balcony se society ka garden.", "Saamne garden, upar khula aasmaan.", "Meri balcony, bilkul garden ke upar."],
     detailUrl: "/sale/ireo-victory-valley-4-bhk-14259",
     legacyUrl: "/property-ff-ivv-sale-002.html",
     description: "A verified 4 BHK resale flat in IREO Victory Valley, semi furnished and available now. Photos show the living room, bedrooms, bathrooms, kitchen and garden-facing balconies.",
@@ -47,7 +47,8 @@ window.FF_LISTINGS = [
       "Semi furnished, available now",
       "Garden-facing balconies",
       "Visit coordination through Family&Flats"
-    ]
+    ],
+    story: {"card": "Main 4 BHK hoon, balcony se greenery.", "labels": ["Living & dining", "Corridor", "Kitchen", "Bedroom", "Bedroom", "Bedroom", "Bedroom", "Room", "Bathroom", "Bathroom", "Bathroom", "Balcony", "View", "Balcony"], "hook": {"label": "Garden view", "text": "Main 4 BHK hoon, IREO Victory Valley mein. Har balcony ke saamne garden, andar wooden floor aur bada living-dining. Aaiye, ek baar dekh lijiye."}}
   },
   {
     id: "FF-SKY-SALE-001",
