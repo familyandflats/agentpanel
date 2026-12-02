@@ -24,6 +24,10 @@ jobs:
       - name: Check flat link previews (files)
         run: node scripts/check-flat-previews.js
 
+      # 2 Dec 2026 (Arun): every page must carry the Google Analytics tag, or its visits are never counted
+      - name: Check every page has Google Analytics
+        run: node scripts/ensure-analytics.js --check
+
   deploy:
     if: github.event_name == 'push'
     needs: validate
