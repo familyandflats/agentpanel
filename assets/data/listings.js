@@ -157,7 +157,7 @@ window.FF_LISTINGS = [
     floor: "Mid",
     furnishing: "",
     availability: "Ready to move",
-    price: "Rs. 2.40 Cr",
+    price: "Rs. 2.35 Cr",
     priceNote: "Asking price. Confirm before visit.",
     features: ["Park / clubhouse view"],
     image: "/projects/ireothecorridors/images/s14261-v4-01.jpg",
