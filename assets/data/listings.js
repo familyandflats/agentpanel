@@ -146,7 +146,7 @@ window.FF_LISTINGS = [
   },
   {
     id: "FF-CD-SALE-001",
-    social: {"youtube": "https://www.youtube.com/shorts/KXW3rsHQtFs", "threads": "https://www.threads.com/@family_and_flats/post/DgeiiMPG2Fg", "instagram": "https://www.instagram.com/p/DgeirrwIPOr/", "telegram": "https://t.me/family_and_flats/13", "tumblr": "https://www.tumblr.com/family-and-flats/834961412393664512", "x": "https://x.com/familyandflats/status/2128384052499796079", "facebook": "https://www.facebook.com/reel/2148253065897914", "pinterest": "https://in.pinterest.com/pin/1015421047263331464/", "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7534164143269105664/", "bluesky": "https://bsky.app/profile/familyandflats.bsky.social/post/3n3qsdznvxc2x"},
+    social: {"youtube": "https://www.youtube.com/shorts/KXW3rsHQtFs", "threads": "https://www.threads.com/@family_and_flats/post/DgeiiMPG2Fg", "instagram": "https://www.instagram.com/p/DgeirrwIPOr/", "telegram": "https://t.me/family_and_flats/13", "tumblr": "https://www.tumblr.com/family-and-flats/834961412393664512", "x": "https://x.com/familyandflats/status/2128384052499796079", "facebook": "https://www.facebook.com/reel/2148253065897914", "pinterest": "https://in.pinterest.com/pin/1015421047263331464/", "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7534164143269105664/", "bluesky": "https://bsky.app/profile/familyandflats.bsky.social/post/3n3qsdznvxc2x", "google": "https://local.google.com/place?id=4800625275091452179&use=posts&lpsid=CAIQACoeChxtc3BfaDpPMjFoQ2hEcE9BMGVBY0FEakUtN01R"},
     ref: "14261",
     type: "Sale",
     status: "Verified",
