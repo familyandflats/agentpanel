@@ -14,7 +14,10 @@ const ROOT = path.resolve(__dirname, "..");
 const SITE = "https://familyandflats.com";
 const CHECK = process.argv.includes("--check");
 const WA = "919899273673";
-const CSS_V = "3", JS_V = "1";
+// 3 Dec 2026: versions are the file's own md5 (first 8), the same rule the deploy check enforces (check_asset_versions.py);
+// a fixed "3" made browsers keep an old copy of the CSS.
+const fileV = (rel) => require("crypto").createHash("md5").update(fs.readFileSync(path.join(__dirname, "..", rel))).digest("hex").slice(0, 8);
+const CSS_V = fileV("assets/css/ff-sale-lease.css"), JS_V = fileV("assets/js/ff-sale-lease.js");
 
 function load(files) {
   const ctx = { window: {} };
