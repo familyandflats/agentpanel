@@ -113,7 +113,7 @@ window.FF_LISTINGS = [
   },
   {
     id: "FF-DLF5-RENT-001",
-    social: {"youtube":"https://www.youtube.com/shorts/iF44Xiz_mFY","threads":"https://www.threads.com/@family_and_flats/post/DgesBldGwyf","instagram":"https://www.instagram.com/p/DgesIXjGHq6/","telegram":"https://t.me/family_and_flats/14","tumblr":"https://www.tumblr.com/family-and-flats/834966595280453632","x":"https://x.com/familyandflats/status/2128404730821198315","facebook":"https://www.facebook.com/reel/1152996650711130"},
+    social: {"youtube": "https://www.youtube.com/shorts/iF44Xiz_mFY", "threads": "https://www.threads.com/@family_and_flats/post/DgesBldGwyf", "instagram": "https://www.instagram.com/p/DgesIXjGHq6/", "telegram": "https://t.me/family_and_flats/14", "tumblr": "https://www.tumblr.com/family-and-flats/834966595280453632", "x": "https://x.com/familyandflats/status/2128404730821198315", "facebook": "https://www.facebook.com/reel/1152996650711130", "pinterest": "https://in.pinterest.com/pin/1015421047263331775/", "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7534171418712768512/", "bluesky": "https://bsky.app/profile/familyandflats.bsky.social/post/3n3qu3n66qs2m"},
     ref: "14260",
     type: "Lease",
     status: "Verified",
