@@ -248,3 +248,5 @@
 @container (max-width:340px){.hb-vbadges{gap:4px;left:8px;right:8px;bottom:8px}.hb-vbadges>*{padding:0 8px!important}.hb-vbadges .t{display:none}.hb-vbadges .hb-vid{gap:0}.hb-vbadges .hb-badge{letter-spacing:.03em}}
 .hb-count .t{margin-left:4px}
 .hb-vbadges a.hb-vid,.hb-vbadges a.hb-count{color:#fff;text-decoration:none;cursor:pointer}.hb-vbadges a.hb-vid:hover,.hb-vbadges a.hb-count:hover{background:#000}
+
+.hb-soc .fa-google{color:#4285F4}

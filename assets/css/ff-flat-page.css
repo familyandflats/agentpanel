@@ -276,3 +276,5 @@
 .ffp-gal.land.up .ffp-thumb:focus-visible{outline:3px solid #facc15;outline-offset:2px}
 /* 1 Dec 2026 18:38 (Arun): left = the video only (no arrows, no photos), right = photos only */
 .ffp-gal.hasvid .ffp-stage>.ffp-arrow,.ffp-gal.hasvid .ffp-vback{display:none!important}
+
+.ffs-btn .fa-google{color:#4285F4}

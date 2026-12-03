@@ -68,7 +68,7 @@
   // a Video badge and small icons to its own social posts. The card is an <article>; one stretched link opens the
   // flat page, and the badge and icons are their own links on top of it (no link inside a link).
   var REV = window.FF_REVIEWS || null;
-  var SOC = [["youtube", "fa-youtube", "YouTube"], ["instagram", "fa-instagram", "Instagram"], ["facebook", "fa-facebook", "Facebook"], ["x", "fa-x-twitter", "X"], ["threads", "fa-threads", "Threads"], ["telegram", "fa-telegram", "Telegram"], ["pinterest", "fa-pinterest", "Pinterest"], ["linkedin", "fa-linkedin", "LinkedIn"], ["bluesky", "fa-bluesky", "Bluesky"], ["tumblr", "fa-tumblr", "Tumblr"]];
+  var SOC = [["youtube", "fa-youtube", "YouTube"], ["instagram", "fa-instagram", "Instagram"], ["facebook", "fa-facebook", "Facebook"], ["x", "fa-x-twitter", "X"], ["threads", "fa-threads", "Threads"], ["telegram", "fa-telegram", "Telegram"], ["pinterest", "fa-pinterest", "Pinterest"], ["linkedin", "fa-linkedin", "LinkedIn"], ["bluesky", "fa-bluesky", "Bluesky"], ["tumblr", "fa-tumblr", "Tumblr"], ["google", "fa-google", "Google"]];
   function socialRow(i) {
     var s = i.social || {}, links = SOC.filter(function (k) { return /^https:\/\//.test(s[k[0]] || ""); });
     if (!links.length) return "";
