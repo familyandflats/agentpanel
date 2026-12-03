@@ -62,6 +62,8 @@
   // per platform, under "Jahan dekhoge, mujhe hi paoge." Only links we have; no icon when a platform has no post yet.
   function socialBox() {
     var soc = item.social || {}, SOC = [["instagram", "fa-instagram", "Instagram", "#E1306C"], ["youtube", "fa-youtube", "YouTube", "#FF0000"], ["facebook", "fa-facebook-f", "Facebook", "#1877F2"], ["x", "fa-x-twitter", "X", "#000000"], ["threads", "fa-threads", "Threads", "#000000"], ["telegram", "fa-telegram", "Telegram", "#229ED9"], ["pinterest", "fa-pinterest-p", "Pinterest", "#E60023"], ["linkedin", "fa-linkedin-in", "LinkedIn", "#0A66C2"], ["bluesky", "fa-bluesky", "Bluesky", "#1185FE"], ["tumblr", "fa-tumblr", "Tumblr", "#36465D"], ["google", "fa-google", "Google", "#4285F4"]];
+    // 3 Dec 2026 (Arun): until a flat has its own Google post, its Google icon opens our Google Business Profile.
+    var soc0 = soc; soc = {}; for (var k0 in soc0) soc[k0] = soc0[k0]; if (!/^https:\/\//.test(soc.google || "")) soc.google = "https://www.google.com/maps/place/?q=place_id:ChIJb8AKtO0jDTkRE4GWvUA_n0I";
     var links = SOC.filter(function (k) { return /^https:\/\//.test(soc[k[0]] || ""); });
     if (!links.length) return "";
     return '<section class="ffh" aria-label="This flat on social media"><h2>Jahan dekhoge, mujhe hi paoge.</h2><p>Yeh ghar har jagah hai. Tap karo, wahin milega.</p><div class="ffh-row">' +

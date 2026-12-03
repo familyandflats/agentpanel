@@ -70,7 +70,10 @@
   var REV = window.FF_REVIEWS || null;
   var SOC = [["youtube", "fa-youtube", "YouTube"], ["instagram", "fa-instagram", "Instagram"], ["facebook", "fa-facebook", "Facebook"], ["x", "fa-x-twitter", "X"], ["threads", "fa-threads", "Threads"], ["telegram", "fa-telegram", "Telegram"], ["pinterest", "fa-pinterest", "Pinterest"], ["linkedin", "fa-linkedin", "LinkedIn"], ["bluesky", "fa-bluesky", "Bluesky"], ["tumblr", "fa-tumblr", "Tumblr"], ["google", "fa-google", "Google"]];
   function socialRow(i) {
-    var s = i.social || {}, links = SOC.filter(function (k) { return /^https:\/\//.test(s[k[0]] || ""); });
+    // 3 Dec 2026 (Arun "why Google is not showing on all the listings"): until a flat has its own Google post,
+    // its Google icon opens our Google Business Profile (reviews and posts).
+    var s = {}, src = i.social || {}; for (var k0 in src) s[k0] = src[k0]; if (!/^https:\/\//.test(s.google || "")) s.google = "https://www.google.com/maps/place/?q=place_id:ChIJb8AKtO0jDTkRE4GWvUA_n0I";
+    var links = SOC.filter(function (k) { return /^https:\/\//.test(s[k[0]] || ""); });
     if (!links.length) return "";
     return '<div class="hb-soc" aria-label="This flat on social media">' + links.map(function (k) {
       return '<a href="' + esc(s[k[0]]) + '" target="_blank" rel="noopener" aria-label="' + esc(label(i) + " in " + i.project + " on " + k[2]) + '"><i class="fa-brands ' + k[1] + '" aria-hidden="true"></i></a>';
