@@ -1,0 +1,91 @@
+name: Free SSL (Let's Encrypt) for familyandflats.com
+
+# 3 Dec 2026 (Arun "no compromises"): the paid GoDaddy SSL (Rs 5,999/yr) ends 9 Dec 2026. The Starter hosting has no
+# free AutoSSL, but cPanel lets us install our own certificate. This gets a free Let's Encrypt certificate for
+# familyandflats.com + www, proves the domain by putting a one-time file on the site over FTPS, and installs it in
+# cPanel through the cPanel API. Runs every Monday and renews when fewer than 30 days are left (certificates last 90).
+# Nothing secret is ever printed: the private key exists only inside this run.
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "probe = only test the proof file; staging = test certificate (not installed); live = real certificate + install"
+        required: true
+        default: "probe"
+      force:
+        description: "yes = renew even if the current certificate has more than 30 days left"
+        required: false
+        default: "no"
+  schedule:
+    - cron: "17 3 * * 1"   # Mondays 08:47 IST
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ssl-renew
+  cancel-in-progress: false
+
+jobs:
+  ssl:
+    runs-on: ubuntu-latest
+    env:
+      DOMAIN: familyandflats.com
+      CPANEL_HOST: p3plzcpnl505060.prod.phx3.secureserver.net
+      CPANEL_USER: prkw9neh8rou
+      FTP_SERVER: ${{ secrets.FTP_SERVER }}
+      FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
+      FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+      CPANEL_TOKEN: ${{ secrets.CPANEL_TOKEN }}
+      MODE: ${{ github.event.inputs.mode || 'live' }}
+      FORCE: ${{ github.event.inputs.force || 'no' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Days left on the certificate the site shows now
+        id: left
+        run: |
+          end=$(echo | openssl s_client -servername "$DOMAIN" -connect "$DOMAIN:443" 2>/dev/null | openssl x509 -noout -enddate | cut -d= -f2)
+          days=$(( ( $(date -d "$end" +%s) - $(date +%s) ) / 86400 ))
+          echo "Live certificate ends: $end ($days days left)"
+          openssl s_client -servername "$DOMAIN" -connect "$DOMAIN:443" </dev/null 2>/dev/null | openssl x509 -noout -issuer
+          echo "days=$days" >> "$GITHUB_OUTPUT"
+
+      - name: Probe - can the site serve a proof file?
+        run: |
+          tok="ff-probe-$(date +%s)"
+          echo "$tok" > "$RUNNER_TEMP/$tok"
+          python3 .github/scripts/ssl_ftp.py put "$RUNNER_TEMP/$tok" ".well-known/acme-challenge/$tok"
+          got=$(curl -s "http://$DOMAIN/.well-known/acme-challenge/$tok" || true)
+          python3 .github/scripts/ssl_ftp.py del ".well-known/acme-challenge/$tok"
+          if [ "$got" = "$tok" ]; then echo "PROBE OK: the proof file is served at http://$DOMAIN/.well-known/acme-challenge/"; else echo "::error::Proof file not served (got: ${got:0:120})"; exit 1; fi
+
+      - name: Stop here (probe only, or no renewal needed)
+        id: gate
+        run: |
+          if [ "$MODE" = "probe" ]; then echo "go=no" >> "$GITHUB_OUTPUT"; echo "Probe only."; exit 0; fi
+          if [ "$MODE" = "live" ] && [ "$FORCE" != "yes" ] && [ "${{ steps.left.outputs.days }}" -gt 30 ]; then echo "go=no" >> "$GITHUB_OUTPUT"; echo "More than 30 days left; nothing to do."; exit 0; fi
+          echo "go=yes" >> "$GITHUB_OUTPUT"
+
+      - name: Get the certificate from Let's Encrypt
+        if: steps.gate.outputs.go == 'yes'
+        run: |
+          python3 -m pip install --quiet certbot
+          extra=""; [ "$MODE" = "staging" ] && extra="--staging"
+          cfg="$RUNNER_TEMP/le"
+          certbot certonly $extra --non-interactive --agree-tos -m admin@familyandflats.com \
+            --config-dir "$cfg" --work-dir "$cfg/w" --logs-dir "$cfg/l" \
+            --manual --preferred-challenges http \
+            --manual-auth-hook "python3 $GITHUB_WORKSPACE/.github/scripts/ssl_ftp.py auth" \
+            --manual-cleanup-hook "python3 $GITHUB_WORKSPACE/.github/scripts/ssl_ftp.py cleanup" \
+            --cert-name ff --key-type rsa -d "$DOMAIN" -d "www.$DOMAIN"
+          openssl x509 -in "$cfg/live/ff/cert.pem" -noout -subject -issuer -enddate
+
+      - name: Install it in cPanel
+        if: steps.gate.outputs.go == 'yes' && env.MODE == 'live'
+        run: |
+          [ -n "$CPANEL_TOKEN" ] || { echo "::error::CPANEL_TOKEN secret is missing (Arun adds it once)"; exit 1; }
+          python3 .github/scripts/ssl_install.py "$RUNNER_TEMP/le/live/ff"
+          sleep 20
+          echo | openssl s_client -servername "$DOMAIN" -connect "$DOMAIN:443" 2>/dev/null | openssl x509 -noout -issuer -enddate
