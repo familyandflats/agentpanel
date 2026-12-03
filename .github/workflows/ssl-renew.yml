@@ -52,6 +52,13 @@ jobs:
           openssl s_client -servername "$DOMAIN" -connect "$DOMAIN:443" </dev/null 2>/dev/null | openssl x509 -noout -issuer
           echo "days=$days" >> "$GITHUB_OUTPUT"
 
+      - name: Where the site's traffic goes (DNS)
+        run: |
+          for n in "$DOMAIN" "www.$DOMAIN" "$CPANEL_HOST"; do echo "$n -> $(dig +short A $n | tr '\n' ' ') $(dig +short CNAME $n)"; done
+          echo "NS: $(dig +short NS $DOMAIN | tr '\n' ' ')"
+          curl -sI "https://$DOMAIN/" | grep -iE "^(server|x-sucuri|x-served|via|cf-ray|x-cache)" || true
+          echo "Hosting server itself:"; echo | openssl s_client -servername "$DOMAIN" -connect "$(dig +short A $CPANEL_HOST | head -1):443" 2>/dev/null | openssl x509 -noout -issuer -enddate || true
+
       - name: Probe - can the site serve a proof file?
         run: |
           tok="ff-probe-$(date +%s)"
