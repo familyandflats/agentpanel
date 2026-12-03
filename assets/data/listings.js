@@ -144,6 +144,7 @@ window.FF_LISTINGS = [
   },
   {
     id: "FF-CD-SALE-001",
+    social: {"youtube":"https://www.youtube.com/shorts/KXW3rsHQtFs","threads":"https://www.threads.com/@family_and_flats/post/DgeiiMPG2Fg","instagram":"https://www.instagram.com/p/DgeirrwIPOr/","telegram":"https://t.me/family_and_flats/13","tumblr":"https://www.tumblr.com/family-and-flats/834961412393664512","x":"https://x.com/familyandflats/status/2128384052499796079","facebook":"https://www.facebook.com/reel/2148253065897914"},
     ref: "14261",
     type: "Sale",
     status: "Verified",
