@@ -350,4 +350,12 @@
   });
   main.src = gallery[0];   // the first photo still decides the tall or wide gallery
   if (vid) { cur = 0; photoOnly(); showVideo(); } else show(0);
+  // 3 Dec 2026 (Arun "why Video and Photos are not clickable"): the card's Video badge opens this page at the video,
+  // the Photos badge opens the full-screen photo viewer at the first photo.
+  var want = String(location.hash || "").replace("#", "");
+  if (want === "video" || want === "photos") {
+    if (galBox && galBox.scrollIntoView) galBox.scrollIntoView({ block: "start" });
+    if (want === "video" && vid && vbox) { var pv = vbox.play(); if (pv && pv.catch) pv.catch(function () {}); }
+    if (want === "photos") { cur = 0; if (vid) photoOnly(); else show(0); openLb(); }
+  }
 })();

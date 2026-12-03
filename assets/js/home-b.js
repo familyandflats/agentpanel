@@ -91,8 +91,8 @@
       // 30 Nov 2026 (Arun): one row, in this order: Verified, Google reviews, Video, Photos
       '<div class="hb-vbadges"><span class="hb-badge">Verified</span>' +
       (REV ? '<a class="hb-rev" href="' + esc(REV.readUrl) + '" target="_blank" rel="noopener" aria-label="Family&amp;Flats Google rating ' + REV.rating.toFixed(1) + ' from ' + REV.count + ' reviews"><em aria-hidden="true">★</em>' + REV.rating.toFixed(1) + " <span>Google</span></a>" : "") +
-      (vid ? '<span class="hb-vid"><span class="t">Video</span></span>' : "") +
-      (n > 1 ? '<span class="hb-count" aria-label="' + n + ' photos"><i class="fa-solid fa-camera" aria-hidden="true"></i>' + n + '<span class="t">photos</span></span>' : "") + "</div></div>" +
+      (vid ? '<a class="hb-vid" href="' + esc(i.detailUrl) + '#video" aria-label="Watch the video of ' + esc(name) + '"><span class="t">Video</span></a>' : "") +
+      (n > 1 ? '<a class="hb-count" href="' + esc(i.detailUrl) + '#photos" aria-label="See all ' + n + ' photos of ' + esc(name) + '"><i class="fa-solid fa-camera" aria-hidden="true"></i>' + n + '<span class="t">photos</span></a>' : "") + "</div></div>" +
       '<div class="hb-vbody"><div class="hb-vprice">' + esc(price(i)) + "</div><h3>" + esc(label(i)) + (size ? " · " + esc(size.toLocaleString("en-IN")) + " sq ft" : "") + "</h3>" +
       "<p>" + esc([i.project, i.floor, i.furnishing].filter(Boolean).join(" · ")) + "</p>" + socialRow(i) + "</div></article>";
   }
