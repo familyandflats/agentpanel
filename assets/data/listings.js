@@ -55,7 +55,7 @@ window.FF_LISTINGS = [
     id: "FF-SKY-SALE-001",
     ref: "14258",
     type: "Sale",
-    status: "Verified",
+    status: "Hidden - no photos yet",  // 3 Dec 2026 (Arun): hide flats without photos; set back to "Verified" when photos are in
     title: "2BHK Flat on Sale in IREO Skyon",
     project: "IREO Skyon",
     projectSlug: "ireo-skyon",
@@ -190,7 +190,7 @@ window.FF_LISTINGS = [
     id: "FF-HE-RENT-001",
     ref: "14262",
     type: "Lease",
-    status: "Verified",
+    status: "Hidden - no photos yet",  // 3 Dec 2026 (Arun): hide flats without photos; set back to "Verified" when photos are in
     title: "3BHK + Lounge Flat for Rent in Conscient Hines Elevate",
     project: "Conscient Hines Elevate",
     projectSlug: "conscienthineselevate",

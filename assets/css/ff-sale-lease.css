@@ -84,3 +84,4 @@
 .sl-form form:not(.ff-enquiry-form) button{min-height:46px;border:0;border-radius:10px;background:var(--green);color:#fff;font:800 15px Manrope,Arial,sans-serif}
 .sl-search .sl-btn{width:100%}
 .sl-form:has(.ff-enquiry-form){background:none;border:0;padding:0}
+@media(max-width:420px){.sl-link{white-space:normal}}
