@@ -137,7 +137,8 @@ window.FF_LISTINGS = [
       "/projects/dlf-princeton-estate/images/r14260-04-wm2.jpg",
       "/projects/dlf-princeton-estate/images/r14260-05-wm2.jpg"
     ],
-    captions: ["Living and dining", "Bedroom with attached bathroom", "Bedroom", "Wardrobe and dresser", "Passage and crockery unit"],
+    captions: ["Living aur dining, AC ke saath ready.", "Bedroom ke saath apna bathroom bhi.", "Badi wooden almirah aur bed taiyaar.", "Wardrobe aur dresser, sab ek jagah.", "Passage mein crockery wali almirah."],
+    story: {"card": "Main 3 BHK, poora furnished.", "labels": ["Living & dining", "Bedroom", "Bedroom", "Wardrobe", "Passage"], "hook": {"label": "Fully furnished", "text": "Main fully furnished 3 BHK hoon, DLF Princeton Estate mein. Beds, almirah, dining aur AC, sab pehle se hai. Bas apna saamaan laaiye aur shift ho jaiye."}},
     detailUrl: "/rent/princeton-dlf-phase-5-3-bhk-14260",
     description: "A fully furnished 3BHK for rent in DLF Princeton Estate, Sector 53, DLF Phase V, Gurugram, available now. About 1,350 sq. ft. with two bathrooms and a modular kitchen.",
     highlights: ["Fully furnished", "Modular kitchen", "2 bathrooms", "Available now"]
