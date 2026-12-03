@@ -100,7 +100,7 @@ for (const item of all) {
            // 30 Nov 2026 21:21 (Arun): the WhatsApp/Facebook link preview must show THIS flat's own photo 1, never a leftover template photo
            .replace(/(<meta property="og:image" content=")[^"]*(")/, (m, a, b) => first ? a + SITE + first + b : m)
            .replace(/(<meta name="twitter:image" content=")[^"]*(")/, (m, a, b) => first ? a + SITE + first + b : m)
-           .replace(/ff-flat-page\.js\?v=[A-Za-z0-9_-]+/, "ff-flat-page.js?v=" + ver("assets/js/ff-flat-page.js")).replace(/listings\.js\?v=[A-Za-z0-9_-]+/, "listings.js?v=" + ver("assets/data/listings.js")).replace(/ff-flat-page\.css\?v=[A-Za-z0-9_-]+/, "ff-flat-page.css?v=" + ver("assets/css/ff-flat-page.css"));
+           .replace(/ff-flat-page\.js\?v=[A-Za-z0-9_-]+/g, "ff-flat-page.js?v=" + ver("assets/js/ff-flat-page.js")).replace(/listings\.js\?v=[A-Za-z0-9_-]+/g, "listings.js?v=" + ver("assets/data/listings.js")).replace(/ff-flat-page\.css\?v=[A-Za-z0-9_-]+/g, "ff-flat-page.css?v=" + ver("assets/css/ff-flat-page.css"));
   out = out.includes(LDS) ? out.replace(new RegExp(LDS + "[\\s\\S]*?" + LDE), ldBlock) : out.replace("</head>", `  ${ldBlock}\n</head>`);
   out = out.replace(/\n/g, nl);
   if (out !== raw) { changed++; if (check) console.log(`OUT OF DATE ${item.detailUrl}`); else { fs.writeFileSync(file, out); console.log(`WROTE ${item.detailUrl}`); } }
