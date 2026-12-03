@@ -267,6 +267,7 @@
     // 1 Dec 2026 18:38 (Arun): "keep left only for video and right only for photos": with a video, the big box on the
     // left is the video alone; the photos (right) move only in the full-screen viewer.
     if (n < 0 && vid) return showVideo();
+    var yt0 = root.querySelector(".ffp-yt"); if (yt0) yt0.remove();
     cur = (n % gallery.length + gallery.length) % gallery.length;
     if (vid) { photoOnly(); return; }
     if (false) {   // the video
@@ -357,5 +358,15 @@
     if (galBox && galBox.scrollIntoView) galBox.scrollIntoView({ block: "start" });
     if (want === "video" && vid && vbox) { var pv = vbox.play(); if (pv && pv.catch) pv.catch(function () {}); }
     if (want === "photos") { cur = 0; if (vid) photoOnly(); else show(0); openLb(); }
+    // 3 Dec 2026 (Arun "why video link is not working"): a flat with only a YouTube video (no video file on our site)
+    // plays that YouTube video in the big photo box; the arrows go back to the photos.
+    var ytm = String((item.social || {}).youtube || "").match(/(?:shorts\/|youtu\.be\/|[?&]v=|embed\/)([\w-]{6,})/);
+    var stage = root.querySelector(".ffp-stage");
+    if (want === "video" && !vid && ytm && stage) {
+      var yf = document.createElement("iframe");
+      yf.src = "https://www.youtube-nocookie.com/embed/" + ytm[1] + "?autoplay=1&playsinline=1&rel=0";
+      yf.title = "Video of this flat"; yf.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen"; yf.allowFullscreen = true; yf.className = "ffp-yt";
+      stage.appendChild(yf);
+    }
   }
 })();
