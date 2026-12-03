@@ -3,6 +3,7 @@ window.FF_LISTINGS = [
     id: "FF-IVV-SALE-002",
     social: {"youtube": "https://www.youtube.com/shorts/7OVSGSgVZt8", "threads": "https://www.threads.com/@family_and_flats/post/Dgbo7QZG0T7", "instagram": "https://www.instagram.com/p/DgbpF5Pkjfn/", "telegram": "https://t.me/family_and_flats/12", "tumblr": "https://www.tumblr.com/family-and-flats/834859383332667392", "x": "https://x.com/familyandflats/status/2127975928152330363", "facebook": "https://www.facebook.com/reel/1821374172485654", "whatsapp": "https://whatsapp.com/channel/0029VbDqLqFLNSaAai3Eyu0C", "pinterest": "https://in.pinterest.com/pin/1015421047263331526/", "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7534164426221002752/", "bluesky": "https://bsky.app/profile/familyandflats.bsky.social/post/3n3qsg4diek2j", "google": "https://local.google.com/place?id=4800625275091452179&use=posts&lpsid=CAIQACoeChxtc3BfaDp2dnZ1SE9pbEpuVEdGZ1lXMEdfc29n"},
     ref: "14259",
+    video: {"src":"/projects/ireovictoryvalley/videos/14259-reel.mp4","poster":"/projects/ireovictoryvalley/videos/14259-reel-poster.jpg"},
     flatId: "D15-02-01",
     type: "Sale",
     status: "Verified",
@@ -82,6 +83,7 @@ window.FF_LISTINGS = [
     id: "FF-SKY-RENT-001",
     social: {"youtube": "https://www.youtube.com/shorts/QGbgVW2tHtU", "threads": "https://www.threads.com/@family_and_flats/post/DgbT6UyGI4g", "instagram": "https://www.instagram.com/p/DgbUAstEmSm/", "telegram": "https://t.me/family_and_flats/11", "tumblr": "https://www.tumblr.com/family-and-flats/834847815231488000", "x": "https://x.com/familyandflats/status/2127929611577339963", "facebook": "https://www.facebook.com/reel/1431489162301611", "whatsapp": "https://whatsapp.com/channel/0029VbDqLqFLNSaAai3Eyu0C", "pinterest": "https://in.pinterest.com/pin/1015421047263331540/", "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7534164605212721152/", "bluesky": "https://bsky.app/profile/familyandflats.bsky.social/post/3n3qshmp2tc2a", "google": "https://local.google.com/place?id=4800625275091452179&use=posts&lpsid=CAIQACoeChxtc3BfaDotVGNlLUpadDVDOFMxZHh1cjAtOEF3"},
     ref: "14257",
+    video: {"src":"/projects/ireo-skyon/videos/14257-reel.mp4","poster":"/projects/ireo-skyon/videos/14257-reel-poster.jpg"},
     flatId: "C0311",
     type: "Lease",
     status: "Verified",
@@ -115,6 +117,7 @@ window.FF_LISTINGS = [
     id: "FF-DLF5-RENT-001",
     social: {"youtube": "https://www.youtube.com/shorts/iF44Xiz_mFY", "threads": "https://www.threads.com/@family_and_flats/post/DgesBldGwyf", "instagram": "https://www.instagram.com/p/DgesIXjGHq6/", "telegram": "https://t.me/family_and_flats/14", "tumblr": "https://www.tumblr.com/family-and-flats/834966595280453632", "x": "https://x.com/familyandflats/status/2128404730821198315", "facebook": "https://www.facebook.com/reel/1152996650711130", "pinterest": "https://in.pinterest.com/pin/1015421047263331775/", "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7534171418712768512/", "bluesky": "https://bsky.app/profile/familyandflats.bsky.social/post/3n3qu3n66qs2m", "google": "https://local.google.com/place?id=4800625275091452179&use=posts&lpsid=CAIQACoeChxtc3BfaDptb1BJSTRRQk92enZGU25fc3R1S01B"},
     ref: "14260",
+    video: {"src":"/projects/dlf-princeton-estate/videos/14260-reel.mp4","poster":"/projects/dlf-princeton-estate/videos/14260-reel-poster.jpg"},
     type: "Lease",
     status: "Verified",
     title: "3BHK Fully Furnished Flat for Rent in DLF Princeton Estate, DLF Phase V",
@@ -148,6 +151,7 @@ window.FF_LISTINGS = [
     id: "FF-CD-SALE-001",
     social: {"youtube": "https://www.youtube.com/shorts/KXW3rsHQtFs", "threads": "https://www.threads.com/@family_and_flats/post/DgeiiMPG2Fg", "instagram": "https://www.instagram.com/p/DgeirrwIPOr/", "telegram": "https://t.me/family_and_flats/13", "tumblr": "https://www.tumblr.com/family-and-flats/834961412393664512", "x": "https://x.com/familyandflats/status/2128384052499796079", "facebook": "https://www.facebook.com/reel/2148253065897914", "pinterest": "https://in.pinterest.com/pin/1015421047263331464/", "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7534164143269105664/", "bluesky": "https://bsky.app/profile/familyandflats.bsky.social/post/3n3qsdznvxc2x", "google": "https://local.google.com/place?id=4800625275091452179&use=posts&lpsid=CAIQACoeChxtc3BfaDpsSDlYeEZNaE9VS0NQLUZkWGZiRDdn"},
     ref: "14261",
+    video: {"src":"/projects/ireothecorridors/videos/14261-reel.mp4","poster":"/projects/ireothecorridors/videos/14261-reel-poster.jpg"},
     type: "Sale",
     status: "Verified",
     title: "2BHK + Study Flat on Sale in IREO The Corridors",
@@ -237,3 +241,11 @@ window.FF_LISTINGS = [
     photoCount: 0
   }
 ];
+
+// 3 Dec 2026 (Arun): a flat is shown only with at least 3 photos. Every page and generator reads this file, so a
+// flat with fewer photos is hidden everywhere (home, sale/rent lists, location and project pages, sitemap links) and
+// comes back by itself when its photos are added.
+window.FF_LISTINGS.forEach(function (i) {
+  var n = (i.gallery && i.gallery.length) || (i.image ? 1 : 0);
+  if (/verified/i.test(i.status || "") && n < 3) i.status = "Hidden - fewer than 3 photos";
+});

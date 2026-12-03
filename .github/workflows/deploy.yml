@@ -20,6 +20,10 @@ jobs:
       - name: Validate universal site shell
         run: python .github/scripts/validate_site_shell.py
 
+      # 3 Dec 2026 (Arun): no page may load an old copy of our CSS/JS/data (hidden flat kept showing).
+      - name: Check asset versions
+        run: python .github/scripts/check_asset_versions.py
+
       # 1 Dec 2026 (Arun): every flat link must preview its own photo 1 and the right title (Duplex etc.)
       - name: Check flat link previews (files)
         run: node scripts/check-flat-previews.js
