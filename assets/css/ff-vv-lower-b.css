@@ -35,7 +35,7 @@
 .vvx-pricelist .ff-pg-note{margin:14px 0 0;font-size:13px;color:#5A6B82;line-height:1.5}
 /* Browse by configuration (generated block with inline styles) */
 #browse-by-type{margin:56px 0 0!important;padding:0!important;background:none!important}
-#browse-by-type .container{padding:0 16px!important}
+#browse-by-type .container{max-width:1180px!important;margin:0 auto!important;padding:0 16px!important}
 #browse-by-type h2{margin-bottom:16px!important;font-size:22px!important}
 #browse-by-type a{border:0!important;border-radius:0!important;background:none!important;padding:0!important;font-weight:700!important;color:#13804A!important;text-decoration:none}
 #browse-by-type a:hover{text-decoration:underline}
