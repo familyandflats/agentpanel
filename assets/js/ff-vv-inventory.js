@@ -356,20 +356,22 @@
   }
   function shell() {
     mount.innerHTML =
-      '<div class="vvi-tabs" id="vvi-type"><button class="vvi-pill' + (state.type === "Sale" ? " on" : "") + '" data-t="Sale">Buy</button><button class="vvi-pill' + (state.type === "Lease" ? " on" : "") + '" data-t="Lease">Rent</button></div>' +
-      '<div id="vvi-bhktabs"></div>' +
+      // Victory Valley lists verified flats only, so the Buy/Rent and BHK tabs (counted from agent listings) are hidden there.
+      '<div class="vvi-tabs" id="vvi-type"' + (IS_VV ? ' style="display:none"' : '') + '><button class="vvi-pill' + (state.type === "Sale" ? " on" : "") + '" data-t="Sale">Buy</button><button class="vvi-pill' + (state.type === "Lease" ? " on" : "") + '" data-t="Lease">Rent</button></div>' +
+      '<div id="vvi-bhktabs"' + (IS_VV ? ' style="display:none"' : '') + '></div>' +
       '<div id="vvi-toplink" class="vvi-toplink"></div>' +
       (IS_VV || verified.length ? '<section class="vvs vvs-ver" aria-labelledby="vvs-ver-h">' +
         '<div class="vvs-head"><span class="vvs-tag"><span class="vvs-dot">✓</span>Checked by our team' + (IS_VV || verified.some(photoCount) ? ' · real photos' : '') + '</span>' +
         '<h3 class="vvs-title" id="vvs-ver-h">Verified by Family&amp;Flats</h3>' +
         '</div>' +
         '<div id="vvi-ver"></div></section>' : '') +
-      (IS_VV || ads.length ? '<section class="vvs vvs-ads" aria-labelledby="vvs-ads-h">' +
+      // Arun 5 Dec 2026: Victory Valley shows only flats verified by us; no agent listings, no partner cards.
+      (!IS_VV && ads.length ? '<section class="vvs vvs-ads" aria-labelledby="vvs-ads-h">' +
         '<div class="vvs-head"><span class="vvs-tag"><span class="vvs-dot">i</span>Listed by agents · confirmed by us before your visit</span>' +
         '<h3 class="vvs-title" id="vvs-ads-h">From the market</h3>' +
         '</div>' +
         '<div id="vvi-ads"></div></section>' : '') +
-      (partners.length ? '<section class="vvs vvs-partners" aria-labelledby="vvs-par-h">' +
+      (!IS_VV && partners.length ? '<section class="vvs vvs-partners" aria-labelledby="vvs-par-h">' +
         '<div class="vvs-head"><span class="vvs-tag"><span class="vvs-dot">\u2605</span>Most flats in ' + esc(PROJECT.replace(/^(IREO|Conscient|M3M|Emaar MGF|Smart World)\s+/, "")) + '</span>' +
         '<h3 class="vvs-title" id="vvs-par-h">Featured partners</h3>' +
         '<p class="vvs-sub">Partners appear by code only. Every enquiry comes to Family&amp;Flats; we check price and availability with the partner and arrange your visit.</p>' +
