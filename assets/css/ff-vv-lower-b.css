@@ -96,3 +96,4 @@
 #enquire .vv-steps li::before{background:#0B1B33;color:#fff;width:30px;height:30px}
 @media (max-width:860px){.vvx-pricelist .ff-pg-card:first-child th:nth-child(4),.vvx-pricelist .ff-pg-card:first-child td:nth-child(4){display:none}}
 #browse-by-type .container>div{display:flex;flex-wrap:wrap}
+.ff-pg-none th,.ff-pg-none td{color:#64748B!important;font-weight:600!important}
