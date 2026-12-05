@@ -96,7 +96,8 @@
   // floor, furnishing, availability, then what makes the flat different (13 Nov 2026: balcony and entrance direction,
   // car parkings, club membership, view)
   function vTags(i) {
-    var t = [i.type === "Lease" && /maintenance/i.test(i.priceNote || "") ? "Rent plus maintenance" : "", i.floor, i.furnishing, i.availability];
+    // Verified flats now show under both Buy and Rent, so each card says which it is.
+    var t = [i.type === "Lease" ? "For rent" : "For sale", i.type === "Lease" && /maintenance/i.test(i.priceNote || "") ? "Rent plus maintenance" : "", i.floor, i.furnishing, i.availability];
     if (i.balconyFacing) t.push(i.balconyFacing + "-facing balcony");
     if (i.entranceFacing) t.push(i.entranceFacing + " entrance");
     (i.features || []).forEach(function (f) { t.push(f); });
@@ -158,9 +159,13 @@
     return verified.filter(function (i) { return i.type === state.type; });
   }
   function verifiedHtml() {
-    var list = verifiedList().filter(function (i) { return verTab(i) === state.adTab; });
-    if (!list.length) return '<p class="vvi-mut">No verified ' + (state.adTab ? tabLabel(state.adTab) + ' flats' : 'flats for ' + (state.type === "Lease" ? "rent" : "sale")) + ' right now. Share your requirement below and we will check live options.</p>';
-    var withPhoto = list.filter(function (i) { return i.image; }).sort(function (x, y) { return photoCount(y) - photoCount(x); });
+    // Arun 5 Dec 2026 ("this flat is not visible to me on my website"; option A): our own verified flats always show,
+    // whatever Buy/Rent or BHK tab is open. The ones matching the open tab come first, then the same Buy/Rent, then
+    // the other one. Only when the project has no verified flat at all does the "No verified flats" line show.
+    var rank = function (i) { return (i.type === state.type ? 0 : 2) + (verTab(i) === state.adTab ? 0 : 1); };
+    var list = verified.slice().sort(function (x, y) { return rank(x) - rank(y); });
+    if (!list.length) return '<p class="vvi-mut">No verified flats right now. Share your requirement below and we will check live options.</p>';
+    var withPhoto = list.filter(function (i) { return i.image; }).sort(function (x, y) { return rank(x) - rank(y) || photoCount(y) - photoCount(x); });
     var noPhoto = list.filter(function (i) { return !i.image; });
     return (withPhoto.length === 1 ? featureCard(withPhoto[0]) : withPhoto.length ? '<div class="vvi-grid vvi-vgrid">' + withPhoto.map(photoCard).join("") + "</div>" : "") +
       (noPhoto.length ? '<div class="vvi-card vvi-rows">' + noPhoto.map(noPhotoRow).join("") + "</div>" : "");
