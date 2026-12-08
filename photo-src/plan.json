@@ -1,0 +1,14 @@
+{"listing": "FF-SKY-RENT-001", "flat": "c0311", "items": [
+ {"new": "02_C0311_LivingRoom_Original_2026-12-08.jpeg", "room": "Living"},
+ {"keep": "/projects/ireo-skyon/images/c0311-12-wm2.jpg"},
+ {"keep": "/projects/ireo-skyon/images/c0311-09-wm3.jpg"},
+ {"new": "08_C0311_Bedroom1_Original_2026-12-08.jpeg", "room": "Bedroom"},
+ {"keep": "/projects/ireo-skyon/images/c0311-04-wm3.jpg"},
+ {"new": "14_C0311_Bedroom2Wardrobe_Original_2026-12-08.jpeg", "room": "Wardrobe"},
+ {"new": "04_C0311_Kitchen_Original_2026-12-08.jpeg", "room": "Kitchen"},
+ {"new": "05_C0311_Kitchen2_Original_2026-12-08.jpeg", "room": "Kitchen"},
+ {"new": "11_C0311_Bathroom1_Original_2026-12-08.jpeg", "room": "Bathroom"},
+ {"new": "15_C0311_Bathroom2_Original_2026-12-08.jpeg", "room": "Bathroom"},
+ {"new": "16_C0311_Balcony_Original_2026-12-08.jpeg", "room": "Balcony"},
+ {"new": "01_C0311_Entrance_Original_2026-12-08.jpeg", "room": "Entrance"}
+]}
