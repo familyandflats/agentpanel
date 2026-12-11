@@ -13,8 +13,9 @@
     return String(text || "").toLowerCase().replace(/&/g, "and").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
   }
 
-  function wa(text) {
-    return "https://wa.me/" + moneyPhone + "?text=" + encodeURIComponent(text);
+  // 11 Dec 2026 (Arun): a listing's own WhatsApp number (new listings 93193 05800); older flats keep 98992 73673.
+  function wa(text, item) {
+    return "https://wa.me/" + ((item && item.wa) || moneyPhone) + "?text=" + encodeURIComponent(text);
   }
 
   const projectLabels = {
@@ -92,7 +93,7 @@
           </div>
           <div class="ff-listing-actions">
             <a class="ff-primary" href="${item.detailUrl}">View Details</a>
-            <a class="ff-secondary" target="_blank" href="${wa("Hi Family&Flats, please share current details for " + item.id + ".")}">WhatsApp</a>
+            <a class="ff-secondary" target="_blank" href="${wa("Hi Family&Flats, please share current details for " + item.id + ".", item)}">WhatsApp</a>
           </div>
         </div>
       </article>

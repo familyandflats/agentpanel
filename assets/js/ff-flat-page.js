@@ -7,7 +7,10 @@
   var item = null;
   all.forEach(function (i) { if (i && i.id === id && /verified/i.test(i.status || "")) item = i; });   // later list wins
   if (!item) return;
-  var PHONE = "919899273673";
+  // 11 Dec 2026 (Arun 13:41): new listings take enquiries on WhatsApp 93193 05800 (item.wa) with no public call
+  // number ("a caller expects an instant answer"); older flats keep 98992 73673 and its Call button.
+  var PHONE = item.wa || "919899273673";
+  var WA_ONLY = !!item.wa;
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
   function num(s) { var m = String(s || "").replace(/,/g, "").match(/(\d+(?:\.\d+)?)/); return m ? +m[1] : 0; }
   var isLease = item.type === "Lease";
@@ -84,7 +87,7 @@
       // 18 Nov 2026 (Arun): no "About these photos" note and nothing about photo editing on the website
       (others.length ? '<section class="ffp-sec"><h2>Other verified flats in ' + esc(item.project) + '</h2><div class="ffp-more">' + others.map(function (o) { return '<a class="ffp-mini" href="' + esc(o.detailUrl) + '"><div' + (o.image ? ' style="background-image:url(\'' + esc(o.image) + '\')"' : ' class="ffp-mini-none">Photos on request') + '</div><b>' + esc(num(o.bhk) + " BHK · " + o.size) + '</b><span>' + esc(String(o.price).replace(/^Rs\.?\s*/i, "₹")) + '</span></a>'; }).join("") + '</div></section>' : "") +
     '</div><aside class="ffp-side"><div class="ffp-box"><div class="ffp-lbl">' + (isLease ? "Monthly rent" : "Asking price") + '</div><div class="ffp-price">' + esc(priceText) + '</div>' + (psf ? '<p class="ffp-psf">' + esc(psf) + '</p>' : "") + '<p class="ffp-ref">Property ID: ' + esc(pid) + '</p>' +
-      '<a class="ffp-btn wa" href="' + esc(wa) + '" target="_blank" rel="noopener">Enquire on WhatsApp</a><a class="ffp-btn ghost" href="tel:+' + PHONE + '">Call Family&amp;Flats</a><a class="ffp-btn ghost" href="' + esc(item.projectUrl) + '">View all flats in this project</a>' +
+      '<a class="ffp-btn wa" href="' + esc(wa) + '" target="_blank" rel="noopener">Enquire on WhatsApp</a>' + (WA_ONLY ? '<a class="ffp-btn ghost" href="' + esc("https://wa.me/" + PHONE + "?text=" + encodeURIComponent("Hi Family&Flats, please call me back about Property ID " + pid + " (" + bhk + " BHK, " + item.project + ").")) + '" target="_blank" rel="noopener">Call me back</a>' : '<a class="ffp-btn ghost" href="tel:+' + PHONE + '">Call Family&amp;Flats</a>') + '<a class="ffp-btn ghost" href="' + esc(item.projectUrl) + '">View all flats in this project</a>' +
       '<p class="ffp-trust">' + esc(item.priceNote || "") + ' Final price, availability and visit timing are confirmed with the owner side through Family&amp;Flats.</p></div></aside></div>' +
     '<div class="ffp-bar"><div><b>' + esc(priceText) + '</b><small>' + esc(bhk + " BHK · " + (size ? size.toLocaleString("en-IN") + " sq. ft." : "")) + '</small></div><a class="ffp-bar-wa" href="' + esc(wa) + '" target="_blank" rel="noopener" aria-label="Enquire on WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a></div>' +
     '<div class="ffp-lb" id="ffp-lb" role="dialog" aria-modal="true" aria-label="Photo viewer"><button class="x" aria-label="Close photo viewer">×</button><button class="arrow prev" aria-label="Previous photo">‹</button><div class="ffp-lbfig"><img id="ffp-lbimg" alt=""><div class="ffp-lbvoice" id="ffp-lbvoice" hidden></div></div><div class="cap" id="ffp-lbcap"></div><button class="arrow next" aria-label="Next photo">›</button></div>';
