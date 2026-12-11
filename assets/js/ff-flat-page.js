@@ -14,6 +14,7 @@
   // The page's floating WhatsApp button and footer phone follow this flat's number too (the shared footer can be put
   // in again by main.js after this runs, so it is applied again once the page has loaded).
   function useFlatNumber() {
+    if (typeof document.querySelector !== "function" || typeof document.querySelectorAll !== "function") return;  // the page writer's small document
     var fl = document.querySelector(".ff-whatsapp-float");
     if (fl) fl.setAttribute("href", "https://wa.me/" + PHONE + "?text=" + encodeURIComponent("Hi Family&Flats, I am interested in Property ID " + (item.ref || item.id) + "."));
     var waShow = "+91 " + PHONE.slice(-10, -5) + " " + PHONE.slice(-5);
@@ -24,7 +25,7 @@
   }
   if (WA_ONLY) {
     useFlatNumber();
-    window.addEventListener("load", function () { useFlatNumber(); setTimeout(useFlatNumber, 1500); });
+    if (typeof window.addEventListener === "function") window.addEventListener("load", function () { useFlatNumber(); setTimeout(useFlatNumber, 1500); });
   }
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
   function num(s) { var m = String(s || "").replace(/,/g, "").match(/(\d+(?:\.\d+)?)/); return m ? +m[1] : 0; }
