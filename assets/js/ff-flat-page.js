@@ -11,6 +11,21 @@
   // number ("a caller expects an instant answer"); older flats keep 98992 73673 and its Call button.
   var PHONE = item.wa || "919899273673";
   var WA_ONLY = !!item.wa;
+  // The page's floating WhatsApp button and footer phone follow this flat's number too (the shared footer can be put
+  // in again by main.js after this runs, so it is applied again once the page has loaded).
+  function useFlatNumber() {
+    var fl = document.querySelector(".ff-whatsapp-float");
+    if (fl) fl.setAttribute("href", "https://wa.me/" + PHONE + "?text=" + encodeURIComponent("Hi Family&Flats, I am interested in Property ID " + (item.ref || item.id) + "."));
+    var waShow = "+91 " + PHONE.slice(-10, -5) + " " + PHONE.slice(-5);
+    Array.prototype.forEach.call(document.querySelectorAll("[data-site-phone-link]"), function (a) {
+      a.setAttribute("href", "https://wa.me/" + PHONE); a.setAttribute("target", "_blank"); a.setAttribute("rel", "noopener");
+      var sp = a.querySelector("[data-site-phone]"); if (sp) sp.textContent = "WhatsApp " + waShow;
+    });
+  }
+  if (WA_ONLY) {
+    useFlatNumber();
+    window.addEventListener("load", function () { useFlatNumber(); setTimeout(useFlatNumber, 1500); });
+  }
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
   function num(s) { var m = String(s || "").replace(/,/g, "").match(/(\d+(?:\.\d+)?)/); return m ? +m[1] : 0; }
   var isLease = item.type === "Lease";
