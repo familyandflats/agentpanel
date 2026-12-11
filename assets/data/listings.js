@@ -255,6 +255,7 @@ window.FF_LISTINGS = [
     captions: ["Mere floor pe marble hai, bilkul naya.", "Wardrobe aur balcony door mere hain.", "Modular kitchen with hob aur shelves.", "Balcony door ke peeche city view hai."],
     bhk: "3 BHK",
     ref: "14264",
+    wa: "919319305800",
     size: "2,985 Sq. Ft.",
     type: "Lease",
     floor: "",
