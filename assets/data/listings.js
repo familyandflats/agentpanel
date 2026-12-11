@@ -248,6 +248,41 @@ window.FF_LISTINGS = [
     image: "/projects/ireograndarch/images/14263-v1-01-wm2.jpg",
     gallery: ["/projects/ireograndarch/images/14263-v1-01-wm2.jpg", "/projects/ireograndarch/images/14263-v2-09-r2-wm2.jpg", "/projects/ireograndarch/images/14263-v2-06-r1-wm2.jpg", "/projects/ireograndarch/images/14263-v2-10-wm2.jpg", "/projects/ireograndarch/images/14263-v2-01-r1-wm2.jpg", "/projects/ireograndarch/images/14263-v2-02-wm2.jpg", "/projects/ireograndarch/images/14263-v1-02-wm2.jpg", "/projects/ireograndarch/images/14263-v1-03-wm2.jpg", "/projects/ireograndarch/images/14263-v2-03-r1-wm2.jpg", "/projects/ireograndarch/images/14263-v1-04-wm2.jpg", "/projects/ireograndarch/images/14263-v1-05-wm2.jpg", "/projects/ireograndarch/images/14263-v2-04-r2-wm2.jpg", "/projects/ireograndarch/images/14263-v2-05-wm2.jpg", "/projects/ireograndarch/images/14263-v1-06-wm2.jpg", "/projects/ireograndarch/images/14263-v1-08-wm2.jpg", "/projects/ireograndarch/images/14263-v2-07-wm2.jpg", "/projects/ireograndarch/images/14263-v2-08-wm2.jpg"],
     photoCount: 0
+  },
+  {
+    id: "FF-LM-RENT-A14264",
+    story: {"card":"Main 3 BHK semi-furnish hoon.","labels":["Living room","Bedroom","Bedroom","Kitchen","Balcony","Entrance","Entrance"],"hook":{"label":"Badi family ke liye","text":"3 BHK space poora parivaar ke liye perfect hai. Har room mein apni jagah, kitchen se lekar balcony tak sabke liye comfort. Bachon ke liye bhi khelne ki jagah hai aur parents ke liye apna sukoon wala corner."}},
+    captions: ["Mere floor pe marble hai, bilkul naya.","Wooden floor aur ac laga hai yahan.","Wardrobe aur balcony door mere hain.","Modular kitchen with hob aur shelves.","Balcony door ke peeche city view hai.","Simple entrance door, corridor saath.","Main door ke side pe glass panels hain."],
+    bhk: "3 BHK",
+    ref: "14264",
+    size: "2,985 Sq. Ft.",
+    type: "Lease",
+    floor: "",
+    price: "Rs. 1,50,000/month",
+    image: "/projects/mahindra-luminare/images/14264-v1-01-wm2.jpg",
+    photoCount: 7,
+    gallery: [
+      "/projects/mahindra-luminare/images/14264-v1-01-wm2.jpg",
+      "/projects/mahindra-luminare/images/14264-v1-02-wm2.jpg",
+      "/projects/mahindra-luminare/images/14264-v1-03-wm2.jpg",
+      "/projects/mahindra-luminare/images/14264-v1-04-wm2.jpg",
+      "/projects/mahindra-luminare/images/14264-v1-05-wm2.jpg",
+      "/projects/mahindra-luminare/images/14264-v1-06-wm2.jpg",
+      "/projects/mahindra-luminare/images/14264-v1-07-wm2.jpg",
+    ],
+    title: "3 BHK Flat for Rent in Mahindra Luminare",
+    status: "Verified",
+    project: "Mahindra Luminare",
+    location: "Sector 59, Golf Course Extension Road, Gurugram",
+    detailUrl: "/rent/mahindra-luminare-3-bhk-14264",
+    priceNote: "Plus maintenance. Confirm before visit.",
+    furnishing: "Semi Furnished",
+    highlights: ["3 BHK", "Semi Furnished", "About 2,985 sq. ft.", "Sector 59"],
+    projectUrl: "/projects/mahindra-luminare/",
+    description: "A 3 BHK for rent in Mahindra Luminare, Sector 59, Golf Course Extension Road, Gurugram. Semi Furnished. About 2,985 sq. ft.",
+    projectSlug: "mahindra-luminare",
+    availability: "",
+    photoCount: 0
   }
 ];
 
