@@ -287,8 +287,6 @@ window.FF_LISTINGS = [
   },
   {
     id: "FF-EN-RENT-A14265",
-    story: {"labels": ["Living room", "Bedroom", "Bedroom", "Bedroom", "Bedroom", "Kitchen", "Utility corner", "Bathroom", "Balcony", "Balcony"], "hook": {"label": "Badi family ke liye", "text": "4 BHK mein har ek ko apni jagah milti hai, aur yeh balcony toh weekend ki family chai ke liye perfect hai. Semi-furnished wardrobes se kapdon ki jagah ki tension khatam, bas aana hai aur settle hona hai."}},
-    captions: ["Main khaali aur spacious hoon.", "Mere flooring mein wooden finish hai.", "", "Mere wardrobe doors simple aur light.", "Main ceiling fan aur AC ke saath hoon.", "Mera kitchen counter L-shape bana.", "Mera utility corner chhota aur clean.", "Main modern fittings ke saath hoon.", "Mera balcony railing blue metal ka hai.", "Main wide balcony hoon, tiled floor."],
     wa: "919319305800",
     bhk: "4 BHK",
     ref: "14265",
@@ -296,20 +294,6 @@ window.FF_LISTINGS = [
     type: "Lease",
     floor: "",
     price: "Rs. 90,000/month",
-    image: "/projects/emaar-mgf-the-palm-drive/images/14265-v1-01-wm2.jpg",
-    photoCount: 10,
-    gallery: [
-      "/projects/emaar-mgf-the-palm-drive/images/14265-v1-01-wm2.jpg",
-      "/projects/emaar-mgf-the-palm-drive/images/14265-v1-03-wm2.jpg",
-      "/projects/emaar-mgf-the-palm-drive/images/14265-v1-04-wm2.jpg",
-      "/projects/emaar-mgf-the-palm-drive/images/14265-v1-06-wm2.jpg",
-      "/projects/emaar-mgf-the-palm-drive/images/14265-v1-07-wm2.jpg",
-      "/projects/emaar-mgf-the-palm-drive/images/14265-v1-08-wm2.jpg",
-      "/projects/emaar-mgf-the-palm-drive/images/14265-v1-09-wm2.jpg",
-      "/projects/emaar-mgf-the-palm-drive/images/14265-v1-10-wm2.jpg",
-      "/projects/emaar-mgf-the-palm-drive/images/14265-v1-11-wm2.jpg",
-      "/projects/emaar-mgf-the-palm-drive/images/14265-v1-12-wm2.jpg"
-    ],
     title: "4 BHK Flat for Rent in Emaar The Enclave",
     status: "Verified",
     project: "Emaar The Enclave",
@@ -322,7 +306,10 @@ window.FF_LISTINGS = [
     description: "A 4 BHK for rent in Emaar The Enclave, Sector 66, Golf Course Extension Road, Gurugram. Semi Furnished. About 2,635 sq. ft. Available now. 2 car parkings.",
     projectSlug: "emaar-mgf-the-palm-drive",
     availability: "Available now",
-    photoCount: 10
+    image: "/projects/emaar-mgf-the-palm-drive/images/14265-v1-01-wm2.jpg",
+    gallery: ["/projects/emaar-mgf-the-palm-drive/images/14265-v1-01-wm2.jpg", "/projects/emaar-mgf-the-palm-drive/images/14265-v1-03-wm2.jpg", "/projects/emaar-mgf-the-palm-drive/images/14265-v1-04-wm2.jpg", "/projects/emaar-mgf-the-palm-drive/images/14265-v1-06-wm2.jpg", "/projects/emaar-mgf-the-palm-drive/images/14265-v1-07-wm2.jpg", "/projects/emaar-mgf-the-palm-drive/images/14265-v1-08-wm2.jpg", "/projects/emaar-mgf-the-palm-drive/images/14265-v1-09-wm2.jpg", "/projects/emaar-mgf-the-palm-drive/images/14265-v1-10-wm2.jpg", "/projects/emaar-mgf-the-palm-drive/images/14265-v1-11-wm2.jpg", "/projects/emaar-mgf-the-palm-drive/images/14265-v1-12-wm2.jpg"],
+    photoCount: 10,
+    captions: ["Main khaali aur spacious hoon.", "Mere flooring mein wooden finish hai.", "", "Mere wardrobe doors simple aur light.", "Main ceiling fan aur AC ke saath hoon.", "Mera kitchen counter L-shape bana.", "Mera utility corner chhota aur clean.", "Main modern fittings ke saath hoon.", "Mera balcony railing blue metal ka hai.", "Main wide balcony hoon, tiled floor."]
   }
 ];
 
