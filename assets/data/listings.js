@@ -251,7 +251,7 @@ window.FF_LISTINGS = [
   },
   {
     id: "FF-LM-RENT-A14264",
-    social: {"youtube":"https://www.youtube.com/shorts/_O-pkk1eH1o","threads":"https://www.threads.com/@family_and_flats/post/Dgzh0siFE_1","instagram":"https://www.instagram.com/p/Dgzh8hBDxDQ/","telegram":"https://t.me/family_and_flats/15","tumblr":"https://www.tumblr.com/family-and-flats/835699872619479040","bluesky":"https://bsky.app/profile/familyandflats.bsky.social/post/3n4f77k545425","x":"https://x.com/familyandflats/status/2131337871109898414","facebook":"https://www.facebook.com/reel/1478086197863849"},
+    social: {"youtube": "https://www.youtube.com/shorts/_O-pkk1eH1o", "threads": "https://www.threads.com/@family_and_flats/post/Dgzh0siFE_1", "instagram": "https://www.instagram.com/p/Dgzh8hBDxDQ/", "telegram": "https://t.me/family_and_flats/15", "tumblr": "https://www.tumblr.com/family-and-flats/835699872619479040", "bluesky": "https://bsky.app/profile/familyandflats.bsky.social/post/3n4f77k545425", "x": "https://x.com/familyandflats/status/2131337871109898414", "facebook": "https://www.facebook.com/reel/1478086197863849", "pinterest": "https://in.pinterest.com/pin/1015421047263563246/", "linkedin": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7537112600338124800"},
     story: {"labels": ["Bedroom", "Bedroom", "Bedroom", "Kitchen", "Bathroom", "Balcony"], "hook": {"label": "Badi family ke liye", "text": "3 BHK spacious flat jahan har family member ko apni jagah milegi. Balconies se city view bhi milta hai. Semi-furnished kitchen mein family dinners ka mazaa double ho jayega."}},
     wa: "919319305800",
     bhk: "3 BHK",
