@@ -292,7 +292,7 @@ window.FF_LISTINGS = [
     wa: "919319305800",
     bhk: "4 BHK",
     ref: "14265",
-    video: {"src":"/projects/emaar-mgf-the-palm-drive/videos/14265-reel.mp4","poster":"/projects/emaar-mgf-the-palm-drive/videos/14265-reel-poster.jpg"},
+    video: {"src":"/projects/emaar-mgf-the-palm-drive/videos/14265-reel-v2.mp4","poster":"/projects/emaar-mgf-the-palm-drive/videos/14265-reel-poster.jpg"},
     size: "2,635 Sq. Ft.",
     type: "Lease",
     floor: "",
