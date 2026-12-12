@@ -313,6 +313,29 @@ window.FF_LISTINGS = [
     gallery: ["/projects/emaar-mgf-the-palm-drive/images/14265-v1-01-wm2.jpg", "/projects/emaar-mgf-the-palm-drive/images/14265-v1-03-wm2.jpg", "/projects/emaar-mgf-the-palm-drive/images/14265-v1-04-wm2.jpg", "/projects/emaar-mgf-the-palm-drive/images/14265-v1-06-wm2.jpg", "/projects/emaar-mgf-the-palm-drive/images/14265-v1-07-wm2.jpg", "/projects/emaar-mgf-the-palm-drive/images/14265-v1-08-wm2.jpg", "/projects/emaar-mgf-the-palm-drive/images/14265-v1-09-wm2.jpg", "/projects/emaar-mgf-the-palm-drive/images/14265-v1-10-wm2.jpg", "/projects/emaar-mgf-the-palm-drive/images/14265-v1-11-wm2.jpg", "/projects/emaar-mgf-the-palm-drive/images/14265-v1-12-wm2.jpg"],
     photoCount: 10,
     captions: ["Main khaali aur spacious hoon.", "Mere flooring mein wooden finish hai.", "", "Mere wardrobe doors simple aur light.", "Main ceiling fan aur AC ke saath hoon.", "Mera kitchen counter L-shape bana.", "Mera utility corner chhota aur clean.", "Main modern fittings ke saath hoon.", "Mera balcony railing blue metal ka hai.", "Main wide balcony hoon, tiled floor."]
+  },
+  {
+    id: "FF-PD-SALE-A14266",
+    wa: "919319305800",
+    bhk: "3 BHK",
+    ref: "14266",
+    size: "1,950 Sq. Ft.",
+    type: "Sale",
+    floor: "",
+    price: "Rs. 4.15 Cr",
+    title: "3 BHK Flat for Sale in Emaar Palm Drive",
+    status: "Verified",
+    project: "Emaar Palm Drive",
+    location: "Sector 66, Golf Course Extension Road, Gurugram",
+    detailUrl: "/sale/emaar-palm-drive-3-bhk-14266",
+    priceNote: "Confirm before visit.",
+    furnishing: "Semi Furnished",
+    highlights: ["3 BHK", "Semi Furnished", "About 1,950 sq. ft.", "Sector 66"],
+    projectUrl: "/projects/emaar-mgf-the-palm-drive/",
+    description: "A 3 BHK for sale in Emaar Palm Drive, Sector 66, Golf Course Extension Road, Gurugram. Semi Furnished. About 1,950 sq. ft.",
+    projectSlug: "emaar-mgf-the-palm-drive",
+    availability: "",
+    photoCount: 0
   }
 ];
 
