@@ -101,7 +101,9 @@
   }
   function draw(type) {
     if (!grid) return;
-    var list = all.filter(function (i) { return i.type === type; }).sort(function (a, b) { return (b.gallery || []).length - (a.gallery || []).length; }).slice(0, 3);
+    // 12 Dec 2026 (Arun 14:22 "we had more flats like Luminare"): every verified home shows, newest first (up to 9).
+    var refNo = function (i) { return parseInt(String(i.ref || i.id || "").replace(/\D/g, "").slice(-5), 10) || 0; };
+    var list = all.filter(function (i) { return i.type === type; }).sort(function (a, b) { return refNo(b) - refNo(a); }).slice(0, 9);
     grid.innerHTML = list.length ? list.map(card).join("") : '<p class="hb-empty">New verified homes are added every week. <a href="https://wa.me/919319305800">Ask us on WhatsApp</a>.</p>';
     if (more) { more.href = type === "Lease" ? "/lease.html" : "/sale.html"; more.textContent = type === "Lease" ? "See all homes for rent" : "See all homes for sale"; }
   }
