@@ -58,9 +58,27 @@ for (const item of all) {
   const priceTxt = String(item.price || ""), pn = num(priceTxt);
   const priceVal = !pn ? 0 : /cr/i.test(priceTxt) ? Math.round(pn * 1e7) : /lakh|lac/i.test(priceTxt) ? Math.round(pn * 1e5) : Math.round(pn);
   const priceShow = !priceVal ? "" : isLease ? "₹" + priceVal.toLocaleString("en-IN") + "/month" : "₹" + (priceVal / 1e7).toFixed(2).replace(/\.00$/, "") + " Cr";
-  const base = `${label} for ${isLease ? "Rent" : "Sale"} in ${item.project}`;
+  // 12 Dec 2026 (Arun "publish SEO titles"): the title carries the words people search: BHK + "Flat" + Rent/Sale +
+  // society + sector + Gurgaon; the price follows only while the title stays within about 70 characters.
+  const sector = (String(item.location || "").match(/Sector\s*\d+[A-Z]?/i) || [""])[0].replace(/\s+/, " ");
+  const noun = pent || dup ? "" : " Flat";
+  const base = `${label}${noun} for ${isLease ? "Rent" : "Sale"} in ${item.project}${sector ? `, ${sector} Gurgaon` : ", Gurgaon"}`;
   const twin = all.some((o) => o !== item && o.detailUrl && /verified/i.test(o.status || "") && o.type === item.type && o.bhk === item.bhk && o.price === item.price);
-  const title = base + (priceShow ? `, ${priceShow}` : "") + (twin && size ? `, ${size.toLocaleString("en-IN")} sq ft` : "");
+  const shortPrice = !priceVal ? "" : isLease ? (priceVal >= 1e5 ? "₹" + (priceVal / 1e5).toFixed(2).replace(/\.?0+$/, "") + " L/month" : "₹" + Math.round(priceVal / 1e3) + "k/month") : priceShow;
+  const title = base + (shortPrice && (base + ", " + shortPrice).length <= 75 ? `, ${shortPrice}` : "") + (twin && size ? `, ${size.toLocaleString("en-IN")} sq ft` : "");
+  // Meta description, rebuilt from the listing on every run so it is never stale ("Photos on request" once photos are up).
+  const furn = /fully/i.test(item.furnishing || "") ? "fully furnished" : /un ?furnished|bare/i.test(item.furnishing || "") ? "unfurnished" : "semi furnished";
+  const place = String(item.location || "").replace(/,\s*Gurugram$/i, ", Gurgaon");
+  const facts = [
+    `Verified ${label} ${furn} ${pent || dup ? "home" : "flat"} for ${isLease ? "rent" : "sale"} in ${item.project}, ${sector ? sector + " Gurgaon" : place || "Gurgaon"}.`,
+    priceShow ? `${isLease ? "Rent" : "Price"} ${priceShow}.` : "",
+    n >= 3 ? `${n} real photos${item.video ? " + video tour" : ""}.` : item.video ? "Video tour." : "",
+    size ? `About ${size.toLocaleString("en-IN")} sq ft.` : "",
+    item.availability ? String(item.availability).replace(/\.?$/, ".") : "",
+    "Visit with Family&Flats.",
+  ].filter(Boolean);
+  let metaDesc = "";
+  for (const f of facts) if ((metaDesc + " " + f).trim().length <= 160) metaDesc = (metaDesc + " " + f).trim();
   const tHtml = title.replace(/&/g, "&amp;");
   // Link preview (WhatsApp, Facebook, LinkedIn) opens with the flat's hook (Arun 1 Dec 2026 19:45); the <title> Google
   // shows stays the plain search title above. First sentence(s) as the preview title, the rest + key facts below it.
@@ -94,6 +112,7 @@ for (const item of all) {
   const LDS = "<!-- ff-flat-ld:start -->", LDE = "<!-- ff-flat-ld:end -->";
   const ldBlock = `${LDS}\n  ${ld.map((o) => `<script type="application/ld+json">${JSON.stringify(o)}</script>`).join("\n  ")}\n  ${LDE}`;
   out = out.replace(/<title>[\s\S]*?<\/title>/, `<title>${tHtml}</title>`)
+           .replace(/(<meta name="description" content=")[^"]*(")/, `$1${esc(metaDesc)}$2`)
            .replace(/(<meta property="og:title" content=")[^"]*(")/, `$1${shareTitle}$2`).replace(/(<meta property="og:description" content=")[^"]*(")/, (m, a, b) => shareDesc ? a + shareDesc + b : m)
            .replace(/<link rel="canonical" href="\/([^"]*)">/, `<link rel="canonical" href="${SITE}/$1">`)
            .replace(/(<meta property="og:url" content=")\/([^"]*")/, `$1${SITE}/$2`)
