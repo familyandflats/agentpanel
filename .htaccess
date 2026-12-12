@@ -58,6 +58,7 @@ RewriteRule ^f/14261-([a-z0-9]{4,8})/?$ sale/ireo-the-corridors-2-bhk-14261.html
 RewriteRule ^f/14263-([a-z0-9]{4,8})/?$ rent/ireo-grand-arch-2-bhk-14263.html [L]
 RewriteRule ^f/14264-([a-z0-9]{4,8})/?$ rent/mahindra-luminare-3-bhk-14264.html [L]
 RewriteRule ^f/14265-([a-z0-9]{4,8})/?$ rent/emaar-the-enclave-4-bhk-14265.html [L]
+RewriteRule ^f/14266-([a-z0-9]{4,8})/?$ sale/emaar-palm-drive-3-bhk-14266.html [L]
 # END FF CLIENT LINKS
 
 # BEGIN FF CLEAN FLAT LINKS (Arun, 18 Nov 2026): /rent/<project>-<n>-bhk-<id> and /buy/<project>-<n>-bhk-<id>
