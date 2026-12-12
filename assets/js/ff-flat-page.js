@@ -42,6 +42,8 @@
   var psf = cr && size ? "₹" + (Math.round(cr / size / 100) * 100).toLocaleString("en-IN") + " per sq. ft." : "";
   var kindTxt = (item.bhk || "") + " " + (item.title || "");
   var kind = /penthouse/i.test(kindTxt) ? bhk + " BHK " + (/duplex/i.test(kindTxt) ? "Duplex " : "") + "Penthouse" : bhk + " BHK " + (/furnished/i.test(item.furnishing || "") ? item.furnishing + " " : "") + (/duplex/i.test(kindTxt) ? "Duplex" : "Flat");  // 30 Nov 2026 (Arun): a duplex says Duplex  // 18 Nov 2026 (Arun): "2 BHK Fully Furnished Flat for Rent"
+  // 12 Dec 2026 (Arun): the heading is the flat ("4 BHK Semi Furnished Flat for Sale"), the society on its own line
+  // under it, then the address. h1 (with "in <society>") still names the page for search and sharing.
   var h1 = kind + " " + (isLease ? "for Rent" : "for Sale") + " in " + item.project;
   var pid = item.ref || item.id;  // 18 Nov 2026 (Arun): shown as "Property ID: 14257"; the internal FF-... code is never shown
   var msg = "Hi Family&Flats, I am interested in Property ID " + pid + " (" + bhk + " BHK, " + item.project + "). Please share details and a visit slot.";
@@ -91,9 +93,9 @@
   }
   root.innerHTML =
     '<nav class="ffp-crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>›</span><a href="' + esc(item.projectUrl) + '">' + esc(item.project) + '</a><span>›</span>' + esc(bhk + " BHK for " + (isLease ? "rent" : "sale")) + '</nav>' +
-    '<div class="ffp-top"><div><span class="ffp-badge">✓ Verified by Family&amp;Flats' + (hasPhotos ? ' · real photos' : '') + '</span><h1>' + esc(h1) + '</h1><p class="ffp-loc">' + esc(item.location) + '</p></div>' + (item.story && (item.story.card || item.story.line) ? '<p class="ffp-voice side"><span class="ffp-voice-who">This flat says</span>“' + esc(item.story.card || item.story.line) + '”</p>' : "") + '</div>' +
+    '<div class="ffp-top"><div><span class="ffp-badge">✓ Verified by Family&amp;Flats' + (hasPhotos ? ' · real photos' : '') + '</span><h1>' + esc(kind + " " + (isLease ? "for Rent" : "for Sale")) + '</h1><p class="ffp-proj">' + esc(item.project) + '</p><p class="ffp-loc">' + esc(item.location) + '</p></div>' + (item.story && (item.story.card || item.story.line) ? '<p class="ffp-voice side"><span class="ffp-voice-who">This flat says</span>“' + esc(item.story.card || item.story.line) + '”</p>' : "") + '</div>' +
     (!hasPhotos ? '<div class="ffp-nophoto"><div><b>Photos on request</b><p>This flat is checked by Family&amp;Flats. Ask us and we share current photos or a video of the actual flat on WhatsApp.</p><a class="ffp-btn wa" href="' + esc(waPhotos) + '" target="_blank" rel="noopener">Request photos on WhatsApp</a></div></div>' :
-    '<div class="ffp-gal land' + (item.story ? ' voice' : '') + (vid ? ' hasvid' : '') + '"><div class="ffp-stage' + (item.photoFit === "whole" ? ' whole' : '') + '"><img id="ffp-main" alt="">' + (vid ? '<video id="ffp-video" playsinline preload="none" poster="' + esc(vid.poster || "") + '" hidden></video><button type="button" class="ffp-vstart" id="ffp-vstart" aria-label="Play the video of this flat" hidden><span class="ffp-vplay big" aria-hidden="true"></span></button><span class="ffp-vtag" id="ffp-vtag" hidden>Video</span><button type="button" class="ffp-vback" id="ffp-vback" aria-label="Back to the video of this flat" hidden><span aria-hidden="true">▶</span> Video</button>' : "") + '<button class="ffp-arrow prev" aria-label="Previous photo">‹</button><button class="ffp-arrow next" aria-label="Next photo">›</button><span class="ffp-cap" id="ffp-cap"></span><span class="ffp-count" id="ffp-count"></span></div>' +
+    '<div class="ffp-gal land' + (item.story ? ' voice' : '') + (vid ? ' hasvid' : '') + '"><div class="ffp-stage' + (item.photoFit === "whole" ? ' whole' : '') + '"><img id="ffp-main" alt="">' + (vid ? '<video id="ffp-video" playsinline preload="none" controlslist="nodownload noplaybackrate noremoteplayback" disablepictureinpicture oncontextmenu="return false" poster="' + esc(vid.poster || "") + '" hidden></video><button type="button" class="ffp-vstart" id="ffp-vstart" aria-label="Play the video of this flat" hidden><span class="ffp-vplay big" aria-hidden="true"></span></button><span class="ffp-vtag" id="ffp-vtag" hidden>Video</span><button type="button" class="ffp-vback" id="ffp-vback" aria-label="Back to the video of this flat" hidden><span aria-hidden="true">▶</span> Video</button>' : "") + ''+'<span class="ffp-acts"><button type="button" class="ffp-act" id="ffp-like" aria-label="Save this flat" aria-pressed="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-4.4-9.3-9A5.4 5.4 0 0 1 12 6a5.4 5.4 0 0 1 9.3 6c-2.3 4.6-9.3 9-9.3 9z"/></svg></button><button type="button" class="ffp-act" id="ffp-share" aria-label="Share this flat"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg></button></span>'+'<button class="ffp-arrow prev" aria-label="Previous photo">‹</button><button class="ffp-arrow next" aria-label="Next photo">›</button><span class="ffp-cap" id="ffp-cap"></span><span class="ffp-count" id="ffp-count"></span></div>' +
     '<div class="ffp-thumbs">' + thumbsHtml() + '</div></div>') +
     socialBox() +
     '<div class="ffp-grid"><div>' +
@@ -390,4 +392,34 @@
       stage.appendChild(yf);
     }
   }
+})();
+
+// 12 Dec 2026 (Arun): modern actions on the flat's photos/video instead of the browser's Download menu: ♡ save (kept on
+// this phone) and Share (the phone's own share sheet, else WhatsApp with the link).
+(function () {
+  function wire() {
+    var like = document.getElementById("ffp-like"), share = document.getElementById("ffp-share");
+    if (!like || like.dataset.wired) return !!like;
+    like.dataset.wired = "1";
+    var key = "ff_hearts", id = location.pathname;
+    function get() { try { return JSON.parse(localStorage.getItem(key) || "[]"); } catch (e) { return []; } }
+    function show() { var on = get().indexOf(id) > -1; like.setAttribute("aria-pressed", on ? "true" : "false"); like.classList.toggle("on", on); }
+    like.addEventListener("click", function (e) {
+      e.stopPropagation();
+      var l = get(), i = l.indexOf(id);
+      if (i > -1) l.splice(i, 1); else l.push(id);
+      try { localStorage.setItem(key, JSON.stringify(l.slice(-100))); } catch (er) {}
+      show();
+    });
+    show();
+    share.addEventListener("click", function (e) {
+      e.stopPropagation();
+      var url = location.origin + location.pathname, t = document.title.replace(/\s*\|.*$/, "");
+      if (navigator.share) { navigator.share({ title: t, text: t, url: url }).catch(function () {}); return; }
+      window.open("https://wa.me/?text=" + encodeURIComponent(t + " " + url), "_blank", "noopener");
+    });
+    return true;
+  }
+  try { if (typeof document === "undefined" || !document.getElementById || typeof setInterval !== "function" || typeof location === "undefined" || !location.pathname) return; } catch (e) { return; }
+  var n = 0, t = setInterval(function () { if (wire() || ++n > 40) clearInterval(t); }, 250);
 })();
