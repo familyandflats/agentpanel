@@ -106,6 +106,39 @@
     var list = all.filter(function (i) { return i.type === type; }).sort(function (a, b) { return refNo(b) - refNo(a); }).slice(0, 9);
     grid.innerHTML = list.length ? list.map(card).join("") : '<p class="hb-empty">New verified homes are added every week. <a href="https://wa.me/919319305800">Ask us on WhatsApp</a>.</p>';
     if (more) { more.href = type === "Lease" ? "/lease.html" : "/sale.html"; more.textContent = type === "Lease" ? "See all homes for rent" : "See all homes for sale"; }
+    total = list.length; kind = type === "Lease" ? "for rent" : "for sale";
+    grid.scrollLeft = 0; setTimeout(countNow, 50);
+  }
+  // 12 Dec 2026 (Arun 14:35 "visitors think there are only 3 flats"): the homes move slowly on their own, with a
+  // counter ("5 homes for rent · 1–3") and left/right arrows; it pauses while the visitor points, touches or tabs in.
+  var total = 0, kind = "", bar = null, cnt = null, prev = null, next = null, paused = false;
+  function step() { var c = grid && grid.querySelector(".hb-vcard"); return c ? c.getBoundingClientRect().width + 20 : 300; }
+  function perView() { return Math.max(1, Math.round(grid.clientWidth / step())); }
+  function countNow() {
+    if (!grid || !cnt) return;
+    var first = Math.round(grid.scrollLeft / step()) + 1, last = Math.min(total, first + perView() - 1);
+    cnt.textContent = total + (total === 1 ? " home " : " homes ") + kind + (total > perView() ? " · " + (last > first ? first + "–" + last : first) + " of " + total : "");
+    var scrollable = total > perView();
+    prev.hidden = next.hidden = !scrollable;
+    prev.disabled = grid.scrollLeft < 4;
+    next.disabled = grid.scrollLeft + grid.clientWidth >= grid.scrollWidth - 4;
+  }
+  function go(dir) { grid.scrollBy({ left: dir * step(), behavior: "smooth" }); }
+  if (grid) {
+    bar = document.createElement("div"); bar.className = "hb-vbar";
+    bar.innerHTML = '<span class="hb-vcount" aria-live="polite"></span><span class="hb-varrows"><button type="button" class="hb-varrow" aria-label="Previous homes">&#8592;</button><button type="button" class="hb-varrow" aria-label="Next homes">&#8594;</button></span>';
+    grid.parentNode.insertBefore(bar, grid);
+    cnt = bar.querySelector(".hb-vcount"); prev = bar.querySelectorAll(".hb-varrow")[0]; next = bar.querySelectorAll(".hb-varrow")[1];
+    prev.addEventListener("click", function () { go(-1); }); next.addEventListener("click", function () { go(1); });
+    grid.addEventListener("scroll", function () { window.requestAnimationFrame(countNow); }, { passive: true });
+    window.addEventListener("resize", countNow);
+    ["mouseenter", "focusin", "touchstart"].forEach(function (e) { grid.addEventListener(e, function () { paused = true; }, { passive: true }); });
+    ["mouseleave", "focusout"].forEach(function (e) { grid.addEventListener(e, function () { paused = false; }); });
+    var still = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (!still) setInterval(function () {
+      if (paused || document.hidden || total <= perView()) return;
+      if (grid.scrollLeft + grid.clientWidth >= grid.scrollWidth - 4) grid.scrollTo({ left: 0, behavior: "smooth" }); else go(1);
+    }, 4500);
   }
   $$("[data-vtype]").forEach(function (b) { b.addEventListener("click", function () { seg(b.parentNode, b); draw(b.getAttribute("data-vtype")); }); });
   draw("Sale");
