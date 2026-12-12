@@ -287,7 +287,7 @@ window.FF_LISTINGS = [
   },
   {
     id: "FF-EN-RENT-A14265",
-    social: {"youtube":"https://www.youtube.com/shorts/vGIfjy0PgxQ","threads":"https://www.threads.com/@family_and_flats/post/Dg1tjXVHAEm","instagram":"https://www.instagram.com/p/Dg1tszXHMbx/","telegram":"https://t.me/family_and_flats/16","tumblr":"https://www.tumblr.com/family-and-flats/835776710346768384","bluesky":"https://bsky.app/profile/familyandflats.bsky.social/post/3n4hdhf6izy2p","x":"https://x.com/familyandflats/status/2131645234337530172","facebook":"https://www.facebook.com/reel/1173254155525879"},
+    social: {"youtube":"https://www.youtube.com/shorts/vGIfjy0PgxQ","threads":"https://www.threads.com/@family_and_flats/post/Dg1tjXVHAEm","instagram":"https://www.instagram.com/p/Dg1tszXHMbx/","telegram":"https://t.me/family_and_flats/16","tumblr":"https://www.tumblr.com/family-and-flats/835776710346768384","bluesky":"https://bsky.app/profile/familyandflats.bsky.social/post/3n4hdhf6izy2p","x":"https://x.com/familyandflats/status/2131645234337530172","facebook":"https://www.facebook.com/reel/1173254155525879","pinterest":"https://in.pinterest.com/pin/1015421047263586181/","linkedin":"https://www.linkedin.com/feed/update/urn:li:ugcPost:7537412084691779584/"},
     story: {"card": "Main 4 BHK, balcony se lawn.", "labels": ["Living room", "Bedroom", "Bedroom", "Bedroom", "Bedroom", "Kitchen", "Utility corner", "Bathroom", "Balcony", "Balcony"], "hook": {"label": "Badi family ke liye", "text": "4 BHK mein har ek ko apni jagah milti hai, aur yeh balcony toh weekend ki family chai ke liye perfect hai. Semi-furnished wardrobes se kapdon ki jagah ki tension khatam, bas aana hai aur settle hona hai."}},
     wa: "919319305800",
     bhk: "4 BHK",
