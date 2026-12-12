@@ -41,7 +41,9 @@
   var cr = /cr/i.test(item.price || "") ? num(item.price) * 1e7 : 0;
   var psf = cr && size ? "₹" + (Math.round(cr / size / 100) * 100).toLocaleString("en-IN") + " per sq. ft." : "";
   var kindTxt = (item.bhk || "") + " " + (item.title || "");
-  var kind = /penthouse/i.test(kindTxt) ? bhk + " BHK " + (/duplex/i.test(kindTxt) ? "Duplex " : "") + "Penthouse" : bhk + " BHK " + (/furnished/i.test(item.furnishing || "") ? item.furnishing + " " : "") + (/duplex/i.test(kindTxt) ? "Duplex" : "Flat");  // 30 Nov 2026 (Arun): a duplex says Duplex  // 18 Nov 2026 (Arun): "2 BHK Fully Furnished Flat for Rent"
+  // 12 Dec 2026 (Arun 13:54): every heading names the furnishing the same way; not known = "Semi Furnished".
+  function furnWord(f) { f = String(f || ""); return /unfurn/i.test(f) ? "Unfurnished" : /full|fully/i.test(f) ? "Fully Furnished" : "Semi Furnished"; }
+  var kind = /penthouse/i.test(kindTxt) ? bhk + " BHK " + (/duplex/i.test(kindTxt) ? "Duplex " : "") + "Penthouse" : bhk + " BHK " + furnWord(item.furnishing) + " " + (/duplex/i.test(kindTxt) ? "Duplex" : "Flat");  // 30 Nov 2026 (Arun): a duplex says Duplex  // 18 Nov 2026 (Arun): "2 BHK Fully Furnished Flat for Rent"
   // 12 Dec 2026 (Arun): the heading is the flat ("4 BHK Semi Furnished Flat for Sale"), the society on its own line
   // under it, then the address. h1 (with "in <society>") still names the page for search and sharing.
   var h1 = kind + " " + (isLease ? "for Rent" : "for Sale") + " in " + item.project;
