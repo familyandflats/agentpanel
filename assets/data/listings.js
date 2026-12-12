@@ -316,11 +316,13 @@ window.FF_LISTINGS = [
   },
   {
     id: "FF-PD-SALE-A14266",
+    social: {"youtube":"https://www.youtube.com/shorts/om69LnhBwUU","threads":"https://www.threads.com/@family_and_flats/post/Dg2Nv_EoOgi","instagram":"https://www.instagram.com/reel/Dg2N_GyI8Bc/","telegram":"https://t.me/family_and_flats/18","tumblr":"https://www.tumblr.com/family-and-flats/835794418409848832","bluesky":"https://bsky.app/profile/familyandflats.bsky.social/post/3n4ht6ov7pb2c","x":"https://x.com/familyandflats/status/2131716067466620928","facebook":"https://www.facebook.com/reel/3584564801707767"},
     story: {"card":"Main 3 BHK, 1950 sqft.","labels":["Living room","Living room","Bedroom","Bedroom","Bedroom","Bedroom","Kitchen","Bathroom","Bathroom"],"hook":{"label":"Badi family ke liye","text":"3 BHK mein apne sapno ka family space milega. Har ek ke liye apna room, aur bade living-dining mein sabki masti aur baatein. Semi-furnished toh bas aana aur settle hona hai."}},
     captions: ["Yahan pe sofa aur dining table hai.","Ek TV unit aur armchair bhi hai.","Bed ke saath curtains lage hain.","Bed ke sath ek pillow aur headboard.","Corner mein white wardrobes hain.","Bed ke aage ek bada window hai.","Kitchen mein fridge aur gas stove hai.","Bathroom mein sink aur bada mirror.","Dusre bathroom mein bathtub bhi hai."],
     wa: "919319305800",
     bhk: "3 BHK",
     ref: "14266",
+    video: {"src":"/projects/emaar-mgf-the-palm-drive/videos/14266-reel.mp4","poster":"/projects/emaar-mgf-the-palm-drive/videos/14266-reel-poster.jpg"},
     size: "1,950 Sq. Ft.",
     type: "Sale",
     floor: "",
