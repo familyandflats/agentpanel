@@ -316,8 +316,8 @@ window.FF_LISTINGS = [
   },
   {
     id: "FF-PD-SALE-A14266",
-    story: {"card":"Main 3 BHK, 1950 sqft.","labels":["Living room","Living room","Bedroom","Bedroom","Bedroom","Bedroom","Kitchen","Bathroom","Bathroom","Entrance"],"hook":{"label":"Badi family ke liye","text":"3 BHK mein apne sapno ka family space milega. Har ek ke liye apna room, aur bade living-dining mein sabki masti aur baatein. Semi-furnished toh bas aana aur settle hona hai."}},
-    captions: ["Yahan pe sofa aur dining table hai.","Ek TV unit aur armchair bhi hai.","Bed ke saath curtains lage hain.","Bed ke sath ek pillow aur headboard.","Corner mein white wardrobes hain.","Bed ke aage ek bada window hai.","Kitchen mein fridge aur gas stove hai.","Bathroom mein sink aur bada mirror.","Dusre bathroom mein bathtub bhi hai.","Straight corridor se entrance dikh."],
+    story: {"card":"Main 3 BHK, 1950 sqft.","labels":["Living room","Living room","Bedroom","Bedroom","Bedroom","Bedroom","Kitchen","Bathroom","Bathroom"],"hook":{"label":"Badi family ke liye","text":"3 BHK mein apne sapno ka family space milega. Har ek ke liye apna room, aur bade living-dining mein sabki masti aur baatein. Semi-furnished toh bas aana aur settle hona hai."}},
+    captions: ["Yahan pe sofa aur dining table hai.","Ek TV unit aur armchair bhi hai.","Bed ke saath curtains lage hain.","Bed ke sath ek pillow aur headboard.","Corner mein white wardrobes hain.","Bed ke aage ek bada window hai.","Kitchen mein fridge aur gas stove hai.","Bathroom mein sink aur bada mirror.","Dusre bathroom mein bathtub bhi hai."],
     wa: "919319305800",
     bhk: "3 BHK",
     ref: "14266",
@@ -326,7 +326,7 @@ window.FF_LISTINGS = [
     floor: "",
     price: "Rs. 4.15 Cr",
     image: "/projects/emaar-mgf-the-palm-drive/images/14266-v1-01-wm2.jpg",
-    photoCount: 10,
+    photoCount: 9,
     gallery: [
       "/projects/emaar-mgf-the-palm-drive/images/14266-v1-01-wm2.jpg",
       "/projects/emaar-mgf-the-palm-drive/images/14266-v1-02-wm2.jpg",
@@ -337,7 +337,6 @@ window.FF_LISTINGS = [
       "/projects/emaar-mgf-the-palm-drive/images/14266-v1-07-wm2.jpg",
       "/projects/emaar-mgf-the-palm-drive/images/14266-v1-08-wm2.jpg",
       "/projects/emaar-mgf-the-palm-drive/images/14266-v1-09-wm2.jpg",
-      "/projects/emaar-mgf-the-palm-drive/images/14266-v1-10-wm2.jpg",
     ],
     title: "3 BHK Flat for Sale in Emaar Palm Drive",
     status: "Verified",
@@ -350,8 +349,7 @@ window.FF_LISTINGS = [
     projectUrl: "/projects/emaar-mgf-the-palm-drive/",
     description: "A 3 BHK for sale in Emaar Palm Drive, Sector 66, Golf Course Extension Road, Gurugram. Semi Furnished. About 1,950 sq. ft.",
     projectSlug: "emaar-mgf-the-palm-drive",
-    availability: "",
-    photoCount: 0
+    availability: ""
   }
 ];
 
