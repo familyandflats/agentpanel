@@ -3,7 +3,7 @@
   var mount = document.getElementById("vv-inventory");
   if (!mount) return;
   // Victory Valley's page has no data attributes; other project pages say which project they show (13 Nov 2026)
-  var SLUG = mount.getAttribute("data-slug") || "ireovictoryvalley", WA = "919899273673",
+  var SLUG = mount.getAttribute("data-slug") || "ireovictoryvalley", WA = "919319305800",
       PROJECT = mount.getAttribute("data-project") || "IREO Victory Valley", IS_VV = SLUG === "ireovictoryvalley";
 
   // Verified flats: hand-maintained listings.js plus flats published from the dashboard's Listing OS

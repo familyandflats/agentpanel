@@ -87,7 +87,7 @@
     if (id === mode) get(id).setAttribute("aria-current", "page");
     else get(id).removeAttribute("aria-current");
   });
-  get("request").href = "https://wa.me/919899273673?text=" + encodeURIComponent(
+  get("request").href = "https://wa.me/919319305800?text=" + encodeURIComponent(
     "Hi Family&Flats, I am looking to " + (renting ? "rent" : "buy") + " a flat in " + project.name + ". Please help me check availability. I would like to share my preferred configuration and budget."
   );
 

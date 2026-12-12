@@ -15,7 +15,7 @@ from PIL import Image
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 SITE = 'https://familyandflats.com'
-WA = '919899273673'
+WA = '919319305800'
 V = 'pj4'
 STAGES = {
     'new-launch': ('New launch', 'vvb-pill-new'),
@@ -455,7 +455,7 @@ def page(slug, P, road):
           <p>
             Share your requirement and the Family&amp;Flats team will check real options, floor, view, size, price context and visit feasibility. Every enquiry comes to us, so you deal with one team throughout.
           </p>
-          <p class="vvx-links">{f'<a href="{brochure}" download>Download brochure (PDF)</a> · ' if brochure else ''}<a href="tel:+919899273673">Call +91 98992 73673</a></p>
+          <p class="vvx-links">{f'<a href="{brochure}" download>Download brochure (PDF)</a> · ' if brochure else ''}<a href="tel:+919319305800">Call +91 93193 05800</a></p>
           <ol class="vv-steps">
             <li><b>We check the flat</b><span>Availability, price and floor confirmed with the owner or agent, usually the same day.</span></li>
             <li><b>Photos and video on WhatsApp</b><span>See the actual flat before you spend time on a visit.</span></li>

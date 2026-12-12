@@ -24,8 +24,8 @@ window.FF_PROJECTS = [
     "hasFloorPlans": false,
     "hasAmenities": true,
     "isReraVerified": true,
-    "whatsappNumber": "919899273673",
-    "enquiryPhone": "919899273673",
+    "whatsappNumber": "919319305800",
+    "enquiryPhone": "919319305800",
     "image": "/projects/ireovictoryvalley/images/vic-banner.jpg",
     "heroImage": "/projects/ireovictoryvalley/images/vic-banner.jpg",
     "projectUrl": "/projects/ireo-victory-valley/",
@@ -44,7 +44,7 @@ window.FF_PROJECTS = [
         },
         "secondaryCta": {
           "label": "WhatsApp Expert",
-          "href": "https://wa.me/919899273673?text=Hi%20Family%26Flats%2C%20please%20share%20current%20IREO%20Victory%20Valley%20options."
+          "href": "https://wa.me/919319305800?text=Hi%20Family%26Flats%2C%20please%20share%20current%20IREO%20Victory%20Valley%20options."
         },
         "trustItems": [
           "Verified options",

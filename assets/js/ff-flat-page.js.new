@@ -8,8 +8,8 @@
   all.forEach(function (i) { if (i && i.id === id && /verified/i.test(i.status || "")) item = i; });   // later list wins
   if (!item) return;
   // 11 Dec 2026 (Arun 13:41): new listings take enquiries on WhatsApp 93193 05800 (item.wa) with no public call
-  // number ("a caller expects an instant answer"); older flats keep 98992 73673 and its Call button.
-  var PHONE = item.wa || "919899273673";
+  // number ("a caller expects an instant answer"); older flats keep 93193 05800 and its Call button.
+  var PHONE = item.wa || "919319305800";
   var WA_ONLY = !!item.wa;
   if (WA_ONLY) {
     // The page's floating WhatsApp button and footer phone follow this flat's number too.

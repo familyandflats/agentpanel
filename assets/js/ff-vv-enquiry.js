@@ -86,7 +86,7 @@
   }
 
   // If the enquiry service cannot be reached, hand the same details to WhatsApp so no enquiry is lost.
-  var FF_WA_NUMBER = "919899273673";
+  var FF_WA_NUMBER = "919319305800";
   function showWhatsAppFallback(el, p) {
     var lines = ["New enquiry from familyandflats.com"];
     function add(label, v) { if (v) lines.push(label + ": " + v); }
@@ -98,7 +98,7 @@
     var url = "https://wa.me/" + FF_WA_NUMBER + "?text=" + encodeURIComponent(lines.join("\n"));
     el.textContent = "";
     var msg = document.createElement("span");
-    msg.textContent = "Our form couldn't send this just now. Tap below to send the same details on WhatsApp, or call +91 98992 73673.";
+    msg.textContent = "Our form couldn't send this just now. Tap below to send the same details on WhatsApp, or call +91 93193 05800.";
     var a = document.createElement("a");
     a.href = url; a.target = "_blank"; a.rel = "noopener";
     a.textContent = "Send on WhatsApp";

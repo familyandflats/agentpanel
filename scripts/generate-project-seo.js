@@ -19,7 +19,7 @@ const ROOT = path.resolve(__dirname, "..");
 const SITE = "https://familyandflats.com";
 const AGENT = {
   name: "Family&Flats",
-  telephone: "+91-98992-73673",
+  telephone: "+91-93193-05800",
   rera: "RC/HARERA/GGM/1766/1361/2022/134",
 };
 

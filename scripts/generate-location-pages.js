@@ -7,7 +7,7 @@
 const fs = require("fs"), path = require("path"), vm = require("vm");
 const ROOT = path.resolve(__dirname, "..");
 const SITE = "https://familyandflats.com";
-const PHONE = "919899273673", PHONE_SHOW = "+91 98992 73673";
+const PHONE = "919319305800", PHONE_SHOW = "+91 93193 05800";
 const check = process.argv.includes("--check");
 
 const ROADS = [{

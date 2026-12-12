@@ -111,8 +111,8 @@
         btn.disabled = false; btn.textContent = "Send requirement";
         var text = "Hi Family&Flats, I am " + name + " (" + payload.phone + "). Anant Raj Estate: " + (payload.transactionType === "LEASE" ? "rent" : "buy") +
           (payload.configuration ? ", " + payload.configuration : "") + (ref ? ", ref " + ref : "") + (payload.message ? ". " + payload.message : "");
-        $("are-err").innerHTML = 'Our form could not send this just now. <a href="https://api.whatsapp.com/send?phone=919899273673&amp;text=' +
-          encodeURIComponent(text) + '" target="_blank" rel="noopener">Send it on WhatsApp</a> or call +91 98992 73673.';
+        $("are-err").innerHTML = 'Our form could not send this just now. <a href="https://api.whatsapp.com/send?phone=919319305800&amp;text=' +
+          encodeURIComponent(text) + '" target="_blank" rel="noopener">Send it on WhatsApp</a> or call +91 93193 05800.';
       });
   });
 })();

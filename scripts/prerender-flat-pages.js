@@ -90,7 +90,7 @@ for (const item of all) {
         address: { "@type": "PostalAddress", streetAddress: String(item.location || "Sector 67, Golf Course Extension Road").replace(/,\s*Gurugram$/i, ""), addressLocality: "Gurugram", addressRegion: "Haryana", addressCountry: "IN" } },
       ...(priceVal ? { offers: { "@type": "Offer", price: priceVal, priceCurrency: "INR", availability: "https://schema.org/InStock",
         ...(isLease ? { priceSpecification: { "@type": "UnitPriceSpecification", price: priceVal, priceCurrency: "INR", unitText: "MONTH" } } : {}) } } : {}),
-      provider: { "@type": "RealEstateAgent", name: "Family&Flats", url: SITE + "/", telephone: item.wa ? `+91-${String(item.wa).slice(-10, -5)}-${String(item.wa).slice(-5)}` : "+91-98992-73673" } } ];  // 11 Dec 2026: the listing's own number
+      provider: { "@type": "RealEstateAgent", name: "Family&Flats", url: SITE + "/", telephone: item.wa ? `+91-${String(item.wa).slice(-10, -5)}-${String(item.wa).slice(-5)}` : "+91-93193-05800" } } ];  // 11 Dec 2026: the listing's own number
   const LDS = "<!-- ff-flat-ld:start -->", LDE = "<!-- ff-flat-ld:end -->";
   const ldBlock = `${LDS}\n  ${ld.map((o) => `<script type="application/ld+json">${JSON.stringify(o)}</script>`).join("\n  ")}\n  ${LDE}`;
   out = out.replace(/<title>[\s\S]*?<\/title>/, `<title>${tHtml}</title>`)

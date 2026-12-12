@@ -37,13 +37,13 @@ Result:
 
 Standardized old project-folder WhatsApp links from inconsistent formats to:
 
-- `919899273673`
+- `919319305800`
 
 Verification:
 
-- No remaining `wa.me/9899273673`
-- No remaining `phone=9899273673`
-- No remaining `phone=+919899273673`
+- No remaining `wa.me/9319305800`
+- No remaining `phone=9319305800`
+- No remaining `phone=+919319305800`
 
 ## 3. Cleanup Review
 

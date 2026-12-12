@@ -102,7 +102,7 @@
   function draw(type) {
     if (!grid) return;
     var list = all.filter(function (i) { return i.type === type; }).sort(function (a, b) { return (b.gallery || []).length - (a.gallery || []).length; }).slice(0, 3);
-    grid.innerHTML = list.length ? list.map(card).join("") : '<p class="hb-empty">New verified homes are added every week. <a href="https://wa.me/919899273673">Ask us on WhatsApp</a>.</p>';
+    grid.innerHTML = list.length ? list.map(card).join("") : '<p class="hb-empty">New verified homes are added every week. <a href="https://wa.me/919319305800">Ask us on WhatsApp</a>.</p>';
     if (more) { more.href = type === "Lease" ? "/lease.html" : "/sale.html"; more.textContent = type === "Lease" ? "See all homes for rent" : "See all homes for sale"; }
   }
   $$("[data-vtype]").forEach(function (b) { b.addEventListener("click", function () { seg(b.parentNode, b); draw(b.getAttribute("data-vtype")); }); });

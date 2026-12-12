@@ -3,7 +3,7 @@
   // 14 Nov 2026: photo-less verified flats now have their own page too, but these cards need a photo
   // 19 Nov 2026: a verified flat without photos yet (photos still being checked) is listed too, with a "Photos on request" tile
   const listings = (window.FF_LISTINGS || []).filter((item) => item && item.detailUrl && (item.image || /verified/i.test(item.status || "")));
-  const moneyPhone = "919899273673";
+  const moneyPhone = "919319305800";
 
   function qs(name) {
     return new URLSearchParams(window.location.search).get(name);
@@ -13,7 +13,7 @@
     return String(text || "").toLowerCase().replace(/&/g, "and").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
   }
 
-  // 11 Dec 2026 (Arun): a listing's own WhatsApp number (new listings 93193 05800); older flats keep 98992 73673.
+  // 11 Dec 2026 (Arun): a listing's own WhatsApp number (new listings 93193 05800); older flats keep 93193 05800.
   function wa(text, item) {
     return "https://wa.me/" + ((item && item.wa) || moneyPhone) + "?text=" + encodeURIComponent(text);
   }
