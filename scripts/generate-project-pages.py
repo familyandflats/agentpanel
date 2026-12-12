@@ -240,6 +240,7 @@ def page(slug, P, road):
                  desc=P.get('desc') or (f"{cnt('Independent floor', 'Sale')} independent floors for sale, {cnt('Independent floor', 'Rent')} for rent, {cnt('Plot')} plots and {cnt('Villa')} villas in Anant Raj Estate, Sector 63A, Golf Course Extension Road, Gurgaon."
                                         + (f" 3 BHK floors from \u20b9{min(f3):g} Cr." if f3 else "") + " Every enquiry handled by Family&Flats."))
     listed = P.get('inventory') == 'ads'
+    lads, lads_v = [], 0   # 12 Dec 2026: a society with only our own flats (Emaar The Enclave) has no agent ads
     if listed:
         lads, lads_v = agent_ads(slug)
         n_s = sum(1 for a in lads if a['type'] == 'Sale'); n_r = len(lads) - n_s
