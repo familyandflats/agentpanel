@@ -120,15 +120,23 @@
     cnt.textContent = total + (total === 1 ? " home " : " homes ") + kind + (total > perView() ? " · " + (last > first ? first + "–" + last : first) + " of " + total : "");
     var scrollable = total > perView();
     prev.hidden = next.hidden = !scrollable;
-    prev.disabled = grid.scrollLeft < 4;
-    next.disabled = grid.scrollLeft + grid.clientWidth >= grid.scrollWidth - 4;
   }
-  function go(dir) { grid.scrollBy({ left: dir * step(), behavior: "smooth" }); }
+  // The arrows never go grey: at the end "next" goes back to the first home, at the start "previous" goes to the last.
+  function go(dir) {
+    var atEnd = grid.scrollLeft + grid.clientWidth >= grid.scrollWidth - 4, atStart = grid.scrollLeft < 4;
+    if (dir > 0 && atEnd) grid.scrollTo({ left: 0, behavior: "smooth" });
+    else if (dir < 0 && atStart) grid.scrollTo({ left: grid.scrollWidth, behavior: "smooth" });
+    else grid.scrollBy({ left: dir * step(), behavior: "smooth" });
+  }
   if (grid) {
     bar = document.createElement("div"); bar.className = "hb-vbar";
-    bar.innerHTML = '<span class="hb-vcount" aria-live="polite"></span><span class="hb-varrows"><button type="button" class="hb-varrow" aria-label="Previous homes">&#8592;</button><button type="button" class="hb-varrow" aria-label="Next homes">&#8594;</button></span>';
+    // 12 Dec 2026 15:12 (Arun "the arrows should be on the left/right of the cards"): round arrows sit on the cards' edges.
+    bar.innerHTML = '<span class="hb-vcount" aria-live="polite"></span>';
     grid.parentNode.insertBefore(bar, grid);
-    cnt = bar.querySelector(".hb-vcount"); prev = bar.querySelectorAll(".hb-varrow")[0]; next = bar.querySelectorAll(".hb-varrow")[1];
+    var wrap = document.createElement("div"); wrap.className = "hb-vwrap";
+    grid.parentNode.insertBefore(wrap, grid); wrap.appendChild(grid);
+    wrap.insertAdjacentHTML("beforeend", '<button type="button" class="hb-varrow prev" aria-label="Previous homes">&#8249;</button><button type="button" class="hb-varrow next" aria-label="Next homes">&#8250;</button>');
+    cnt = bar.querySelector(".hb-vcount"); prev = wrap.querySelector(".hb-varrow.prev"); next = wrap.querySelector(".hb-varrow.next");
     prev.addEventListener("click", function () { go(-1); }); next.addEventListener("click", function () { go(1); });
     grid.addEventListener("scroll", function () { window.requestAnimationFrame(countNow); }, { passive: true });
     window.addEventListener("resize", countNow);

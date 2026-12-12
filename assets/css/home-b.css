@@ -59,11 +59,12 @@
 .hb-vgrid .hb-vcard{scroll-snap-align:start}
 .hb-vbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:-6px 0 14px}
 .hb-vcount{font-size:14px;color:#475569;font-weight:600}
-.hb-varrows{display:flex;gap:8px}
-.hb-varrow{width:44px;height:44px;border-radius:999px;border:1px solid #e2e8f0;background:#fff;color:#0f172a;font-size:20px;line-height:1;cursor:pointer}
-.hb-varrow:hover:not(:disabled){background:#0f172a;color:#fff}
-.hb-varrow:disabled{opacity:.35;cursor:default}
+.hb-vwrap{position:relative}
+.hb-varrow{position:absolute;top:118px;z-index:3;width:48px;height:48px;border-radius:999px;border:0;background:#fff;color:#0f172a;font-size:30px;line-height:1;cursor:pointer;box-shadow:0 4px 14px rgba(15,23,42,.22);display:flex;align-items:center;justify-content:center;padding-bottom:3px}
+.hb-varrow.prev{left:-24px}.hb-varrow.next{right:-24px}
+.hb-varrow:hover{background:#0f172a;color:#fff}
 .hb-varrow[hidden]{display:none}
+@media (max-width:1320px){.hb-varrow.prev{left:6px}.hb-varrow.next{right:6px}}
 .hb-vcard{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff;color:var(--ink);text-decoration:none;transition:box-shadow .2s,transform .2s}
 .hb-vcard:hover{box-shadow:0 18px 40px rgba(11,27,51,.1);transform:translateY(-2px)}
 .hb-vphoto{position:relative;aspect-ratio:4/3;background:#EEF1F5}
