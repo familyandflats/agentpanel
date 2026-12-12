@@ -288,7 +288,6 @@ window.FF_LISTINGS = [
   {
     id: "FF-EN-RENT-A14265",
     story: {"card": "Main 4 BHK, balcony se lawn.", "labels": ["Living room", "Bedroom", "Bedroom", "Bedroom", "Bedroom", "Kitchen", "Utility corner", "Bathroom", "Balcony", "Balcony"], "hook": {"label": "Badi family ke liye", "text": "4 BHK mein har ek ko apni jagah milti hai, aur yeh balcony toh weekend ki family chai ke liye perfect hai. Semi-furnished wardrobes se kapdon ki jagah ki tension khatam, bas aana hai aur settle hona hai."}},
-    video: {"src":"/projects/emaar-mgf-the-palm-drive/videos/14265-walkthrough.mp4","poster":"/projects/emaar-mgf-the-palm-drive/videos/14265-walkthrough-poster.jpg"},
     wa: "919319305800",
     bhk: "4 BHK",
     ref: "14265",
