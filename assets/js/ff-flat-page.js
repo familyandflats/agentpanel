@@ -372,7 +372,9 @@
   main.addEventListener("load", function () {
     var tall = main.naturalHeight > main.naturalWidth * 1.05;
     main.parentNode.classList.toggle("tall", tall);
-    if (!galSet && galBox) { galSet = true; galBox.classList.toggle("up", tall); }
+    // 12 Dec 2026 (Arun 15:05 "Skyon is still old styled, Corridors is the new style"): every flat with a video gets the
+    // same layout as Corridors, the upright video on the left and the photos beside it, whatever shape the first photo is.
+    if (!galSet && galBox) { galSet = true; galBox.classList.toggle("up", tall || !!vid); }
   });
   main.src = gallery[0];   // the first photo still decides the tall or wide gallery
   if (vid) { cur = 0; photoOnly(); showVideo(); } else show(0);
