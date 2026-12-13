@@ -81,9 +81,9 @@ window.FF_LISTINGS = [
   },
   {
     id: "FF-SKY-RENT-001",
-    social: {"youtube": "https://www.youtube.com/shorts/QGbgVW2tHtU", "threads": "https://www.threads.com/@family_and_flats/post/DgbT6UyGI4g", "instagram": "https://www.instagram.com/reel/DgbUGNcqz9B/", "telegram": "https://t.me/family_and_flats/11", "tumblr": "https://www.tumblr.com/family-and-flats/834847815231488000", "x": "https://x.com/familyandflats/status/2127929611577339963", "facebook": "https://www.facebook.com/reel/1431489162301611", "whatsapp": "https://whatsapp.com/channel/0029VbDqLqFLNSaAai3Eyu0C", "pinterest": "https://in.pinterest.com/pin/1015421047263331540/", "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7534164605212721152/", "bluesky": "https://bsky.app/profile/familyandflats.bsky.social/post/3n3qshmp2tc2a", "google": "https://local.google.com/place?id=4800625275091452179&use=posts&lpsid=CAIQACoeChxtc3BfaDotVGNlLUpadDVDOFMxZHh1cjAtOEF3"},
+    social: {"youtube":"https://www.youtube.com/shorts/QGbgVW2tHtU","threads":"https://www.threads.com/@family_and_flats/post/DgbT6UyGI4g","instagram":"https://www.instagram.com/reel/Dg4SYPcJZj4/","telegram":"https://t.me/family_and_flats/11","tumblr":"https://www.tumblr.com/family-and-flats/834847815231488000","x":"https://x.com/familyandflats/status/2127929611577339963","facebook":"https://www.facebook.com/reel/1515051380503743","whatsapp":"https://whatsapp.com/channel/0029VbDqLqFLNSaAai3Eyu0C","pinterest":"https://in.pinterest.com/pin/1015421047263331540/","linkedin":"https://www.linkedin.com/feed/update/urn:li:activity:7534164605212721152/","bluesky":"https://bsky.app/profile/familyandflats.bsky.social/post/3n3qshmp2tc2a","google":"https://local.google.com/place?id=4800625275091452179&use=posts&lpsid=CAIQACoeChxtc3BfaDotVGNlLUpadDVDOFMxZHh1cjAtOEF3"},
     ref: "14257",
-    video: {"src":"/projects/ireo-skyon/videos/14257-reel.mp4","poster":"/projects/ireo-skyon/videos/14257-reel-poster.jpg"},
+    video: {"src":"/projects/ireo-skyon/videos/14257-reel-vmxlhs0qz.mp4","poster":"/projects/ireo-skyon/videos/14257-reel-vmxlhs0qz-poster.jpg"},
     flatId: "C0311",
     type: "Lease",
     status: "Verified",
