@@ -69,11 +69,14 @@ for (const item of all) {
   // Meta description, rebuilt from the listing on every run so it is never stale ("Photos on request" once photos are up).
   const furn = /fully/i.test(item.furnishing || "") ? "fully furnished" : /un ?furnished|bare/i.test(item.furnishing || "") ? "unfurnished" : "semi furnished";
   const place = String(item.location || "").replace(/,\s*Gurugram$/i, ", Gurgaon");
+  // 13 Dec 2026 (Head of SEO, daily review): the description also names the road (people search "flats on Golf Course
+  // Extension Road") and keeps the availability; shorter wording so every fact fits in 160 characters.
+  const road = (String(item.location || "").match(/[^,]*\bRoad\b[^,]*/i) || [""])[0].trim();
   const facts = [
-    `Verified ${label} ${furn} ${pent || dup ? "home" : "flat"} for ${isLease ? "rent" : "sale"} in ${item.project}, ${sector ? sector + " Gurgaon" : place || "Gurgaon"}.`,
-    priceShow ? `${isLease ? "Rent" : "Price"} ${priceShow}.` : "",
-    n >= 3 ? `${n} real photos${item.video ? " + video tour" : ""}.` : item.video ? "Video tour." : "",
-    size ? `About ${size.toLocaleString("en-IN")} sq ft.` : "",
+    `Verified ${label} ${furn} ${pent || dup ? "home" : "flat"} for ${isLease ? "rent" : "sale"} in ${item.project}, ${sector ? sector + (road ? ", " + road + "," : "") + " Gurgaon" : place || "Gurgaon"}.`,
+    priceShow ? `${priceShow}.` : "",
+    n >= 3 ? `${n} photos${item.video ? " + video" : ""}.` : item.video ? "Video tour." : "",
+    size ? `${size.toLocaleString("en-IN")} sq ft.` : "",
     item.availability ? String(item.availability).replace(/\.?$/, ".") : "",
     "Visit with Family&Flats.",
   ].filter(Boolean);
