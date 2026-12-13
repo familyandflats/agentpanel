@@ -152,3 +152,22 @@
     document.head.appendChild(script);
   }
 })();
+
+/* 13 Dec 2026 (social fix 1, Arun "all 3 lets do them"): count WhatsApp taps per platform.
+   The first page a visitor opens may carry ?src=instagram (our post links) or utm_source; it is remembered for the
+   visit, and every tap on a WhatsApp link sends a Google Analytics event "whatsapp_click" with that source and page.
+   No personal data is sent. */
+(function () {
+  try {
+    var q = new URLSearchParams(location.search);
+    var src = q.get("utm_source") || q.get("src");
+    if (src) sessionStorage.setItem("ff_src", src.slice(0, 40));
+  } catch (e) { /* storage blocked: source unknown */ }
+  document.addEventListener("click", function (ev) {
+    var a = ev.target && ev.target.closest ? ev.target.closest('a[href*="wa.me"], a[href*="api.whatsapp.com"], a[href*="whatsapp://"]') : null;
+    if (!a || typeof window.gtag !== "function") return;
+    var s = "direct";
+    try { s = sessionStorage.getItem("ff_src") || (document.referrer ? new URL(document.referrer).hostname.replace(/^www\./, "") : "direct"); } catch (e) {}
+    window.gtag("event", "whatsapp_click", { source: s, page_path: location.pathname, transport_type: "beacon" });
+  }, true);
+})();
