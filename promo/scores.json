@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-14T06:50+05:30",
+ "updatedAt": "2026-12-15T03:16+05:30",
  "source": "Nightly promotion robot (ops/promo/collect.py): Search Console 28 days + post numbers from YouTube, Instagram, Facebook, Threads",
  "flats": {
   "FF-IVV-SALE-002": {
    "mark": "amber",
    "name": "Victory Valley",
    "label": "Watch",
-   "reason": "No Google views yet · 25 days",
+   "reason": "No Google views yet · 26 days",
    "handles": {
     "youtube": "g",
     "instagram": "a",
@@ -44,7 +44,7 @@
    "mark": "amber",
    "name": "Princeton",
    "label": "Watch",
-   "reason": "No Google views yet · 25 days",
+   "reason": "No Google views yet · 26 days",
    "handles": {
     "youtube": "a",
     "instagram": "a",
@@ -63,7 +63,7 @@
    "mark": "amber",
    "name": "Corridors",
    "label": "Watch",
-   "reason": "No Google views yet · 25 days",
+   "reason": "No Google views yet · 26 days",
    "handles": {
     "youtube": "a",
     "instagram": "a",
@@ -82,7 +82,7 @@
    "mark": "amber",
    "name": "Grand Arch",
    "label": "Watch",
-   "reason": "No Google views yet · 14 days",
+   "reason": "No Google views yet · 15 days",
    "handles": {
     "youtube": "a",
     "instagram": "a",
@@ -101,7 +101,7 @@
    "mark": "amber",
    "name": "Luminare",
    "label": "Watch",
-   "reason": "New · waiting for Google (2 days)",
+   "reason": "New · waiting for Google (3 days)",
    "handles": {
     "youtube": "g",
     "instagram": "a",
@@ -120,7 +120,7 @@
    "mark": "amber",
    "name": "Enclave",
    "label": "Watch",
-   "reason": "New · waiting for Google (2 days)",
+   "reason": "New · waiting for Google (3 days)",
    "handles": {
     "youtube": "g",
     "instagram": "g",
@@ -139,7 +139,7 @@
    "mark": "amber",
    "name": "Palm Drive",
    "label": "Watch",
-   "reason": "New · waiting for Google (1 day)",
+   "reason": "New · waiting for Google (2 days)",
    "handles": {
     "youtube": "g",
     "instagram": "a",
@@ -158,8 +158,8 @@
  "totals": {
   "live": 8,
   "onGoogle": 1,
-  "igViews": 559,
-  "ytViews": 945,
+  "igViews": 582,
+  "ytViews": 947,
   "enquiries": null,
   "autoFixed": null
  },
