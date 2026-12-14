@@ -117,10 +117,69 @@ def agent_ads(slug):
 
 
 
+_LISTINGS = None
+
+
+def live_flats():
+    """Every verified flat in assets/data/listings.js, read with node (14 Dec 2026: the old regex missed flats that
+    have nested social / video blocks, so Princeton, Grand Arch, Luminare and Palm Drive showed "No listings")."""
+    global _LISTINGS
+    if _LISTINGS is None:
+        import subprocess
+        js = ("const vm=require('vm');const c={window:{}};vm.createContext(c);"
+              "vm.runInContext(require('fs').readFileSync(0,'utf8'),c);process.stdout.write(JSON.stringify(c.window.FF_LISTINGS||[]))")
+        src = open(os.path.join(ROOT, 'assets/data/listings.js'), encoding='utf-8-sig').read()
+        out = subprocess.run(['node', '-e', js], input=src, capture_output=True, text=True, check=True).stdout
+        _LISTINGS = [l for l in json.loads(out) if str(l.get('status', '')).startswith('Verified')]
+    return _LISTINGS
+
+
+def flats_for(slug):
+    return [l for l in live_flats() if l.get('projectUrl', '').strip('/') == f'projects/{slug}' or l.get('projectSlug') == slug]
+
+
 def own_flats(slug):
     """T0196: a project with no agent listings still lists our own verified flats (assets/data/listings.js)."""
-    src = open(os.path.join(ROOT, 'assets/data/listings.js'), encoding='utf-8').read()
-    return any(re.search(r'status:\s*"Verified"', blk) for blk in re.findall(r'\{[^{}]*projectSlug:\s*"' + re.escape(slug) + r'"[^{}]*\}', src))
+    return bool(flats_for(slug))
+
+
+FFV_CSS = ('<style>.ffv-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin:8px 0 14px}'
+           '.ffv-card{display:flex;flex-direction:column;border:1px solid #e5e7eb;border-radius:14px;overflow:hidden;background:#fff;color:#111827;text-decoration:none}'
+           '.ffv-card img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}.ffv-body{padding:12px 14px;display:flex;flex-direction:column;gap:4px}'
+           '.ffv-tag{font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#166534}.ffv-body strong{font-size:16px;line-height:1.3}'
+           '.ffv-body span{font-size:13px;color:#4b5563}.ffv-body b{font-size:15px}.ffv-body em{font-style:normal;font-weight:700;color:#8a1414;margin-top:4px}</style>')
+
+
+def flat_href(l):
+    u = l.get('detailUrl') or ''
+    return u + '.html' if u and os.path.exists(os.path.join(ROOT, u.strip('/') + '.html')) else u
+
+
+def flat_card(l):
+    """One raw-HTML card per live flat, so Google sees and follows the link (SEO fix 3, 13 Dec 2026)."""
+    head = re.sub(r'\s+in\s+.*$', '', str(l.get('title', ''))).replace(' on Sale', ' for Sale')
+    head = re.sub(r'(\d)BHK', r'\1 BHK', head)
+    where = re.sub(r',\s*Gurugram$', '', str(l.get('location', '')))
+    price = str(l.get('price', '')).replace('Rs. ', '₹')
+    size = re.sub(r'\s*Sq\.?\s*Ft\.?', ' sq ft', str(l.get('size', '')), flags=re.I).strip()
+    if size and ',' not in size:
+        try:
+            size = f'{int(size.split()[0]):,} sq ft'
+        except ValueError:
+            pass
+    img = l.get('image') or ''
+    pic = f'<img src="{E(img)}" alt="{E(head)} in {E(l.get("project"))}" width="1080" height="810" loading="lazy" decoding="async">' if img else ''
+    return (f'<a class="ffv-card" href="{E(flat_href(l))}">{pic}<div class="ffv-body"><span class="ffv-tag">Verified by our team</span>'
+            f'<strong>{E(head)}</strong><span>{E(l.get("project"))} · {E(where)}</span><b>{E(price)}' + (f' · {E(size)}' if size else '') +
+            '</b><em>View photos and video →</em></div></a>')
+
+
+def verified_cards(slug):
+    fl = [l for l in flats_for(slug) if l.get('image')]
+    if not fl:
+        return ''
+    return ('      <!-- ff-verified-flats: raw-HTML links to every live flat (SEO fix 3, kept by the generator from 14 Dec 2026) -->'
+            + FFV_CSS + '<div class="ffv-list" data-ff-verified>' + ''.join(flat_card(l) for l in fl) + '</div>\n')
 
 def file_v(rel):
     f = os.path.join(ROOT, rel)
@@ -263,11 +322,17 @@ def page(slug, P, road):
     big = photos[0] if photos else None
     t1, t2 = (photos[1] if n > 1 else None), (photos[2] if n > 2 else None)
     more = n - 3
-    title = f'{name} Sector {sector} Gurgaon | ' + ('New Booking & Resale' if uc else 'Resale & Rent Flats')
-    if len(title) > 60:
-        title = f'{name} Sector {sector} Gurgaon | Family&Flats'
-    if len(title) > 60:
-        title = f'{name} Sector {sector} | Family&Flats'
+    road_short = 'Golf Course Road' if 'Golf Course Road' in str(road_name) and 'Extension' not in str(road_name) else ('Golf Course Ext Road' if 'Extension' in str(road_name) else '')
+    # 14 Dec 2026 (Arun "Yes Built", high-rent plan): rent searches come first ("ireo skyon rent" ranks on page 2)
+    title = f'{name} Rent & Resale | Sector {sector}, {road_short}' if (not uc and road_short) else ''
+    if title and len(title) > 66:
+        title = f'{name} Rent & Resale | Sector {sector}, Gurgaon'
+    if not title or len(title) > 66:
+        title = f'{name} Sector {sector} Gurgaon | ' + ('New Booking & Resale' if uc else 'Resale & Rent Flats')
+        if len(title) > 60:
+            title = f'{name} Sector {sector} Gurgaon | Family&Flats'
+        if len(title) > 60:
+            title = f'{name} Sector {sector} | Family&Flats'
     desc = f"{name}, Sector {sector}, {road_name}, Gurgaon: {bhk_text(P['bhk'])} {P.get('kind') or ''}{', ' + stage[0].lower() if stage else ''}. Checked with owners, photos before you visit."
     desc = re.sub(r'\s+', ' ', P.get('desc') or desc)[:160]
     title = P.get('title') or title
@@ -338,6 +403,13 @@ def page(slug, P, road):
       </div>
 '''
         extra_js = ''
+    cards = verified_cards(slug)
+    if cards:
+        empty = '<div id="vv-inventory" data-slug="' + E(slug) + '" data-project="' + E(name) + '"></div>'
+        if empty in inv_block:  # the inventory script replaces this content when it runs: no double cards for visitors
+            inv_block = inv_block.replace(empty, empty[:-6] + '\n' + cards + '      </div>', 1)
+        else:
+            inv_block = cards + (inv_block if 'pjb-none' not in inv_block else '')
     cfg_opts = ''.join(f'<option>{E(b)}</option>' for b in P['bhk'])
     brochure = f'/projects/{slug}/images/{P["brochure"]}' if P.get('brochure') and os.path.exists(os.path.join(ROOT, f'projects/{slug}/images/{P["brochure"]}')) else ''
     return f'''﻿<!DOCTYPE html>
