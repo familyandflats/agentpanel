@@ -15,8 +15,8 @@ URL = f'{SITE}/{SLUG}/'
 MIN_RENT = 50000
 E = lambda s: html.escape(str(s or ''), quote=True)
 TITLE = 'Luxury Flats for Rent on Golf Course Road & Extension, Gurgaon'
-DESC = ('Verified luxury flats for rent from ₹50,000 a month on Golf Course Road and Golf Course Extension Road, '
-        'Gurgaon: IREO Skyon, Mahindra Luminare, Emaar Palm Drive, DLF Princeton Estate and more.')
+DESC = ('Verified luxury flats for rent from ₹50,000/month on Golf Course Road and Golf Course Extension Road, '
+        'Gurgaon: IREO Skyon, Mahindra Luminare and more.')
 # the premium societies where rents of Rs 50,000+ are usual (slug, name, sector, road)
 SOCIETIES = [
     ('ireo-skyon', 'IREO Skyon', '60', 'Golf Course Ext Road'),
