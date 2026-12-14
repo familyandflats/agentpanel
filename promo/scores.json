@@ -1,96 +1,39 @@
 {
- "updatedAt": "2026-12-13T16:45:00+05:30",
- "source": "Growth review 12 Dec + SEO review 13 Dec (first fill by hand; the daily promotion job keeps it current)",
+ "updatedAt": "2026-12-14T06:50+05:30",
+ "source": "Nightly promotion robot (ops/promo/collect.py): Search Console 28 days + post numbers from YouTube, Instagram, Facebook, Threads",
  "flats": {
-  "FF-SKY-RENT-001": {
-   "mark": "green",
-   "name": "Skyon",
-   "label": "Doing well",
-   "reason": "On Google · “ireo skyon rent” #22",
+  "FF-IVV-SALE-002": {
+   "mark": "amber",
+   "name": "Victory Valley",
+   "label": "Watch",
+   "reason": "No Google views yet · 25 days",
    "handles": {
     "youtube": "g",
-    "instagram": "g",
-    "facebook": "x",
-    "x": "x",
-    "threads": "a",
-    "telegram": "x",
-    "pinterest": "a",
-    "linkedin": "a",
-    "bluesky": "x",
-    "tumblr": "x",
-    "google": "x"
-   }
-  },
-  "FF-GA-RENT-A14263": {
-   "mark": "red",
-   "name": "Grand Arch",
-   "label": "Needs you",
-   "reason": "Not on Google · 2 weeks (link fix in the batch)",
-   "handles": {
-    "youtube": "a",
-    "instagram": "g",
-    "facebook": "x",
+    "instagram": "a",
+    "facebook": "a",
     "x": "x",
     "threads": "a",
     "telegram": "x",
     "pinterest": "x",
-    "linkedin": "a",
-    "bluesky": "x",
-    "tumblr": "x",
-    "google": "x"
-   }
-  },
-  "FF-LM-RENT-A14264": {
-   "mark": "amber",
-   "name": "Luminare",
-   "label": "Watch",
-   "reason": "Not on Google yet · asked again",
-   "handles": {
-    "youtube": "g",
-    "instagram": "a",
-    "facebook": "x",
-    "x": "x",
-    "threads": "r",
-    "telegram": "x",
-    "pinterest": "x",
-    "linkedin": "a",
-    "bluesky": "x",
-    "tumblr": "x",
-    "google": "x"
-   }
-  },
-  "FF-CD-SALE-001": {
-   "mark": "amber",
-   "name": "Corridors",
-   "label": "Watch",
-   "reason": "On Google · no searches yet",
-   "handles": {
-    "youtube": "a",
-    "instagram": "a",
-    "facebook": "x",
-    "x": "x",
-    "threads": "a",
-    "telegram": "x",
-    "pinterest": "a",
     "linkedin": "x",
     "bluesky": "x",
     "tumblr": "x",
     "google": "x"
    }
   },
-  "FF-IVV-SALE-002": {
+  "FF-SKY-RENT-001": {
    "mark": "amber",
-   "name": "Victory Valley",
+   "name": "Skyon",
    "label": "Watch",
-   "reason": "On Google · no searches yet",
+   "reason": "On Google · “ireo skyon rent” #22",
    "handles": {
-    "youtube": "g",
+    "youtube": "a",
     "instagram": "a",
-    "facebook": "x",
+    "facebook": "a",
     "x": "x",
-    "threads": "r",
+    "threads": "a",
     "telegram": "x",
-    "pinterest": "a",
+    "pinterest": "x",
     "linkedin": "x",
     "bluesky": "x",
     "tumblr": "x",
@@ -101,16 +44,73 @@
    "mark": "amber",
    "name": "Princeton",
    "label": "Watch",
-   "reason": "On Google · no searches yet",
+   "reason": "No Google views yet · 25 days",
    "handles": {
     "youtube": "a",
-    "instagram": "r",
-    "facebook": "x",
+    "instagram": "a",
+    "facebook": "a",
     "x": "x",
-    "threads": "r",
+    "threads": "a",
     "telegram": "x",
-    "pinterest": "a",
-    "linkedin": "a",
+    "pinterest": "x",
+    "linkedin": "x",
+    "bluesky": "x",
+    "tumblr": "x",
+    "google": "x"
+   }
+  },
+  "FF-CD-SALE-001": {
+   "mark": "amber",
+   "name": "Corridors",
+   "label": "Watch",
+   "reason": "No Google views yet · 25 days",
+   "handles": {
+    "youtube": "a",
+    "instagram": "a",
+    "facebook": "a",
+    "x": "x",
+    "threads": "a",
+    "telegram": "x",
+    "pinterest": "x",
+    "linkedin": "x",
+    "bluesky": "x",
+    "tumblr": "x",
+    "google": "x"
+   }
+  },
+  "FF-GA-RENT-A14263": {
+   "mark": "amber",
+   "name": "Grand Arch",
+   "label": "Watch",
+   "reason": "No Google views yet · 14 days",
+   "handles": {
+    "youtube": "a",
+    "instagram": "a",
+    "facebook": "a",
+    "x": "x",
+    "threads": "a",
+    "telegram": "x",
+    "pinterest": "x",
+    "linkedin": "x",
+    "bluesky": "x",
+    "tumblr": "x",
+    "google": "x"
+   }
+  },
+  "FF-LM-RENT-A14264": {
+   "mark": "amber",
+   "name": "Luminare",
+   "label": "Watch",
+   "reason": "New · waiting for Google (2 days)",
+   "handles": {
+    "youtube": "g",
+    "instagram": "a",
+    "facebook": "a",
+    "x": "x",
+    "threads": "a",
+    "telegram": "x",
+    "pinterest": "x",
+    "linkedin": "x",
     "bluesky": "x",
     "tumblr": "x",
     "google": "x"
@@ -120,16 +120,16 @@
    "mark": "amber",
    "name": "Enclave",
    "label": "Watch",
-   "reason": "New · Google asked",
+   "reason": "New · waiting for Google (2 days)",
    "handles": {
-    "youtube": "a",
-    "instagram": "a",
-    "facebook": "x",
+    "youtube": "g",
+    "instagram": "g",
+    "facebook": "a",
     "x": "x",
     "threads": "a",
     "telegram": "x",
     "pinterest": "x",
-    "linkedin": "a",
+    "linkedin": "x",
     "bluesky": "x",
     "tumblr": "x",
     "google": "x"
@@ -139,16 +139,16 @@
    "mark": "amber",
    "name": "Palm Drive",
    "label": "Watch",
-   "reason": "New · not on Google yet",
+   "reason": "New · waiting for Google (1 day)",
    "handles": {
-    "youtube": "r",
-    "instagram": "r",
-    "facebook": "x",
+    "youtube": "g",
+    "instagram": "a",
+    "facebook": "a",
     "x": "x",
     "threads": "a",
     "telegram": "x",
     "pinterest": "x",
-    "linkedin": "a",
+    "linkedin": "x",
     "bluesky": "x",
     "tumblr": "x",
     "google": "x"
@@ -157,10 +157,16 @@
  },
  "totals": {
   "live": 8,
-  "onGoogle": 4,
-  "igViews": 452,
-  "ytViews": 770,
+  "onGoogle": 1,
+  "igViews": 559,
+  "ytViews": 945,
   "enquiries": null,
   "autoFixed": null
+ },
+ "readable": {
+  "youtube": true,
+  "instagram": true,
+  "facebook": true,
+  "threads": true
  }
 }
