@@ -13,7 +13,7 @@ const check = process.argv.includes("--check");
 const ROADS = [{
   slug: "golf-course-extension-road-gurugram",
   name: "Golf Course Extension Road",
-  sectors: ["58", "59", "60", "61", "62", "63", "63A", "64", "65", "66", "67"],
+  sectors: ["58", "59", "60", "61", "62", "63", "63A", "64", "65", "66", "67", "69"],
   mustMention: /golf course extension/i,
 }];
 const NOT_PROJECTS = new Set(["emaar-india-developer", "emaar-digi-homes-2bhk-for-sale-gurgaon"]); // a developer guide and a BHK sub-page

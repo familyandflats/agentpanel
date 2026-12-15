@@ -1007,6 +1007,26 @@
    "photosApproved": false,
    "photos": [],
    "inventory": "ads"
+  },
+  "smart-world-sky-arc": {
+   "name": "Smart World Sky Arc",
+   "sector": "69",
+   "developer": "Smartworld Developers",
+   "stage": "under-construction",
+   "stageResearched": "under-construction",
+   "possession": "RERA completion 31 May 2032",
+   "bhk": [
+    "3 BHK",
+    "4 BHK"
+   ],
+   "kind": "apartments",
+   "size": "About 7 acres, 6 towers, 952 apartments",
+   "rera": "GGM/878/610/2024/105",
+   "photos": [],
+   "brochure": null,
+   "amenities": null,
+   "aboutExtra": "Registered with Haryana RERA on 11 Oct 2024; construction start 1 Oct 2024 as filed.",
+   "photoNote": "Floor plans and payment details on WhatsApp"
   }
  }
 }

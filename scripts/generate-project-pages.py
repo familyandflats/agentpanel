@@ -360,7 +360,7 @@ def page(slug, P, road):
     glance = P.get('glance') or [["Developer", P['developer']], ["Size", P.get('size') or "Ask us"], ["Homes", f"{bhk_text(P['bhk'])} {P.get('kind') or 'homes'}"], ["Sector", f"{sector}, {road_name}"]]
     tile_glance = (f'<div class="vv-tile vv-tile-big pjb-info pjb-info-big pjb-c-{cat}"><p class="pjb-info-k">At a glance</p>'
         f'<dl>{"".join(f"<div><dt>{E(k)}</dt><dd>{E(v)}</dd></div>" for k, v in glance)}</dl>'
-        f'<p class="pjb-info-n">Photos after our next visit</p></div>')
+        f'<p class="pjb-info-n">{E(P.get("photoNote") or "Photos after our next visit")}</p></div>')
     when_v = P.get("possession") or "Ask us"
     if st != 'ready':
         when_v = "Possession: " + when_v
