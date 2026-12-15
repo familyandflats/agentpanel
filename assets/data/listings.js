@@ -359,6 +359,7 @@ window.FF_LISTINGS = [
     wa: "919319305800",
     bhk: "3 BHK",
     ref: "14267",
+    video: {"src":"/projects/smart-world-sky-arc/videos/14267-reel.mp4","poster":"/projects/smart-world-sky-arc/videos/14267-reel-poster.jpg"},
     size: "2,355 Sq. Ft.",
     type: "Sale",
     floor: "",
