@@ -17,7 +17,7 @@ const ROADS = [{
   mustMention: /golf course extension/i,
 }];
 const NOT_PROJECTS = new Set(["emaar-india-developer", "emaar-digi-homes-2bhk-for-sale-gurgaon"]); // a developer guide and a BHK sub-page
-const DEVELOPERS = [["M3M", "M3M"], ["Emaar", "Emaar"], ["DLF", "DLF"], ["IREO", "IREO"], ["Mahindra", "Mahindra Lifespaces"], ["Conscient", "Conscient"], ["Pioneer", "Pioneer Urban"], ["Birla", "Birla Estates"], ["TATA", "Tata Housing"], ["Tata", "Tata Housing"], ["Smart World", "Smartworld"], ["TARC", "TARC"], ["Adani", "Adani Realty"], ["Paras", "Paras Buildtech"], ["Puri", "Puri Constructions"], ["Silverglades", "Silverglades"]];
+const DEVELOPERS = [["M3M", "M3M"], ["Emaar", "Emaar"], ["DLF", "DLF"], ["IREO", "IREO"], ["Mahindra", "Mahindra Lifespaces"], ["Conscient", "Conscient"], ["Pioneer", "Pioneer Urban"], ["Birla", "Birla Estates"], ["TATA", "Tata Housing"], ["Tata", "Tata Housing"], ["SmartWorld", "Smartworld"], ["TARC", "TARC"], ["Adani", "Adani Realty"], ["Paras", "Paras Buildtech"], ["Puri", "Puri Constructions"], ["Silverglades", "Silverglades"]];
 
 const esc = (s) => String(s == null ? "" : s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const unesc = (s) => String(s || "").replace(/&amp;/g, "&").replace(/&#x27;/g, "'").replace(/&quot;/g, '"');

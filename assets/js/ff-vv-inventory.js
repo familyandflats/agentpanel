@@ -378,7 +378,7 @@
         '</div>' +
         '<div id="vvi-ads"></div></section>' : '') +
       (!IS_VV && partners.length ? '<section class="vvs vvs-partners" aria-labelledby="vvs-par-h">' +
-        '<div class="vvs-head"><span class="vvs-tag"><span class="vvs-dot">\u2605</span>Most flats in ' + esc(PROJECT.replace(/^(IREO|Conscient|M3M|Emaar MGF|Smart World)\s+/, "")) + '</span>' +
+        '<div class="vvs-head"><span class="vvs-tag"><span class="vvs-dot">\u2605</span>Most flats in ' + esc(PROJECT.replace(/^(IREO|Conscient|M3M|Emaar MGF|SmartWorld)\s+/, "")) + '</span>' +
         '<h3 class="vvs-title" id="vvs-par-h">Featured partners</h3>' +
         '<p class="vvs-sub">Partners appear by code only. Every enquiry comes to Family&amp;Flats; we check price and availability with the partner and arrange your visit.</p>' +
         '</div><div id="vvi-partners"></div></section>' : '');
