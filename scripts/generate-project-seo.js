@@ -143,8 +143,9 @@ function build(cfg, items, pageSlug) {
   };
 
   const title = `${cfg.name} ${cfg.locality} ${cfg.altCity} | Resale & Rent Flats`;
-  const desc = `${all.sale.count} flats for sale & ${all.lease.count} for rent in ${cfg.name}, ${cfg.locality} ${cfg.altCity}. ` +
-    `2–4 BHK & penthouses` + (minSale ? ` from ${cr(minSale)}` : "") + (minRent ? `, rent from ${rentShort(minRent)}/month` : "") + `. Verified prices.`;
+  // 15 Dec 2026 (Head of SEO): names the road people search for; "Verified prices" dropped, these are asking prices.
+  const desc = `${all.sale.count} flats for sale & ${all.lease.count} for rent in ${cfg.name}, ${cfg.locality}, Golf Course Extension Road, ${cfg.altCity}.` +
+    (minSale ? ` Asking from ${cr(minSale)}` : "") + (minRent ? `${minSale ? ", rent" : " Rent"} from ${rentShort(minRent)}/month` : "") + `.`;
 
   // ---- static price guide (visible HTML, no JavaScript needed) ----
   const tr = (r, st, type) => {
@@ -186,7 +187,7 @@ function build(cfg, items, pageSlug) {
   </section>
   <!-- ff-seo-summary:end -->`;
 
-  return { title, desc, summary, gen, updated, pageUrl, verified };
+  return { title, desc, summary, gen, updated, pageUrl, verified, saleCount: all.sale.count, rentCount: all.lease.count };
 }
 
 function schema(cfg, html, b) {
@@ -246,6 +247,8 @@ function run() {
     need(/<script type="application\/ld\+json" data-ff-project-schema>[\s\S]*?<\/script>/, "project schema block");
     html = html.replace(/<script type="application\/ld\+json" data-ff-project-schema>[\s\S]*?<\/script>/, () => schema(cfg, html, b));
 
+    // counts in the heading line and search button (the page script refreshes them too)
+    html = html.replace(/(<span id="vvb-sale">)\d+/, `$1${b.saleCount}`).replace(/(<span id="vvb-rent">)\d+/, `$1${b.rentCount}`).replace(/(id="vvb-go">Show )\d+/, `$1${b.saleCount}`);
     fs.writeFileSync(file, html);
     console.log(`Updated projects/${pageSlug}/index.html: ${items.length} listings, data updated ${b.updated}`);
     console.log(`  title: ${b.title} (${b.title.length} chars)`);
