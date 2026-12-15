@@ -355,6 +355,7 @@ window.FF_LISTINGS = [
   },
   {
     id: "FF-SWA-SALE-A14267",
+    social: {"youtube":"https://www.youtube.com/shorts/GWtGPNvkl1c","threads":"https://www.threads.com/@family_and_flats/post/Dg-HCQHEZDr","telegram":"https://t.me/family_and_flats/19","tumblr":"https://www.tumblr.com/family-and-flats/836072201983836160","facebook":"https://www.facebook.com/reel/1478723933699450"},
     wa: "919319305800",
     bhk: "3 BHK",
     ref: "14267",
