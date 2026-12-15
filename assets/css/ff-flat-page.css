@@ -291,4 +291,4 @@
 .ffp-act.on svg path{fill:#ef4444}
 /* 15 Dec 2026 (Arun): an under-construction flat with no photos plays its own video inside the card, WhatsApp button below. */
 .ffp-nophoto.hasvid{flex-direction:column;gap:18px;padding:22px}.ffp-ucvid{display:block;width:100%;max-width:340px;aspect-ratio:9/16;max-height:72vh;border-radius:16px;background:#0f172a;object-fit:cover}
-@media (min-width:900px){.ffp-nophoto.hasvid{flex-direction:row;justify-content:center;gap:40px;text-align:left}.ffp-nophoto.hasvid p{margin-left:0}.ffp-ucvid{max-width:300px}}
+/* Arun 15 Dec 20:59: video on top, text and button below, on every screen size. */
