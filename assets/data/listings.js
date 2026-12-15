@@ -355,10 +355,10 @@ window.FF_LISTINGS = [
   }
 ];
 
-// 3 Dec 2026 (Arun): a flat is shown only with at least 3 photos. Every page and generator reads this file, so a
+// 3 Dec 2026 (Arun): a flat is shown only with at least 3 photos (15 Dec 2026: except under-construction resales, which have none yet). Every page and generator reads this file, so a
 // flat with fewer photos is hidden everywhere (home, sale/rent lists, location and project pages, sitemap links) and
 // comes back by itself when its photos are added.
 window.FF_LISTINGS.forEach(function (i) {
   var n = (i.gallery && i.gallery.length) || (i.image ? 1 : 0);
-  if (/verified/i.test(i.status || "") && n < 3) i.status = "Hidden - fewer than 3 photos";
+  if (/verified/i.test(i.status || "") && n < 3 && !i.underConstruction) i.status = "Hidden - fewer than 3 photos";
 });

@@ -23,6 +23,8 @@
   var hasRent = verified.concat(ads).some(function (x) { return x.type === "Lease"; });
   var state = { type: !hasSale && hasRent ? "Lease" : "Sale", bhk: "", days: 0, sort: "bhk", open: {}, adTab: null, openLayout: null, partner: null };   // default: 2 BHK first, then 3 BHK...   // days 0 = any time (ads never expire)
 
+  function vBadge(i) { return i && i.underConstruction ? '<span class="vvi-badge ok">Direct owner</span>' : '<span class="vvi-badge ok">Verified</span>'; }
+
   function esc(s) {
     return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
       return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
@@ -115,7 +117,7 @@
   function photoCard(i) {
     var n = photoCount(i);
     return '<article class="vvi-card vvi-vcard">' +
-      '<div class="vvi-photo" style="background-image:url(\'' + esc(i.image) + '\')"><span class="vvi-badge ok">Verified</span><span class="vvi-count">' + n + (n === 1 ? ' photo' : ' photos') + '</span></div>' +
+      '<div class="vvi-photo" style="background-image:url(\'' + esc(i.image) + '\')">' + vBadge(i) + '<span class="vvi-count">' + n + (n === 1 ? ' photo' : ' photos') + '</span></div>' +
       '<div class="vvi-body"><h4>' + bhkNum(i.bhk) + ' BHK \u00B7 ' + sizeLabel(i) + '</h4>' +
       '<div class="vvi-price">' + vPrice(i) + '</div>' + vPsf(i) +
       '<div>' + tags(vTags(i)) + '</div>' +
@@ -127,7 +129,7 @@
     var n = photoCount(i);
     var u = i.detailUrl ? esc(i.detailUrl) : "";
     return '<article class="vvi-card vvi-feature">' +
-      (u ? '<a class="vvi-photo" href="' + u + '"' : '<div class="vvi-photo"') + ' style="background-image:url(\'' + esc(i.image) + '\')"><span class="vvi-badge ok">Verified</span><span class="vvi-count">' + (u ? 'See all ' : '') + n + (n === 1 ? ' photo' : ' photos') + '</span>' + (u ? '</a>' : '</div>') +
+      (u ? '<a class="vvi-photo" href="' + u + '"' : '<div class="vvi-photo"') + ' style="background-image:url(\'' + esc(i.image) + '\')">' + vBadge(i) + '<span class="vvi-count">' + (u ? 'See all ' : '') + n + (n === 1 ? ' photo' : ' photos') + '</span>' + (u ? '</a>' : '</div>') +
       '<div class="vvi-body"><p class="vvi-kicker">Checked by Family&amp;Flats \u00B7 real photos</p>' +
       '<h4>' + (u ? '<a href="' + u + '">' : '') + bhkNum(i.bhk) + ' BHK \u00B7 ' + sizeLabel(i) + (u ? '</a>' : '') + '</h4>' +
       '<div class="vvi-price">' + vPrice(i) + '</div>' + vPsf(i) +
@@ -136,7 +138,7 @@
       '<span class="vvi-mut">Property ID ' + esc(i.ref || i.id) + '</span></div></div></article>';   // the public ref, not the internal FF code
   }
   function noPhotoRow(i) {
-    return '<div class="vvi-row"><div><span class="vvi-badge ok">Verified</span> <b>Property ID ' + esc(i.ref || i.id) + '</b> \u00B7 ' + vPrice(i) + ' \u00B7 ' + sizeLabel(i) + (vPsf(i) ? ' \u00B7 ' + vPsf(i).replace(/<[^>]+>/g, "") : "") + '<br>' +
+    return '<div class="vvi-row"><div>' + vBadge(i) + ' <b>Property ID ' + esc(i.ref || i.id) + '</b> \u00B7 ' + vPrice(i) + ' \u00B7 ' + sizeLabel(i) + (vPsf(i) ? ' \u00B7 ' + vPsf(i).replace(/<[^>]+>/g, "") : "") + '<br>' +
       tags(vTags(i)) + '<span class="vvi-tag">Photos on request</span></div>' +
       '<div class="vvi-actions">' + (i.detailUrl ? '<a class="vvi-btn dark vvi-view" href="' + esc(i.detailUrl) + '">View flat details</a>' : '') + '<button class="vvi-btn" data-photos="' + esc(i.id) + '" data-bhk="' + bhkNum(i.bhk) + '" data-type="' + esc(i.type) + '">Request photos</button>' +
       '<button class="vvi-btn" data-enq="' + esc(i.id) + '" data-bhk="' + bhkNum(i.bhk) + '" data-type="' + esc(i.type) + '">Enquire</button></div></div>';
@@ -361,8 +363,12 @@
       '<div id="vvi-bhktabs"' + (IS_VV ? ' style="display:none"' : '') + '></div>' +
       '<div id="vvi-toplink" class="vvi-toplink"></div>' +
       (IS_VV || verified.length ? '<section class="vvs vvs-ver" aria-labelledby="vvs-ver-h">' +
-        '<div class="vvs-head"><span class="vvs-tag"><span class="vvs-dot">✓</span>Checked by our team' + (IS_VV || verified.some(photoCount) ? ' · real photos' : '') + '</span>' +
-        '<h3 class="vvs-title" id="vvs-ver-h">Verified by Family&amp;Flats</h3>' +
+        (!IS_VV && verified.every(function (i) { return i.underConstruction; })
+          // 15 Dec 2026 (Arun): an under-construction resale is listed straight from the owner; never called verified.
+          ? '<div class="vvs-head"><span class="vvs-tag"><span class="vvs-dot">i</span>Direct from the owner · under construction</span>' +
+            '<h3 class="vvs-title" id="vvs-ver-h">Resale bookings</h3>'
+          : '<div class="vvs-head"><span class="vvs-tag"><span class="vvs-dot">✓</span>Checked by our team' + (IS_VV || verified.some(photoCount) ? ' · real photos' : '') + '</span>' +
+            '<h3 class="vvs-title" id="vvs-ver-h">Verified by Family&amp;Flats</h3>') +
         '</div>' +
         '<div id="vvi-ver"></div></section>' : '') +
       // Arun 5 Dec 2026: Victory Valley shows only flats verified by us; no agent listings, no partner cards.
