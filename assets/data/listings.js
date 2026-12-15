@@ -352,6 +352,30 @@ window.FF_LISTINGS = [
     description: "A 3 BHK for sale in Emaar Palm Drive, Sector 66, Golf Course Extension Road, Gurugram. Semi Furnished. About 1,950 sq. ft.",
     projectSlug: "emaar-mgf-the-palm-drive",
     availability: ""
+  },
+  {
+    id: "FF-SWA-SALE-A14267",
+    wa: "919319305800",
+    bhk: "3 BHK",
+    ref: "14267",
+    size: "2,355 Sq. Ft.",
+    type: "Sale",
+    floor: "",
+    price: "Price on request",
+    title: "3 BHK Flat for Sale in Smart World Sky Arc (under construction)",
+    status: "Verified",
+    project: "Smart World Sky Arc",
+    location: "Sector 69, Golf Course Extension Road, Gurugram",
+    detailUrl: "/sale/smart-world-sky-arc-3-bhk-14267",
+    priceNote: "Confirm before visit.",
+    furnishing: "",
+    highlights: ["3 BHK", "Under construction · resale", "About 2,355 sq. ft.", "East-facing", "Construction-linked plan"],
+    projectUrl: "/projects/smart-world-sky-arc/",
+    description: "A 3 BHK for sale in Smart World Sky Arc, Sector 69, Golf Course Extension Road, Gurugram. About 2,355 sq. ft. 1 car parking. Under-construction resale: the booking is transferred to the buyer. East-facing. Construction-linked payment plan.",
+    projectSlug: "smart-world-sky-arc",
+    availability: "Under construction",
+    underConstruction: true,
+    photoCount: 0
   }
 ];
 
