@@ -151,8 +151,8 @@ FFV_CSS = ('<style>.ffv-list{display:grid;grid-template-columns:repeat(auto-fill
 
 
 def flat_href(l):
-    u = l.get('detailUrl') or ''
-    return u + '.html' if u and os.path.exists(os.path.join(ROOT, u.strip('/') + '.html')) else u
+    """The clean address (no .html): the .html form only redirects there (15 Dec 2026)."""
+    return l.get('detailUrl') or ''
 
 
 def flat_card(l):
