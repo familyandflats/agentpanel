@@ -219,7 +219,7 @@ def validate_live(base_url: str) -> list[str]:
     base = base_url.rstrip("/")
 
     assets = {
-        "/header.html": ("ff-site-header", "ff-header-finder", "Post Property"),
+        "/header.html": ("ff-site-header", "ff-header-finder", "New User"),
         "/footer.html": ("site-footer", "Contact Us"),
         "/assets/css/header.css": (".ff-site-header",),
         "/assets/css/footer.css": (".site-footer",),
