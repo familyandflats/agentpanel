@@ -47,7 +47,7 @@ TAG_RE = re.compile(r"<(header|footer)\b[^>]*>", re.IGNORECASE)
 CLASS_RE = re.compile(r"\bclass\s*=\s*([\"'])(.*?)\1", re.IGNORECASE | re.DOTALL)
 
 REQUIRED_FILES = {
-    "header.html": ("ff-site-header", "Buy", "ff-header-finder", "View Flats", "Post Property"),
+    "header.html": ("ff-site-header", "Buy", "ff-header-finder", "View Flats", "New User"),
     "footer.html": ("site-footer", "Explore", "Company", "Contact Us"),
     "assets/css/header.css": (".ff-site-header", ".ff-site-header-inner"),
     "assets/css/footer.css": (".site-footer", ".footer-container"),
