@@ -169,13 +169,13 @@ def flat_card(l):
             pass
     img = l.get('image') or ''
     pic = f'<img src="{E(img)}" alt="{E(head)} in {E(l.get("project"))}" width="1080" height="810" loading="lazy" decoding="async">' if img else ''
-    return (f'<a class="ffv-card" href="{E(flat_href(l))}">{pic}<div class="ffv-body"><span class="ffv-tag">Verified by our team</span>'
+    return (f'<a class="ffv-card" href="{E(flat_href(l))}">{pic}<div class="ffv-body"><span class="ffv-tag">{"Direct owner · under construction" if l.get("underConstruction") else "Verified by our team"}</span>'
             f'<strong>{E(head)}</strong><span>{E(l.get("project"))} · {E(where)}</span><b>{E(price)}' + (f' · {E(size)}' if size else '') +
-            '</b><em>View photos and video →</em></div></a>')
+            '</b><em>' + ('View flat details' if l.get('underConstruction') else 'View photos and video') + ' →</em></div></a>')
 
 
 def verified_cards(slug):
-    fl = [l for l in flats_for(slug) if l.get('image')]
+    fl = [l for l in flats_for(slug) if l.get('image') or l.get('underConstruction')]
     if not fl:
         return ''
     return ('      <!-- ff-verified-flats: raw-HTML links to every live flat (SEO fix 3, kept by the generator from 14 Dec 2026) -->'
