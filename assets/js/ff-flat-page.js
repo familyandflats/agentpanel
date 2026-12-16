@@ -84,14 +84,32 @@
   }
   // 1 Dec 2026 (Arun, design A2): all media sits in the gallery above; below it only this flat's own posts, one icon
   // per platform, under "Jahan dekhoge, mujhe hi paoge." Only links we have; no icon when a platform has no post yet.
+  function seenCounts(root) {
+    var box = root && root.querySelector(".ffh");
+    if (!box || !window.fetch) return;
+    fetch("/assets/data/social-stats.json", { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : null; }).then(function (all) {
+      var st = all && all[item.id];
+      if (!st || !(st.total >= 100)) return;
+      var n = function (v) { return v >= 100000 ? (v / 100000).toFixed(1).replace(/\.0$/, "") + "L" : v >= 1000 ? (v / 1000).toFixed(1).replace(/\.0$/, "") + "k" : String(v); };
+      var seen = box.querySelector(".ffh-seen");
+      seen.textContent = "Seen " + n(st.total).replace(/^(\d+)$/, function (x) { return Number(x).toLocaleString("en-IN"); }) + " times across our pages";
+      seen.hidden = false;
+      Object.keys(st.by || {}).forEach(function (p) {
+        var a = box.querySelector('.ffh-ic[data-p="' + p + '"]');
+        if (a && st.by[p] >= 100) { var s = document.createElement("span"); s.className = "ffh-n"; s.textContent = n(st.by[p]); a.appendChild(s); box.classList.add("hasn"); }
+      });
+    }).catch(function () {});
+  }
   function socialBox() {
     var soc = item.social || {}, SOC = [["instagram", "fa-instagram", "Instagram", "#E1306C"], ["youtube", "fa-youtube", "YouTube", "#FF0000"], ["facebook", "fa-facebook-f", "Facebook", "#1877F2"], ["x", "fa-x-twitter", "X", "#000000"], ["threads", "fa-threads", "Threads", "#000000"], ["telegram", "fa-telegram", "Telegram", "#229ED9"], ["pinterest", "fa-pinterest-p", "Pinterest", "#E60023"], ["linkedin", "fa-linkedin-in", "LinkedIn", "#0A66C2"], ["bluesky", "fa-bluesky", "Bluesky", "#1185FE"], ["tumblr", "fa-tumblr", "Tumblr", "#36465D"], ["google", "fa-google", "Google", "#4285F4"]];
     // 3 Dec 2026 (Arun): until a flat has its own Google post, its Google icon opens our Google Business Profile.
     var soc0 = soc; soc = {}; for (var k0 in soc0) soc[k0] = soc0[k0]; if (!/^https:\/\//.test(soc.google || "")) soc.google = "https://www.google.com/maps/place/?q=place_id:ChIJb8AKtO0jDTkRE4GWvUA_n0I";
     var links = SOC.filter(function (k) { return /^https:\/\//.test(soc[k[0]] || ""); });
     if (!links.length) return "";
-    return '<section class="ffh" aria-label="This flat on social media"><h2>Jahan dekhoge, mujhe hi paoge.</h2><p>Yeh ghar har jagah hai. Tap karo, wahin milega.</p><div class="ffh-row">' +
-      links.map(function (k) { return '<a class="ffh-ic" href="' + esc(soc[k[0]]) + '" target="_blank" rel="noopener" aria-label="' + esc("This flat on " + k[2]) + '" title="' + esc(k[2]) + '" style="--c:' + k[3] + '"><i class="fa-brands ' + k[1] + '" aria-hidden="true"></i></a>'; }).join("") +
+    // 16 Dec 2026 (Arun "total only"): real views, filled in by seenCounts() from /assets/data/social-stats.json, shown
+    // only from 100 up: one total under the heading, and a number under an icon only when that platform has 100+.
+    return '<section class="ffh" aria-label="This flat on social media"><h2>Jahan dekhoge, mujhe hi paoge.</h2><p>Yeh ghar har jagah hai. Tap karo, wahin milega.</p><p class="ffh-seen" hidden></p><div class="ffh-row">' +
+      links.map(function (k) { return '<a data-p="' + k[0] + '" class="ffh-ic" href="' + esc(soc[k[0]]) + '" target="_blank" rel="noopener" aria-label="' + esc("This flat on " + k[2]) + '" title="' + esc(k[2]) + '" style="--c:' + k[3] + '"><i class="fa-brands ' + k[1] + '" aria-hidden="true"></i></a>'; }).join("") +
       "</div></section>";
   }
   root.innerHTML =
@@ -118,6 +136,7 @@
   // Family&Flats it was opened, how many photos were seen, whether the price came into view and whether Enquire or
   // Call was tapped. Only a random id kept in this browser is sent; never a name, number or contacts.
   // Client links: /f/<ref>-<code> and (T0200) /rent|buy/<flat>-<ref>-<code>. linkM[1] = Property ID, linkM[2] = code.
+  try { if (typeof document !== "undefined" && document.querySelector) seenCounts(root); } catch (e) { /* prerender */ }
   var linkPath = (typeof location !== "undefined" && location.pathname) || "";
   var linkM = linkPath.match(/^\/f\/(\d{5})-([a-z0-9]{4,8})\/?$/) || linkPath.match(/^\/(?:rent|buy)\/[a-z0-9-]+-(\d{5})-([a-z0-9]{4,8})\/?$/) || [];
   var track = function () {};
