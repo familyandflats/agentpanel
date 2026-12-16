@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T06:19+05:30",
+ "updatedAt": "2026-12-16T21:12+05:30",
  "source": "Nightly promotion robot (ops/promo/collect.py): Search Console 28 days + post numbers from YouTube, Instagram, Facebook, Threads",
  "flats": {
   "FF-IVV-SALE-002": {
@@ -44,7 +44,7 @@
    "mark": "amber",
    "name": "Princeton",
    "label": "Watch",
-   "reason": "No Google views yet · 27 days",
+   "reason": "No Google views yet · 28 days",
    "handles": {
     "youtube": "a",
     "instagram": "a",
@@ -101,7 +101,7 @@
    "mark": "amber",
    "name": "Luminare",
    "label": "Watch",
-   "reason": "New · waiting for Google (4 days)",
+   "reason": "New · waiting for Google (5 days)",
    "handles": {
     "youtube": "g",
     "instagram": "g",
@@ -120,7 +120,7 @@
    "mark": "amber",
    "name": "Enclave",
    "label": "Watch",
-   "reason": "New · waiting for Google (4 days)",
+   "reason": "New · waiting for Google (5 days)",
    "handles": {
     "youtube": "g",
     "instagram": "g",
@@ -139,7 +139,7 @@
    "mark": "amber",
    "name": "Palm Drive",
    "label": "Watch",
-   "reason": "New · waiting for Google (3 days)",
+   "reason": "New · waiting for Google (4 days)",
    "handles": {
     "youtube": "g",
     "instagram": "a",
@@ -158,7 +158,7 @@
    "mark": "amber",
    "name": "SmartWorld Sky Arc",
    "label": "Watch",
-   "reason": "New · waiting for Google (0 days)",
+   "reason": "New · waiting for Google (1 day)",
    "handles": {
     "youtube": "a",
     "instagram": "g",
@@ -177,8 +177,8 @@
  "totals": {
   "live": 9,
   "onGoogle": 1,
-  "igViews": 728,
-  "ytViews": 969,
+  "igViews": 1023,
+  "ytViews": 972,
   "enquiries": null,
   "autoFixed": null
  },
