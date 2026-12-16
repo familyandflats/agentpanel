@@ -84,20 +84,38 @@
   }
   // 1 Dec 2026 (Arun, design A2): all media sits in the gallery above; below it only this flat's own posts, one icon
   // per platform, under "Jahan dekhoge, mujhe hi paoge." Only links we have; no icon when a platform has no post yet.
+  function seenCounts(root) {
+    var box = root && root.querySelector(".ffh");
+    if (!box || !window.fetch) return;
+    fetch("/assets/data/social-stats.json", { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : null; }).then(function (all) {
+      var st = all && all[item.id];
+      if (!st || !(st.total >= 100)) return;
+      var n = function (v) { return v >= 100000 ? (v / 100000).toFixed(1).replace(/\.0$/, "") + "L" : v >= 1000 ? (v / 1000).toFixed(1).replace(/\.0$/, "") + "k" : String(v); };
+      var seen = box.querySelector(".ffh-seen");
+      seen.textContent = "Seen " + n(st.total).replace(/^(\d+)$/, function (x) { return Number(x).toLocaleString("en-IN"); }) + " times across our pages";
+      seen.hidden = false;
+      Object.keys(st.by || {}).forEach(function (p) {
+        var a = box.querySelector('.ffh-ic[data-p="' + p + '"]');
+        if (a && st.by[p] >= 100) { var s = document.createElement("span"); s.className = "ffh-n"; s.textContent = n(st.by[p]); a.appendChild(s); box.classList.add("hasn"); }
+      });
+    }).catch(function () {});
+  }
   function socialBox() {
     var soc = item.social || {}, SOC = [["instagram", "fa-instagram", "Instagram", "#E1306C"], ["youtube", "fa-youtube", "YouTube", "#FF0000"], ["facebook", "fa-facebook-f", "Facebook", "#1877F2"], ["x", "fa-x-twitter", "X", "#000000"], ["threads", "fa-threads", "Threads", "#000000"], ["telegram", "fa-telegram", "Telegram", "#229ED9"], ["pinterest", "fa-pinterest-p", "Pinterest", "#E60023"], ["linkedin", "fa-linkedin-in", "LinkedIn", "#0A66C2"], ["bluesky", "fa-bluesky", "Bluesky", "#1185FE"], ["tumblr", "fa-tumblr", "Tumblr", "#36465D"], ["google", "fa-google", "Google", "#4285F4"]];
     // 3 Dec 2026 (Arun): until a flat has its own Google post, its Google icon opens our Google Business Profile.
     var soc0 = soc; soc = {}; for (var k0 in soc0) soc[k0] = soc0[k0]; if (!/^https:\/\//.test(soc.google || "")) soc.google = "https://www.google.com/maps/place/?q=place_id:ChIJb8AKtO0jDTkRE4GWvUA_n0I";
     var links = SOC.filter(function (k) { return /^https:\/\//.test(soc[k[0]] || ""); });
     if (!links.length) return "";
-    return '<section class="ffh" aria-label="This flat on social media"><h2>Jahan dekhoge, mujhe hi paoge.</h2><p>Yeh ghar har jagah hai. Tap karo, wahin milega.</p><div class="ffh-row">' +
-      links.map(function (k) { return '<a class="ffh-ic" href="' + esc(soc[k[0]]) + '" target="_blank" rel="noopener" aria-label="' + esc("This flat on " + k[2]) + '" title="' + esc(k[2]) + '" style="--c:' + k[3] + '"><i class="fa-brands ' + k[1] + '" aria-hidden="true"></i></a>'; }).join("") +
+    // 16 Dec 2026 (Arun "total only"): real views, filled in by seenCounts() from /assets/data/social-stats.json, shown
+    // only from 100 up: one total under the heading, and a number under an icon only when that platform has 100+.
+    return '<section class="ffh" aria-label="This flat on social media"><h2>Jahan dekhoge, mujhe hi paoge.</h2><p>Yeh ghar har jagah hai. Tap karo, wahin milega.</p><p class="ffh-seen" hidden></p><div class="ffh-row">' +
+      links.map(function (k) { return '<a data-p="' + k[0] + '" class="ffh-ic" href="' + esc(soc[k[0]]) + '" target="_blank" rel="noopener" aria-label="' + esc("This flat on " + k[2]) + '" title="' + esc(k[2]) + '" style="--c:' + k[3] + '"><i class="fa-brands ' + k[1] + '" aria-hidden="true"></i></a>'; }).join("") +
       "</div></section>";
   }
   root.innerHTML =
     '<nav class="ffp-crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>›</span><a href="' + esc(item.projectUrl) + '">' + esc(item.project) + '</a><span>›</span>' + esc(bhk + " BHK for " + (isLease ? "rent" : "sale")) + '</nav>' +
     '<div class="ffp-top"><div><span class="ffp-badge">' + (item.underConstruction ? 'Direct owner · under construction' : '✓ Verified by Family&amp;Flats' + (hasPhotos ? ' · real photos' : '')) + '</span><h1>' + esc(kind + " " + (isLease ? "for Rent" : "for Sale")) + '</h1><p class="ffp-proj">' + esc(item.project) + '</p><p class="ffp-loc">' + esc(item.location) + '</p></div>' + (item.story && (item.story.card || item.story.line) ? '<p class="ffp-voice side"><span class="ffp-voice-who">This flat says</span>“' + esc(item.story.card || item.story.line) + '”</p>' : "") + '</div>' +
-    (!hasPhotos && item.underConstruction ? '<div class="ffp-nophoto' + (vid ? ' hasvid' : '') + '">' + (vid ? '<video class="ffp-ucvid" controls playsinline preload="none" controlslist="nodownload noplaybackrate noremoteplayback" disablepictureinpicture oncontextmenu="return false" poster="' + esc(vid.poster || "") + '" src="' + esc(vid.src) + '"></video>' : '') + '<div><b>Under construction</b><p>A resale of a booking in a project still being built, so there are no flat photos yet. Ask us on WhatsApp for the floor plan, the payment plan and the possession details.</p><a class="ffp-btn wa" href="' + esc(waUc) + '" target="_blank" rel="noopener">Ask for the floor plan on WhatsApp</a></div></div>' :
+    (!hasPhotos && item.underConstruction ? '<div class="ffp-nophoto' + (vid ? ' hasvid' : '') + '">' + (vid ? '<video class="ffp-ucvid" controls playsinline preload="none" controlslist="nodownload noplaybackrate noremoteplayback" disablepictureinpicture oncontextmenu="return false" poster="' + esc(vid.poster || "") + '" src="' + esc(vid.src) + '"></video>' : '') + '<div><b>Under construction</b><p>' + (vid ? 'A resale of a booking in a project still being built. Watch the video for this flat\'s details; flat photos come when the tower is ready. Ask us on WhatsApp for the floor plan, the payment plan and the possession details.' : 'A resale of a booking in a project still being built, so there are no flat photos yet. Ask us on WhatsApp for the floor plan, the payment plan and the possession details.') + '</p><a class="ffp-btn wa" href="' + esc(waUc) + '" target="_blank" rel="noopener">Ask for the floor plan on WhatsApp</a></div></div>' :
     !hasPhotos ? '<div class="ffp-nophoto"><div><b>Photos on request</b><p>This flat is checked by Family&amp;Flats. Ask us and we share current photos or a video of the actual flat on WhatsApp.</p><a class="ffp-btn wa" href="' + esc(waPhotos) + '" target="_blank" rel="noopener">Request photos on WhatsApp</a></div></div>' :
     '<div class="ffp-gal land' + (item.story ? ' voice' : '') + (vid ? ' hasvid' : '') + '"><div class="ffp-stage' + (item.photoFit === "whole" ? ' whole' : '') + '"><img id="ffp-main" alt="">' + (vid ? '<video id="ffp-video" playsinline preload="none" controlslist="nodownload noplaybackrate noremoteplayback" disablepictureinpicture oncontextmenu="return false" poster="' + esc(vid.poster || "") + '" hidden></video><button type="button" class="ffp-vstart" id="ffp-vstart" aria-label="Play the video of this flat" hidden><span class="ffp-vplay big" aria-hidden="true"></span></button><span class="ffp-vtag" id="ffp-vtag" hidden>Video</span><button type="button" class="ffp-vback" id="ffp-vback" aria-label="Back to the video of this flat" hidden><span aria-hidden="true">▶</span> Video</button>' : "") + ''+'<span class="ffp-acts"><button type="button" class="ffp-act" id="ffp-like" aria-label="Save this flat" aria-pressed="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-4.4-9.3-9A5.4 5.4 0 0 1 12 6a5.4 5.4 0 0 1 9.3 6c-2.3 4.6-9.3 9-9.3 9z"/></svg></button><button type="button" class="ffp-act" id="ffp-share" aria-label="Share this flat"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg></button></span>'+'<button class="ffp-arrow prev" aria-label="Previous photo">‹</button><button class="ffp-arrow next" aria-label="Next photo">›</button><span class="ffp-cap" id="ffp-cap"></span><span class="ffp-count" id="ffp-count"></span></div>' +
     '<div class="ffp-thumbs">' + thumbsHtml() + '</div></div>') +
@@ -118,6 +136,7 @@
   // Family&Flats it was opened, how many photos were seen, whether the price came into view and whether Enquire or
   // Call was tapped. Only a random id kept in this browser is sent; never a name, number or contacts.
   // Client links: /f/<ref>-<code> and (T0200) /rent|buy/<flat>-<ref>-<code>. linkM[1] = Property ID, linkM[2] = code.
+  try { if (typeof document !== "undefined" && document.querySelector) seenCounts(root); } catch (e) { /* prerender */ }
   var linkPath = (typeof location !== "undefined" && location.pathname) || "";
   var linkM = linkPath.match(/^\/f\/(\d{5})-([a-z0-9]{4,8})\/?$/) || linkPath.match(/^\/(?:rent|buy)\/[a-z0-9-]+-(\d{5})-([a-z0-9]{4,8})\/?$/) || [];
   var track = function () {};
