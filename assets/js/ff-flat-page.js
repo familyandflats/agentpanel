@@ -137,6 +137,16 @@
   // Call was tapped. Only a random id kept in this browser is sent; never a name, number or contacts.
   // Client links: /f/<ref>-<code> and (T0200) /rent|buy/<flat>-<ref>-<code>. linkM[1] = Property ID, linkM[2] = code.
   try { if (typeof document !== "undefined" && document.querySelector) seenCounts(root); } catch (e) { /* prerender */ }
+  // 16 Dec 2026 (Arun): every visit to a flat page is counted once per browser per day, with ?src= (st-<name> = that
+  // person's WhatsApp Status link), for the owner dashboard. Only a random id made by this browser is sent.
+  try {
+    if (typeof navigator !== "undefined" && navigator.sendBeacon && !navigator.webdriver && item.id) {
+      var vdev = "";
+      try { vdev = localStorage.getItem("ff_dev") || ""; if (!vdev) { vdev = ((window.crypto && crypto.randomUUID) ? crypto.randomUUID() : Date.now().toString(36) + Math.random().toString(36).slice(2)).replace(/[^A-Za-z0-9_-]/g, "").slice(0, 32); localStorage.setItem("ff_dev", vdev); } } catch (e) { vdev = ""; }
+      var vsrc = ((location.search.match(/[?&]src=([a-z0-9-]{1,24})/i) || [])[1] || "").toLowerCase();
+      if (vdev.length >= 8) navigator.sendBeacon("/api/integrations/page-visit", new Blob([JSON.stringify({ i: item.id, s: vsrc, d: vdev })], { type: "application/json" }));
+    }
+  } catch (e) { /* never break the page */ }
   var linkPath = (typeof location !== "undefined" && location.pathname) || "";
   var linkM = linkPath.match(/^\/f\/(\d{5})-([a-z0-9]{4,8})\/?$/) || linkPath.match(/^\/(?:rent|buy)\/[a-z0-9-]+-(\d{5})-([a-z0-9]{4,8})\/?$/) || [];
   var track = function () {};
