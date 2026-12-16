@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-15T03:16+05:30",
+ "updatedAt": "2026-12-16T06:19+05:30",
  "source": "Nightly promotion robot (ops/promo/collect.py): Search Console 28 days + post numbers from YouTube, Instagram, Facebook, Threads",
  "flats": {
   "FF-IVV-SALE-002": {
    "mark": "amber",
    "name": "Victory Valley",
    "label": "Watch",
-   "reason": "No Google views yet · 26 days",
+   "reason": "No Google views yet · 27 days",
    "handles": {
     "youtube": "g",
     "instagram": "a",
@@ -44,7 +44,7 @@
    "mark": "amber",
    "name": "Princeton",
    "label": "Watch",
-   "reason": "No Google views yet · 26 days",
+   "reason": "No Google views yet · 27 days",
    "handles": {
     "youtube": "a",
     "instagram": "a",
@@ -63,7 +63,7 @@
    "mark": "amber",
    "name": "Corridors",
    "label": "Watch",
-   "reason": "No Google views yet · 26 days",
+   "reason": "No Google views yet · 27 days",
    "handles": {
     "youtube": "a",
     "instagram": "a",
@@ -82,7 +82,7 @@
    "mark": "amber",
    "name": "Grand Arch",
    "label": "Watch",
-   "reason": "No Google views yet · 15 days",
+   "reason": "No Google views yet · 16 days",
    "handles": {
     "youtube": "a",
     "instagram": "a",
@@ -101,10 +101,10 @@
    "mark": "amber",
    "name": "Luminare",
    "label": "Watch",
-   "reason": "New · waiting for Google (3 days)",
+   "reason": "New · waiting for Google (4 days)",
    "handles": {
     "youtube": "g",
-    "instagram": "a",
+    "instagram": "g",
     "facebook": "a",
     "x": "x",
     "threads": "a",
@@ -120,7 +120,7 @@
    "mark": "amber",
    "name": "Enclave",
    "label": "Watch",
-   "reason": "New · waiting for Google (3 days)",
+   "reason": "New · waiting for Google (4 days)",
    "handles": {
     "youtube": "g",
     "instagram": "g",
@@ -139,7 +139,7 @@
    "mark": "amber",
    "name": "Palm Drive",
    "label": "Watch",
-   "reason": "New · waiting for Google (2 days)",
+   "reason": "New · waiting for Google (3 days)",
    "handles": {
     "youtube": "g",
     "instagram": "a",
@@ -153,13 +153,32 @@
     "tumblr": "x",
     "google": "x"
    }
+  },
+  "FF-SWA-SALE-A14267": {
+   "mark": "amber",
+   "name": "SmartWorld Sky Arc",
+   "label": "Watch",
+   "reason": "New · waiting for Google (0 days)",
+   "handles": {
+    "youtube": "a",
+    "instagram": "g",
+    "facebook": "a",
+    "x": "x",
+    "threads": "a",
+    "telegram": "x",
+    "pinterest": "x",
+    "linkedin": "x",
+    "bluesky": "x",
+    "tumblr": "x",
+    "google": "x"
+   }
   }
  },
  "totals": {
-  "live": 8,
+  "live": 9,
   "onGoogle": 1,
-  "igViews": 582,
-  "ytViews": 947,
+  "igViews": 728,
+  "ytViews": 969,
   "enquiries": null,
   "autoFixed": null
  },
