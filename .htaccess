@@ -114,6 +114,12 @@ RewriteRule ^blog-([0-9A-Za-z-]+)$ /content/blogs/blog-$1.html [L]
 RewriteRule ^news-([0-9A-Za-z-]+)$ /content/news/news-$1.html [L]
 
 <IfModule mod_headers.c>
+  # Blogs and news: keep pages for visitors, keep them out of Google (Arun 2026-12-17)
+  <If "%{REQUEST_URI} =~ m#^/(content/(blogs|news)(/|$)|blogs\.html$|news\.html$|blog-|news-)#">
+    Header always set X-Robots-Tag "noindex, follow"
+  </If>
+</IfModule>
+<IfModule mod_headers.c>
   # Pages, CSS and JS: browser must re-check every visit, so updates show at once (2026-11-09)
   <FilesMatch "\.(html|htm|js|css|json|xml|txt)$">
     Header set Cache-Control "no-cache, must-revalidate"
