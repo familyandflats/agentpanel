@@ -9,7 +9,7 @@ function ff_allowed_path(string $path): bool {
     $top = [
         '_next','access-denied','access','account','agent','ai-operating-model','ai-organization',
         'architecture-audit','architecture-truth','auth','business-control-autopilot',
-        'chief-of-staff','client-property','client','communication-autopilot','dashboard',
+        'chief-of-staff','client-property','client','communication-autopilot','dashboard','deal-sheet',
         'data-foundation','data-readiness','employee','enterprise-direction','enterprise-intelligence',
         'execution-centre','field','field-admin','founder','founder-command','governance',
         'integration-readiness','inventory-autopilot','journey','login','mission-control','my-account',
