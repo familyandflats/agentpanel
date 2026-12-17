@@ -61,6 +61,7 @@
     "signature-global-city": "Signature Global City",
     "silverglades-legacy": "Silverglades Legacy",
     "smart-world-orchard": "SmartWorld Orchard",
+    "smart-world-sky-arc": "SmartWorld Sky Arc",
     "smart-world-the-edition": "SmartWorld The Edition",
     "tarc-ishva": "TARC Ishva",
     "tata-raisina-residency": "TATA Raisina Residency",
