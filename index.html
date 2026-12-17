@@ -26,7 +26,7 @@
 <link rel="stylesheet" href="/assets/css/typography.css?v=home-v2">
 <link rel="stylesheet" href="/assets/css/header.css?v=header-standard-20260925a">
 <link rel="stylesheet" href="/assets/css/footer.css?v=t0195">
-<link rel="stylesheet" href="/assets/css/home-b.css?v=145a72a0">
+<link rel="stylesheet" href="/assets/css/home-b.css?v=series-s1e1">
 <link rel="preload" as="image" href="/projects/ireovictoryvalley/images/ff-vv-ov-03.jpg" imagesrcset="/projects/ireovictoryvalley/images/ff-vv-ov-03-800.jpg 800w, /projects/ireovictoryvalley/images/ff-vv-ov-03-1200.jpg 1200w, /projects/ireovictoryvalley/images/ff-vv-ov-03.jpg 1600w" imagesizes="100vw">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Family&amp;Flats">
@@ -91,6 +91,28 @@
       <p class="hb-popular">Popular: <a href="/projects/ireo-victory-valley/">IREO Victory Valley</a><a href="/projects/mahindra-luminare/">Mahindra Luminare</a><a href="/projects/ireo-skyon/">IREO Skyon</a><a href="/luxury-flats-for-rent-golf-course-road/">Luxury rentals ₹50K+</a><a href="/locations/golf-course-extension-road-gurugram/">Golf Course Extension Road</a></p>
     </div>
     <p class="hb-credit">IREO Victory Valley, Sector 67</p>
+  </section>
+
+  <!-- 1b. Our series (Arun 17 Dec 2026: "highlighted always on the main page"); newest episode first -->
+  <section class="hb-series" aria-labelledby="hb-series-h">
+    <div class="hb-wrap hb-series-in">
+      <div class="hb-series-video">
+        <video id="hb-series-vid" controls playsinline muted preload="none" poster="/assets/video/series/s1e1-poster.jpg" width="720" height="1280" aria-label="Season 1: Mandates, Episode 1, Ek Flat Do Raaste (2:58, Hinglish with subtitles)">
+          <source src="/assets/video/series/s1e1-ek-flat-do-raaste.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="hb-series-txt">
+        <p class="hb-eyebrow gold">Our infotainment series</p>
+        <h2 id="hb-series-h">Season 1: Mandates</h2>
+        <p class="hb-series-ep"><span>Episode 1</span> Ek Flat, Do Raaste <span class="hb-series-len">2:58</span></p>
+        <p class="hb-series-lead">Two neighbours, the same 3 BHK. Sharma ji gives his flat to ten agents; Mehta ji gives one agent an exclusive mandate. Both flats sell. Watch whose way is easier.</p>
+        <p class="hb-series-next">Next episode: the most common fears owners have about an exclusive mandate.</p>
+        <div class="hb-series-cta">
+          <a class="hb-btn light" href="https://www.instagram.com/family_and_flats/" target="_blank" rel="noopener"><i class="fa-brands fa-instagram" aria-hidden="true"></i>&nbsp; Follow the series</a>
+          <a class="hb-btn ghost-light" href="https://wa.me/919319305800" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i>&nbsp; +91 93193 05800</a>
+        </div>
+      </div>
+    </div>
   </section>
 
   <!-- 2. Trust -->
@@ -327,5 +349,12 @@
 <script src="/assets/data/listings.js?v=42890db9"></script>
 <script src="/assets/js/main.js?v=home-v2"></script>
 <script src="/assets/js/home-b.js?v=31440705"></script>
+<script>
+/* Series strip: plays muted while on screen, pauses when scrolled away; sound with the player's own button. */
+(function(){var v=document.getElementById('hb-series-vid');if(!v||!('IntersectionObserver' in window))return;
+var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting&&x.intersectionRatio>=.5){if(v.paused&&!v.dataset.userPaused){v.play().catch(function(){})}}else if(!v.paused){v.pause()}})},{threshold:[0,.5]});
+v.addEventListener('pause',function(){if(document.visibilityState==='visible'&&v.getBoundingClientRect().top<innerHeight&&v.getBoundingClientRect().bottom>0&&!v.ended)v.dataset.userPaused='1'});
+v.addEventListener('play',function(){delete v.dataset.userPaused});io.observe(v)})();
+</script>
 </body>
 </html>
