@@ -89,7 +89,11 @@
     var n = (i.gallery || [i.image]).filter(Boolean).length, size = num(i.size), name = label(i) + " in " + i.project;
     var vid = i.social && /^https:\/\//.test(i.social.youtube || "");
     return '<article class="hb-vcard"><a class="hb-vlink" href="' + esc(i.detailUrl) + '" aria-label="' + esc(name + ", " + price(i)) + '"></a>' +
-      '<div class="hb-vphoto' + (cardLine(i) ? " voice" : "") + '"><img src="' + esc(i.image) + '" alt="' + esc(name) + '" loading="lazy">' +
+      // 17 Dec 2026 (Arun 10:28 "video not showing on this card"): a flat with no photos but its own video (under
+      // construction, e.g. SmartWorld Sky Arc 14267) plays that video in the card, muted, like the flat page does.
+      '<div class="hb-vphoto' + (cardLine(i) ? " voice" : "") + '">' + (!i.image && i.video && i.video.src
+        ? '<video src="' + esc(i.video.src) + '"' + (i.video.poster ? ' poster="' + esc(i.video.poster) + '"' : "") + ' muted autoplay loop playsinline preload="metadata" aria-label="' + esc("Video of " + name) + '"></video>'
+        : '<img src="' + esc(i.image) + '" alt="' + esc(name) + '" loading="lazy">') +
       (cardLine(i) ? '<p class="hb-vline">' + esc(cardLine(i)) + "</p>" : "") +
       // 30 Nov 2026 (Arun): one row, in this order: Verified, Google reviews, Video, Photos
       '<div class="hb-vbadges"><span class="hb-badge">Verified</span>' +
