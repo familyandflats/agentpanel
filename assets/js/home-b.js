@@ -85,6 +85,15 @@
     var st = i.story || {}; if (st.card) return st.card;
     var m = String(st.line || "").match(/^[^.?!]+[.?!]/); return m ? m[0] : "";
   }
+  // 17 Dec 2026 (Arun 10:41): the flat page's "Seen N times across our pages" line also on the home card (same numbers,
+  // assets/data/social-stats.json; shown from 100 views, like the flat page).
+  var STATS = null;
+  function seenLine(i) {
+    var st = STATS && STATS[i.id];
+    if (!st || !(st.total >= 100)) return "";
+    var v = st.total, t = v >= 100000 ? (v / 100000).toFixed(1).replace(/\.0$/, "") + "L" : v >= 1000 ? (v / 1000).toFixed(1).replace(/\.0$/, "") + "k" : Number(v).toLocaleString("en-IN");
+    return '<p class="hb-seen">Seen ' + esc(t) + " times across our pages</p>";
+  }
   function card(i) {
     var n = (i.gallery || [i.image]).filter(Boolean).length, size = num(i.size), name = label(i) + " in " + i.project;
     var vid = i.social && /^https:\/\//.test(i.social.youtube || "");
@@ -101,7 +110,7 @@
       (vid ? '<a class="hb-vid" href="' + esc(i.detailUrl) + '#video" aria-label="Watch the video of ' + esc(name) + '"><span class="t">Video</span></a>' : "") +
       (n > 1 ? '<a class="hb-count" href="' + esc(i.detailUrl) + '#photos" aria-label="See all ' + n + ' photos of ' + esc(name) + '"><i class="fa-solid fa-camera" aria-hidden="true"></i>' + n + '<span class="t">photos</span></a>' : "") + "</div></div>" +
       '<div class="hb-vbody"><div class="hb-vprice">' + esc(price(i)) + "</div><h3>" + esc(label(i)) + (size ? " · " + esc(size.toLocaleString("en-IN")) + " sq ft" : "") + "</h3>" +
-      "<p>" + esc([i.project, i.floor, i.furnishing].filter(Boolean).join(" · ")) + "</p>" + socialRow(i) + "</div></article>";
+      "<p>" + esc([i.project, i.floor, i.furnishing].filter(Boolean).join(" · ")) + "</p>" + seenLine(i) + socialRow(i) + "</div></article>";
   }
   function draw(type) {
     if (!grid) return;
@@ -154,6 +163,11 @@
   }
   $$("[data-vtype]").forEach(function (b) { b.addEventListener("click", function () { seg(b.parentNode, b); draw(b.getAttribute("data-vtype")); }); });
   draw("Sale");
+  if (window.fetch) fetch("/assets/data/social-stats.json", { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : null; }).then(function (all) {
+    if (!all) return; STATS = all;
+    var on = $$("[data-vtype]").filter(function (b) { return b.classList.contains("on") || b.getAttribute("aria-pressed") === "true" || b.getAttribute("aria-selected") === "true"; })[0];
+    draw(on ? on.getAttribute("data-vtype") : "Sale");
+  }).catch(function () {});
 
   // 30 Nov 2026 (Arun): Google reviews section (real reviews from our Google Business Profile)
   var rv = document.getElementById("hb-reviews");
