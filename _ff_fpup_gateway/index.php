@@ -12,10 +12,10 @@ function ff_allowed_path(string $path): bool {
         'chief-of-staff','client-property','client','communication-autopilot','dashboard',
         'data-foundation','data-readiness','employee','enterprise-direction','enterprise-intelligence',
         'execution-centre','field','field-admin','founder','founder-command','governance',
-        'integration-readiness','inventory-autopilot','journey','login','mission-control',
+        'integration-readiness','inventory-autopilot','journey','login','mission-control','my-account',
         'operating-systems','operational-adoption','operations-documentation-autopilot',
-        'os','owner','platform-control','post-property','post-requirement','production-platform',
-        'property-submission','release-assurance','revenue-engine','security-access',
+        'os','owner','platform-control','post-property','post-requirement','production-platform','register',
+        'property-submission','release-assurance','revenue-engine','security-access','staff-login',
         'verify-whatsapp','website-publication','workflow-validation','workspace'
     ];
     $api = ['account','auth','property-intake','field-media','local-auth','health','publication','employee','integrations','founder'];
