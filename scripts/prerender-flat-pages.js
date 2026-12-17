@@ -101,12 +101,18 @@ for (const item of all) {
   const projUrl = SITE + (item.projectUrl || "/projects/ireo-victory-valley/");
   const pageUrl = SITE + item.detailUrl;
   const imgs = (item.gallery || [item.image]).filter(Boolean).slice(0, 6).map((u) => SITE + u);
+  // 17 Dec 2026 (Head of SEO): the BHK step only where that page exists (today IREO Victory Valley); elsewhere it named
+  // a page that answers 404 (e.g. /projects/mahindra-luminare/3-bhk-for-rent/).
+  const bhkPath = `${new URL(projUrl).pathname}${bhkSlug}/`;
+  const hasBhkPage = fs.existsSync(path.join(ROOT, bhkPath, "index.html"));
+  const crumbs = [
+    { name: "Home", item: SITE + "/" },
+    { name: item.project, item: projUrl },
+    ...(hasBhkPage ? [{ name: `${pent ? "Penthouse" : num(item.bhk) + " BHK"} for ${word}`, item: SITE + bhkPath }] : []),
+    { name: title, item: pageUrl },
+  ];
   const ld = [
-    { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: SITE + "/" },
-      { "@type": "ListItem", position: 2, name: item.project, item: projUrl },
-      { "@type": "ListItem", position: 3, name: `${pent ? "Penthouse" : num(item.bhk) + " BHK"} for ${word}`, item: `${projUrl}${bhkSlug}/` },
-      { "@type": "ListItem", position: 4, name: title, item: pageUrl } ] },
+    { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: crumbs.map((c, i) => ({ "@type": "ListItem", position: i + 1, name: c.name, item: c.item })) },
     { "@context": "https://schema.org", "@type": "RealEstateListing", name: title, url: pageUrl, image: imgs,
       about: { "@type": "Apartment", name: `${label} in ${item.project}`, numberOfRooms: num(item.bhk) || undefined,
         floorSize: size ? { "@type": "QuantitativeValue", value: size, unitCode: "FTK" } : undefined,
