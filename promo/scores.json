@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-16T21:12+05:30",
+ "updatedAt": "2026-12-17T11:51+05:30",
  "source": "Nightly promotion robot (ops/promo/collect.py): Search Console 28 days + post numbers from YouTube, Instagram, Facebook, Threads",
  "flats": {
   "FF-IVV-SALE-002": {
    "mark": "amber",
    "name": "Victory Valley",
    "label": "Watch",
-   "reason": "No Google views yet · 27 days",
+   "reason": "No Google views yet · 28 days",
    "handles": {
     "youtube": "g",
     "instagram": "a",
@@ -63,10 +63,10 @@
    "mark": "amber",
    "name": "Corridors",
    "label": "Watch",
-   "reason": "No Google views yet · 27 days",
+   "reason": "No Google views yet · 28 days",
    "handles": {
     "youtube": "a",
-    "instagram": "a",
+    "instagram": "g",
     "facebook": "a",
     "x": "x",
     "threads": "a",
@@ -82,7 +82,7 @@
    "mark": "amber",
    "name": "Grand Arch",
    "label": "Watch",
-   "reason": "No Google views yet · 16 days",
+   "reason": "No Google views yet · 17 days",
    "handles": {
     "youtube": "a",
     "instagram": "a",
@@ -162,7 +162,7 @@
    "handles": {
     "youtube": "a",
     "instagram": "g",
-    "facebook": "a",
+    "facebook": "x",
     "x": "x",
     "threads": "a",
     "telegram": "x",
@@ -177,8 +177,8 @@
  "totals": {
   "live": 9,
   "onGoogle": 1,
-  "igViews": 1023,
-  "ytViews": 972,
+  "igViews": 1069,
+  "ytViews": 979,
   "enquiries": null,
   "autoFixed": null
  },
