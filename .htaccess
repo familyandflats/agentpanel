@@ -27,6 +27,9 @@ RewriteRule ^projects/[^/]+/thank-you\.php$ /thank-you/ [R=301,L]
 
 # Phase 4A URL governance aliases
 RewriteRule ^projects/ireovictoryvalley/?$ /projects/ireo-victory-valley/ [R=301,L]
+# 17 Dec 2026 (Head of SEO): old BHK pages left on the server under the old folder name compete with the real ones on Google
+RewriteRule ^projects/ireovictoryvalley/([234]-bhk-for-sale|[2345]-bhk-for-rent)(/.*)?$ /projects/ireo-victory-valley/$1/ [R=301,L]
+RewriteRule ^projects/ireovictoryvalley/5-bhk-for-sale(/.*)?$ /projects/ireo-victory-valley/ [R=301,L]
 RewriteRule ^projects/detail\.html$ /projects/ireo-skyon/ [R=301,L]
 RewriteRule ^project\.html$ /projects/ireo-skyon/ [R=301,L]
 RewriteRule ^project-detail\.html$ /projects/ireo-skyon/ [R=301,L]
