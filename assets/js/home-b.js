@@ -92,7 +92,8 @@
     var st = STATS && STATS[i.id];
     if (!st || !(st.total >= 100)) return "";
     var v = st.total, t = v >= 100000 ? (v / 100000).toFixed(1).replace(/\.0$/, "") + "L" : v >= 1000 ? (v / 1000).toFixed(1).replace(/\.0$/, "") + "k" : Number(v).toLocaleString("en-IN");
-    return '<p class="hb-seen">Seen ' + esc(t) + " times across our pages</p>";
+    // 18 Dec 2026 (Arun 14:57 "build the weekly growth tag"): "+N this week" only from 20 up.
+    return '<p class="hb-seen">Seen ' + esc(t) + " times across our pages" + (st.week >= 20 ? ' <span class="hb-week">+' + esc(Number(st.week).toLocaleString("en-IN")) + " this week</span>" : "") + "</p>";
   }
   function card(i) {
     var n = (i.gallery || [i.image]).filter(Boolean).length, size = num(i.size), name = label(i) + " in " + i.project;
@@ -169,7 +170,7 @@
     var sh = document.getElementById("hb-series-share"), ep = all.S1E1;
     if (sh && ep && ep.total > Number(sh.getAttribute("data-seen") || 0)) {
       var v = ep.total, t = v >= 100000 ? (v / 100000).toFixed(1).replace(/\.0$/, "") + "L" : v >= 1000 ? (v / 1000).toFixed(1).replace(/\.0$/, "") + "k" : Number(v).toLocaleString("en-IN");
-      var ln = sh.querySelector(".hb-seen"); if (ln) ln.textContent = "Seen " + t + " times across our pages";
+      var ln = sh.querySelector(".hb-seen"); if (ln) ln.innerHTML = "Seen " + esc(t) + " times across our pages" + (ep.week >= 20 ? ' <span class="hb-week">+' + esc(Number(ep.week).toLocaleString("en-IN")) + " this week</span>" : "");
     }
     var on = $$("[data-vtype]").filter(function (b) { return b.classList.contains("on") || b.getAttribute("aria-pressed") === "true" || b.getAttribute("aria-selected") === "true"; })[0];
     draw(on ? on.getAttribute("data-vtype") : "Sale");

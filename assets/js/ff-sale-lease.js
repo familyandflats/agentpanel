@@ -86,7 +86,9 @@
       var st = all[c.getAttribute("data-id")], el = c.querySelector(".sl-seen");
       if (!el || !st || !(st.total >= 100)) return;
       var v = st.total, t = v >= 100000 ? (v / 100000).toFixed(1).replace(/\.0$/, "") + "L" : v >= 1000 ? (v / 1000).toFixed(1).replace(/\.0$/, "") + "k" : Number(v).toLocaleString("en-IN");
-      el.textContent = "Seen " + t + " times across our pages"; el.hidden = false;
+      el.textContent = "Seen " + t + " times across our pages";
+      if (st.week >= 20) { var w = document.createElement("span"); w.className = "sl-week"; w.textContent = "+" + Number(st.week).toLocaleString("en-IN") + " this week"; el.appendChild(document.createTextNode(" ")); el.appendChild(w); }
+      el.hidden = false;
     });
   }).catch(function () {});
 })();

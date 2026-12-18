@@ -289,3 +289,4 @@
 /* 18 Dec 2026 (Arun 14:52): all 11 icons in one row on the home flat cards too */
 .hb-vcard .hb-soc{gap:3px}.hb-vcard .hb-soc a{width:26px;height:26px;font-size:12px}
 @media (max-width:640px){.hb-vcard .hb-soc{gap:2px}.hb-vcard .hb-soc a{width:24px;height:24px;font-size:11px}}
+.hb-week{display:inline-block;margin-left:4px;padding:1px 7px;border-radius:999px;background:#DCFCE7;color:#166534;font-size:12px;font-weight:700;white-space:nowrap}

@@ -97,3 +97,4 @@
 .sl-soc a:hover{border-color:#0B1B33}
 .sl-soc .fa-youtube{color:#c4302b}.sl-soc .fa-instagram{color:#c13584}.sl-soc .fa-facebook{color:#1877f2}.sl-soc .fa-x-twitter,.sl-soc .fa-threads{color:#000}.sl-soc .fa-telegram{color:#229ED9}.sl-soc .fa-pinterest{color:#E60023}.sl-soc .fa-linkedin{color:#0A66C2}.sl-soc .fa-bluesky{color:#1185FE}.sl-soc .fa-tumblr{color:#36465D}.sl-soc .fa-google{color:#4285F4}
 @media (max-width:640px){.sl-soc{gap:2px}.sl-soc a{width:24px;height:24px;font-size:11px}}
+.sl-week{display:inline-block;padding:1px 7px;border-radius:999px;background:#DCFCE7;color:#166534;font-size:12px;font-weight:700;white-space:nowrap}
