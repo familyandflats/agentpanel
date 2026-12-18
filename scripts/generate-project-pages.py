@@ -35,6 +35,19 @@ _vv = open(os.path.join(ROOT, 'projects/ireo-victory-valley/index.html'), encodi
 VV_STYLES = '\n'.join(re.findall(r'<style[^>]*>.*?</style>', _vv.split('</head>')[0], re.S))
 
 
+def fit_desc(d, n=160):
+    """SEO 18 Dec 2026: Google shows about 160 characters. Never cut a word in half (the old [:160] left
+    "photos before you v", "verified by Fam"): keep whole sentences that fit, else stop at the last whole word."""
+    d = d.strip()
+    if len(d) <= n:
+        return d
+    cut = d[:n]
+    end = cut.rfind('. ')
+    if end >= 90:
+        return d[:end + 1].strip()
+    return cut[:cut.rfind(' ')].rstrip(' ,;:-\u2013&') + '.'
+
+
 def road_projects():
     """sector -> [(url, name, meta, img)] from the Golf Course Extension Road page."""
     s = open(os.path.join(ROOT, 'locations/golf-course-extension-road-gurugram/index.html'), encoding='utf-8').read()
@@ -334,7 +347,7 @@ def page(slug, P, road):
         if len(title) > 60:
             title = f'{name} Sector {sector} | Family&Flats'
     desc = f"{name}, Sector {sector}, {road_name}, Gurgaon: {bhk_text(P['bhk'])} {P.get('kind') or ''}{', ' + stage[0].lower() if stage else ''}. Checked with owners, photos before you visit."
-    desc = re.sub(r'\s+', ' ', P.get('desc') or desc)[:160]
+    desc = fit_desc(re.sub(r'\s+', ' ', P.get('desc') or desc))
     title = P.get('title') or title
     pills = ''.join([f'<li class="{stage[1]}">{E(stage[0])}</li>'] if stage else []) + ''.join(f'<li>{E(p)}</li>' for p in P['pills'] if p)
     near = nearby(slug, sector, road) if on_gce else []
