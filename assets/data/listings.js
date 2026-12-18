@@ -378,6 +378,29 @@ window.FF_LISTINGS = [
     availability: "Under construction",
     underConstruction: true,
     photoCount: 0
+  },
+  {
+    id: "FF-TL-RENT-A14269",
+    wa: "919319305800",
+    bhk: "3 BHK",
+    ref: "14269",
+    size: "1,800 Sq. Ft.",
+    type: "Lease",
+    floor: "",
+    price: "Rs. 70,000/month",
+    title: "3 BHK Flat for Rent in Tulip Leaf",
+    status: "Verified",
+    project: "Tulip Leaf",
+    location: "Sector 69, Golf Course Extension Road, Gurugram",
+    detailUrl: "/rent/tulip-leaf-3-bhk-14269",
+    priceNote: "Including maintenance. Confirm before visit.",
+    furnishing: "Semi Furnished",
+    highlights: ["3 BHK", "Semi Furnished", "About 1,800 sq. ft.", "2 car parkings", "Available from 1 January"],
+    projectUrl: "/projects/tulip-leaf/",
+    description: "A 3 BHK for rent in Tulip Leaf, Sector 69, Golf Course Extension Road, Gurugram. Semi Furnished. About 1,800 sq. ft. Available from 1 January. 2 car parkings.",
+    projectSlug: "tulip-leaf",
+    availability: "1 January",
+    photoCount: 0
   }
 ];
 
