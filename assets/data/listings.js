@@ -381,8 +381,8 @@ window.FF_LISTINGS = [
   },
   {
     id: "FF-TL-RENT-A14269",
-    story: {"card":"Main 3 BHK hoon, 1800 sqft.","labels":["Living room","Living room","Bedroom","Bedroom","Bedroom","Bathroom","Entrance"],"hook":{"label":"Badi family ke liye","text":"3 BHK mein sabke liye apni jagah, aur living room mein family movie nights ka full scope. Semi-furnished set up se bas apne style ka touch dena baki hai."}},
-    captions: ["Do blue sofas aur ek coffee table.","Wall-mounted TV ke saath corner sofa.","Blue-grey wardrobe aur bed hai.","Brown bed, wooden floor aur curtains.","Aur ek angle se bed aur wardrobe.","Brown marble wall tiles dikh rahe hain.","Brown wooden main door, decorated entrance."],
+    story: {"card":"Main 3 BHK hoon, 1800 sqft.","labels":["Living room","Living room","Bedroom","Bedroom","Bedroom","Bathroom"],"hook":{"label":"Badi family ke liye","text":"3 BHK mein sabke liye apni jagah, aur living room mein family movie nights ka full scope. Semi-furnished set up se bas apne style ka touch dena baki hai."}},
+    captions: ["Do blue sofas aur ek coffee table.","Wall-mounted TV ke saath corner sofa.","Blue-grey wardrobe aur bed hai.","Brown bed, wooden floor aur curtains.","Aur ek angle se bed aur wardrobe.","Brown marble wall tiles dikh rahe hain."],
     wa: "919319305800",
     bhk: "3 BHK",
     ref: "14269",
@@ -391,7 +391,7 @@ window.FF_LISTINGS = [
     floor: "",
     price: "Rs. 70,000/month",
     image: "/projects/tulip-leaf/images/14269-v1-01-wm2.jpg",
-    photoCount: 7,
+    photoCount: 6,
     gallery: [
       "/projects/tulip-leaf/images/14269-v1-01-wm2.jpg",
       "/projects/tulip-leaf/images/14269-v1-02-wm2.jpg",
@@ -399,7 +399,6 @@ window.FF_LISTINGS = [
       "/projects/tulip-leaf/images/14269-v1-04-r1-wm2.jpg",
       "/projects/tulip-leaf/images/14269-v1-05-r1-wm2.jpg",
       "/projects/tulip-leaf/images/14269-v1-06-r1-wm2.jpg",
-      "/projects/tulip-leaf/images/14269-v1-07-wm2.jpg",
     ],
     title: "3 BHK Flat for Rent in Tulip Leaf",
     status: "Verified",
