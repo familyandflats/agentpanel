@@ -129,10 +129,20 @@ function page(sale) {
   const withHomes = new Set(comms.map((c) => COMM[c].url));
   const others = roadProjects().filter((p) => !withHomes.has(p.url));
 
-  const vcard = (v) => `<a class="sl-vcard" href="${esc(v.detailUrl)}" data-c="${v.projectSlug === "ireovictoryvalley" ? "ireo-victory-valley" : esc(v.projectSlug)}" data-k="flat" data-b="${parseInt(v.bhk, 10) || ""}" data-ps="${Math.round(toRupees(v.price))}">
+  // 18 Dec 2026 (Arun 14:52 "this fix to be applied on sale/lease tabs cards also"): each card carries the same
+  // "Seen N times across our pages" line and 11 social icons as the home page cards. The card is no longer one big link
+  // (a link cannot hold the icon links); a cover link over the card keeps the whole card clickable.
+  const SOC = [["youtube", "fa-youtube", "YouTube"], ["instagram", "fa-instagram", "Instagram"], ["facebook", "fa-facebook", "Facebook"], ["x", "fa-x-twitter", "X"], ["threads", "fa-threads", "Threads"], ["telegram", "fa-telegram", "Telegram"], ["pinterest", "fa-pinterest", "Pinterest"], ["linkedin", "fa-linkedin", "LinkedIn"], ["bluesky", "fa-bluesky", "Bluesky"], ["tumblr", "fa-tumblr", "Tumblr"], ["google", "fa-google", "Google"]];
+  const socRow = (v) => {
+    const s = Object.assign({}, v.social || {});
+    if (!/^https:\/\//.test(s.google || "")) s.google = "https://www.google.com/maps/place/?q=place_id:ChIJb8AKtO0jDTkRE4GWvUA_n0I";
+    const links = SOC.filter((k) => /^https:\/\//.test(s[k[0]] || ""));
+    return links.length ? `<span class="sl-soc" aria-label="This flat on social media">${links.map((k) => `<a href="${esc(s[k[0]])}" target="_blank" rel="noopener" aria-label="${esc(String(v.bhk) + " in " + v.project + " on " + k[2])}"><i class="fa-brands ${k[1]}" aria-hidden="true"></i></a>`).join("")}</span>` : "";
+  };
+  const vcard = (v) => `<div class="sl-vcard" data-id="${esc(v.id)}" data-c="${v.projectSlug === "ireovictoryvalley" ? "ireo-victory-valley" : esc(v.projectSlug)}" data-k="flat" data-b="${parseInt(v.bhk, 10) || ""}" data-ps="${Math.round(toRupees(v.price))}"><a class="sl-vcover" href="${esc(v.detailUrl)}" aria-label="${esc(v.title)}"></a>
 <span class="sl-vphoto">${v.image ? `<img src="${esc(v.image)}" alt="${esc(v.title)}" width="800" height="600" loading="lazy">` : v.video && v.video.poster ? `<img class="sl-vposter" src="${esc(v.video.poster)}" alt="Video: ${esc(v.title)}" width="800" height="600" loading="lazy"><span class="sl-vplay" aria-hidden="true"></span>` : `<span class="sl-vnophoto">Photos on request<small>${esc(v.project)}</small></span>`}<span class="sl-badge">Verified</span>${v.photoCount ? `<span class="sl-count">${v.photoCount} photos</span>` : v.video && v.video.poster ? `<span class="sl-count">Video</span>` : ""}</span>
 <span class="sl-vbody"><span class="sl-vprice">${esc(String(v.price).replace(/^Rs\.?\s*/i, "₹"))}${sale ? "" : ""}</span><span class="sl-vline">${esc(String(v.bhk).replace(/(\d)\s*BHK/i, "$1 BHK"))} · ${esc(String(v.size).replace(/(\d)(\d{3})\b/, "$1,$2").replace(/\s*Sq\.?\s*Ft\.?/i, " sq ft"))}</span>
-<span class="sl-vmeta">${[v.project, v.underConstruction ? "Under construction" : "", v.floor && (/floor/i.test(v.floor) ? v.floor : v.floor + " floor"), v.furnishing].filter(Boolean).map(esc).join(" · ")}</span><span class="sl-vlink">${!v.image && v.video ? "Watch the video →" : "View flat and photos →"}</span></span></a>`;
+<span class="sl-vmeta">${[v.project, v.underConstruction ? "Under construction" : "", v.floor && (/floor/i.test(v.floor) ? v.floor : v.floor + " floor"), v.furnishing].filter(Boolean).map(esc).join(" · ")}</span><span class="sl-vlink">${!v.image && v.video ? "Watch the video →" : "View flat and photos →"}</span><span class="sl-seen" hidden></span>${socRow(v)}</span></div>`;
   const verifiedHtml = mine.length
     ? `<div class="sl-vgrid" id="sl-verified">${mine.map(vcard).join("\n")}
 <div class="sl-vnext"><p class="sl-eyebrow">Coming next</p><p>New verified homes are being photographed. They appear here first, with real photos and a confirmed price.</p><a class="sl-link" href="#need">Tell us what you need →</a></div></div>`

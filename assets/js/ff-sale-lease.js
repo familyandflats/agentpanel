@@ -79,4 +79,14 @@
   var reset = document.querySelector("[data-reset]");
   if (reset) reset.addEventListener("click", function () { form.reset(); apply(false); });
   if (q.toString()) apply(false);
+  // 18 Dec 2026 (Arun 14:52): the home cards' "Seen N times across our pages" (same numbers, shown from 100 views).
+  if (window.fetch) fetch("/assets/data/social-stats.json", { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : null; }).then(function (all) {
+    if (!all) return;
+    $$(".sl-vcard[data-id]").forEach(function (c) {
+      var st = all[c.getAttribute("data-id")], el = c.querySelector(".sl-seen");
+      if (!el || !st || !(st.total >= 100)) return;
+      var v = st.total, t = v >= 100000 ? (v / 100000).toFixed(1).replace(/\.0$/, "") + "L" : v >= 1000 ? (v / 1000).toFixed(1).replace(/\.0$/, "") + "k" : Number(v).toLocaleString("en-IN");
+      el.textContent = "Seen " + t + " times across our pages"; el.hidden = false;
+    });
+  }).catch(function () {});
 })();

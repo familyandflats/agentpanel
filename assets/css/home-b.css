@@ -285,3 +285,7 @@
 .hb-series-share .hb-soc{margin-top:10px;padding-top:10px}
 @media (max-width:820px){.hb-series-share{margin-left:auto;margin-right:auto}.hb-series-share .hb-soc{justify-content:center}}
 @media (max-width:640px){.hb-series-share{padding:12px 10px}.hb-series-share .hb-soc{gap:4px}.hb-series-share .hb-soc a{width:27px;height:27px;font-size:13px}}
+
+/* 18 Dec 2026 (Arun 14:52): all 11 icons in one row on the home flat cards too */
+.hb-vcard .hb-soc{gap:3px}.hb-vcard .hb-soc a{width:26px;height:26px;font-size:12px}
+@media (max-width:640px){.hb-vcard .hb-soc{gap:2px}.hb-vcard .hb-soc a{width:24px;height:24px;font-size:11px}}

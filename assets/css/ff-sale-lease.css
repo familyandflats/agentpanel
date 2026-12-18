@@ -86,3 +86,14 @@
 .sl-search .sl-btn{width:100%}
 .sl-form:has(.ff-enquiry-form){background:none;border:0;padding:0}
 @media(max-width:420px){.sl-link{white-space:normal}}
+
+/* 18 Dec 2026 (Arun 14:52): views + social icons on every sale / rent card, like the home cards */
+.sl-vcard{position:relative}
+.sl-vcover{position:absolute;inset:0;z-index:1;border-radius:16px}
+.sl-vcover:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.sl-seen{display:block;margin-top:8px;font-size:13px;font-weight:600;color:#15803d}
+.sl-soc{position:relative;z-index:2;display:flex;flex-wrap:wrap;align-items:center;gap:3px;margin-top:12px;padding-top:12px;border-top:1px solid #EEF1F5}
+.sl-soc a{width:26px;height:26px;border-radius:50%;border:1px solid #E2E8F0;display:grid;place-items:center;background:#fff;text-decoration:none;font-size:12px}
+.sl-soc a:hover{border-color:#0B1B33}
+.sl-soc .fa-youtube{color:#c4302b}.sl-soc .fa-instagram{color:#c13584}.sl-soc .fa-facebook{color:#1877f2}.sl-soc .fa-x-twitter,.sl-soc .fa-threads{color:#000}.sl-soc .fa-telegram{color:#229ED9}.sl-soc .fa-pinterest{color:#E60023}.sl-soc .fa-linkedin{color:#0A66C2}.sl-soc .fa-bluesky{color:#1185FE}.sl-soc .fa-tumblr{color:#36465D}.sl-soc .fa-google{color:#4285F4}
+@media (max-width:640px){.sl-soc{gap:2px}.sl-soc a{width:24px;height:24px;font-size:11px}}
