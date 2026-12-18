@@ -278,3 +278,10 @@
 .hb-series-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
 @media (max-width:820px){.hb-series{padding:40px 0}.hb-series-in{grid-template-columns:minmax(0,1fr);gap:28px}.hb-series-video{max-width:300px}.hb-series-txt{text-align:center}.hb-series-ep,.hb-series-cta{justify-content:center}.hb-series-lead,.hb-series-next{margin-left:auto;margin-right:auto}}
 @media (max-width:420px){.hb-series-cta .hb-btn{width:100%}}
+
+/* 18 Dec 2026 (Arun 13:48): the episode's share box, same look as the flat card's */
+.hb-series-share{margin:20px 0 0;max-width:560px;background:#fff;border-radius:14px;padding:14px 16px 12px;color:#0B1B33}
+.hb-series-share .hb-seen{margin:0}
+.hb-series-share .hb-soc{margin-top:10px;padding-top:10px}
+@media (max-width:820px){.hb-series-share{margin-left:auto;margin-right:auto}.hb-series-share .hb-soc{justify-content:center}}
+@media (max-width:640px){.hb-series-share{padding:12px 10px}.hb-series-share .hb-soc{gap:4px}.hb-series-share .hb-soc a{width:27px;height:27px;font-size:13px}}
