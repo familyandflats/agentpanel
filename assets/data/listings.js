@@ -393,6 +393,7 @@ window.FF_LISTINGS = [
     project: "Tulip Leaf",
     location: "Sector 69, Golf Course Extension Road, Gurugram",
     detailUrl: "/rent/tulip-leaf-3-bhk-14269",
+    minPhotos: 7,
     priceNote: "Including maintenance. Confirm before visit.",
     furnishing: "Semi Furnished",
     highlights: ["3 BHK", "Semi Furnished", "About 1,800 sq. ft.", "2 car parkings", "Available from 1 January"],
