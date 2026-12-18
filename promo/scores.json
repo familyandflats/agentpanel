@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-17T16:49+05:30",
+ "updatedAt": "2026-12-18T11:51+05:30",
  "source": "Nightly promotion robot (ops/promo/collect.py): Search Console 28 days + post numbers from YouTube, Instagram, Facebook, Threads",
  "flats": {
   "FF-IVV-SALE-002": {
    "mark": "amber",
    "name": "Victory Valley",
    "label": "Watch",
-   "reason": "No Google views yet · 28 days",
+   "reason": "No Google views yet · 29 days",
    "handles": {
     "youtube": "g",
     "instagram": "a",
@@ -63,7 +63,7 @@
    "mark": "amber",
    "name": "Corridors",
    "label": "Watch",
-   "reason": "No Google views yet · 28 days",
+   "reason": "No Google views yet · 29 days",
    "handles": {
     "youtube": "a",
     "instagram": "g",
@@ -82,10 +82,10 @@
    "mark": "amber",
    "name": "Grand Arch",
    "label": "Watch",
-   "reason": "No Google views yet · 17 days",
+   "reason": "No Google views yet · 18 days",
    "handles": {
     "youtube": "a",
-    "instagram": "a",
+    "instagram": "g",
     "facebook": "a",
     "x": "x",
     "threads": "a",
@@ -98,10 +98,10 @@
    }
   },
   "FF-LM-RENT-A14264": {
-   "mark": "amber",
+   "mark": "green",
    "name": "Luminare",
-   "label": "Watch",
-   "reason": "New · waiting for Google (6 days)",
+   "label": "Doing well",
+   "reason": "On Google · “mahindra luminare rent” #21",
    "handles": {
     "youtube": "g",
     "instagram": "g",
@@ -120,7 +120,7 @@
    "mark": "amber",
    "name": "Enclave",
    "label": "Watch",
-   "reason": "New · waiting for Google (5 days)",
+   "reason": "New · waiting for Google (6 days)",
    "handles": {
     "youtube": "g",
     "instagram": "g",
@@ -176,9 +176,9 @@
  },
  "totals": {
   "live": 9,
-  "onGoogle": 1,
-  "igViews": 1069,
-  "ytViews": 985,
+  "onGoogle": 2,
+  "igViews": 1235,
+  "ytViews": 1003,
   "enquiries": null,
   "autoFixed": null
  },
