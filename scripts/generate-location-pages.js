@@ -41,7 +41,7 @@ function projects() {
     const sector = ((desc.match(/Sector (\d+[A-Z]?)/i) || h.match(/Sector (\d+[A-Z]?)/i) || [])[1] || "").toUpperCase();
     const title = unesc((h.match(/<title>([\s\S]*?)<\/title>/) || [])[1]).split("|")[0].trim();
     const ld = (h.match(/"@type": ?"WebPage", ?"name": ?"([^"]+)"/) || [])[1];
-    const name = unesc(ld || title).replace(/ (verified|curated|flats for sale|project guide).*$/i, "").replace(/,? Sector \d+[A-Z]?\b.*$/i, "").trim();
+    const name = unesc(ld || title).replace(/ (verified|curated|flats for sale|project guide|rent & resale|resale & rent).*$/i, "").replace(/,? Sector \d+[A-Z]?\b.*$/i, "").trim();
     // Configurations: every BHK size the project's own page mentions (e.g. "2/3/4 BHK", "3 and 4 BHK", "4BHK").
     const nums = new Set();
     // Read only the page body: the site header injected into every page has a "2/3/4/5 BHK" filter.
