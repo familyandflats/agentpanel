@@ -396,7 +396,7 @@ window.FF_LISTINGS = [
       "/projects/tulip-leaf/images/14269-v1-01-wm2.jpg",
       "/projects/tulip-leaf/images/14269-v1-02-wm2.jpg",
       "/projects/tulip-leaf/images/14269-v1-03-wm2.jpg",
-      "/projects/tulip-leaf/images/14269-v1-04-wm2.jpg",
+      "/projects/tulip-leaf/images/14269-v1-04-r1-wm2.jpg",
       "/projects/tulip-leaf/images/14269-v1-05-wm2.jpg",
       "/projects/tulip-leaf/images/14269-v1-06-wm2.jpg",
       "/projects/tulip-leaf/images/14269-v1-07-wm2.jpg",
