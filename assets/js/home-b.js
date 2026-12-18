@@ -167,11 +167,12 @@
   if (window.fetch) fetch("/assets/data/social-stats.json", { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : null; }).then(function (all) {
     if (!all) return; STATS = all;
     // 18 Dec 2026: the episode's share box takes the evening robot's number when it has one ("S1E1").
-    var sh = document.getElementById("hb-series-share"), ep = sh ? all[sh.getAttribute("data-ep") || "S1E1"] : null;
-    if (sh && ep && ep.total > Number(sh.getAttribute("data-seen") || 0)) {
+    $$(".hb-series-share[data-ep]").forEach(function (sh) {
+      var ep = all[sh.getAttribute("data-ep")];
+      if (!ep || !(ep.total > Number(sh.getAttribute("data-seen") || 0))) return;
       var v = ep.total, t = v >= 100000 ? (v / 100000).toFixed(1).replace(/\.0$/, "") + "L" : v >= 1000 ? (v / 1000).toFixed(1).replace(/\.0$/, "") + "k" : Number(v).toLocaleString("en-IN");
       var ln = sh.querySelector(".hb-seen"); if (ln) ln.innerHTML = "Seen " + esc(t) + " times across our pages" + (ep.week >= 20 ? ' <span class="hb-week">+' + esc(Number(ep.week).toLocaleString("en-IN")) + " this week</span>" : "");
-    }
+    });
     var on = $$("[data-vtype]").filter(function (b) { return b.classList.contains("on") || b.getAttribute("aria-pressed") === "true" || b.getAttribute("aria-selected") === "true"; })[0];
     draw(on ? on.getAttribute("data-vtype") : "Sale");
   }).catch(function () {});
