@@ -420,6 +420,7 @@ def page(slug, P, road):
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){{dataLayer.push(arguments);}}
+  if (!/(^|\\.)familyandflats\\.com$/.test(location.hostname)) window['ga-disable-G-FEF64E6YTW'] = true;  // count only the live site, not test copies
   gtag('js', new Date());
 
   gtag('config', 'G-FEF64E6YTW');
@@ -580,7 +581,7 @@ def page(slug, P, road):
 
 <div id="footer-placeholder"></div>
 <script>window.FF_GALLERY = {json.dumps(gallery, ensure_ascii=False)};</script>
-<script src="/assets/js/main.js?v=phase3-batch8-redesign"></script>
+<script src="/assets/js/main.js?v=track-20261219"></script>
 <script src="/assets/js/ff-vv-enquiry.js?v={V}"></script>
 <script src="/assets/js/ff-vv-gallery.js?v={V}"></script>
 <script src="/assets/js/ff-vv-faq.js?v=1"></script>

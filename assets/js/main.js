@@ -170,4 +170,12 @@
     try { s = sessionStorage.getItem("ff_src") || (document.referrer ? new URL(document.referrer).hostname.replace(/^www\./, "") : "direct"); } catch (e) {}
     window.gtag("event", "whatsapp_click", { source: s, page_path: location.pathname, transport_type: "beacon" });
   }, true);
+  /* 19 Dec 2026 (Arun "yes", SEO audit point 2): count phone taps the same way, as "phone_click". */
+  document.addEventListener("click", function (ev) {
+    var a = ev.target && ev.target.closest ? ev.target.closest('a[href^="tel:"]') : null;
+    if (!a || typeof window.gtag !== "function") return;
+    var s = "direct";
+    try { s = sessionStorage.getItem("ff_src") || (document.referrer ? new URL(document.referrer).hostname.replace(/^www\./, "") : "direct"); } catch (e) {}
+    window.gtag("event", "phone_click", { source: s, page_path: location.pathname, transport_type: "beacon" });
+  }, true);
 })();
