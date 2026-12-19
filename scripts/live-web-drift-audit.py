@@ -6,7 +6,7 @@ Credentials come from FF_FTP_* (local launcher) or FTP_SERVER/FTP_USERNAME/FTP_P
 Exit code 0 = PASS, 2 = drift found.
 """
 from __future__ import annotations
-import fnmatch, ftplib, hashlib, os, ssl, subprocess, sys
+import fnmatch, ftplib, hashlib, os, re, ssl, subprocess, sys
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[1]
@@ -19,6 +19,22 @@ EXCLUDE = ['.git*', '*/.git*', '.github/*', '_familyflats_redesign_stage/*', 'we
 TEXT = ('.html', '.htm', '.css', '.js', '.json', '.txt', '.xml', '.php', '.svg', '.cms', '.webmanifest', '.htaccess')
 
 def sha(b: bytes) -> str: return hashlib.sha256(b).hexdigest()
+# 19 Dec 2026: the deploy runs scripts/ensure-analytics.js before uploading, which adds the Google Analytics tag to any
+# page without it (e.g. the Victory Valley BHK pages the nightly job regenerates). Apply the same change to the
+# committed copy here, so those pages are compared with what the deploy really uploads, not reported as drift.
+GA_ID = 'G-FEF64E6YTW'
+GA_TAG = (f'<!-- Google tag (gtag.js) -->\n<script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}"></script>\n'
+          f"<script>\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){{dataLayer.push(arguments);}}\n"
+          f"  gtag('js', new Date());\n\n  gtag('config', '{GA_ID}');\n</script>\n")
+GA_SKIP = re.compile(r'(^|/)(_familyflats_redesign_stage|node_modules|\.git|\.github|preview|_src)(/|$)|/\.mock-|^\.mock-')
+GA_HEAD = re.compile(r'<head(\s[^>]*)?>', re.I)
+def as_deployed(path: str, b: bytes) -> bytes:
+    if not path.lower().endswith(('.html', '.htm')) or GA_SKIP.search(path): return b
+    try: s = b.decode('utf-8')
+    except UnicodeDecodeError: return b
+    if GA_ID in s or not GA_HEAD.search(s): return b
+    if re.search(r'http-equiv=["\']refresh', s, re.I) and len(s) < 2000: return b
+    return GA_HEAD.sub(lambda m: m.group(0) + '\n' + GA_TAG, s, count=1).encode('utf-8')
 def norm(b: bytes) -> bytes: return b.replace(b'\r\n', b'\n')
 def tracked() -> list[str]:
     out = subprocess.run(['git', '-c', 'core.quotepath=off', 'ls-files', '-z'], cwd=REPO, capture_output=True, check=True).stdout
@@ -49,7 +65,7 @@ def main() -> None:
             try: ftp.retrbinary('RETR ' + path, chunks.append)
             except Exception as exc:
                 drift.append((path, 'MISSING_LIVE', str(exc)[:80])); continue
-            live, want = b''.join(chunks), blob(path)
+            live, want = b''.join(chunks), as_deployed(path, blob(path))
             if sha(live) == sha(want) or (path.lower().endswith(TEXT) and sha(norm(live)) == sha(norm(want))): same += 1
             else: drift.append((path, 'DIFF', 'live content differs from committed HEAD'))
     finally:
