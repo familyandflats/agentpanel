@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T11:51+05:30",
+ "updatedAt": "2026-12-19T15:53+05:30",
  "source": "Nightly promotion robot (ops/promo/collect.py): Search Console 28 days + post numbers from YouTube, Instagram, Facebook, Threads",
  "flats": {
   "FF-IVV-SALE-002": {
@@ -44,7 +44,7 @@
    "mark": "red",
    "name": "Princeton",
    "label": "Needs you",
-   "reason": "No Google views yet · 30 days",
+   "reason": "No Google views yet · 31 days",
    "handles": {
     "youtube": "a",
     "instagram": "a",
@@ -177,7 +177,7 @@
    "mark": "red",
    "name": "Tulip Leaf",
    "label": "Needs you",
-   "reason": "New · waiting for Google (0 days) · YouTube + Instagram + Facebook + Threads post missing",
+   "reason": "New · waiting for Google (1 day) · YouTube + Instagram + Facebook + Threads post missing",
    "handles": {
     "youtube": "r",
     "instagram": "r",
@@ -215,7 +215,7 @@
  "totals": {
   "live": 11,
   "onGoogle": 2,
-  "igViews": 1298,
+  "igViews": 1300,
   "ytViews": 1013,
   "enquiries": null,
   "autoFixed": null
