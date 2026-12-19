@@ -11,7 +11,7 @@ const TAG = `<!-- Google tag (gtag.js) -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
-  if (!/(^|\.)familyandflats\.com$/.test(location.hostname)) window['ga-disable-G-FEF64E6YTW'] = true;  // count only the live site, not test copies
+  if (!/(^|\\.)familyandflats\\.com$/.test(location.hostname)) window['ga-disable-G-FEF64E6YTW'] = true;  // count only the live site, not test copies
   gtag('js', new Date());
 
   gtag('config', '${ID}');

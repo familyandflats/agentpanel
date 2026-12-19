@@ -122,9 +122,13 @@ function page(sale) {
   const file = sale ? "sale.html" : "lease.html";
   const url = `${SITE}/${file}`;
   const word = sale ? "sale" : "rent";
-  const title = `Flats & Floors for ${sale ? "Sale" : "Rent"} in Gurugram | Family&Flats`;
+  const title = sale ? "Flats for Sale in Gurgaon, Golf Course Ext Road | Family&Flats" : "Flats for Rent in Gurgaon, Golf Course Ext Road | Family&Flats";
   const comms = Object.keys(COMM).filter((c) => byC(c).length);
-  const desc = `${total} homes for ${word} in ${comms.map((c) => COMM[c].name).join(", ").replace(/, ([^,]*)$/, " and $1")}, Golf Course Extension Road, Gurugram. Verified first.`;
+  // 19 Dec 2026: with broker ads off, comms is empty and the old line read "homes for rent in , Golf Course...". Name our own flats' societies.
+  const socs = [...new Set(mine.map((v) => v.project).filter(Boolean))];
+  const socTxt = socs.length > 3 ? socs.slice(0, 3).join(", ") + " and more" : socs.join(", ").replace(/, ([^,]*)$/, " and $1");
+  const head = `${mine.length || total} verified flats for ${word} on Golf Course Road and Golf Course Extension Road, Gurgaon`;
+  const desc = [`${head}${socTxt ? ": " + socTxt : ""}. Real photos, one advisor.`, `${head}. Real photos, one advisor.`].find((d) => d.length <= 160) || head + ".";
   if (desc.length > 160) console.log(`NOTE description is ${desc.length} characters`);
   const withHomes = new Set(comms.map((c) => COMM[c].url));
   const others = roadProjects().filter((p) => !withHomes.has(p.url));
@@ -170,7 +174,7 @@ function page(sale) {
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
-  if (!/(^|\.)familyandflats\.com$/.test(location.hostname)) window['ga-disable-G-FEF64E6YTW'] = true;  // count only the live site, not test copies
+  if (!/(^|\\.)familyandflats\\.com$/.test(location.hostname)) window['ga-disable-G-FEF64E6YTW'] = true;  // count only the live site, not test copies
   gtag('js', new Date());
 
   gtag('config', 'G-FEF64E6YTW');

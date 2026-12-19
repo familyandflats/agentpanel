@@ -496,7 +496,7 @@ def vv_report(tpl):
     faqs.append(('Are these final deal prices?', 'No. They are asking rents and prices from broker ads. Final figures depend on floor, view, furnishing and negotiation; we confirm with the owner before any visit.'))
     path = '/reports/ireo-victory-valley-rent-and-price/'
     month = dt(latest).split(' ', 1)[1]
-    title = f'IREO Victory Valley Rent & Price Report, {month} | Family&Flats'
+    title = f'IREO Victory Valley Rent & Resale Prices, {month}'
     desc = (f'Asking rents and prices in IREO Victory Valley, Sector 67 Gurgaon, from {len(ads)} broker ads to {dt(latest)}: '
             'typical figure and range for each BHK, trend by quarter.')[:160]
     crumbs = [('Home', '/'), ('IREO Victory Valley', '/projects/ireo-victory-valley/'), ('Rent & price report', path)]
@@ -530,7 +530,7 @@ def main():
         other = 'sale' if kind == 'rent' else 'rent'
         what = f'{n} BHK flats' if n else 'Flats'
         h1 = f'{what} for {word} on {rname}, Gurgaon'
-        title = f'{what} for {Word} on {rname}, Gurgaon | Family&Flats'
+        title = f'{what} for {Word} on {rname}, Gurgaon'   # 19 Dec: no brand tail, Google cuts at ~60
         pr, pr_lbl = price_range(fl, kind)
         desc = (f'Verified {what.lower() if not n else what} for {word} on {rname}, Gurgaon'
                 + (f': {len(fl)} available now, {pr} {pr_lbl}.' if fl else '.') + ' Real photos, one advisor, visits arranged by Family&Flats.')[:160]
@@ -583,17 +583,20 @@ def main():
       <ul class="ffa-hub" style="line-height:2;padding-left:20px;margin:0">{"".join(items)}</ul>
     </section>
 ''')
-        title = ('Flats for Rent & Sale on Golf Course Road and Extension Road, Gurgaon' if not kind
-                 else f'Flats for {WORD[kind][1]} on Golf Course Road and Extension Road, Gurgaon')
-        h1 = title
-        desc = ('Verified flats on Golf Course Road, Golf Course Extension Road and the Southern Peripheral Road, Gurgaon, by area and size. '
-                'Real photos, one advisor.')[:160]
+        h1 = ('Flats for Rent & Sale on Golf Course Road and Extension Road, Gurgaon' if not kind
+              else f'Flats for {WORD[kind][1]} on Golf Course Road and Extension Road, Gurgaon')
+        title = ('Flats for Rent & Sale, Golf Course Road & Extension, Gurgaon' if not kind
+                 else f'Flats for {WORD[kind][1]} on Golf Course Road & Extension, Gurgaon')
+        hub_desc = {None: 'Verified flats for rent and sale on Golf Course Road and Golf Course Extension Road, Gurgaon, by road and BHK. ',
+                    'rent': 'Verified flats for rent on Golf Course Road and Golf Course Extension Road, Gurgaon, by road and BHK. ',
+                    'sale': 'Verified resale flats on Golf Course Road and Golf Course Extension Road, Gurgaon, by road and BHK. '}[kind]
+        desc = (hub_desc + 'Real photos, one advisor.')[:160]
         crumbs = [('Home', '/')] + ([('Flats', '/flats/')] if not kind else [(f'Flats for {WORD[kind][2]}', url(kind))])
         if not kind:
             crumbs = [('Home', '/'), ('Flats by area', '/flats/')]
         facts = [(str(total), 'verified flats now'), (str(len(ROADS)), 'roads covered'), ('2012', 'working since')]
         lede = 'Pick a road and a size. Every flat is verified by Family&Flats with real photos, and one advisor handles the visits and papers.'
-        written += page(tpl, url(kind), title + ' | Family&Flats', desc, crumbs, h1, 'Gurugram', lede, facts, blocks,
+        written += page(tpl, url(kind), title, desc, crumbs, h1, 'Gurugram', lede, facts, blocks,
                         faqs_for(kind or 'rent', 'Golf Course Road and Extension Road'),
                         'Hi Family&Flats, I am looking for a flat on Golf Course Road / Extension Road. Budget: ', None)
         urls.append(url(kind))

@@ -65,7 +65,14 @@ for (const item of all) {
   const base = `${label}${noun} for ${isLease ? "Rent" : "Sale"} in ${item.project}${sector ? `, ${sector} Gurgaon` : ", Gurgaon"}`;
   const twin = all.some((o) => o !== item && o.detailUrl && /verified/i.test(o.status || "") && o.type === item.type && o.bhk === item.bhk && o.price === item.price);
   const shortPrice = !priceVal ? "" : isLease ? (priceVal >= 1e5 ? "₹" + (priceVal / 1e5).toFixed(2).replace(/\.?0+$/, "") + " L/month" : "₹" + Math.round(priceVal / 1e3) + "k/month") : priceShow;
-  const title = base + (shortPrice && (base + ", " + shortPrice).length <= 75 ? `, ${shortPrice}` : "") + (twin && size ? `, ${size.toLocaleString("en-IN")} sq ft` : "");
+  // 19 Dec 2026 (Arun "rank on google and increase leads"; SEO audit): Google cuts titles at about 60 characters, so the
+  // price was being cut off. Keep BHK + Rent/Sale + society + Gurgaon first and the price inside ~63 characters; the
+  // sector moves to the description when it does not fit.
+  const extra = shortPrice || (twin && size ? `${size.toLocaleString("en-IN")} sq ft` : "");
+  const plain = `${label}${noun} for ${isLease ? "Rent" : "Sale"} in ${item.project}, Gurgaon`;
+  const title = extra && (base + ", " + extra).length <= 63 ? `${base}, ${extra}`
+    : extra && (plain + ", " + extra).length <= 66 ? `${plain}, ${extra}`
+    : base.length <= 63 ? base : plain;
   // Meta description, rebuilt from the listing on every run so it is never stale ("Photos on request" once photos are up).
   const furn = /fully/i.test(item.furnishing || "") ? "fully furnished" : /un ?furnished|bare/i.test(item.furnishing || "") ? "unfurnished" : "semi furnished";
   const place = String(item.location || "").replace(/,\s*Gurugram$/i, ", Gurgaon");

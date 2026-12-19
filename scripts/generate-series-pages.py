@@ -94,7 +94,7 @@ STYLE = ('<style>.ffs-video{width:100%;max-width:420px;aspect-ratio:9/16;border-
 def episode_page(tpl, ep, social):
     path = f'/series/{SERIES["slug"]}/{ep["slug"]}/'
     full = f'S{SERIES["season"]} : {SERIES["name"]} : E{ep["n"]} {ep["title"]}'
-    title = f'{full} | Family&Flats infotainment series'
+    title = f'{ep["title"]}: {ep["english"]} | Mandates E{ep["n"]}'   # 19 Dec: topic first, shorter
     desc = (f'Episode {ep["n"]} of Mandates, our Hinglish series on selling a flat in Gurgaon: {ep["english"].lower()}. '
             f'Watch the {ep["length"]} video and read the full transcript.')[:160]
     soc = ''.join(f'<a href="{E(social[k])}" target="_blank" rel="noopener">{label}</a>' for k, label in PLATFORMS if social.get(k))
