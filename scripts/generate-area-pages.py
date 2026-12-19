@@ -530,10 +530,16 @@ def main():
         other = 'sale' if kind == 'rent' else 'rent'
         what = f'{n} BHK flats' if n else 'Flats'
         h1 = f'{what} for {word} on {rname}, Gurgaon'
-        title = f'{what} for {Word} on {rname}, Gurgaon | Family&Flats'
+        # 19 Dec 2026 (Head of SEO): "Flats" capitalised, brand only when the title stays within 60 characters (Google cuts
+        # longer ones); the description ends on a whole sentence instead of being cut at 160 ("... by Family&Fl").
+        title = f'{n} BHK Flats for {Word} on {rname}, Gurgaon' if n else f'Flats for {Word} on {rname}, Gurgaon'
+        if len(title + ' | Family&Flats') <= 60:
+            title += ' | Family&Flats'
         pr, pr_lbl = price_range(fl, kind)
-        desc = (f'Verified {what.lower() if not n else what} for {word} on {rname}, Gurgaon'
-                + (f': {len(fl)} available now, {pr} {pr_lbl}.' if fl else '.') + ' Real photos, one advisor, visits arranged by Family&Flats.')[:160]
+        head = (f'Verified {what.lower() if not n else what} for {word} on {rname}, Gurgaon'
+                + (f': {len(fl)} available now, {pr} {pr_lbl}.' if fl else '.'))
+        desc = next((head + t for t in (' Real photos, one advisor, visits arranged by Family&Flats.', ' Real photos, one advisor.',
+                                        ' Real photos.', '') if len(head + t) <= 160), head[:160])
         crumbs = [('Home', '/'), (f'Flats for {word}', url(kind)), (rname, url(kind, road))] + ([(f'{n} BHK', url(kind, road, n))] if n else [])
         facts = [(str(len(fl)), 'verified flats now'), (pr, pr_lbl), (str(len(projects_of(fl))), 'societies')]
         size_chips = chips([(f'All sizes', url(kind, road), n is None)] + [(f'{s} BHK', url(kind, road, s), s == n) for s in sizes])
@@ -586,14 +592,17 @@ def main():
         title = ('Flats for Rent & Sale on Golf Course Road and Extension Road, Gurgaon' if not kind
                  else f'Flats for {WORD[kind][1]} on Golf Course Road and Extension Road, Gurgaon')
         h1 = title
-        desc = ('Verified flats on Golf Course Road, Golf Course Extension Road and the Southern Peripheral Road, Gurgaon, by area and size. '
-                'Real photos, one advisor.')[:160]
+        # 19 Dec 2026 (Head of SEO): each hub its own description (the three were identical), naming only roads with flats.
+        rnames = [ROADS[r][0] for r in ROADS if any(x[0] in kinds and x[1] == r for x in keys)]
+        rtxt = ', '.join(rnames[:-1]) + ' and ' + rnames[-1] if len(rnames) > 1 else ''.join(rnames)
+        head = f'Verified flats for {"rent and sale" if not kind else WORD[kind][2]} on {rtxt}, Gurgaon: {total} now, by road and BHK.'
+        desc = next((head + t for t in (' Real photos, one advisor.', '') if len(head + t) <= 160), head[:160])
         crumbs = [('Home', '/')] + ([('Flats', '/flats/')] if not kind else [(f'Flats for {WORD[kind][2]}', url(kind))])
         if not kind:
             crumbs = [('Home', '/'), ('Flats by area', '/flats/')]
         facts = [(str(total), 'verified flats now'), (str(len(ROADS)), 'roads covered'), ('2012', 'working since')]
         lede = 'Pick a road and a size. Every flat is verified by Family&Flats with real photos, and one advisor handles the visits and papers.'
-        written += page(tpl, url(kind), title + ' | Family&Flats', desc, crumbs, h1, 'Gurugram', lede, facts, blocks,
+        written += page(tpl, url(kind), title if len(title) > 45 else title + ' | Family&Flats', desc, crumbs, h1, 'Gurugram', lede, facts, blocks,
                         faqs_for(kind or 'rent', 'Golf Course Road and Extension Road'),
                         'Hi Family&Flats, I am looking for a flat on Golf Course Road / Extension Road. Budget: ', None)
         urls.append(url(kind))
