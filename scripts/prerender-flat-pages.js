@@ -86,7 +86,8 @@ for (const item of all) {
     priceShow ? `${priceShow}.` : "",
     n >= 3 ? `${n} photos${item.video ? " + video" : ""}.` : item.video ? (uc ? "Video." : "Video tour.") : "",
     size ? `${size.toLocaleString("en-IN")} sq ft.` : "",
-    uc ? "Under construction, direct from the owner." : item.availability ? String(item.availability).replace(/\.?$/, ".") : "",
+    // 19 Dec 2026 (Head of SEO): a bare date ("1 January") reads as "From 1 January." (fits in 160 with size and photos).
+    uc ? "Under construction, direct from the owner." : item.availability ? (/^\d/.test(String(item.availability).trim()) ? "From " : "") + String(item.availability).trim().replace(/\.?$/, ".") : "",
     "Visit with Family&Flats.",
   ].filter(Boolean);
   let metaDesc = "";
