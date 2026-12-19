@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-18T16:21+05:30",
+ "updatedAt": "2026-12-19T11:51+05:30",
  "source": "Nightly promotion robot (ops/promo/collect.py): Search Console 28 days + post numbers from YouTube, Instagram, Facebook, Threads",
  "flats": {
   "FF-IVV-SALE-002": {
-   "mark": "amber",
+   "mark": "red",
    "name": "Victory Valley",
-   "label": "Watch",
-   "reason": "No Google views yet · 29 days",
+   "label": "Needs you",
+   "reason": "No Google views yet · 30 days",
    "handles": {
     "youtube": "g",
     "instagram": "a",
@@ -60,10 +60,10 @@
    }
   },
   "FF-CD-SALE-001": {
-   "mark": "amber",
+   "mark": "red",
    "name": "Corridors",
-   "label": "Watch",
-   "reason": "No Google views yet · 29 days",
+   "label": "Needs you",
+   "reason": "No Google views yet · 30 days",
    "handles": {
     "youtube": "a",
     "instagram": "g",
@@ -82,7 +82,7 @@
    "mark": "amber",
    "name": "Grand Arch",
    "label": "Watch",
-   "reason": "No Google views yet · 18 days",
+   "reason": "No Google views yet · 19 days",
    "handles": {
     "youtube": "a",
     "instagram": "g",
@@ -120,7 +120,7 @@
    "mark": "amber",
    "name": "Enclave",
    "label": "Watch",
-   "reason": "New · waiting for Google (6 days)",
+   "reason": "New · waiting for Google (7 days)",
    "handles": {
     "youtube": "g",
     "instagram": "g",
@@ -191,13 +191,32 @@
     "tumblr": "x",
     "google": "x"
    }
+  },
+  "FF-TL-SALE-A14270": {
+   "mark": "red",
+   "name": "Tulip Leaf",
+   "label": "Needs you",
+   "reason": "New · waiting for Google (0 days) · YouTube + Instagram + Facebook + Threads post missing",
+   "handles": {
+    "youtube": "r",
+    "instagram": "r",
+    "facebook": "r",
+    "x": "x",
+    "threads": "r",
+    "telegram": "x",
+    "pinterest": "x",
+    "linkedin": "x",
+    "bluesky": "x",
+    "tumblr": "x",
+    "google": "x"
+   }
   }
  },
  "totals": {
-  "live": 10,
+  "live": 11,
   "onGoogle": 2,
-  "igViews": 1253,
-  "ytViews": 1003,
+  "igViews": 1298,
+  "ytViews": 1013,
   "enquiries": null,
   "autoFixed": null
  },
