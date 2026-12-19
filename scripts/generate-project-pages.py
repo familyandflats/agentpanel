@@ -494,7 +494,7 @@ def page(slug, P, road):
     <div class="wrap">
       <div class="vvl-head">
         <h2>Homes available now</h2>
-        <p>Flats visited by our team come first, then current listings from agents. Every enquiry comes to Family&amp;Flats.</p>
+        <p>Flats visited and checked by our team. Don&#39;t see your flat here? Tell us what you need. We check with owners and other agents on your behalf, and come back with homes that fit.</p>
       </div>
 {inv_block}      <p class="pjb-also">Ready to look elsewhere too? <a href="/sale.html">Homes for sale in Gurugram</a> · <a href="/lease.html">Homes for rent in Gurugram</a></p>
     </div>

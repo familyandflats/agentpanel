@@ -23,6 +23,7 @@
     var tab = a.kind === "Plot" ? "pl" : a.kind === "Villa" ? "vi" : "f" + (a.bhk || 0);
     return { a: a, id: a.id, type: type, price: price, rate: rate, tab: tab };
   });
+  var ADS_ON = ADS.length > 0;
   var state = { type: "Sale", tab: null, open: null };
 
   function esc(s) {
@@ -176,10 +177,11 @@
         '<div class="vvs-head"><span class="vvs-tag"><span class="vvs-dot">✓</span>Checked by our team · real photos</span>' +
         '<h3 class="vvs-title" id="vvs-ver-h">Verified by Family&amp;Flats</h3></div>' +
         '<div id="vvi-ver"><p class="vvi-mut">No verified homes in ' + esc(PROJECT) + ' yet. Share your requirement below and we will check live options.</p></div></section>' +
-      '<section class="vvs vvs-ads" aria-labelledby="vvs-ads-h">' +
+      // 19 Dec 2026 (Arun "stop broker ads, keep data private"): the market section only when ads are published.
+      (ADS_ON ? '<section class="vvs vvs-ads" aria-labelledby="vvs-ads-h">' +
         '<div class="vvs-head"><span class="vvs-tag"><span class="vvs-dot">i</span>Listed by agents · confirmed by us before your visit</span>' +
         '<h3 class="vvs-title" id="vvs-ads-h">From the market</h3></div>' +
-        '<div id="vvi-ads"></div></section>';
+        '<div id="vvi-ads"></div></section>' : '<div id="vvi-ads" hidden></div>');
   }
   function fitRanges() {
     var els = mount.querySelectorAll(".vvd-range");

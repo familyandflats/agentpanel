@@ -6,6 +6,14 @@
   var grid = document.getElementById("vvpr-grid");
   if (!grid) return;
   var ADS = (window.FF_AGENT_ADS || []).filter(function (a) { return !a.projectSlug || a.projectSlug === "ireovictoryvalley"; });
+  // 19 Dec 2026 (Arun "stop broker ads, keep data private"): with no published ads, point to the rent & price report.
+  if (!ADS.length) {
+    var sec = grid.closest("section") || grid.parentNode;
+    sec.innerHTML = '<div style="padding:4px 0"><h2 style="margin:0 0 8px">Rents and prices in IREO Victory Valley</h2>' +
+      '<p style="margin:0 0 12px">Typical asking rent and price for every BHK, and how they moved, in our report.</p>' +
+      '<a class="ffloc-btn" style="display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:10px;background:#0f7a4f;color:#fff;font-weight:800;text-decoration:none" href="/reports/ireo-victory-valley-rent-and-price/">See the rent &amp; price report</a></div>';
+    return;
+  }
   // Verified flats (checked by our team) count too, exactly as in the listings section below.
   var VER = (function () {
     var byId = {};

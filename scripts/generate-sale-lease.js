@@ -146,7 +146,7 @@ function page(sale) {
   const verifiedHtml = mine.length
     ? `<div class="sl-vgrid" id="sl-verified">${mine.map(vcard).join("\n")}
 <div class="sl-vnext"><p class="sl-eyebrow">Coming next</p><p>New verified homes are being photographed. They appear here first, with real photos and a confirmed price.</p><a class="sl-link" href="#need">Tell us what you need →</a></div></div>`
-    : `<div class="sl-empty"><div><p class="sl-empty-t">No verified ${sale ? "homes for sale" : "rentals"} at this moment</p><p>We visit and photograph every home we mark verified. New ones are being photographed now and appear here first. Meanwhile, the homes below are listed by agents, and we confirm each one before your visit.</p></div><a class="sl-btn green" href="#need">Tell us what you need</a></div>`;
+    : `<div class="sl-empty"><div><p class="sl-empty-t">No verified ${sale ? "homes for sale" : "rentals"} at this moment</p><p>We visit and photograph every home we mark verified. New ones are being photographed now and appear here first. Don&#39;t see your flat here? Tell us what you need. We check with owners and other agents on your behalf, and come back with homes that fit.</p></div><a class="sl-btn green" href="#need">Tell us what you need</a></div>`;
   const pc = (x) => `<a class="sl-pc" href="${esc(x.url)}" data-k="${x.homes[0].k === "Penthouse" ? "flat" : x.homes[0].k.toLowerCase().replace(/\s+/g, "-")}" data-b="${x.homes[0].k === "Penthouse" ? "ph" : x.homes[0].b || ""}" data-ps="${x.homes.map((h) => Math.round(h.p)).join(",")}"><span class="sl-pc-name">${esc(x.name)}</span><span class="sl-pc-sub">${esc(x.sub)}</span><span class="sl-pc-price">${esc(x.price)}</span>${x.note ? `<span class="sl-pc-note">${esc(x.note)}</span>` : ""}<span class="sl-pc-n">${x.n} ${x.n === 1 ? "home" : "homes"} →</span></a>`;
   const comm = (c) => { const C = COMM[c], L = byC(c), line = typeof C.line === "string" ? C.line : C.line[t];
     return `<div class="sl-comm" data-c="${C.slug}"><div class="sl-comm-head">${C.img ? `<img src="${C.img}" alt="" width="64" height="64" loading="lazy">` : `<span class="sl-mono" aria-hidden="true">${C.mono}</span>`}<div><h3>${esc(C.name)}</h3><p>${esc(line)}</p></div><a class="sl-link" href="${C.url}" data-all>All ${L.length} ${L.length === 1 ? "home" : "homes"} →</a></div>
@@ -205,8 +205,8 @@ function page(sale) {
 <section class="sl-hero"><div class="sl-wrap sl-hero-in">
 <div class="sl-hero-copy"><nav class="sl-crumb" aria-label="Breadcrumb"><a href="/">Home</a> / <span>${sale ? "Buy" : "Rent"}</span></nav>
 <h1>Homes for ${word} in Gurugram</h1>
-<p class="sl-lead">${total} homes for ${word} on Golf Course Extension Road. Our own verified homes come first. The rest are listed by agents, and we check each one before you visit.</p>
-<div class="sl-facts"><span><b>${total}</b> homes</span>${mine.length ? `<span><b>${mine.length}</b> verified by us</span>` : ""}<span><b>${comms.length}</b> communities with live prices</span></div></div>
+<p class="sl-lead">${total} homes for ${word} on Golf Course Extension Road. Every home here is verified by Family&amp;Flats, with real photos. Don&#39;t see your flat here? Tell us what you need. We check with owners and other agents on your behalf, and come back with homes that fit.</p>
+<div class="sl-facts"><span><b>${total}</b> homes</span>${mine.length ? `<span><b>${mine.length}</b> verified by us</span>` : ""}</div></div>
 <form class="sl-search" id="sl-filter" action="/${file}" method="get" role="search" aria-label="Filter homes">
 <div class="sl-seg"><a href="/sale.html"${sale ? ' class="on" aria-current="page"' : ""}>Buy</a><a href="/lease.html"${sale ? "" : ' class="on" aria-current="page"'}>Rent</a></div>
 <label>Project<select name="project"><option value="">All projects</option>${comms.map((c) => `<option value="${COMM[c].slug}">${esc(COMM[c].name)} (${byC(c).length})</option>`).join("")}</select></label>
@@ -220,11 +220,11 @@ function page(sale) {
 <section class="sl-sec" id="verified"><div class="sl-wrap"><p class="sl-eyebrow"><span class="sl-tick" aria-hidden="true">✓</span> Checked by our team · real photos</p><h2>Verified by Family&amp;Flats</h2>
 ${verifiedHtml}</div></section>
 
-<section class="sl-sec soft" id="market"><div class="sl-wrap"><p class="sl-eyebrow grey">Listed by agents · confirmed by us before your visit</p><h2>From the market</h2>
+${comms.length ? `<section class="sl-sec soft" id="market"><div class="sl-wrap"><p class="sl-eyebrow grey">Listed by agents · confirmed by us before your visit</p><h2>From the market</h2>
 <p class="sl-sub">Asking prices from current listings. Every enquiry comes to Family&amp;Flats.</p>
 ${comms.map(comm).join("\n")}
 <div class="sl-none" data-none hidden><p class="sl-empty-t">No homes match these filters</p><p>Try a wider budget or another BHK, or tell us what you need and we will look for it.</p><button type="button" class="sl-btn ghost-dark" data-reset>Clear filters</button></div>
-</div></section>
+</div></section>` : ""}
 
 <section class="sl-sec" id="other-projects"><div class="sl-wrap"><h2>Other projects on Golf Course Extension Road</h2><p class="sl-sub">No live listings on our website yet. We have contacts in these communities: ask, and we check current availability for you.</p>
 <div class="sl-chips">${others.map((p) => `<a class="sl-chip" href="${esc(p.url)}">${esc(p.name)}</a>`).join("")}</div>
