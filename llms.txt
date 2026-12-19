@@ -12,3 +12,42 @@
 - Homes for rent: https://familyandflats.com/lease.html
 - Contact: https://familyandflats.com/contact-us.html
 - Google reviews (5.0): https://search.google.com/local/reviews?placeid=ChIJb8AKtO0jDTkRE4GWvUA_n0I
+
+<!-- generated:start -->
+## Area pages (verified flats by road and size)
+- Flats for rent on Golf Course Extension Road: https://familyandflats.com/flats/rent/golf-course-extension-road/
+- 2 BHK flats for rent on Golf Course Extension Road: https://familyandflats.com/flats/rent/golf-course-extension-road/2-bhk/
+- 3 BHK flats for rent on Golf Course Extension Road: https://familyandflats.com/flats/rent/golf-course-extension-road/3-bhk/
+- 4 BHK flats for rent on Golf Course Extension Road: https://familyandflats.com/flats/rent/golf-course-extension-road/4-bhk/
+- Flats for rent on Golf Course Road: https://familyandflats.com/flats/rent/golf-course-road/
+- 3 BHK flats for rent on Golf Course Road: https://familyandflats.com/flats/rent/golf-course-road/3-bhk/
+- Flats for sale on Golf Course Extension Road: https://familyandflats.com/flats/sale/golf-course-extension-road/
+- 3 BHK flats for sale on Golf Course Extension Road: https://familyandflats.com/flats/sale/golf-course-extension-road/3-bhk/
+- 4 BHK flats for sale on Golf Course Extension Road: https://familyandflats.com/flats/sale/golf-course-extension-road/4-bhk/
+- Flats for sale on Southern Peripheral Road: https://familyandflats.com/flats/sale/southern-peripheral-road/
+- 2 BHK flats for sale on Southern Peripheral Road: https://familyandflats.com/flats/sale/southern-peripheral-road/2-bhk/
+
+## Verified flats available now
+- 3 BHK for rent in DLF Princeton Estate, Sector 53, DLF Phase V, Golf Course Road: ₹70,000/month. https://familyandflats.com/rent/princeton-dlf-phase-5-3-bhk-14260
+- 4 BHK for rent in Emaar The Enclave, Sector 66, Golf Course Extension Road: ₹90,000/month. https://familyandflats.com/rent/emaar-the-enclave-4-bhk-14265
+- 2 BHK for rent in IREO Grand Arch, Sector 58, Golf Course Extension Road: ₹75,000/month. https://familyandflats.com/rent/ireo-grand-arch-2-bhk-14263
+- 2 BHK for rent in IREO Skyon, Sector 60, Golf Course Extension Road: ₹75,000/month. https://familyandflats.com/rent/ireo-skyon-2-bhk-14257
+- 3 BHK for rent in Mahindra Luminare, Sector 59, Golf Course Extension Road: ₹1,50,000/month. https://familyandflats.com/rent/mahindra-luminare-3-bhk-14264
+- 3 BHK for rent in Tulip Leaf, Sector 69, Golf Course Extension Road: ₹70,000/month. https://familyandflats.com/rent/tulip-leaf-3-bhk-14269
+- 3 BHK for sale in Emaar Palm Drive, Sector 66, Golf Course Extension Road: ₹4.15 Cr. https://familyandflats.com/sale/emaar-palm-drive-3-bhk-14266
+- 2 BHK + Study for sale in IREO The Corridors, Sector 67A, Southern Peripheral Road: ₹2.35 Cr. https://familyandflats.com/sale/ireo-the-corridors-2-bhk-14261
+- 4 BHK for sale in IREO Victory Valley, Sector 67, Golf Course Extension Road: ₹5.80 Cr. https://familyandflats.com/sale/ireo-victory-valley-4-bhk-14259
+- 3 BHK for sale in SmartWorld Sky Arc, Sector 69, Golf Course Extension Road: price on request. https://familyandflats.com/sale/smart-world-sky-arc-3-bhk-14267
+- 3 BHK for sale in Tulip Leaf, Sector 69, Golf Course Extension Road: price on request. https://familyandflats.com/sale/tulip-leaf-3-bhk-14270
+
+## Project guides
+- IREO Victory Valley: https://familyandflats.com/projects/ireo-victory-valley/
+- IREO Skyon: https://familyandflats.com/projects/ireo-skyon/
+- DLF Princeton Estate: https://familyandflats.com/projects/dlf-princeton-estate/
+- IREO The Corridors: https://familyandflats.com/projects/ireothecorridors/
+- IREO Grand Arch: https://familyandflats.com/projects/ireograndarch/
+- Mahindra Luminare: https://familyandflats.com/projects/mahindra-luminare/
+- Emaar The Enclave and Emaar Palm Drive: https://familyandflats.com/projects/emaar-mgf-the-palm-drive/
+- SmartWorld Sky Arc: https://familyandflats.com/projects/smart-world-sky-arc/
+- Tulip Leaf: https://familyandflats.com/projects/tulip-leaf/
+<!-- generated:end -->
