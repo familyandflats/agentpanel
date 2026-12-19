@@ -60,7 +60,7 @@ RewriteRule ^f/14264-([a-z0-9]{4,8})/?$ rent/mahindra-luminare-3-bhk-14264.html 
 RewriteRule ^f/14265-([a-z0-9]{4,8})/?$ rent/emaar-the-enclave-4-bhk-14265.html [L]
 RewriteRule ^f/14266-([a-z0-9]{4,8})/?$ sale/emaar-palm-drive-3-bhk-14266.html [L]
 RewriteRule ^f/14267-([a-z0-9]{4,8})/?$ sale/smart-world-sky-arc-3-bhk-14267.html [L]
-RewriteRule ^f/14269-([a-z0-9]{4,8})/?$ sale/tulip-leaf-3-bhk-14269.html [L]
+RewriteRule ^f/14269-([a-z0-9]{4,8})/?$ rent/tulip-leaf-3-bhk-14269.html [L]
 RewriteRule ^f/14270-([a-z0-9]{4,8})/?$ sale/tulip-leaf-3-bhk-14270.html [L]
 # END FF CLIENT LINKS
 
