@@ -36,6 +36,7 @@ const PROJECTS = {
     acres: 25,
     unitsMin: 750,
     image: "/projects/ireovictoryvalley/images/ff-vv-ov-06.jpg",
+    report: "#prices", // 22 Dec 2026: report merged into the project page (5ab29ec2)
   },
 };
 
@@ -99,8 +100,9 @@ function stats(items) {
   const ads = items.filter((i) => !i.verified);
   const cutoff = LATEST ? new Date(LATEST + "T00:00:00Z").getTime() - RECENT_DAYS * 864e5 : 0;
   const recent = ads.filter((i) => i.price && i.date && new Date(i.date + "T00:00:00Z").getTime() >= cutoff);
-  const priced = recent.length >= 3 ? recent : ads.filter((i) => i.price);
-  const sized = ads.filter((i) => i.size);
+  let priced = recent.length >= 3 ? recent : ads.filter((i) => i.price);
+  if (!priced.length) priced = items.filter((i) => i.price);   // 19 Dec 2026: no broker ads, use our verified flats' prices
+  const sized = ads.some((i) => i.size) ? ads.filter((i) => i.size) : items.filter((i) => i.size);
   const psf = priced.filter((i) => i.size).map((i) => i.price / i.size);
   const mm = (arr) => (arr.length ? [Math.min(...arr), Math.max(...arr)] : null);
   return {
@@ -133,19 +135,42 @@ function build(cfg, items, pageSlug) {
     const z = [S[r.key].size, L[r.key].size].filter(Boolean).flat();
     return `${r.label}: ${sqft(Math.min(...z), Math.max(...z))}`;
   });
+  // 19 Dec 2026 (Head of SEO): broker ads are off the website (Arun 19 Dec 10:30), so the price lines can be empty.
+  // Never print "are ." or "1 flats": fall back to our own verified flats and point to the rent and price report.
+  const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
+  const own = (type) => items.filter((i) => i.verified && (type === "Sale" ? i.type === "Sale" : i.type !== "Sale"));
+  const ownLine = (i, type) => `${i.pent ? "Penthouse" : i.bhk + " BHK"}${i.price ? ", " + (type === "Sale" ? cr(i.price) : rent(i.price) + " a month") : ""}${i.size ? ", " + inr(i.size) + " sq. ft." : ""}`;
+  const REPORT = cfg.report ? ` Typical asking ${"%s"} by BHK are in the rent and prices table on this page.` : "";
+  const ownSale = own("Sale"), ownRent = own("Lease");
+  const adsOn = items.some((i) => !i.verified);
   const gen = {
-    "faq-sale-price": `Current asking prices in ${cfg.name} (${all.sale.count} flats for sale, updated ${prettyDate(updated)}) are ${saleLines.join("; ")}. ` +
-      (all.saleNonPent.psf ? `That works out to an average of about ₹${inr(Math.round(all.saleNonPent.psf / 100) * 100)} per sq. ft. for 2, 3 and 4 BHK flats. ` : "") +
-      `Final price depends on floor, view, condition and furnishing, so Family&Flats confirms each flat with the owner before you visit.`,
-    "faq-rent": `Current rents in ${cfg.name} (${all.lease.count} flats for rent) are ${rentLines.join("; ")}. Maintenance, deposit and furnishing terms vary by owner and are confirmed before a visit.`,
-    "faq-sizes": `Across flats for sale and rent, typical super areas are ${sizeLines.join("; ").replace(/\.$/, "")}. Some 3 and 4 BHK layouts include a servant room, study or duplex level.`,
+    "faq-sale-price": adsOn && saleLines.length
+      ? `Current asking prices in ${cfg.name} (${plural(all.sale.count, "flat", "flats")} for sale, updated ${prettyDate(updated)}) are ${saleLines.join("; ")}. ` +
+        (all.saleNonPent.psf ? `That works out to an average of about ₹${inr(Math.round(all.saleNonPent.psf / 100) * 100)} per sq. ft. for 2, 3 and 4 BHK flats. ` : "") +
+        `Final price depends on floor, view, condition and furnishing, so Family&Flats confirms each flat with the owner before you visit.`
+      : (ownSale.length ? `Family&Flats has ${plural(ownSale.length, "verified flat", "verified flats")} for sale in ${cfg.name} now: ${ownSale.map((i) => ownLine(i, "Sale")).join("; ").replace(/\.$/, "")}.` : `No flat of ours is for sale in ${cfg.name} right now.`) +
+        REPORT.replace("%s", "prices") + ` Tell us the size you want and we check with owners and other agents on your behalf.`,
+    "faq-rent": adsOn && rentLines.length
+      ? `Current rents in ${cfg.name} (${plural(all.lease.count, "flat", "flats")} for rent) are ${rentLines.join("; ")}. Maintenance, deposit and furnishing terms vary by owner and are confirmed before a visit.`
+      : (ownRent.length ? `Family&Flats has ${plural(ownRent.length, "verified flat", "verified flats")} for rent in ${cfg.name} now: ${ownRent.map((i) => ownLine(i, "Lease")).join("; ").replace(/\.$/, "")}.` : `No flat of ours is for rent in ${cfg.name} right now.`) +
+        REPORT.replace("%s", "rents") + ` Tell us your size and budget and we check with owners and other agents on your behalf.`,
+    "faq-sizes": adsOn && sizeLines.length
+      ? `Across flats for sale and rent, typical super areas are ${sizeLines.join("; ").replace(/\.$/, "")}. Some 3 and 4 BHK layouts include a servant room, study or duplex level.`
+      : `${cfg.name} has 2, 3 and 4 BHK flats and penthouses.` + (items.some((i) => i.verified && i.size) ? ` Our verified ${items.filter((i) => i.verified && i.size).map((i) => (i.pent ? "penthouse" : i.bhk + " BHK") + " is " + inr(i.size) + " sq. ft").join("; ")}.` : "") +
+        ` Some 3 and 4 BHK layouts include a servant room, study or duplex level.`,
     "stat-updated": prettyDate(updated),
   };
 
   const title = `${cfg.name} ${cfg.locality} ${cfg.altCity} | Resale & Rent Flats`;
   // 15 Dec 2026 (Head of SEO): names the road people search for; "Verified prices" dropped, these are asking prices.
-  const desc = `${all.sale.count} flats for sale & ${all.lease.count} for rent in ${cfg.name}, ${cfg.locality}, Golf Course Extension Road, ${cfg.altCity}.` +
-    (minSale ? ` Asking from ${cr(minSale)}` : "") + (minRent ? `${minSale ? ", rent" : " Rent"} from ${rentShort(minRent)}/month` : "") + `.`;
+  const desc = adsOn
+    ? `${all.sale.count} flats for sale & ${all.lease.count} for rent in ${cfg.name}, ${cfg.locality}, Golf Course Extension Road, ${cfg.altCity}.` +
+      (minSale ? ` Asking from ${cr(minSale)}` : "") + (minRent ? `${minSale ? ", rent" : " Rent"} from ${rentShort(minRent)}/month` : "") + `.`
+    // 19 Dec 2026: only our own verified flats are listed now; name them and the report, never "0 for rent".
+    : `${cfg.name}, ${cfg.locality}, Golf Course Extension Road, ${cfg.altCity}: ` +
+      [ownSale.length ? `${plural(ownSale.length, "verified flat", "verified flats")} for sale${ownSale.length === 1 && ownSale[0].price ? " (" + (ownSale[0].pent ? "penthouse" : ownSale[0].bhk + " BHK") + ", " + cr(ownSale[0].price) + ")" : ""}` : "",
+       ownRent.length ? `${plural(ownRent.length, "verified flat", "verified flats")} for rent` : ""].filter(Boolean).join(", ") +
+      (ownSale.length || ownRent.length ? "." : "flats for sale and rent.") + (cfg.report ? " Asking rents and prices by BHK inside." : "");
 
   // ---- static price guide (visible HTML, no JavaScript needed) ----
   const tr = (r, st, type) => {
@@ -164,7 +189,7 @@ function build(cfg, items, pageSlug) {
     <div class="vvx-wrap">
       <div class="vvx-head">
         <h2 id="price-guide-title">${esc(cfg.name)} price list: sale and rent</h2>
-        <p>Asking prices from ${all.sale.count + all.lease.count} current listings in ${esc(cfg.name)}, ${esc(cfg.locality)}, ${esc(cfg.city)}. Latest listing ${esc(prettyDate(updated))}.</p>
+        <p>Asking prices from ${plural(all.sale.count + all.lease.count, "current listing", "current listings")} in ${esc(cfg.name)}, ${esc(cfg.locality)}, ${esc(cfg.city)}. Latest listing ${esc(prettyDate(updated))}.</p>
       </div>
       <div class="ff-pg-grid">
         <div class="ff-pg-card">
