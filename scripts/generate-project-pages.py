@@ -214,6 +214,9 @@ def are_texts(P):
              ["Who do I deal with?", "Always Family&Flats. We check availability, price and floor with the owner or agent, arrange the visit and support you through negotiation and paperwork."]]
     counts = f"{n('Independent floor', 'Sale')} floors for sale, {n('Independent floor', 'Rent')} for rent, {n('Plot')} plots and {n('Villa')} villas"
     lead = f"A ready plotted community by {P['developer']} in Sector 63A on Golf Course Extension Road. Listed now: {counts}. We check each one with the owner side before any visit."
+    if not are_ads()[0]:   # 19 Dec 2026 (Head of SEO): broker ads are off the website; never print "Listed now: 0 floors ..."
+        lead = (f"A ready plotted community by {P['developer']} in Sector 63A on Golf Course Extension Road, with independent floors, villas and plots. "
+                "Tell us what you need; we check with owners and other agents on your behalf before any visit.")
     about = (f"Anant Raj Estate is a ready plotted community by {P['developer']} in Sector 63A on Golf Course Extension Road, Gurugram, with residential plots, villas and independent floors. "
              "On an independent floor plot a builder usually builds about four floors, and each is sold or rented on its own: upper ground (often with a basement share), middle floors and a top floor, sometimes with terrace rights. "
              "Listings come from agents' current offers, read and checked by Family&Flats; price on request means we get the price for you.")
@@ -295,8 +298,9 @@ def page(slug, P, road):
         cnt = lambda k, t=None: sum(1 for a in ads_ if a['kind'] == k and (t is None or a['txn'] == t))
         f3 = [a['cr'] for a in ads_ if a['kind'] == 'Independent floor' and a['txn'] == 'Sale' and a.get('bhk') == 3 and a.get('cr')]
         P = dict(P, glance=P.get('glance') or [["Developer", P['developer']], ["Homes", "Independent floors, villas and plots"],
-                                              ["Listed now", f"{len(ads_)} floors, villas and plots"], ["Sector", "63A, Golf Course Extension Road"]],
-                 desc=P.get('desc') or (f"{cnt('Independent floor', 'Sale')} independent floors for sale, {cnt('Independent floor', 'Rent')} for rent, {cnt('Plot')} plots and {cnt('Villa')} villas in Anant Raj Estate, Sector 63A, Golf Course Extension Road, Gurgaon."
+                                              ["Listed now", f"{len(ads_)} floors, villas and plots" if ads_ else "On request"], ["Sector", "63A, Golf Course Extension Road"]],
+                 desc=P.get('desc') or ("Anant Raj Estate, Sector 63A, Golf Course Extension Road, Gurgaon: independent floors, villas and plots for sale and rent, through Family&Flats."
+                                        if not ads_ else None) or (f"{cnt('Independent floor', 'Sale')} independent floors for sale, {cnt('Independent floor', 'Rent')} for rent, {cnt('Plot')} plots and {cnt('Villa')} villas in Anant Raj Estate, Sector 63A, Golf Course Extension Road, Gurgaon."
                                         + (f" 3 BHK floors from \u20b9{min(f3):g} Cr." if f3 else "") + " Every enquiry handled by Family&Flats."))
     listed = P.get('inventory') == 'ads'
     lads, lads_v = [], 0   # 12 Dec 2026: a society with only our own flats (Emaar The Enclave) has no agent ads
@@ -387,7 +391,7 @@ def page(slug, P, road):
         inv_block = ('      <div id="are-inventory" data-project="' + E(name) + '"></div>\n'
                      '      <p class="pjb-also">Listings come from agents\' current offers, read and checked by Family&amp;Flats. Price on request: ask us and we get the price. We confirm every property before your visit.</p>\n')
         are_v = are_ads()[1]
-        extra_js = f'<script src="/assets/data/anant-raj-ads.js?v={are_v}"></script>\n<script src="/assets/js/ff-are-inventory.js?v={V}"></script>\n'
+        extra_js = f'<script src="/assets/data/anant-raj-ads.js?v={are_v}"></script>\n<script src="/assets/js/ff-are-inventory.js?v={hashlib.md5(open(os.path.join(ROOT, 'assets/js/ff-are-inventory.js'), 'rb').read()).hexdigest()[:8]}"></script>\n'
     elif (listed and lads) or own_flats(slug):
         inv_block = ('      <div id="vv-inventory" data-slug="' + E(slug) + '" data-project="' + E(name) + '"></div>\n'
                      + ('      <p class="pjb-also">Listings come from agents\' current offers, read and checked by Family&amp;Flats. Agents appear by code only. Price on request: ask us and we get the price. We confirm every flat before your visit.</p>\n' if lads else
