@@ -174,6 +174,10 @@ for (const item of all) {
 if (!check) {
   try { console.log(require("child_process").execFileSync("python3", [path.join(ROOT, "scripts/generate-area-pages.py")], { encoding: "utf8" }).trim()); }
   catch (e) { console.log(`SKIP area pages: ${String(e.message || e).slice(0, 200)}`); problems++; }
+  // 19 Dec 2026: every page's ?v= must match the changed listings.js, or the deploy guard stops the release (it stopped
+  // the 18 Dec 21:49 and 00:53 website jobs). Same fixer the guard offers.
+  try { console.log(require("child_process").execFileSync("python3", [path.join(ROOT, ".github/scripts/check_asset_versions.py"), "--fix"], { encoding: "utf8", cwd: ROOT }).trim()); }
+  catch (e) { console.log(`SKIP asset versions: ${String(e.message || e).slice(0, 200)}`); }
 }
 if (check) { console.log(changed ? `PRERENDER_CHECK=FAIL ${changed}` : "PRERENDER_CHECK=PASS"); process.exit(changed || problems ? 1 : 0); }
 console.log(`PRERENDER_DONE changed=${changed} problems=${problems}`);
