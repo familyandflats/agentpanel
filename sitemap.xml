@@ -527,4 +527,10 @@
   <url><loc>https://familyandflats.com/flats/</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://familyandflats.com/flats/rent/</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://familyandflats.com/flats/sale/</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url>
+    <loc>https://familyandflats.com/sale/tulip-leaf-3-bhk-14270</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>

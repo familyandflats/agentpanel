@@ -233,6 +233,8 @@ def flat_links(fl_all):
             continue
         rname = ROADS[road][0]
         links = []
+        if l.get('twin'):  # the same flat is also listed for the other side (owner: rent or sale, whichever comes first)
+            links.append((f'This flat is also for {"sale" if kind == "rent" else "rent"}', l['twin']))
         if n:
             links.append((f'More {n} BHK flats for {kind} on {rname}', url(kind, road, n)))
         links.append((f'All flats for {kind} on {rname}', url(kind, road)))
