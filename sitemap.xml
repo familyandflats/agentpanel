@@ -513,4 +513,18 @@
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url><loc>https://familyandflats.com/flats/rent/golf-course-extension-road/</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://familyandflats.com/flats/rent/golf-course-extension-road/2-bhk/</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://familyandflats.com/flats/rent/golf-course-extension-road/3-bhk/</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://familyandflats.com/flats/rent/golf-course-extension-road/4-bhk/</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://familyandflats.com/flats/rent/golf-course-road/</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://familyandflats.com/flats/rent/golf-course-road/3-bhk/</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://familyandflats.com/flats/sale/golf-course-extension-road/</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://familyandflats.com/flats/sale/golf-course-extension-road/3-bhk/</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://familyandflats.com/flats/sale/golf-course-extension-road/4-bhk/</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://familyandflats.com/flats/sale/southern-peripheral-road/</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://familyandflats.com/flats/sale/southern-peripheral-road/2-bhk/</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://familyandflats.com/flats/</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://familyandflats.com/flats/rent/</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://familyandflats.com/flats/sale/</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
 </urlset>

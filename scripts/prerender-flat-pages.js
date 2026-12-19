@@ -169,5 +169,11 @@ for (const item of all) {
     if (next !== raw) { changed++; if (check) console.log(`OUT OF DATE ${rel} flat links`); else { fs.writeFileSync(f, next); console.log(`WROTE ${rel} flat links (${list.length})`); } }
   }
 }
+// 19 Dec 2026 (Arun): every live flat also sits on its road and size page (/flats/<rent|sale>/<road>/<n>-bhk/); a new
+// road or size gets its page here, so every job that changes a flat keeps these pages up to date.
+if (!check) {
+  try { console.log(require("child_process").execFileSync("python3", [path.join(ROOT, "scripts/generate-area-pages.py")], { encoding: "utf8" }).trim()); }
+  catch (e) { console.log(`SKIP area pages: ${String(e.message || e).slice(0, 200)}`); problems++; }
+}
 if (check) { console.log(changed ? `PRERENDER_CHECK=FAIL ${changed}` : "PRERENDER_CHECK=PASS"); process.exit(changed || problems ? 1 : 0); }
 console.log(`PRERENDER_DONE changed=${changed} problems=${problems}`);
