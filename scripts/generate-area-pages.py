@@ -120,7 +120,7 @@ def page(tpl, path_url, title, desc, crumbs, h1, kicker, lede, facts, sections, 
         {'@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in faqs]},
     ]}
     nav = ''.join(f'<a href="{E(h)}">{E(n)}</a><span>›</span>' for n, h in crumbs[:-1]) + E(crumbs[-1][0])
-    fx = ''.join(f'<div{" style=\"grid-column:span 2\"" if b.startswith("₹") else ""}><b style="white-space:nowrap">{E(b)}</b><span>{E(s)}</span></div>' for b, s in facts)
+    fx = ''.join(f'<div{" style=\"grid-column:span 2\"" if b.startswith("₹") else ""}><b{" style=\"white-space:nowrap\"" if b.startswith("₹") else ""}>{E(b)}</b><span>{E(s)}</span></div>' for b, s in facts)
     wa = f'https://wa.me/{WA}?text=' + re.sub(' ', '%20', E(enquiry).replace('&amp;', '%26'))
     main_html = f'''  <main class="ffloc">
     {STYLE}
@@ -481,7 +481,8 @@ def vv_report(tpl):
             f'read between {dt(first)} and {dt(latest)}.'
             + (f' A 3 BHK typically asks {fm(rent3[2], "Lease")} a month to rent' if rent3 else '')
             + (f' and {fm(sale3[2], "Sale")} to buy.' if sale3 else '.'))
-    facts = [(str(len(ads)), 'broker ads read'), (dt(latest), 'latest ad')]
+    short = datetime.date.fromisoformat(latest)
+    facts = [(str(len(ads)), 'broker ads read'), (f'{short.day} {short.strftime("%b %Y")}', 'latest ad')]
     faqs = []
     for kind, label, med, lo, hi, cnt in stats:
         word = 'rent' if kind == 'Lease' else 'price'
