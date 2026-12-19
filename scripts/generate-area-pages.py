@@ -351,6 +351,10 @@ def llms_txt(fl_all, keys):
             seen.add(u)
             names = ' and '.join(dict.fromkeys(x.get('project') for x in fl_all if x.get('projectUrl') == u))
             lines.append(f'- {names}: {SITE}{u}')
+    eps = sorted(d for d in os.listdir(os.path.join(ROOT, 'series', 'mandates')) if os.path.exists(os.path.join(ROOT, 'series', 'mandates', d, 'index.html'))) if os.path.isdir(os.path.join(ROOT, 'series', 'mandates')) else []
+    if eps:
+        lines += ['', '## Infotainment series: Mandates (selling a flat, Hinglish, full transcripts)', f'- All episodes: {SITE}/series/mandates/']
+        lines += [f'- Episode page: {SITE}/series/mandates/{d}/' for d in eps]
     block = S + '\n' + '\n'.join(lines) + '\n' + END
     nxt = re.sub(re.escape(S) + r'.*?' + re.escape(END), lambda m: block, raw, count=1, flags=re.S) if S in raw else raw.rstrip('\n') + '\n\n' + block + '\n'
     if nxt != raw:

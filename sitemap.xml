@@ -534,4 +534,7 @@
     <priority>0.8</priority>
   </url>
   <url><loc>https://familyandflats.com/reports/ireo-victory-valley-rent-and-price/</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://familyandflats.com/series/mandates/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://familyandflats.com/series/mandates/s1e1-ek-flat-do-raaste/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://familyandflats.com/series/mandates/s1e2-owner-ka-pehla-darr/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
 </urlset>
