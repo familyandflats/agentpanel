@@ -29,6 +29,27 @@ ROADS = {
         'The Southern Peripheral Road (SPR) links Golf Course Extension Road with NH-48. Societies along it, in Sectors '
         '67A to 76, offer newer buildings and good value close to the Extension Road.'),
 }
+GUIDE = {  # 21 Dec 2026 (Arun "make it"): fuller road pages, general facts only, no prices beyond our own flats
+    'golf-course-extension-road': [
+        ('Who it suits', 'Families who want a larger flat in a gated society with a clubhouse, pool and open green areas, and are fine driving 10 to 20 minutes to Golf Course Road or Cyber City.'),
+        ('Sectors and societies', 'Sectors 58 to 69. Well-known societies include IREO Victory Valley, IREO Grand Arch, IREO Skyon, Emaar Palm Drive, M3M Golf Estate, Mahindra Luminare and Tulip Leaf.'),
+        ('Getting around', 'Direct roads to Golf Course Road, Sohna Road and the Southern Peripheral Road, which connects to NH-48 and the Dwarka Expressway. There is no metro on the road itself yet.'),
+        ('What to check before you rent or buy', 'Tower and floor facing, the maintenance charge per square foot, power backup, parking slots, and for older towers, the state of the lifts and seepage. We check these with the owner before your visit.'),
+    ],
+    'golf-course-road': [
+        ('Who it suits', 'People who want the shortest drive to Cyber City and DLF offices, the Rapid Metro at the door, and established neighbourhoods with top schools and hospitals nearby.'),
+        ('Sectors and societies', 'DLF Phase 5 and Sectors 42 to 56, with premium DLF and other societies, many of them among the oldest high-end addresses in Gurgaon.'),
+        ('Getting around', 'Rapid Metro stations along the road, quick access to MG Road, Cyber City and NH-48.'),
+        ('What to check before you rent or buy', 'Age of the tower and recent renovation, parking, power backup, and the society rules for pets and domestic help. We check these with the owner before your visit.'),
+    ],
+    'southern-peripheral-road': [
+        ('Who it suits', 'Families looking for newer buildings and better value, close to Golf Course Extension Road.'),
+        ('Sectors and societies', 'Sectors 67A to 76, mostly newer high-rise societies.'),
+        ('Getting around', 'The road links Golf Course Extension Road with NH-48 and the Dwarka Expressway.'),
+        ('What to check before you rent or buy', 'Completion and occupancy status of the tower, the developer\'s maintenance record and market access. We check these with the owner before your visit.'),
+    ],
+}
+
 WORD = {'rent': ('Lease', 'Rent', 'rent'), 'sale': ('Sale', 'Sale', 'sale')}
 
 
@@ -557,6 +578,27 @@ def main():
       {'<p class="ffloc-browse"><a class="ffloc-btn ghost" href="/locations/golf-course-extension-road-gurugram/">All projects on Golf Course Extension Road</a></p>' if road == 'golf-course-extension-road' else ''}
     </section>
 ''' if projs else '')
+        if not n:
+            rows = ''
+            for s_ in sizes:
+                fl_s = groups.get((kind, road, s_), [])
+                if fl_s:
+                    p_, _ = price_range(fl_s, kind)
+                    rows += f'<tr><td><a href="{url(kind, road, s_)}">{s_} BHK</a></td><td>{len(fl_s)}</td><td>{E(p_)}</td></tr>'
+            if rows:
+                sections += f'''    <section class="ffloc-sec" aria-labelledby="ffa-size">
+      <h2 id="ffa-size">{"Rents" if kind == "rent" else "Asking prices"} by size on {E(rname)}</h2>
+      <p class="ffloc-note">From the verified flats on our list today; it changes as flats are {"rented" if kind == "rent" else "sold"} and added.</p>
+      <div style="overflow-x:auto"><table class="ffa-size-t" style="border-collapse:collapse;width:100%;max-width:640px"><thead><tr><th style="text-align:left;padding:8px">Size</th><th style="text-align:left;padding:8px">Flats now</th><th style="text-align:left;padding:8px">{"Rent a month" if kind == "rent" else "Asking price"}</th></tr></thead><tbody>{rows.replace('<td>', '<td style="padding:8px;border-top:1px solid rgba(0,0,0,.1)">')}</tbody></table></div>
+    </section>
+'''
+            g = GUIDE.get(road)
+            if g:
+                sections += f'''    <section class="ffloc-sec" aria-labelledby="ffa-guide">
+      <h2 id="ffa-guide">Living on {E(rname)}: a short guide</h2>
+      {"".join(f'<h3 style="margin:16px 0 6px;font-size:1.05rem">{E(h)}</h3><p style="margin:0;line-height:1.6">{E(t)}</p>' for h, t in g)}
+    </section>
+'''
         enquiry = f'Hi Family&Flats, I am looking for {what.lower() if not n else what} for {word} on {rname}. Budget: '
         og = next((l['image'] for l in fl if l.get('image')), None)
         written += page(tpl, url(kind, road, n), title, desc, crumbs, h1, f'Gurugram · {rname}', lede, facts, sections,
@@ -596,6 +638,11 @@ def main():
             crumbs = [('Home', '/'), ('Flats by area', '/flats/')]
         facts = [(str(total), 'verified flats now'), (str(len(ROADS)), 'roads covered'), ('2012', 'working since')]
         lede = 'Pick a road and a size. Every flat is verified by Family&Flats with real photos, and one advisor handles the visits and papers.'
+        blocks += '''    <section class="ffloc-sec" aria-labelledby="ffa-cmp">
+      <h2 id="ffa-cmp">Golf Course Road or Golf Course Extension Road?</h2>
+      <p style="line-height:1.6;max-width:760px"><b>Golf Course Road</b> (DLF Phase 5, Sectors 42 to 56) is the established address: shortest drive to Cyber City, Rapid Metro on the road, older premium societies. <b>Golf Course Extension Road</b> (Sectors 58 to 69) has newer, larger flats in gated societies with bigger clubhouses and green areas, usually at a lower rent or price per square foot, 10 to 20 minutes further out. Tell us where you work and where the children study, and we suggest the societies that fit.</p>
+    </section>
+'''
         written += page(tpl, url(kind), title, desc, crumbs, h1, 'Gurugram', lede, facts, blocks,
                         faqs_for(kind or 'rent', 'Golf Course Road and Extension Road'),
                         'Hi Family&Flats, I am looking for a flat on Golf Course Road / Extension Road. Budget: ', None)
