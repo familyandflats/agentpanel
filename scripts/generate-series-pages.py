@@ -57,6 +57,27 @@ EPISODES = [
             ('How long is an exclusive mandate?', 'Usually three months.'),
         ],
     },
+    {
+        'id': 's1e3', 'n': 3, 'slug': 's1e3-teen-ghadiyaan', 'title': 'Teen Ghadiyaan', 'english': 'Three watches',
+        'video': '/assets/video/series/s1e3-teen-ghadiyaan.mp4', 'poster': '/assets/video/series/s1e3-poster.jpg',
+        'duration': 'PT3M0S', 'length': '2:59', 'date': '2026-12-21', 'social': 'S1E3',
+        'summary': ('Mehta ji has one more question before the exclusive mandate: if only one agent knows about the flat, '
+                    'will he get a lower price? Sharma ji, who gave his flat to many agents, finds it online at three '
+                    'different prices, and buyers start from the lowest. Rohit explains that a price comes from one right, '
+                    'motivated and ready buyer, not from the number of buyers, and why a flat with "three watches" loses '
+                    'the buyer\'s trust.'),
+        'learn': [
+            'The same flat shown at different prices in different places makes buyers start from the lowest one.',
+            'A good price comes from one right, motivated and ready buyer, not from the number of agents or buyers.',
+            'Exclusivity does not change the market price: location, floor, condition and the market decide it. It protects that price: one place, one price, one story.',
+            'When an offer comes, a good agent puts it next to recent deals in the same society, so the owner decides on data.',
+        ],
+        'faqs': [
+            ('If I give my flat to only one agent, will I get a lower price?', 'Exclusivity does not set the price; location, floor, condition and the market do. It keeps one price in one place, so buyers do not see the same flat cheaper somewhere else and start from the lowest number.'),
+            ('Why is my flat listed at different prices online?', 'When several agents list the same flat, each may quote a different price. Buyers then start talking from the lowest one.'),
+            ('What does "A man with two watches is never sure of the time" mean for selling a flat?', 'If buyers see your flat at two or three different prices, they trust none of them. One agent and one price give buyers one clear story.'),
+        ],
+    },
 ]
 PLATFORMS = [('youtube', 'YouTube'), ('instagram', 'Instagram'), ('facebook', 'Facebook'), ('x', 'X'), ('threads', 'Threads'),
              ('linkedin', 'LinkedIn'), ('pinterest', 'Pinterest'), ('telegram', 'Telegram'), ('bluesky', 'Bluesky'), ('tumblr', 'Tumblr')]
