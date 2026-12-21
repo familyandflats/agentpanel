@@ -131,6 +131,15 @@ STYLE = ('<style>.ffa-chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
          '.ffa-rev i{color:#f5a623}.ffa-intro{max-width:72ch}</style>')
 
 
+def fit(*parts, limit=160):
+    """Join whole sentences while they fit in `limit` characters (SEO fix 21 Dec: never cut mid-word)."""
+    out = parts[0]
+    for p in parts[1:]:
+        if len(out) + 1 + len(p) <= limit:
+            out += ' ' + p
+    return out
+
+
 def page(tpl, path_url, title, desc, crumbs, h1, kicker, lede, facts, sections, faqs, enquiry, og_img):
     full = SITE + path_url
     ld = {'@context': 'https://schema.org', '@graph': [
@@ -518,8 +527,8 @@ def vv_report(tpl):
     path = '/reports/ireo-victory-valley-rent-and-price/'
     month = dt(latest).split(' ', 1)[1]
     title = f'IREO Victory Valley Rent & Resale Prices, {month}'
-    desc = (f'Asking rents and prices in IREO Victory Valley, Sector 67 Gurgaon, from {len(ads)} broker ads to {dt(latest)}: '
-            'typical figure and range for each BHK, trend by quarter.')[:160]
+    desc = fit(f'Asking rents and prices in IREO Victory Valley, Sector 67 Gurgaon, from {len(ads)} broker ads to {dt(latest)}.',
+               'Typical figure and range for each BHK.', 'Trend by quarter.')
     crumbs = [('Home', '/'), ('IREO Victory Valley', '/projects/ireo-victory-valley/'), ('Rent & price report', path)]
     return page(tpl, path, title, desc, crumbs, 'IREO Victory Valley rent and price report', 'Gurugram · Sector 67 · Golf Course Extension Road',
                 lede, facts, sections, faqs, 'Hi Family&Flats, I saw the Victory Valley rent and price report. I am looking for ', None)
@@ -701,8 +710,9 @@ def main():
         h1 = f'{what} for {word} on {rname}, Gurgaon'
         title = f'{what} for {Word} on {rname}, Gurgaon'   # 19 Dec: no brand tail, Google cuts at ~60
         pr, pr_lbl = price_range(fl, kind)
-        desc = (f'Verified {what.lower() if not n else what} for {word} on {rname}, Gurgaon'
-                + (f': {len(fl)} available now, {pr} {pr_lbl}.' if fl else '.') + ' Real photos, one advisor, visits arranged by Family&Flats.')[:160]
+        desc = fit(f'Verified {what.lower() if not n else what} for {word} on {rname}, Gurgaon'
+                   + (f': {len(fl)} available now, {pr} {pr_lbl}.' if fl else '.'),
+                   'Real photos, one advisor.', 'Visits arranged by Family&Flats.')
         crumbs = [('Home', '/'), (f'Flats for {word}', url(kind)), (rname, url(kind, road))] + ([(f'{n} BHK', url(kind, road, n))] if n else [])
         facts = [(str(len(fl)), 'verified flats now'), (pr, pr_lbl), (str(len(projects_of(fl))), 'societies')]
         size_chips = chips([(f'All sizes', url(kind, road), n is None)] + [(f'{s} BHK', url(kind, road, s), s == n) for s in sizes])
