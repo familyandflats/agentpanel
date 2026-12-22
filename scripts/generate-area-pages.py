@@ -651,8 +651,9 @@ def main():
     links = flat_links(fl_all)
     qa = quick_answers(fl_all, keys)
     home = home_links(keys, groups)
-    report = vv_report(tpl)
-    urls.append('/reports/ireo-victory-valley-rent-and-price/')
+    # 22 Dec 2026 (Arun "merge VV"): the rent & price report now lives on the project page itself (#prices,
+    # scripts/society-price-section.py); the old report URL 301s there. One strong page per society.
+    report = 0
     llms = llms_txt(fl_all, keys)
     sm = os.path.join(ROOT, 'sitemap.xml')
     s = open(sm, encoding='utf-8').read()

@@ -89,10 +89,14 @@ def main():
     f = f'{proj}/index.html'
     s = open(f, encoding='utf-8').read()
     s = re.sub(r'<!-- ff-prices:start.*?<!-- ff-prices:end -->\n*', '', s, flags=re.S)
+    old_widget = re.search(r'  <section class="vvpr-prices".*?</section>\n', s, re.S)  # VV's old script-filled 'Prices right now'
     anchor = '  <section class="section pjb-near" id="nearby"'
-    if anchor not in s:
+    if old_widget:
+        s = s[:old_widget.start()] + '  ' + sec + '\n' + s[old_widget.end():]
+    elif anchor in s:
+        s = s.replace(anchor, '  ' + sec + '\n\n' + anchor, 1)
+    else:
         sys.exit('anchor not found')
-    s = s.replace(anchor, '  ' + sec + '\n\n' + anchor, 1)
     # No FAQ markup for these figures: Google wants FAQ markup only for questions shown on the page, and the
     # tables say it more cleanly than ten near-identical questions (premium, not yellow pages).
     open(f, 'w', encoding='utf-8').write(s)

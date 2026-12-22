@@ -27,6 +27,9 @@ RewriteRule ^projects/[^/]+/thank-you\.php$ /thank-you/ [R=301,L]
 
 # Phase 4A URL governance aliases
 RewriteRule ^projects/ireovictoryvalley/?$ /projects/ireo-victory-valley/ [R=301,L]
+# 22 Dec 2026 (Arun "merge VV"): one page per society. BHK pages and the rent & price report folded into the project page.
+RewriteRule ^projects/ireo-victory-valley/(?:[2-5]-bhk|penthouse)-for-(?:rent|sale)/?$ /projects/ireo-victory-valley/ [R=301,L]
+RewriteRule ^reports/ireo-victory-valley-rent-and-price/?$ /projects/ireo-victory-valley/#prices [R=301,NE,L]
 RewriteRule ^projects/detail\.html$ /projects/ireo-skyon/ [R=301,L]
 RewriteRule ^project\.html$ /projects/ireo-skyon/ [R=301,L]
 RewriteRule ^project-detail\.html$ /projects/ireo-skyon/ [R=301,L]
