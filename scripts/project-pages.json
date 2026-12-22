@@ -1370,6 +1370,131 @@
     "https://www.jllhomes.co.in/apartments-new/gurgaon/adani-samsara-avasa"
    ],
    "stageResearched": "under-construction"
+  },
+  "oberoi-three-sixty-north": {
+   "photos": [],
+   "brochure": null,
+   "amenities": null,
+   "noindex": true,
+   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
+   "rera": null,
+   "aboutExtra": "Oberoi Realty's first project in the NCR; very large homes from about 5,500 sq ft saleable, with duplexes and penthouses planned.",
+   "name": "Oberoi Three Sixty North",
+   "developer": "Oberoi Realty",
+   "sector": "58",
+   "stage": "new-launch",
+   "possession": "to be confirmed (launched 2026)",
+   "bhk": [
+    "4 BHK"
+   ],
+   "kind": "luxury apartments",
+   "size": "About 14.8 acres, about 832 homes in phase 1",
+   "factSources": [
+    "https://www.businesstoday.in/real-estate/story/oberoi-realty-forays-into-ncr-market-with-rs-6000-crore-three-sixty-north-project-in-gurugram-539837-2026-06-29",
+    "https://www.squareyards.com/oberoi-three-sixty-north-sector-58-gurgaon-npd-344437"
+   ],
+   "stageResearched": "new-launch"
+  },
+  "dlf-the-aureva": {
+   "photos": [],
+   "brochure": null,
+   "amenities": null,
+   "noindex": true,
+   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
+   "rera": null,
+   "aboutExtra": "DLF's luxury senior-living project, next to DLF The Arbour; all homes are 4 BHK and the launch sold out in 2026.",
+   "name": "DLF The Aureva",
+   "developer": "DLF",
+   "sector": "63",
+   "stage": "new-launch",
+   "possession": "Oct 2033 (RERA filing)",
+   "bhk": [
+    "4 BHK"
+   ],
+   "kind": "senior-living apartments",
+   "size": "About 4.2 acres, one tower, 172 homes",
+   "factSources": [
+    "https://haryanarera.gov.in/view_project/project_preview_open/4183",
+    "https://www.tribuneindia.com/news/gurugram/gurugram-dlfs-172-home-senior-citizen-living-project-the-aureva-sold-out-for-rs-1985-crore/amp/",
+    "https://www.squareyards.com/dlf-the-aureva-sector-63-gurgaon-npd-344229"
+   ],
+   "stageResearched": "new-launch"
+  },
+  "godrej-verano": {
+   "photos": [],
+   "brochure": null,
+   "amenities": null,
+   "noindex": true,
+   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
+   "rera": null,
+   "aboutExtra": "Four towers with clubhouses, on about 9.7 acres of an 11.4-acre licensed site.",
+   "name": "Godrej Verano",
+   "developer": "Godrej Properties",
+   "sector": "63A",
+   "stage": "new-launch",
+   "possession": "Aug 2033 (RERA filing)",
+   "bhk": [
+    "3 BHK",
+    "4 BHK",
+    "5 BHK"
+   ],
+   "kind": "apartments",
+   "size": "About 11.4 acres, 4 towers, about 625 homes",
+   "factSources": [
+    "https://haryanarera.gov.in/view_project/project_preview_open/4204",
+    "https://www.squareyards.com/godrej-verano-sector-63a-gurgaon-npd-345158"
+   ],
+   "stageResearched": "new-launch"
+  },
+  "sobha-crescent": {
+   "photos": [],
+   "brochure": null,
+   "amenities": null,
+   "noindex": true,
+   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
+   "rera": "GGM/1054/786/2026/26",
+   "aboutExtra": "Phase 1 has 2 towers and 336 homes of about 2,277 to 2,966 sq ft, facing the Aravallis.",
+   "name": "Sobha Crescent",
+   "developer": "Sobha",
+   "sector": "63A",
+   "stage": "new-launch",
+   "possession": "Mar 2033 (developer)",
+   "bhk": [
+    "3 BHK",
+    "4 BHK"
+   ],
+   "kind": "apartments",
+   "size": "About 12 acres in phases",
+   "factSources": [
+    "https://www.sobha.com/delhi-ncr/sobha-crescent-sector-63a-gurgaon/",
+    "https://www.squareyards.com/sobha-crescent-sector-63a-gurgaon-npd-343921"
+   ],
+   "stageResearched": "new-launch"
+  },
+  "m3m-opus": {
+   "photos": [],
+   "brochure": null,
+   "amenities": null,
+   "noindex": true,
+   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
+   "rera": "GGM/876/608/2024/103",
+   "aboutExtra": "Part of the M3M Merlin campus; 3 BHK + study homes of about 2,400 sq ft (as listed).",
+   "name": "M3M Opus",
+   "developer": "M3M",
+   "sector": "67",
+   "stage": "under-construction",
+   "possession": "2029-30 (listings differ)",
+   "bhk": [
+    "3 BHK"
+   ],
+   "kind": "apartments",
+   "size": "About 1 acre, 134 homes",
+   "factSources": [
+    "https://haryanarera.gov.in/view_project/searchprojectDetail/3095",
+    "https://www.squareyards.com/gurgaon-residential-property/m3m-opus/312090/project",
+    "https://www.ghar.tv/m3m-opus-sector-67-gurgaon-okiw948780534"
+   ],
+   "stageResearched": "under-construction"
   }
  }
 }
