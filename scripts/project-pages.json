@@ -293,7 +293,7 @@
     "Penthouse"
    ],
    "kind": "apartments",
-   "size": null,
+   "size": "About 18 acres",
    "rera": null,
    "photosApproved": true,
    "photos": [
@@ -360,9 +360,14 @@
    ],
    "brochure": null,
    "amenities": null,
-   "aboutExtra": "Flat sizes run from about 1,400 sq ft (2 BHK) to 4,850 sq ft (5 BHK), as advertised.",
+   "aboutExtra": "Towers range from mid-rise to one 40-floor tower. Flat sizes run from about 1,365 sq ft (2 BHK) and 2,045 to 2,400 sq ft (3 BHK) to about 2,770 sq ft (4 BHK) and larger penthouses, as listed.",
    "inventory": "ads",
-   "desc": "IREO Skyon, Sector 60 Gurgaon: rents from about ₹65k (2 BHK) to ₹1.28 L (4 BHK) a month, asking prices ₹2.9–5.95 Cr, from 200 ads. Verified flats."
+   "desc": "IREO Skyon, Sector 60 Gurgaon: rents from about ₹65k (2 BHK) to ₹1.28 L (4 BHK) a month, asking prices ₹2.9–5.95 Cr, from 200 ads. Verified flats.",
+   "factSources": [
+    "https://housing.com/in/buy/projects/page/1644-ireo-skyon-by-ireo-in-sector-60",
+    "https://www.jllhomes.co.in/apartments-new/gurgaon/ireo-skyon"
+   ],
+   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)"
   },
   "pioneer-park": {
    "name": "Pioneer Park",
@@ -659,12 +664,17 @@
     "4 BHK"
    ],
    "kind": "low-rise floors",
-   "size": null,
+   "size": "About 47 acres across several pockets",
    "rera": null,
    "photos": [],
    "brochure": null,
    "amenities": null,
-   "aboutExtra": ""
+   "aboutExtra": "Each building has a basement, stilt parking, four floors and a terrace, per Birla Estates. Pockets include Amoda, Drisha, Anaika and Avik.",
+   "factSources": [
+    "https://www.birlaestates.com/birla-navya-gurugram",
+    "https://squareyards.com/gurgaon-residential-property/birla-navya/30384/project"
+   ],
+   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)"
   },
   "birla-navya-avik": {
    "name": "Birla Navya Avik",
@@ -918,7 +928,12 @@
    "photos": [],
    "brochure": null,
    "amenities": null,
-   "aboutExtra": ""
+   "aboutExtra": "Low-rise homes: 4 BHK of about 2,410 sq ft and 5 BHK penthouses of about 3,670 sq ft (as listed).",
+   "factSources": [
+    "https://housing.com/in/buy/projects/page/33280-emaar-palm-terraces-by-emaar-in-sector-66",
+    "https://squareyards.com/gurgaon-residential-property/emaar-palm-terraces-select/58/project"
+   ],
+   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)"
   },
   "emaar-mgf-the-palm-drive": {
    "name": "Emaar MGF The Palm Drive",
@@ -1062,7 +1077,13 @@
     "Independent floors",
     "Villas",
     "Plots"
-   ]
+   ],
+   "aboutExtra": "The villas are large: about 4,500 to 7,500 sq ft (as listed), alongside plots and builder floors.",
+   "factSources": [
+    "https://www.squareyards.com/gurgaon-residential-property/anant-raj-estate-the-villas/79/project",
+    "https://www.jllhomes.co.in/villas-new/gurgaon/anant-raj-estates-villas"
+   ],
+   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)"
   },
   "dlf-princeton-estate": {
    "name": "DLF Princeton Estate",
