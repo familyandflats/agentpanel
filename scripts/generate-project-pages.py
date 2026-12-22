@@ -596,6 +596,18 @@ def keep_shell(new, old):
         m = re.search(r'<div id="%s-placeholder"[^>]*>.*?</div><!--/ff-%s-->' % (k, k), old, re.S)
         if m:
             new = new.replace(f'<div id="{k}-placeholder"></div>', m.group(0), 1)
+    # 22 Dec 2026: keep blocks other scripts add to the page, so re-running this never wipes them:
+    # the rent & price section (society-price-section.py, from private ad data that is not in the repo),
+    # and the 'Flats by size' and 'Quick answers' rows (generate-area-pages.py).
+    m = re.search(r'  <!-- ff-prices:start.*?<!-- ff-prices:end -->\r?\n', old, re.S)
+    anchor = '  <section class="section pjb-near" id="nearby"'
+    if m and 'ff-prices:start' not in new and anchor in new:
+        new = new.replace(anchor, m.group(0).replace('\r\n', '\n') + '\n' + anchor, 1)
+    for S, END, before in (('<!-- ff-bhk-links:start', '<!-- ff-bhk-links:end -->', '<!-- ff-quick-answers:start'),
+                           ('<!-- ff-quick-answers:start', '<!-- ff-quick-answers:end -->', '<section class="section white vvx-faq" id="faq">')):
+        m = re.search(re.escape(S) + r'.*?' + re.escape(END) + r'\r?\n?', old, re.S)
+        if m and S not in new and before in new:
+            new = new.replace(before, m.group(0).replace('\r\n', '\n') + ('  ' if before.startswith('<!--') else '') + before, 1)
     return new
 
 

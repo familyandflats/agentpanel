@@ -147,7 +147,8 @@
    "brochure": null,
    "amenities": null,
    "aboutExtra": "A joint development of Conscient Infrastructure and Hines.",
-   "inventory": "ads"
+   "inventory": "ads",
+   "desc": "Conscient Hines Elevate, Sector 59 Gurgaon: rents about ₹1.3 L (3 BHK) to ₹1.8 L (4 BHK) a month, asking ₹5.85–9.1 Cr, from 235 ads."
   },
   "mahindra-luminare": {
    "name": "Mahindra Luminare",
@@ -354,8 +355,9 @@
    ],
    "brochure": null,
    "amenities": null,
-   "aboutExtra": "",
-   "inventory": "ads"
+   "aboutExtra": "Flat sizes run from about 1,400 sq ft (2 BHK) to 4,850 sq ft (5 BHK), as advertised.",
+   "inventory": "ads",
+   "desc": "IREO Skyon, Sector 60 Gurgaon: rents from about ₹65k (2 BHK) to ₹1.28 L (4 BHK) a month, asking prices ₹2.9–5.95 Cr, from 200 ads. Verified flats."
   },
   "pioneer-park": {
    "name": "Pioneer Park",
@@ -363,19 +365,24 @@
    "developer": "Pioneer Urban",
    "stage": "ready",
    "stageResearched": "ready",
-   "possession": "Completed",
+   "possession": "Completed (handed over from about 2015)",
    "bhk": [
     "3 BHK",
     "4 BHK",
     "5 BHK"
    ],
    "kind": "apartments",
-   "size": null,
+   "size": "14 towers of 32 floors, about 900 homes",
    "rera": null,
    "photos": [],
    "brochure": null,
    "amenities": null,
-   "aboutExtra": ""
+   "aboutExtra": "Typical sizes (as listed): 2 BHK about 1,200 to 1,400 sq ft, 3 BHK about 1,580 to 2,250 sq ft, 4 BHK about 2,450 to 2,550 sq ft.",
+   "factSources": [
+    "https://housing.com/in/buy/projects/page/6513-pioneer-park-by-pioneer-urban-in-sector-61",
+    "https://www.jllhomes.co.in/apartments-new/gurgaon/pioneer-park"
+   ],
+   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)"
   },
   "puri-the-aravallis": {
    "name": "Puri The Aravallis",
@@ -408,12 +415,17 @@
     "3 BHK"
    ],
    "kind": "low-rise floors",
-   "size": null,
+   "size": "Low-rise floors (stilt + 4), about 1,150 to 1,630 sq ft",
    "rera": "GGM/505/237/2021/73 and GGM/506/238/2021/74",
    "photos": [],
    "brochure": null,
    "amenities": null,
-   "aboutExtra": ""
+   "aboutExtra": "Homes are low-rise builder-style floors rather than high-rise towers. Sources differ on the possession date, so we confirm the current status of each block before a visit.",
+   "factSources": [
+    "https://www.squareyards.com/gurgaon-residential-property/smart-world-orchard/103238/project",
+    "https://www.nobroker.in/smart-world-orchard-sector-61_gurgaon-prjt-8a9fb2827b5435b2017b54cab394395a"
+   ],
+   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)"
   },
   "conscient-elevate-reserve": {
    "name": "Conscient Elevate Reserve",
@@ -734,14 +746,14 @@
    "developer": "M3M",
    "stage": "ready",
    "stageResearched": "ready",
-   "possession": "Completed",
+   "possession": "Completed (handed over from about 2017-18)",
    "bhk": [
     "3 BHK",
     "4 BHK",
     "5 BHK"
    ],
    "kind": "apartments",
-   "size": null,
+   "size": "About 56 acres, towers up to 40 floors",
    "rera": null,
    "photos": [
     [
@@ -751,7 +763,12 @@
    ],
    "brochure": null,
    "amenities": null,
-   "aboutExtra": ""
+   "aboutExtra": "Flat sizes run from about 2,900 sq ft for a 3 BHK to about 5,900 sq ft for the largest 5 BHK (as listed).",
+   "factSources": [
+    "https://www.squareyards.com/gurgaon-residential-property/m3m-golf-estate/68/project",
+    "https://www.jllhomes.co.in/apartments-new/gurgaon/m3m-golfestate"
+   ],
+   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)"
   },
   "m3mheights": {
    "name": "M3M Heights",
@@ -902,14 +919,14 @@
    "developer": "IREO",
    "stage": "ready",
    "stageResearched": "ready",
-   "possession": "Since about 2015",
+   "possession": "Completed",
    "bhk": [
     "2 BHK",
     "3 BHK",
     "4 BHK"
    ],
    "kind": "apartments",
-   "size": "About 11 acres, 5 towers",
+   "size": "About 11 acres, 5 towers, around 530 to 550 homes",
    "rera": null,
    "photos": [
     [
@@ -919,7 +936,12 @@
    ],
    "brochure": null,
    "amenities": null,
-   "aboutExtra": ""
+   "aboutExtra": "Typical sizes (as listed): 2 BHK about 1,130 to 1,460 sq ft, 3 BHK about 1,660 to 1,870 sq ft, 4 BHK about 2,000 to 3,430 sq ft.",
+   "factSources": [
+    "https://housing.com/in/buy/projects/page/32907-ireo-uptown-by-ireo-in-sector-66",
+    "https://www.jllhomes.co.in/apartments-new/gurgaon/ireo-uptown"
+   ],
+   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)"
   },
   "smart-world-the-edition": {
    "name": "SmartWorld The Edition",
@@ -946,18 +968,23 @@
    "developer": "M3M",
    "stage": "ready",
    "stageResearched": "ready",
-   "possession": "From Feb 2017",
+   "possession": "Completed (handed over from about 2017)",
    "bhk": [
     "3 BHK",
     "4 BHK"
    ],
    "kind": "apartments",
-   "size": "About 13 acres",
+   "size": "About 13.3 acres, towers up to 21 floors",
    "rera": null,
    "photos": [],
    "brochure": null,
    "amenities": null,
-   "aboutExtra": ""
+   "aboutExtra": "Typical sizes (as listed): 3 BHK about 1,850 to 2,730 sq ft, 4 BHK about 3,100 to 3,870 sq ft.",
+   "factSources": [
+    "https://housing.com/in/buy/projects/page/10392-m3m-merlin-by-m3m-india-pvt-ltd-in-sector-67",
+    "https://www.jllhomes.co.in/apartments-new/gurgaon/m3m-merlin"
+   ],
+   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)"
   },
   "anant-raj-estate": {
    "name": "Anant Raj Estate",
