@@ -603,8 +603,8 @@ def keep_shell(new, old):
     anchor = '  <section class="section pjb-near" id="nearby"'
     if m and 'ff-prices:start' not in new and anchor in new:
         new = new.replace(anchor, m.group(0).replace('\r\n', '\n') + '\n' + anchor, 1)
-    for S, END, before in (('<!-- ff-bhk-links:start', '<!-- ff-bhk-links:end -->', '<!-- ff-quick-answers:start'),
-                           ('<!-- ff-quick-answers:start', '<!-- ff-quick-answers:end -->', '<section class="section white vvx-faq" id="faq">')):
+    for S, END, before in (('<!-- ff-quick-answers:start', '<!-- ff-quick-answers:end -->', '<section class="section white vvx-faq" id="faq">'),
+                           ('<!-- ff-bhk-links:start', '<!-- ff-bhk-links:end -->', '<!-- ff-quick-answers:start')):
         m = re.search(re.escape(S) + r'.*?' + re.escape(END) + r'\r?\n?', old, re.S)
         if m and S not in new and before in new:
             new = new.replace(before, m.group(0).replace('\r\n', '\n') + ('  ' if before.startswith('<!--') else '') + before, 1)

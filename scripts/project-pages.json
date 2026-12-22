@@ -573,12 +573,17 @@
     "5 BHK"
    ],
    "kind": "apartments",
-   "size": null,
+   "size": "About 14 acres, about 270 homes",
    "rera": null,
    "photos": [],
    "brochure": null,
    "amenities": null,
-   "aboutExtra": ""
+   "aboutExtra": "Very large homes: from about 3,500 sq ft for a 3 BHK up to about 9,600 to 10,000 sq ft for the biggest 5 BHK (as listed).",
+   "factSources": [
+    "https://housing.com/in/buy/projects/page/33093-pioneer-araya-by-pioneer-urban-in-sector-62",
+    "https://www.jllhomes.co.in/apartments-new/gurgaon/pioneer-araya"
+   ],
+   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)"
   },
   "pioneer-presidia": {
    "name": "Pioneer Presidia",
@@ -826,8 +831,8 @@
     "4 BHK"
    ],
    "kind": "apartments",
-   "size": "1 tower",
-   "rera": null,
+   "size": "About 2 acres, 1 tower, about 160 homes",
+   "rera": "56 of 2017",
    "photos": [
     [
      "source-5.jpg",
@@ -836,7 +841,12 @@
    ],
    "brochure": null,
    "amenities": null,
-   "aboutExtra": ""
+   "aboutExtra": "Typical sizes (as listed): 3 BHK about 2,380 to 2,430 sq ft, 4 BHK about 2,875 to 2,955 sq ft.",
+   "factSources": [
+    "https://housing.com/in/buy/projects/page/38684-m3m-latitude-by-m3m-india-pvt-ltd-in-sector-65",
+    "https://www.jllhomes.co.in/apartments-new/gurgaon/m3m-lattitude"
+   ],
+   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)"
   },
   "trump-towers": {
    "name": "Trump Towers",
@@ -855,7 +865,12 @@
    "photos": [],
    "brochure": null,
    "amenities": null,
-   "aboutExtra": ""
+   "aboutExtra": "Homes are about 3,525 sq ft (3 BHK) and about 4,550 to 6,050 sq ft (4 BHK), as listed.",
+   "factSources": [
+    "https://www.squareyards.com/gurgaon-residential-property/m3m-trump-tower/9666/project",
+    "https://www.jllhomes.co.in/apartments-new/gurgaon/trump-tower"
+   ],
+   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)"
   },
   "emaar-mgf-marbella": {
    "name": "Emaar MGF Marbella",
@@ -870,7 +885,7 @@
    ],
    "kind": "villas and plots",
    "size": null,
-   "rera": null,
+   "rera": "307 of 2017",
    "photos": [
     [
      "source-4.jpg",
@@ -879,7 +894,12 @@
    ],
    "brochure": null,
    "amenities": null,
-   "aboutExtra": "A new phase, Marbella Terraces, launched in 2026."
+   "aboutExtra": "Villas are large: about 5,600 sq ft (4 BHK) and about 8,100 sq ft (5 BHK), as listed. A new phase, Marbella Terraces, launched in 2026.",
+   "factSources": [
+    "https://housing.com/in/buy/projects/page/33411-emaar-marbella-by-emaar-in-sector-66",
+    "https://www.jllhomes.co.in/villas-new/gurgaon/emaar-mgf-marbella"
+   ],
+   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)"
   },
   "emaar-mgf-pal-terraces-select": {
    "name": "Emaar MGF Palm Terraces Select",
@@ -936,7 +956,12 @@
    ],
    "brochure": null,
    "amenities": null,
-   "aboutExtra": ""
+   "aboutExtra": "2 BHK homes are about 1,125 to 1,200 sq ft; 3 and 4 BHK homes are larger, up to about 3,750 sq ft and more (as listed). The township also includes low-rise terrace homes, studios and villas.",
+   "factSources": [
+    "https://housing.com/in/buy/projects/page/33425-the-palm-drive-by-emaar-in-sector-66",
+    "https://housing.com/news/emaar-mgf-palm-drive-sector-66-gurgaon-overview"
+   ],
+   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)"
   },
   "ireouptown": {
    "name": "IREO Uptown",
