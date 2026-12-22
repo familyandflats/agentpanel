@@ -1495,6 +1495,130 @@
     "https://www.ghar.tv/m3m-opus-sector-67-gurgaon-okiw948780534"
    ],
    "stageResearched": "under-construction"
+  },
+  "pioneer-alura": {
+   "photos": [],
+   "brochure": null,
+   "amenities": null,
+   "noindex": true,
+   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
+   "rera": null,
+   "aboutExtra": "Very large homes next to Pioneer Araya and Presidia; listed 4 BHK homes are about 7,000 sq ft.",
+   "name": "Pioneer Alura",
+   "developer": "Pioneer Urban",
+   "sector": "62",
+   "stage": "new-launch",
+   "possession": "Jan 2034 (RERA filing)",
+   "bhk": [
+    "4 BHK"
+   ],
+   "kind": "luxury apartments",
+   "size": "About 7 acres, 2 towers, 245 homes",
+   "factSources": [
+    "https://haryanarera.gov.in/view_project/project_preview_open/3683",
+    "https://www.propertypistol.com/projects/pioneer-alura-sector-62-pid-21933"
+   ],
+   "stageResearched": "new-launch"
+  },
+  "bptp-downtown-66": {
+   "photos": [],
+   "brochure": null,
+   "amenities": null,
+   "noindex": true,
+   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
+   "rera": null,
+   "aboutExtra": "Three high-rise towers on a shared podium, four homes per floor; 3 BHK of about 2,600 to 2,900 sq ft and 4 BHK of about 3,400 sq ft (as listed).",
+   "name": "BPTP Downtown 66",
+   "developer": "BPTP",
+   "sector": "66",
+   "stage": "under-construction",
+   "possession": "Oct 2032 (RERA filing)",
+   "bhk": [
+    "3 BHK",
+    "4 BHK"
+   ],
+   "kind": "apartments",
+   "size": "About 4.2 acres, 3 towers, 500+ homes",
+   "factSources": [
+    "https://haryanarera.gov.in/view_project/project_preview_open/3592",
+    "https://www.squareyards.com/gurgaon-residential-property/bptp-downtown-66/340990/project"
+   ],
+   "stageResearched": "under-construction"
+  },
+  "conscient-hines-elevate-vista": {
+   "photos": [],
+   "brochure": null,
+   "amenities": null,
+   "noindex": true,
+   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
+   "rera": "69 of 2026",
+   "aboutExtra": "By Elevate Homes, the Hines and Conscient venture behind Hines Elevate; first phase on about 7.8 acres, homes of about 1,600 to 2,250 sq ft carpet area.",
+   "name": "Elevate Vista",
+   "developer": "Hines & Conscient (Elevate Homes)",
+   "sector": "63A",
+   "stage": "new-launch",
+   "possession": "to be confirmed (launched Nov 2026)",
+   "bhk": [
+    "3.5 BHK",
+    "4.5 BHK"
+   ],
+   "kind": "apartments",
+   "size": "About 10.5 acres in phases",
+   "factSources": [
+    "https://www.outlookbusiness.com/spotlight/pr-wire/elevate-homes-launches-elevate-vista-luxury-residences-on-golf-course-extension-road-gurugram",
+    "https://www.squareyards.com/conscient-hines-elevate-vista-sector-63a-gurgaon-npd-347394"
+   ],
+   "stageResearched": "new-launch"
+  },
+  "4s-the-aurrum": {
+   "photos": [],
+   "brochure": null,
+   "amenities": null,
+   "noindex": true,
+   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
+   "rera": "GGM/849/581/2024/76",
+   "aboutExtra": "3 BHK of about 2,400 to 2,600 sq ft and 4 BHK of about 3,250 to 3,560 sq ft (as listed).",
+   "name": "4S The Aurrum",
+   "developer": "4S Developers",
+   "sector": "59",
+   "stage": "under-construction",
+   "possession": "2029-30 (listings differ)",
+   "bhk": [
+    "3 BHK",
+    "4 BHK"
+   ],
+   "kind": "apartments",
+   "size": "About 10.5 to 11 acres, 500+ homes",
+   "factSources": [
+    "https://www.squareyards.com/gurgaon-residential-property/4s-the-aurrum/308051/project",
+    "https://www.realestateindia.com/projects/4s-the-aurrum-in-sector-59-gurgaon-pjid-50226/"
+   ],
+   "stageResearched": "under-construction"
+  },
+  "royal-green-heights": {
+   "photos": [],
+   "brochure": null,
+   "amenities": null,
+   "noindex": true,
+   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
+   "rera": "GGM/534/266/2022/09",
+   "aboutExtra": "A Haryana affordable-housing project with compact 2 and 3 BHK homes of about 500 to 650 sq ft carpet area.",
+   "name": "Royal Green Heights",
+   "developer": "Royal Green Realty",
+   "sector": "62",
+   "stage": "under-construction",
+   "possession": "2026-27 (listings differ)",
+   "bhk": [
+    "2 BHK",
+    "3 BHK"
+   ],
+   "kind": "affordable apartments",
+   "size": "About 5.8 acres, about 800 homes",
+   "factSources": [
+    "https://www.squareyards.com/gurgaon-residential-property/royal-green-heights/113432/project",
+    "https://housing.com/in/buy/projects/page/272916-royal-green-heights-by-royal-green-in-sector-62"
+   ],
+   "stageResearched": "under-construction"
   }
  }
 }
