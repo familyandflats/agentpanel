@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T11:51+05:30",
+ "updatedAt": "2026-12-22T17:42+05:30",
  "source": "Nightly promotion robot (ops/promo/collect.py): Search Console 28 days + post numbers from YouTube, Instagram, Facebook, Threads",
  "flats": {
   "FF-IVV-SALE-002": {
@@ -44,7 +44,7 @@
    "mark": "red",
    "name": "Princeton",
    "label": "Needs you",
-   "reason": "No Google views yet · 33 days",
+   "reason": "No Google views yet · 34 days",
    "handles": {
     "youtube": "a",
     "instagram": "a",
@@ -139,7 +139,7 @@
    "mark": "amber",
    "name": "Palm Drive",
    "label": "Watch",
-   "reason": "New · waiting for Google (9 days)",
+   "reason": "New · waiting for Google (10 days)",
    "handles": {
     "youtube": "g",
     "instagram": "a",
@@ -177,7 +177,7 @@
    "mark": "red",
    "name": "Tulip Leaf",
    "label": "Needs you",
-   "reason": "New · waiting for Google (3 days) · YouTube + Instagram + Facebook + Threads post missing",
+   "reason": "New · waiting for Google (4 days) · YouTube + Instagram + Facebook + Threads post missing",
    "handles": {
     "youtube": "r",
     "instagram": "r",
@@ -215,8 +215,8 @@
  "totals": {
   "live": 11,
   "onGoogle": 4,
-  "igViews": 1319,
-  "ytViews": 1028,
+  "igViews": 1324,
+  "ytViews": 1030,
   "enquiries": null,
   "autoFixed": null
  },
