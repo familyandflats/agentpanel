@@ -179,8 +179,15 @@ for (const item of all) {
 // 19 Dec 2026 (Arun): every live flat also sits on its road and size page (/flats/<rent|sale>/<road>/<n>-bhk/); a new
 // road or size gets its page here, so every job that changes a flat keeps these pages up to date.
 if (!check) {
-  try { console.log(require("child_process").execFileSync("python3", [path.join(ROOT, "scripts/generate-area-pages.py")], { encoding: "utf8" }).trim()); }
+  let areaOut = "";
+  try { areaOut = require("child_process").execFileSync("python3", [path.join(ROOT, "scripts/generate-area-pages.py")], { encoding: "utf8" }).trim(); console.log(areaOut); }
   catch (e) { console.log(`SKIP area pages: ${String(e.message || e).slice(0, 200)}`); problems++; }
+  // 22 Dec 2026: society BHK pages appear/disappear automatically (1+ live verified flat). When that set changed, run
+  // once more so every flat's breadcrumb (project > BHK page > flat) matches the pages that now exist.
+  if (/set_changed=1/.test(areaOut) && process.env.FF_BHK_RERUN !== "1") {
+    console.log("SOCIETY_BHK_PAGES changed: second pass for flat breadcrumbs");
+    require("child_process").execFileSync(process.execPath, [__filename, ...process.argv.slice(2)], { stdio: "inherit", env: { ...process.env, FF_BHK_RERUN: "1" } });
+  }
   // 19 Dec 2026: every page's ?v= must match the changed listings.js, or the deploy guard stops the release (it stopped
   // the 18 Dec 21:49 and 00:53 website jobs). Same fixer the guard offers.
   try { console.log(require("child_process").execFileSync("python3", [path.join(ROOT, ".github/scripts/check_asset_versions.py"), "--fix"], { encoding: "utf8", cwd: ROOT }).trim()); }
