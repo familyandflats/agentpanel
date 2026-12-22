@@ -602,7 +602,12 @@ def society_bhk_pages(tpl, fl_all):
         lede = (f'{n_txt} {label} flat{"s" if len(fl) > 1 else ""} for {word} in {name}, {where}: {rng[0]}{" a month" if kind == "rent" else ""}. '
                 'Photos and video on WhatsApp before you visit; one advisor from shortlist to papers.')
         title = f'{label} Flats for {"Rent" if kind == "rent" else "Sale"} in {names[0]}, {sector or "Gurgaon"}' + (f' | {rng[0]}' if money(fl[0]) and len(fl) == 1 else '')
-        desc = (f'{n_txt} {label} for {word} in {name}, {where}: {rng[0]}{" a month" if kind == "rent" else ""}. Checked with the owner, real photos, one advisor.')[:160]
+        # 22 Dec 2026 (Head of SEO): no ': On request.' and no 'verified / real photos' for under-construction resales (Arun 15 Dec).
+        uc = any(l.get('underConstruction') for l in fl)
+        n_d = ('One' if len(fl) == 1 else str(len(fl))) if uc else n_txt
+        p_d = (f': {rng[0]}{" a month" if kind == "rent" else ""}.' if any(money(l) for l in fl) else ', price on request.')
+        desc = (f'{n_d} {label} for {word} in {name}, {where}{p_d} '
+                + ('Under construction, direct from the owner. One advisor.' if uc else 'Checked with the owner, real photos, one advisor.'))[:160]
         crumbs = [('Home', '/'), (names[0], purl), (f'{label} for {word}', path)]
         faqs = [(f'What is the {"rent" if kind == "rent" else "price"} of a {label} in {names[0]}?',
                  (f'Our verified {label} for {word} is at {rng[0]}{" a month" if kind == "rent" else ""}. ' if money(fl[0]) else f'Our verified {label} for {word} is priced on request. ')
