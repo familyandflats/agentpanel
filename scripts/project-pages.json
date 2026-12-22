@@ -260,19 +260,24 @@
    "developer": "Tata Housing",
    "stage": "ready",
    "stageResearched": "ready",
-   "possession": "Since about 2013",
+   "possession": "Completed (handed over from about 2013)",
    "bhk": [
     "3 BHK",
     "4 BHK",
     "5 BHK"
    ],
    "kind": "apartments",
-   "size": "About 12 acres, 9 towers",
+   "size": "About 12 acres, 9 towers, about 340 homes",
    "rera": null,
    "photos": [],
    "brochure": null,
    "amenities": null,
-   "aboutExtra": ""
+   "aboutExtra": "Most homes are large 3 and 4 BHK apartments of about 2,900 to 3,400 sq ft (as listed), with some bigger units.",
+   "factSources": [
+    "https://housing.com/in/buy/projects/page/39215-raisina-residency-by-tata-housing-in-sector-59",
+    "https://www.squareyards.com/gurgaon-residential-property/tata-raheja-raisina-residency/80/project"
+   ],
+   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)"
   },
   "ireo-skyon": {
    "name": "IREO Skyon",
@@ -472,7 +477,12 @@
    ],
    "brochure": null,
    "amenities": null,
-   "aboutExtra": ""
+   "aboutExtra": "Typical sizes (as listed): 3 BHK about 1,890 to 2,000 sq ft, 4 BHK about 2,390 to 2,530 sq ft.",
+   "factSources": [
+    "https://housing.com/in/buy/projects/page/35810-heritage-one-by-conscient-infrastructure-in-sector-62",
+    "https://www.jllhomes.co.in/apartments-new/gurgaon/heritage-one"
+   ],
+   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)"
   },
   "emaar-amaris": {
    "name": "Emaar Amaris",
@@ -524,7 +534,12 @@
    ],
    "brochure": null,
    "amenities": null,
-   "aboutExtra": "Homes have smart-home controls."
+   "aboutExtra": "Homes have smart-home controls. Sizes run from about 1,510 sq ft (2 BHK) to about 2,590 sq ft (3 BHK and study), as listed.",
+   "factSources": [
+    "https://housing.com/in/buy/projects/page/198354-emaar-digi-homes-by-emaar-in-sector-62",
+    "https://proptiger.com/gurgaon/sector-62/emaar-india-digi-homes-1940297"
+   ],
+   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)"
   },
   "emaar-urban-oasis": {
    "name": "Emaar Urban Oasis",
@@ -578,12 +593,17 @@
     "5 BHK"
    ],
    "kind": "apartments",
-   "size": "About 11 acres",
+   "size": "About 11 acres, 5 towers",
    "rera": null,
    "photos": [],
    "brochure": null,
    "amenities": null,
-   "aboutExtra": ""
+   "aboutExtra": "Large homes: 3 BHK from about 2,280 sq ft, and 4 and 5 BHK units up to about 4,500 sq ft and more (as listed).",
+   "factSources": [
+    "https://housing.com/in/buy/projects/page/1280-pioneer-presidia-by-pioneer-urban-in-sector-62",
+    "https://www.jllhomes.co.in/apartments-new/gurgaon/pioneer-presidia"
+   ],
+   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)"
   },
   "adani-samsara-ivana": {
    "name": "Adani Samsara Ivana",
@@ -782,12 +802,17 @@
     "3 BHK"
    ],
    "kind": "apartments",
-   "size": null,
+   "size": "About 14.4 acres, about 800 homes",
    "rera": "GGM/688/420/2023/32",
    "photos": [],
    "brochure": null,
    "amenities": null,
-   "aboutExtra": ""
+   "aboutExtra": "Typical sizes (as listed): 2 BHK about 1,260 to 1,450 sq ft, 3 BHK about 2,000 to 2,040 sq ft.",
+   "factSources": [
+    "https://www.jllhomes.co.in/apartments-new/gurgaon/m3m-heights",
+    "https://www.squareyards.com/gurgaon-residential-property/m3m-heights/8920/project"
+   ],
+   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)"
   },
   "m3m-latitude": {
    "name": "M3M Latitude",
