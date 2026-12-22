@@ -1146,6 +1146,230 @@
    "aboutExtra": "A single 20-floor tower of 80 three-bedroom apartments (about 1,812 and 1,929 sq. ft.) on the 60-metre road in Sector 69, near Tulip Chowk. Haryana RERA registration 18 of 2019.",
    "desc": "Tulip Leaf, Sector 69, Gurgaon: 3 BHK flats in a single 20-floor tower by Tulip Infratech, near Tulip Chowk. Owner listings for rent and resale, verified by Family&Flats.",
    "photoNote": "Photos after our next visit"
+  },
+  "m3m-polo-suites": {
+   "photos": [],
+   "brochure": null,
+   "amenities": null,
+   "noindex": true,
+   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
+   "rera": null,
+   "aboutExtra": "Large homes: 3 BHK about 3,980 to 4,010 sq ft and 4 BHK about 4,970 to 4,995 sq ft (as listed).",
+   "name": "M3M Polo Suites",
+   "developer": "M3M",
+   "sector": "65",
+   "stage": "ready",
+   "possession": "Completed",
+   "bhk": [
+    "3 BHK",
+    "4 BHK"
+   ],
+   "kind": "apartments",
+   "size": "Inside M3M Golf Estate",
+   "factSources": [
+    "https://www.squareyards.com/gurgaon-residential-property/m3m-polo-suites/81/project",
+    "https://www.realestateindia.com/projects/m3m-polo-suites-by-m3m-india-ltd-in-golf-course-road-gurgaon/"
+   ],
+   "stageResearched": "ready"
+  },
+  "m3m-skycity": {
+   "photos": [],
+   "brochure": null,
+   "amenities": null,
+   "noindex": true,
+   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
+   "rera": null,
+   "aboutExtra": "Typical sizes (as listed): 2 BHK about 1,260 to 1,360 sq ft, 3 BHK about 1,830 to 2,050 sq ft.",
+   "name": "M3M Skycity",
+   "developer": "M3M",
+   "sector": "65",
+   "stage": "ready",
+   "possession": "Completed",
+   "bhk": [
+    "2 BHK",
+    "3 BHK"
+   ],
+   "kind": "apartments",
+   "size": "About 14.4 acres, about 376 homes",
+   "factSources": [
+    "https://housing.com/in/buy/projects/page/134216-m3m-skycity-by-m3m-india-pvt-ltd-in-sector-65",
+    "https://www.squareyards.com/gurgaon-residential-property/m3m-sky-city/10917/project"
+   ],
+   "stageResearched": "ready"
+  },
+  "emaar-emerald-estate": {
+   "photos": [],
+   "brochure": null,
+   "amenities": null,
+   "noindex": true,
+   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
+   "rera": "104 of 2017",
+   "aboutExtra": "Towers are 13 floors high. Typical sizes (as listed): 2 BHK about 1,020 sq ft, 3 BHK about 1,280 to 1,395 sq ft. It sits in the Emerald Hills township.",
+   "name": "Emaar Emerald Estate",
+   "developer": "Emaar India",
+   "sector": "65",
+   "stage": "ready",
+   "possession": "Completed",
+   "bhk": [
+    "2 BHK",
+    "3 BHK"
+   ],
+   "kind": "apartments",
+   "size": "About 25 acres, 12 towers, about 910 homes",
+   "factSources": [
+    "https://www.housing.com/in/buy/projects/page/33328-emaar-emerald-estate-by-emaar-in-sector-65",
+    "https://www.jllhomes.co.in/apartments-new/gurgaon/emaar-mgf-emerald-estate"
+   ],
+   "stageResearched": "ready"
+  },
+  "emaar-emerald-floors": {
+   "photos": [],
+   "brochure": null,
+   "amenities": null,
+   "noindex": true,
+   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
+   "rera": null,
+   "aboutExtra": "Independent floors in the Emerald Hills township; the Premier, Select and Classic phases are part of the same family. Sizes differ by phase, so we share exact plans for the home you like.",
+   "name": "Emaar Emerald Floors",
+   "developer": "Emaar India",
+   "sector": "65",
+   "stage": "ready",
+   "possession": "Completed",
+   "bhk": [
+    "3 BHK",
+    "4 BHK"
+   ],
+   "kind": "independent floors",
+   "size": "Low-rise floors, about 280 homes",
+   "factSources": [
+    "https://housing.com/in/buy/projects/page/33291-emaar-emerald-floors-by-emaar-in-sector-65",
+    "https://squareyards.com/gurgaon-residential-property/emaar-emerald-floors/82/project"
+   ],
+   "stageResearched": "ready"
+  },
+  "emaar-garden-terraces": {
+   "photos": [],
+   "brochure": null,
+   "amenities": null,
+   "noindex": true,
+   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
+   "rera": null,
+   "aboutExtra": "A small, low-rise community next to The Palm Drive. Sources differ on sizes, so we share exact plans for the home you like.",
+   "name": "Emaar Garden Terraces",
+   "developer": "Emaar India",
+   "sector": "66",
+   "stage": "ready",
+   "possession": "Completed",
+   "bhk": [
+    "3 BHK",
+    "4 BHK"
+   ],
+   "kind": "low-rise apartments",
+   "size": "About 2 to 3 acres, about 85 homes",
+   "factSources": [
+    "https://www.squareyards.com/gurgaon-residential-property/emaar-mgf-garden-terraces/20895/project",
+    "https://brokersaathi.com/property/emaar-mgf-garden-terraces--sector-66-gurugram-228"
+   ],
+   "stageResearched": "ready"
+  },
+  "bptp-park-prime": {
+   "photos": [],
+   "brochure": null,
+   "amenities": null,
+   "noindex": true,
+   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
+   "rera": null,
+   "aboutExtra": "Typical sizes (super area, as listed): 3 BHK about 1,360 to 1,440 sq ft, 4 BHK about 2,000 to 2,060 sq ft. BPTP Mansions is the adjoining low-rise part.",
+   "name": "BPTP Park Prime",
+   "developer": "BPTP",
+   "sector": "66",
+   "stage": "ready",
+   "possession": "Completed (from about 2014)",
+   "bhk": [
+    "3 BHK",
+    "4 BHK"
+   ],
+   "kind": "apartments",
+   "size": "About 11 acres, 6 towers, about 530 homes",
+   "factSources": [
+    "https://www.squareyards.com/gurgaon-residential-property/bptp-park-prime/88/project",
+    "https://www.nobroker.in/bptp-park-prime-sector-66_gurgaon-prjt-5ba00ebd714b5687a7dc8bee"
+   ],
+   "stageResearched": "ready"
+  },
+  "bestech-park-view-spa-next": {
+   "photos": [],
+   "brochure": null,
+   "amenities": null,
+   "noindex": true,
+   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
+   "rera": null,
+   "aboutExtra": "Typical sizes (as listed): 3 BHK about 1,790 to 1,990 sq ft, 4 BHK about 2,350 to 2,690 sq ft.",
+   "name": "Bestech Park View Spa Next",
+   "developer": "Bestech",
+   "sector": "67",
+   "stage": "ready",
+   "possession": "Completed",
+   "bhk": [
+    "3 BHK",
+    "4 BHK"
+   ],
+   "kind": "apartments",
+   "size": "About 11 acres, 10 towers, about 460 homes",
+   "factSources": [
+    "https://www.squareyards.com/gurgaon-residential-property/bestech-park-view-spa-next/53/project",
+    "https://www.nobroker.in/bestech-park-view-spa-next-sector-67_gurgaon-prjt-5ba00ebd714b5687a7dc8dc4"
+   ],
+   "stageResearched": "ready"
+  },
+  "dhoot-time-residency": {
+   "photos": [],
+   "brochure": null,
+   "amenities": null,
+   "noindex": true,
+   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
+   "rera": null,
+   "aboutExtra": "Typical sizes (as listed): 3 BHK about 1,500 to 1,720 sq ft, 4 BHK about 2,290 to 2,300 sq ft.",
+   "name": "Dhoot Time Residency",
+   "developer": "Dhoot",
+   "sector": "63",
+   "stage": "ready",
+   "possession": "Completed",
+   "bhk": [
+    "3 BHK",
+    "4 BHK"
+   ],
+   "kind": "apartments",
+   "size": "About 9 acres, 9 towers",
+   "factSources": [
+    "https://www.squareyards.com/gurgaon-residential-property/dhoot-time-residency/60/project",
+    "https://www.360realtors.com/dhoot-time-residency-sector-63-gurgaon-uid-603"
+   ],
+   "stageResearched": "ready"
+  },
+  "adani-samsara-avasa": {
+   "photos": [],
+   "brochure": null,
+   "amenities": null,
+   "noindex": true,
+   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
+   "rera": "GGM/648/380/2022/123",
+   "aboutExtra": "Part of Adani Realty's Samsara township; 4 BHK floors of up to about 2,090 sq ft carpet area.",
+   "name": "Adani Samsara Avasa",
+   "developer": "Adani Realty",
+   "sector": "63",
+   "stage": "under-construction",
+   "possession": "Dec 2026 (developer)",
+   "bhk": [
+    "4 BHK"
+   ],
+   "kind": "low-rise floors",
+   "size": "Stilt + 4 floors, 64 homes",
+   "factSources": [
+    "https://adanirealty.com/residential-projects/gurugram/samsara-avasa",
+    "https://www.jllhomes.co.in/apartments-new/gurgaon/adani-samsara-avasa"
+   ],
+   "stageResearched": "under-construction"
   }
  }
 }

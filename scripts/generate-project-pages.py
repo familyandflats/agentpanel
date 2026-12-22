@@ -429,7 +429,7 @@ def page(slug, P, road):
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{E(title)}</title>
 <meta name="description" content="{E(desc)}">
-<link rel="canonical" href="{url}">
+<link rel="canonical" href="{url}">{ROBOTS(P)}
 <link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/svg+xml" href="/assets/brand/ff-icon.svg"><link rel="apple-touch-icon" href="/assets/brand/ff-apple-touch-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -589,6 +589,12 @@ def page(slug, P, road):
 </body>
 </html>
 '''
+
+
+def ROBOTS(P):
+    """22 Dec 2026 (policy 3a): a society page with checked facts but no real photos, no live flat and no price data
+    stays off Google ("noindex": true in project-pages.json) until it earns it. Remove the flag when photos arrive."""
+    return '\n<meta name="robots" content="noindex,follow">' if P.get('noindex') else ''
 
 
 def keep_shell(new, old):
