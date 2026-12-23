@@ -78,6 +78,27 @@ EPISODES = [
             ('What does "A man with two watches is never sure of the time" mean for selling a flat?', 'If buyers see your flat at two or three different prices, they trust none of them. One agent and one price give buyers one clear story.'),
         ],
     },
+    {
+        'id': 's1e4', 'n': 4, 'slug': 's1e4-kya-mahenga', 'title': 'Kya Mahenga', 'english': 'Sell now or wait',
+        'video': '/assets/video/series/s1e4-kya-mahenga.mp4', 'poster': '/assets/video/series/s1e4-poster.jpg',
+        'duration': 'PT2M27S', 'length': '2:26', 'date': '2026-12-23', 'social': 'S1E4',
+        'summary': ('On a winter evening, Mehta ji tells Sharma ji over chai that he may not sell his flat yet: Gurgaon is '
+                    'developing, so next year\'s rate should be higher. Rohit joins them and shows both sides: buyers can '
+                    'see the same development, so it may already be in today\'s price, and nobody can guarantee next '
+                    'year\'s rate. Waiting is fine when you know what you are waiting for. The decision always stays with '
+                    'the owner.'),
+        'learn': [
+            'Development that you can see, buyers can see too, so much of it may already be in today\'s price.',
+            'Next year\'s buyers may also have new projects to choose from.',
+            'Waiting is a fair choice when you know what you are waiting for. No agent can guarantee a future rate.',
+            'With an exclusive mandate you know whom to ask for an answer; the decision remains yours.',
+        ],
+        'faqs': [
+            ('Should I sell my flat now or wait for the rate to go up?', 'Nobody can guarantee next year\'s rate. Decide on your own plans: the next home, the time you have, and what exactly you are waiting for. If you have a clear reason, waiting can be right.'),
+            ('Will new development in Gurgaon raise my flat\'s price?', 'It can help, but buyers see the same development, so part of it may already be in today\'s price. New projects also give buyers more options.'),
+            ('Can an agent tell me for sure where rates will go?', 'No. An agent can show recent deals and explain the market today, but a future rate is never certain.'),
+        ],
+    },
 ]
 PLATFORMS = [('youtube', 'YouTube'), ('instagram', 'Instagram'), ('facebook', 'Facebook'), ('x', 'X'), ('threads', 'Threads'),
              ('linkedin', 'LinkedIn'), ('pinterest', 'Pinterest'), ('telegram', 'Telegram'), ('bluesky', 'Bluesky'), ('tumblr', 'Tumblr')]
