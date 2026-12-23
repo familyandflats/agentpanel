@@ -172,7 +172,7 @@ def hub_page(tpl):
 '''
     faqs = [('What is the Mandates series?', 'A short Hinglish infotainment series by Family&Flats, Gurgaon, about selling a flat: what an exclusive mandate is, the fears owners have, and how owners and agents can work together. Each episode is about 3 minutes.'),
             ('How often do new episodes come?', 'New episodes are added regularly; each one answers one common owner question.')]
-    return area.page(tpl, path, 'Mandates: Hinglish series on selling your flat | Family&Flats', 'Mandates, a Hinglish infotainment series by Family&Flats Gurgaon on selling a flat: exclusive mandates and the common fears of owners. Watch and read every episode.'[:160],
+    return area.page(tpl, path, 'Mandates: Hinglish series on selling your flat | Family&Flats', 'Mandates, a Hinglish infotainment series by Family&Flats Gurgaon on selling a flat: exclusive mandates and the common fears of owners.',
                      [('Home', '/'), ('Series: Mandates', path)], 'Mandates: a series on selling your flat', 'Infotainment series · Season 1',
                      'Short Hinglish episodes about selling a flat in Gurgaon, with subtitles and full transcripts.',
                      [(str(len(EPISODES)), 'episodes'), ('~3 min', 'each')], sections, faqs,

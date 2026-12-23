@@ -108,7 +108,7 @@ def card(l):
     where = re.sub(r',\s*Gurugram$', '', str(l.get('location', '')))
     img = (f'<img src="{E(l["image"])}" alt="{E(bhk)} flat for {kind} in {E(l.get("project"))}" loading="lazy" width="320" height="220">'
            if l.get('image') else '')
-    return (f'<a class="ffloc-flat" href="{E(l.get("detailUrl"))}">{img}<span class="ffloc-tag">For {kind} · verified</span>'
+    return (f'<a class="ffloc-flat" href="{E(l.get("detailUrl"))}">{img}<span class="ffloc-tag">{"Direct owner · under construction" if l.get("underConstruction") else f"For {kind} · verified"}</span>'
             f'<b>{E(bhk)} in {E(l.get("project"))}</b><span>{E(where)}</span><span>{E(bits)}</span><strong>{E(price)}</strong></a>')
 
 
@@ -587,12 +587,14 @@ def society_bhk_pages(tpl, fl_all):
         rng = price_range(fl, kind)
         sizes = sorted({size_txt(l) for l in fl if l.get('size')})
         sp = society_prices(purl, label, kind)
-        facts = [(str(len(fl)), f'verified flat{"s" if len(fl) > 1 else ""} now'), (rng[0], 'our flat' + ('s' if len(fl) > 1 else '') + (' · a month' if kind == 'rent' else ''))]
+        # 23 Dec 2026 (Head of SEO, approved): under-construction resales never say 'verified' or 'real photos' (Arun 15 Dec).
+        uc = any(l.get('underConstruction') for l in fl)
+        facts = [(str(len(fl)), f'{"owner" if uc else "verified"} flat{"s" if len(fl) > 1 else ""} now'), (rng[0], 'our flat' + ('s' if len(fl) > 1 else '') + (' · a month' if kind == 'rent' else ''))]
         if sizes:
             facts.append((sizes[0] if len(sizes) == 1 else f'{sizes[0]}–{sizes[-1]}', 'size'))
         cards = ''.join(card(l) for l in sorted(fl, key=money))
         sections = (f'    <section class="ffloc-sec" aria-labelledby="ffb-now">\n      <h2 id="ffb-now">{E(label)} for {word} in {E(name)} now</h2>\n'
-                    f'      <p class="ffloc-note">Checked by our team with the owner side, with real photos. We confirm the {"rent" if kind == "rent" else "price"} and availability again before your visit.</p>\n'
+                    f'      <p class="ffloc-note">{"Under construction, direct from the owner. We confirm the price and availability with the owner for you." if uc else "Checked by our team with the owner side, with real photos. We confirm the " + ("rent" if kind == "rent" else "price") + " and availability again before your visit."}</p>\n'
                     f'      <div class="ffloc-flats">{cards}</div>\n    </section>\n')
         if sp:
             cells, ads = sp
@@ -608,19 +610,21 @@ def society_bhk_pages(tpl, fl_all):
                      + (f' <a class="ffloc-btn ghost" href="{url(kind, road_of(fl[0]))}">All flats for {word} on {E(ROADS[road_of(fl[0])][0])}</a>' if road_of(fl[0]) else '')
                      + '</p>\n    </section>\n')
         n_txt = 'One verified' if len(fl) == 1 else f'{len(fl)} verified'
-        lede = (f'{n_txt} {label} flat{"s" if len(fl) > 1 else ""} for {word} in {name}, {where}: {rng[0]}{" a month" if kind == "rent" else ""}. '
-                'Photos and video on WhatsApp before you visit; one advisor from shortlist to papers.')
+        n_lede = ('One' if len(fl) == 1 else str(len(fl))) if uc else n_txt
+        p_lede = f': {rng[0]}{" a month" if kind == "rent" else ""}.' if any(money(l) for l in fl) else ', price on request.'
+        lede = (f'{n_lede} {label} flat{"s" if len(fl) > 1 else ""} for {word} in {name}, {where}{p_lede} '
+                + ('Under construction, direct from the owner; one advisor from shortlist to papers.' if uc
+                   else 'Photos and video on WhatsApp before you visit; one advisor from shortlist to papers.'))
         title = f'{label} Flats for {"Rent" if kind == "rent" else "Sale"} in {names[0]}, {sector or "Gurgaon"}' + (f' | {rng[0]}' if money(fl[0]) and len(fl) == 1 else '')
         # 22 Dec 2026 (Head of SEO): no ': On request.' and no 'verified / real photos' for under-construction resales (Arun 15 Dec).
-        uc = any(l.get('underConstruction') for l in fl)
         n_d = ('One' if len(fl) == 1 else str(len(fl))) if uc else n_txt
         p_d = (f': {rng[0]}{" a month" if kind == "rent" else ""}.' if any(money(l) for l in fl) else ', price on request.')
         desc = (f'{n_d} {label} for {word} in {name}, {where}{p_d} '
                 + ('Under construction, direct from the owner. One advisor.' if uc else 'Checked with the owner, real photos, one advisor.'))[:160]
         crumbs = [('Home', '/'), (names[0], purl), (f'{label} for {word}', path)]
         faqs = [(f'What is the {"rent" if kind == "rent" else "price"} of a {label} in {names[0]}?',
-                 (f'Our verified {label} for {word} is at {rng[0]}{" a month" if kind == "rent" else ""}. ' if money(fl[0]) else f'Our verified {label} for {word} is priced on request. ')
-                 + (f'Across the society, a {label} typically asks {sp[0][0]}; most ads ask {sp[0][1]}.' if sp else 'We confirm the latest figure with the owner before your visit.'))]
+                 (f'Our verified {label} for {word} is at {rng[0]}{" a month" if kind == "rent" else ""}. ' if money(fl[0]) else f'Our {"owner-direct" if uc else "verified"} {label} for {word} is priced on request. ')
+                 + (f'Across the society, a {label} typically asks {sp[0][0]}; most ads ask {sp[0][1]}.' if sp else ('We confirm the latest figure with the owner for you.' if uc else 'We confirm the latest figure with the owner before your visit.')))]
         faqs += faqs_for(kind, names[0], None)[1:]
         written += page(tpl, path, title, desc, crumbs, f'{label} Flats for {"Rent" if kind == "rent" else "Sale"} in {name}', f'Gurugram · {where}',
                         lede, facts, sections, faqs, f'Hi Family&Flats, I am looking for a {label} for {word} in {names[0]}. ', None)

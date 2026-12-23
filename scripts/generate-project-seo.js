@@ -276,6 +276,14 @@ function run() {
 
     // counts in the heading line and search button (the page script refreshes them too)
     html = html.replace(/(<span id="vvb-sale">)\d+/, `$1${b.saleCount}`).replace(/(<span id="vvb-rent">)\d+/, `$1${b.rentCount}`).replace(/(id="vvb-go">Show )\d+/, `$1${b.saleCount}`);
+    // 23 Dec 2026 (Head of SEO, approved): with broker ads off the opening line never says "1 homes" or "0 for rent".
+    html = html.replace(/(<p class="vvb-lead">)(?=[^\n]*vvb-sale)[^\n]*? a ready-to-move/, (m, open) => {
+      const c = (n, w) => `<span id="vvb-${w}"${n ? "" : " hidden"}>${n}</span>`;
+      if (items.some((i) => !i.verified)) return `${open}${c(b.saleCount, "sale")} homes for sale and ${c(b.rentCount, "rent")} for rent in a ready-to-move`;
+      const parts = [[b.saleCount, "sale"], [b.rentCount, "rent"]].filter((x) => x[0]).map(([n, w]) => `${c(n, w)} verified ${n === 1 ? "flat" : "flats"} for ${w}`);
+      const rest = [[b.saleCount, "sale"], [b.rentCount, "rent"]].filter((x) => !x[0]).map(([n, w]) => c(n, w)).join("");
+      return `${open}${parts.length ? parts.join(" and ") + " now, in" : "Flats for sale and rent in"}${rest} a ready-to-move`;
+    });
     fs.writeFileSync(file, html);
     console.log(`Updated projects/${pageSlug}/index.html: ${items.length} listings, data updated ${b.updated}`);
     console.log(`  title: ${b.title} (${b.title.length} chars)`);
