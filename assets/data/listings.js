@@ -96,7 +96,7 @@ window.FF_LISTINGS = [
     size: "1374 Sq. Ft.",
     floor: "Lower",
     furnishing: "Fully Furnished",
-    availability: "Available From 1 Dec 2026",
+    availability: "Available immediately",
     price: "Rs. 75,000/month",
     image: "/projects/ireo-skyon/images/14257-v1-01-living-wm2.jpg",
     photoCount: 8,
@@ -118,8 +118,8 @@ window.FF_LISTINGS = [
     features: ["Road-facing"],
     captions: ["Mera living room, sofa set ke saath.", "Meri dining table, sab saath baithein.", "Pehla bedroom, bed ke saath taiyaar.", "Badi sliding wardrobe, bahut jagah.", "Doosra bedroom, mehmaan ya WFH ke liye."],
     detailUrl: "/rent/ireo-skyon-2-bhk-14257",
-    description: "A verified fully furnished 2BHK for rent in IREO Skyon, Sector 60, available from 1 December 2026. West-facing balcony, east entrance and two car parkings.",
-    highlights: ["Fully furnished", "West-facing balcony, east entrance", "2 car parkings", "Available from 1 December 2026"],
+    description: "A verified fully furnished 2BHK for rent in IREO Skyon, Sector 60, available immediately. West-facing balcony, east entrance and two car parkings.",
+    highlights: ["Fully furnished", "West-facing balcony, east entrance", "2 car parkings", "Available immediately"],
     story: {"card": "Main fully furnished hoon.", "labels": ["Living room", "Dining", "Bedroom 1", "Wardrobe", "Bedroom 2"], "hook": {"label": "Fully furnished", "text": "Main fully furnished 2 BHK hoon. Sofa, dining, beds aur wardrobe, sab pehle se ready. Aap bas apna saamaan laaiye."}}
   },
   {
