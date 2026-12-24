@@ -29,20 +29,31 @@ def rows(sec, title):
     return out
 
 
-def rent_strip(s, name):
+def rent_strip(s, name, bhk=(), home='flat'):
+    """The same strip on every ready-to-move page (Arun 24 Dec 2026 11:36). Rents only from the page's own price table;
+    a society without a rent table shows its flat sizes with "Ask for today's rent". Never a guessed figure."""
     m = re.search(r'<!-- ff-prices:start.*?<!-- ff-prices:end -->', s, re.S)
-    if not m:
+    sec = m.group(0) if m else ''
+    rent = rows(sec, 'Monthly rent')
+    w = re.search(r'What (\w+)s in ', sec)
+    home = w.group(1) if w else home
+    card = lambda b, big, small: (f'<li><a href="#enquire" data-lead-type="LEASE" data-lead-bhk="{E(b)}"><span>{E(b)}</span><b>{E(big)}</b>'
+                                  f'<small>{E(small)}</small><em>Ask for this</em></a></li>')
+    if rent:
+        upto = re.search(r' and ((?:\d+ )?\w+ \d{4})\.', sec)
+        cards = ''.join(card(b, r, 'a month') for b, _, r in rent)
+        note = (f'What most ads ask{", up to " + upto.group(1) if upto else ""}. We confirm the current rent with the owner before you visit. '
+                '<a href="#prices">See all rents and sale prices</a>')
+    else:
+        cards = ''.join(card(b, 'Ask for today\u2019s rent', 'checked with the owner') for b in bhk)
+        note = ('Tell us the size and budget. We check the current rent with the owner before you visit. '
+                + ('<a href="#prices">See sale prices</a>' if sec else '<a href="#enquire">Ask for current rents</a>'))
+    if not cards:
         return ''
-    rent = rows(m.group(0), 'Monthly rent')
-    if not rent:
-        return ''
-    upto = re.search(r' and (\d+ \w+ \d{4})\.', m.group(0))
-    cards = ''.join(f'<li><a href="#enquire" data-lead-type="LEASE" data-lead-bhk="{E(b)}"><span>{E(b)}</span><b>{E(r)}</b><small>a month</small><em>Ask for this</em></a></li>'
-                    for b, _, r in rent)
     return ('<!-- ff-rent-strip:start -->\n  <section class="ffl-rents" aria-labelledby="ffl-rents-h"><div class="ffl-wrap">'
-            f'<h2 id="ffl-rents-h">What {re.search(r'What (\w+)s in ', m.group(0)).group(1) if re.search(r'What (\w+)s in ', m.group(0)) else 'flat'}s in {E(name)} rent for</h2>'
+            f'<h2 id="ffl-rents-h">What {home}s in {E(name)} rent for</h2>'
             f'<ul>{cards}</ul>'
-            f'<p>What most ads ask{", up to " + upto.group(1) if upto else ""}. We confirm the current rent with the owner before you visit. <a href="#prices">See all rents and sale prices</a></p>'
+            f'<p>{note}</p>'
             '</div></section>\n<!-- ff-rent-strip:end -->\n')
 
 
@@ -80,10 +91,15 @@ def apply(slug, P):
     name, uc = P['name'], P.get('stage') in ('under-construction', 'new-launch')
     a = '  <section id="Ready-to-move" class="section">'
     assert s.count(a) == 1, slug
-    # Victory Valley already has the prices section right under the hero: no second strip there
-    prices_first = 0 < s.find('<!-- ff-prices:start') < s.find(a)
-    s = s.replace(a, ('' if prices_first else rent_strip(s, name)) + a)
-    b = '  <section class="section pjb-near" id="nearby"' if 'id="nearby"' in s else '<section class="section" id="enquire">'
+    # The full price table always sits lower down, before the owner form; the strip stands under the search bar
+    if 0 < s.find('<!-- ff-prices:start') < s.find(a):
+        pm = re.search(r'  <!-- ff-prices:start.*?<!-- ff-prices:end -->\n+', s, re.S)
+        s = s[:pm.start()] + s[pm.end():]
+        near_ = next(x for x in ('<!-- ff-nearby:start -->', '  <section class="section pjb-near" id="nearby"', '<section class="section" id="enquire">') if x in s)
+        s = s.replace(near_, pm.group(0) + near_, 1)
+    ready = P.get('stage') == 'ready'
+    s = s.replace(a, (rent_strip(s, name, P['bhk'] if ready else (), P.get('home', 'flat')) if ready or 'ff-prices:start' in s else '') + a)
+    b = '<!-- ff-nearby:start -->' if '<!-- ff-nearby:start -->' in s else '  <section class="section pjb-near" id="nearby"' if 'id="nearby"' in s else '<section class="section" id="enquire">'
     assert s.count(b) == 1, slug
     s = s.replace(b, owner_block(name, uc, P['bhk'], 'home' if re.search('villa|plot|floor', P.get('kind') or '') else 'flat') + b)
     css = f'<link rel="stylesheet" href="/assets/css/ff-society-leads.css?v={ver("assets/css/ff-society-leads.css")}">\n'
