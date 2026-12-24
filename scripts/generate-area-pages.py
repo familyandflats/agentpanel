@@ -330,7 +330,7 @@ def price_answers(live):
         qa = (f'{S2}<section class="section" id="quick-answers" aria-labelledby="qa-title"><div class="container" style="max-width:1180px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-left,0px))"><style>#quick-answers dd a{{color:#0f7a4f;font-weight:700;text-decoration:underline}}</style>'
               f'<h2 id="qa-title">{E(name)}: quick answers</h2><dl class="ffqa">'
               + (dt % (f'What is the rent in {E(name)}?', E(f'{join(rent, " a month")}. These are asking rents from broker ads read between {when}.')) if rent else '')
-              + (dt % (f'What is the price of a flat in {E(name)}?', E(f'{join(sale, "")}. These are asking prices; final figures depend on floor, view and negotiation.')) if sale else '')
+              + (dt % (f'What is the price of a {P.get("home", "flat")} in {E(name)}?', E(f'{join(sale, "")}. These are asking prices; final figures depend on floor, view and negotiation.')) if sale else '')
               + (dt % (f'What are the flat sizes in {E(name)}?', E(P['sizesText'])) if P.get('sizesText') else '')
               + ('' if rent or sale else dt % (f'What are the rent and price in {E(name)}?', 'We do not have enough recent ads to publish a fair figure here. <a href="#enquire">Tell us the size you want</a> and we check current asking figures with owners.'))
               + dt % (f'Which flats does Family&amp;Flats have in {E(name)} right now?', f'None is listed on our website today. <a href="#enquire">Tell us your size and budget</a> and we check current homes with owners.')

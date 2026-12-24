@@ -35,7 +35,9 @@ def mid(vals):
     return st.median(v), v[int(len(v) * 0.2)], v[min(len(v) - 1, int(len(v) * 0.8))]
 
 
-def build(name, ads):
+def build(name, ads, home=''):
+    """home: 'villa' or 'floor' where the society has no flats. Size columns are left out when no ad gives a size."""
+    sized = any(a.get('size') for a in ads)
     first, latest = min(a['d'] for a in ads), max(a['d'] for a in ads)
     rows, faqs, n_ads = {'Lease': [], 'Sale': []}, [], {'Lease': 0, 'Sale': 0}
     for kind in ('Lease', 'Sale'):
@@ -45,13 +47,15 @@ def build(name, ads):
                 continue
             med, lo, hi = mid([a['price'] for a in g])
             sizes = sorted(a['size'] for a in g if a.get('size'))
-            label = f'{n} BHK'
+            label = f'{n} BHK {home}'.strip()
             size = f'{round(st.median(sizes), -1):,.0f} sq ft' if sizes else '–'
             cells = [label, f'<b>{fm(med, kind)}</b>' + ('<small>/month</small>' if kind == 'Lease' else ''), (f'{fm(lo, kind)} – {fm(hi, kind)}' if kind == 'Lease' else f'{fm(lo, kind)[:-3]}–{fm(hi, kind)[1:]}'), size]
             if kind == 'Sale':
                 psf = [a['price'] / a['size'] for a in g if a.get('size')]
                 cells.insert(3, f'₹{round(st.median(psf), -2):,.0f}' if psf else '–')
-            rows[kind].append('<tr>' + ''.join(f'<td class="sz">{c}</td>' if i == len(cells) - 1 else f'<td>{c}</td>' for i, c in enumerate(cells)) + '</tr>')
+            if not sized:
+                cells = cells[:3]
+            rows[kind].append('<tr>' + ''.join(f'<td class="sz">{c}</td>' if sized and i == len(cells) - 1 else f'<td>{c}</td>' for i, c in enumerate(cells)) + '</tr>')
             n_ads[kind] += len(g)
             word, per = ('rent', ' a month') if kind == 'Lease' else ('asking price', '')
             faqs.append((f'What is the {word} of a {label} in {name}?',
@@ -68,16 +72,16 @@ def build(name, ads):
     sec = (f'<!-- ff-prices:start (scripts/society-price-section.py; private ads, published as medians only) -->'
            f'<section class="ffpr" id="prices" aria-labelledby="ffpr-title">{css}<div class="wrap">'
            f'<h2 id="ffpr-title">Rent and prices in {E(name)}</h2>'
-           f'<p class="ffpr-note">What flats in {E(name)} are asking, from {sum(n_ads.values())} broker ads that Family&amp;Flats read between '
+           f'<p class="ffpr-note">What {home or "flat"}s in {E(name)} are asking, from {sum(n_ads.values())} broker ads that Family&amp;Flats read between '
            f'{dt(first)} and {dt(latest)}. The same flat advertised by several brokers counts once.</p>')
     if rows['Lease']:
-        sec += (f'<h3>Monthly rent</h3><div class="ffpr-scroll"><table><thead><tr><th>Home</th><th>Typical rent</th><th>Most ads</th><th class="sz">Typical size</th></tr></thead>'
+        sec += (f'<h3>Monthly rent</h3><div class="ffpr-scroll"><table><thead><tr><th>Home</th><th>Typical rent</th><th>Most ads</th>{'<th class="sz">Typical size</th>' if sized else ''}</tr></thead>'
                 f'<tbody>{"".join(rows["Lease"])}</tbody></table></div>')
     if rows['Sale']:
-        sec += (f'<h3>Asking price to buy</h3><div class="ffpr-scroll"><table><thead><tr><th>Home</th><th>Typical price</th><th>Most ads</th><th>Per sq ft</th><th class="sz">Typical size</th></tr></thead>'
+        sec += (f'<h3>Asking price to buy</h3><div class="ffpr-scroll"><table><thead><tr><th>Home</th><th>Typical price</th><th>Most ads</th>{'<th>Per sq ft</th><th class="sz">Typical size</th>' if sized else ''}</tr></thead>'
                 f'<tbody>{"".join(rows["Sale"])}</tbody></table></div>')
-    sec += ('<p class="ffpr-how">Typical = the middle ad (median). Most ads = the middle 60%. These are <b>asking</b> figures, not final deal prices; '
-            'sizes are as advertised. No flat number, tower, floor or broker is shown. Tell us the home you want and we confirm the current figure with the owner before any visit.</p>'
+    sec += ('<p class="ffpr-how">Typical = the middle ad (median). Most ads = the middle 60%. These are <b>asking</b> figures, not final deal prices' + ('; ' if sized else '. ') +
+            ('sizes are as advertised. ' if sized else '') + 'No flat number, tower, floor or broker is shown. Tell us the home you want and we confirm the current figure with the owner before any visit.</p>'
             '</div></section><!-- ff-prices:end -->')
     return sec, faqs
 
@@ -87,7 +91,7 @@ def main():
     ads = [a for a in json.load(open(src)) if a.get('price') and a.get('bhk') and a.get('d')]
     if len(ads) < 25:
         sys.exit(f'too few ads ({len(ads)})')
-    sec, faqs = build(name, ads)
+    sec, faqs = build(name, ads, sys.argv[4] if len(sys.argv) > 4 else '')
     f = f'{proj}/index.html'
     s = open(f, encoding='utf-8').read()
     s = re.sub(r'<!-- ff-prices:start.*?<!-- ff-prices:end -->\n*', '', s, flags=re.S)

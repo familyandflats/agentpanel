@@ -972,6 +972,7 @@
    "factsChecked": "2026-12-22 (two sources; conflicting figures left out)"
   },
   "emaar-mgf-marbella": {
+   "home": "villa",
    "name": "Emaar MGF Marbella",
    "sector": "66",
    "developer": "Emaar India",
@@ -1214,6 +1215,7 @@
    "sizesText": "As listed: 3 BHK about 1,850 to 2,730 sq ft and 4 BHK about 3,100 to 3,870 sq ft."
   },
   "anant-raj-estate": {
+   "home": "floor",
    "name": "Anant Raj Estate",
    "sector": "63A",
    "developer": "Anant Raj",

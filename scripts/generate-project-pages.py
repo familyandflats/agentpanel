@@ -347,9 +347,9 @@ def price_faqs(slug, P):
         rent, sale = tab('Monthly rent'), tab('Asking price to buy')
     out = []
     if sale:
-        out.append([f"What is the price of flats in {name}?", '; '.join(f'{r[0]} typically about {r[1]}, most ads {r[2]}' for r in sale) + (f". That is about {sale[0][3]} to {sale[-1][3]} per sq ft" if len(sale) > 1 and sale[0][3] != sale[-1][3] else f". That is about {sale[0][3]} per sq ft") + f". These are asking prices from broker ads read between {when}; the final price depends on floor, view, condition and negotiation."])
+        out.append([f"What is the price of {P.get("home", "flat")}s in {name}?", '; '.join(f'{r[0]} typically about {r[1]}, most ads {r[2]}' for r in sale) + ("" if len(sale[0]) < 5 else f". That is about {sale[0][3]} to {sale[-1][3]} per sq ft" if len(sale) > 1 and sale[0][3] != sale[-1][3] else f". That is about {sale[0][3]} per sq ft") + f". These are asking prices from broker ads read between {when}; the final price depends on floor, view, condition and negotiation."])
     if rent:
-        out.append([f"What is the rent for a flat in {name}?", '; '.join(f'{r[0]} typically about {r[1]} a month, most ads {r[2]}' for r in rent) + ". Furnishing, floor and view change the rent. Ask us and we confirm the current figure with the owner."])
+        out.append([f"What is the rent for a {P.get("home", "flat")} in {name}?", '; '.join(f'{r[0]} typically about {r[1]} a month, most ads {r[2]}' for r in rent) + ". Furnishing, floor and view change the rent. Ask us and we confirm the current figure with the owner."])
     if P.get('sizesText'):
         out.append([f"What flat sizes are available in {name}?", P['sizesText']])
     out.append([f"What else should I budget for in {name}?", "To buy: stamp duty, registration, society transfer charges and our service fee. To rent: the security deposit, monthly maintenance if it is not included, and our service fee. We share the exact figures for the flat you choose before you decide."])

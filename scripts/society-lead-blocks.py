@@ -40,7 +40,7 @@ def rent_strip(s, name):
     cards = ''.join(f'<li><a href="#enquire" data-lead-type="LEASE" data-lead-bhk="{E(b)}"><span>{E(b)}</span><b>{E(r)}</b><small>a month</small><em>Ask for this</em></a></li>'
                     for b, _, r in rent)
     return ('<!-- ff-rent-strip:start -->\n  <section class="ffl-rents" aria-labelledby="ffl-rents-h"><div class="ffl-wrap">'
-            f'<h2 id="ffl-rents-h">What flats in {E(name)} rent for</h2>'
+            f'<h2 id="ffl-rents-h">What {re.search(r'What (\w+)s in ', m.group(0)).group(1) if re.search(r'What (\w+)s in ', m.group(0)) else 'flat'}s in {E(name)} rent for</h2>'
             f'<ul>{cards}</ul>'
             f'<p>What most ads ask{", up to " + upto.group(1) if upto else ""}. We confirm the current rent with the owner before you visit. <a href="#prices">See all rents and sale prices</a></p>'
             '</div></section>\n<!-- ff-rent-strip:end -->\n')
