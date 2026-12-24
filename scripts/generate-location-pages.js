@@ -132,7 +132,7 @@ function build(road) {
   const faqs = [
     [`How many projects on ${road.name} does Family&Flats cover?`, `${P.length} residential projects across ${sectors.length} sectors (Sector ${sectors.join(", ")}), each with its own project page.`],
     [`Which developers have projects here?`, `${devs.join(", ")}, among others.`],
-    [`Can I buy or rent a flat through Family&Flats?`, `Yes. Family&Flats handles both resale and rentals. ${flats.length ? `${flats.length} flats on ${road.name} are currently verified with real photos, and` : ""} for any other project you can share your requirement and the team checks current availability with owners.`],
+    [`Can I buy or rent a flat through Family&Flats?`, `Yes. Family&Flats handles both resale and rentals. ${flats.length ? `${flats.filter((f) => !f.underConstruction).length} flats on ${road.name} are currently verified with real photos, and` : ""} for any other project you can share your requirement and the team checks current availability with owners.`],
   ];
   const ld = { "@context": "https://schema.org", "@graph": [
     { "@type": "WebPage", "@id": `${url}#webpage`, url, name: title.replace(" | Family&Flats", ""), description: desc, isPartOf: { "@type": "WebSite", name: "Family&Flats", url: SITE }, about: { "@type": "Place", name: road.name, address: { "@type": "PostalAddress", addressLocality: "Gurugram", addressRegion: "Haryana", addressCountry: "IN" } } },
@@ -201,8 +201,8 @@ ${JSON.stringify(ld, null, 2)}
     </header>
 ${flats.length ? `
     <section class="ffloc-sec" aria-labelledby="ffloc-flats">
-      <h2 id="ffloc-flats">Verified flats on ${esc(road.name)} right now</h2>
-      <p class="ffloc-note">Checked by Family&amp;Flats, with real photos. Prices are asking prices; confirm before a visit.</p>
+      <h2 id="ffloc-flats">${flats.some((f) => f.underConstruction) ? "Our flats" : "Verified flats"} on ${esc(road.name)} right now</h2>
+      <p class="ffloc-note">${flats.some((f) => f.underConstruction) ? "Ready flats are checked by Family&amp;Flats, with real photos; under-construction resales are direct from the owner." : "Checked by Family&amp;Flats, with real photos."} Prices are asking prices; confirm before a visit.</p>
       <div class="ffloc-flats">${flats.map(flatCard).join("")}</div>
     </section>` : ""}
     <section class="ffloc-sec" aria-labelledby="ffloc-browse">
