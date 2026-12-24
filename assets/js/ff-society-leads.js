@@ -23,7 +23,7 @@
   function fail(p) {
     var el = $("ffo-err"), a = document.createElement("a");
     el.textContent = "This didn't go through. Please ";
-    a.href = "https://wa.me/919319305800?text=" + encodeURIComponent("Hi Family&Flats, I own a flat in " + PROJECT + ". I want to " + (p.transactionType === "SELL" ? "sell it" : "rent it out") + ". My name is " + p.name + ".");
+    a.href = "https://wa.me/919319305800?text=" + encodeURIComponent("Hi Family&Flats, I own a home in " + PROJECT + ". I want to " + (p.transactionType === "SELL" ? "sell it" : "rent it out") + ". My name is " + p.name + ".");
     a.target = "_blank"; a.rel = "noopener"; a.textContent = "send it on WhatsApp";
     el.appendChild(a); el.appendChild(document.createTextNode(" or call +91 93193 05800."));
   }
@@ -34,7 +34,7 @@
     if (phone.replace(/\D/g, "").length < 10) { err.textContent = "Enter a 10-digit mobile number"; $("ffo-phone").focus(); return; }
     var type = form.querySelector('input[name="ffo-type"]:checked').value;
     var p = { name: name, phone: phone, transactionType: type, project: PROJECT, configuration: $("ffo-bhk").value,
-      message: "OWNER: wants to " + (type === "SELL" ? "sell" : "rent out") + " a flat in " + PROJECT + ".",
+      message: "OWNER: wants to " + (type === "SELL" ? "sell" : "rent out") + " a home in " + PROJECT + ".",
       requestType: "enquiry", consent: true, company: $("ffo-company").value, sourcePage: window.location.pathname, formId: "owner-society" };
     err.textContent = ""; btn.disabled = true; btn.textContent = "Sending…";
     fetch(api(), { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(p) })
