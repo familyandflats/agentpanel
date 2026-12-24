@@ -214,7 +214,8 @@ def are_texts(P):
     n = lambda k, t=None: sum(1 for a in ads if a['kind'] == k and (t is None or a['txn'] == t))
     num = lambda v: f"{v:.2f}".rstrip('0').rstrip('.')
     rng = lambda v: f"₹{num(min(v))}–{num(max(v))} Cr"
-    faqs = [["What kind of property is there in Anant Raj Estate?", "Anant Raj Estate in Sector 63A is a large plotted community on Golf Course Extension Road with residential plots, villas and independent floors. Builders build about four floors on one plot, and each floor is sold or rented on its own."]]
+    faqs = [["Is Anant Raj Estate ready to move?", "Yes. Plots, floors and villas in Anant Raj Estate, Sector 63A, are delivered. A floor newly built on a plot can still be unfinished, so Family&Flats confirms the stage of each home before you visit."],
+            ["What kind of property is there in Anant Raj Estate?", "Anant Raj Estate in Sector 63A is a large plotted community on Golf Course Extension Road with residential plots, villas and independent floors. Builders build about four floors on one plot, and each floor is sold or rented on its own."]]
     if fl(3) or fl(4):
         faqs.append(["What is the price of an independent floor in Anant Raj Estate?", "In the listings on this page, " + " and ".join(f"{b} BHK floors are asked at about {rng(fl(b))}" for b in (3, 4) if fl(b)) + ". Plot size, floor, terrace rights and basement share change the price; Family&Flats confirms the final price with the owner side before your visit."])
     if rent:
@@ -232,7 +233,7 @@ def are_texts(P):
                 "Tell us what you need; we check with owners and other agents on your behalf before any visit.")
     about = (f"Anant Raj Estate is a ready plotted community by {P['developer']} in Sector 63A on Golf Course Extension Road, Gurugram, with residential plots, villas and independent floors. "
              "On an independent floor plot a builder usually builds about four floors, and each is sold or rented on its own: upper ground (often with a basement share), middle floors and a top floor, sometimes with terrace rights. "
-             "Listings come from agents' current offers, read and checked by Family&Flats; price on request means we get the price for you.")
+             + ("Listings come from agents' current offers, read and checked by Family&Flats; price on request means we get the price for you." if ads else (P.get('aboutExtra') or '') + " Details are from public listings; Family&Flats confirms them before any visit."))
     facts = [["Developer", P['developer']], ["Location", "Sector 63A, Golf Course Extension Road"], ["Size", P.get('size') or "Ask us"],
              ["Homes", "Independent floors, villas and plots"], ["Status", "Ready to move"], ["Completed", P.get('possession') or "Ask us"]]
     return lead, about, facts, faqs
@@ -455,7 +456,7 @@ def page(slug, P, road):
          'address': {'@type': 'PostalAddress', 'streetAddress': f'Sector {sector}, {road_name}', 'addressLocality': 'Gurugram', 'addressRegion': 'Haryana', 'addressCountry': 'IN'}},
         {'@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in P['faqs']]},
     ]}
-    if are:
+    if are and are_ads()[0]:   # no broker ads (Arun 19 Dec) = the same box as every other society
         inv_block = ('      <div id="are-inventory" data-project="' + E(name) + '"></div>\n'
                      '      <p class="pjb-also">Listings come from agents\' current offers, read and checked by Family&amp;Flats. Price on request: ask us and we get the price. We confirm every property before your visit.</p>\n')
         are_v = are_ads()[1]
