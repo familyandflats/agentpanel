@@ -24,6 +24,8 @@ def fm(v, kind):
 
 
 def dt(d):
+    if len(d) == 7:  # month only (the app's saved ads, 24 Dec 2026)
+        return datetime.date.fromisoformat(d + '-01').strftime('%B %Y')
     x = datetime.date.fromisoformat(d)
     return f'{x.day} {x.strftime("%B %Y")}'
 
@@ -90,7 +92,7 @@ def main():
     s = open(f, encoding='utf-8').read()
     s = re.sub(r'<!-- ff-prices:start.*?<!-- ff-prices:end -->\n*', '', s, flags=re.S)
     old_widget = re.search(r'  <section class="vvpr-prices".*?</section>\n', s, re.S)  # VV's old script-filled 'Prices right now'
-    anchor = '  <section class="section pjb-near" id="nearby"'
+    anchor = next((a for a in ('  <!-- ff-owner:start -->', '<!-- ff-owner:start -->', '  <section class="section pjb-near" id="nearby"') if a in s), '-')
     if old_widget:
         s = s[:old_widget.start()] + '  ' + sec + '\n' + s[old_widget.end():]
     elif anchor in s:

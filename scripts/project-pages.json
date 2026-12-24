@@ -995,18 +995,58 @@
    "rera": null,
    "photos": [
     [
-     "source-4.jpeg",
-     "Uptown towers (developer image)"
+     "ff-upt-ov-01.jpg",
+     "Swimming pool, clubhouse and towers at IREO Uptown"
+    ],
+    [
+     "ff-upt-ov-02.jpg",
+     "Towers above the lawns and walkways"
+    ],
+    [
+     "ff-upt-ov-03.jpg",
+     "Clubhouse with the main pool and children’s pools"
+    ],
+    [
+     "ff-upt-ov-04.jpg",
+     "Central lawn with trees between the towers"
+    ],
+    [
+     "ff-upt-ov-05.jpg",
+     "Towers, tennis court and the view beyond"
     ]
    ],
-   "brochure": null,
-   "amenities": null,
+   "brochure": "IREO-Uptown-Family-and-Flats.pdf",
+   "amenities": [
+    [
+     "fa-water-ladder",
+     "Pools and clubhouse",
+     "A main pool, smaller pools and a clubhouse in the middle of the society."
+    ],
+    [
+     "fa-seedling",
+     "Central lawn",
+     "Open green lawn with trees and walking paths."
+    ],
+    [
+     "fa-table-tennis-paddle-ball",
+     "Tennis court",
+     "Outdoor court inside the society."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 66, on Golf Course Extension Road."
+    ]
+   ],
    "aboutExtra": "Typical sizes (as listed): 2 BHK about 1,130 to 1,460 sq ft, 3 BHK about 1,660 to 1,870 sq ft, 4 BHK about 2,000 to 3,430 sq ft.",
    "factSources": [
     "https://housing.com/in/buy/projects/page/32907-ireo-uptown-by-ireo-in-sector-66",
     "https://www.jllhomes.co.in/apartments-new/gurgaon/ireo-uptown"
    ],
-   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)"
+   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
+   "photosApproved": true,
+   "fullFaq": true,
+   "sizesText": "As listed: 2 BHK about 1,130 to 1,460 sq ft, 3 BHK about 1,660 to 1,870 sq ft and 4 BHK about 2,000 to 3,430 sq ft. Layouts and servant or study rooms differ from flat to flat, so we send the floor plan or photos first."
   },
   "smart-world-the-edition": {
    "name": "SmartWorld The Edition",
@@ -1691,7 +1731,7 @@
      "Evening lights along the internal road"
     ]
    ],
-   "brochure": null,
+   "brochure": "IREO-The-Corridors-Family-and-Flats.pdf",
    "amenities": [
     [
      "fa-water-ladder",
@@ -1722,7 +1762,10 @@
     "https://www.squareyards.com/gurgaon-residential-property/ireo-the-corridors/309/project",
     "https://www.nobroker.in/ireo-the-corridors-sector-67a_gurgaon-prjt-8a9fae8395f0dd410195f0e092120009"
    ],
-   "factsChecked": "2026-12-24 (two sources agree on acres and sizes; tower, flat and possession figures conflict, left out)"
+   "factsChecked": "2026-12-24 (two sources agree on acres and sizes; tower, flat and possession figures conflict, left out)",
+   "nearby": true,
+   "fullFaq": true,
+   "sizesText": "As listed: from about 1,296 sq ft for a 2 BHK to about 2,740 sq ft for a 4 BHK. Our own listed flat is a 2 BHK with a study, about 1,480 sq ft. Layouts and servant or study rooms differ from flat to flat, so we send the floor plan or photos first."
   }
  }
 }

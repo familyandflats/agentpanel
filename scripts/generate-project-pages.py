@@ -296,6 +296,63 @@ def texts(P):
     return lead, about, facts, faqs
 
 
+def near_block(name, near):
+    """'Nearby' cards: every society page, and The Corridors and Victory Valley from 24 Dec 2026 (Arun: "Victory Valley
+    should also show nearby projects like uptown")."""
+    return (f'''  <section class="section pjb-near" id="nearby" aria-labelledby="nearby-title">
+    <div class="wrap">
+      <h2 id="nearby-title">Nearby on Golf Course Extension Road</h2>
+      <p>Communities buyers often compare with {E(name)}.</p>
+      <div class="pjb-near-grid">{''.join(f'<a href="{E(u)}">' + (f'<img src="{E(img)}" alt="" width="72" height="72" loading="lazy">' if img else f'<span class="pjb-mono" aria-hidden="true">{E("".join(w[0] for w in n.split()[:2]).upper())}</span>') + f'<span><b>{E(n)}</b><small>Sector {E(sec)} · {E(meta)}</small></span></a>' for sec, u, n, meta, img in near)}</div>
+      <p class="pjb-also"><a href="/locations/golf-course-extension-road-gurugram/">All projects on Golf Course Extension Road</a></p>
+    </div>
+  </section>''' if near else '')
+
+
+def vv_nearby(road):
+    """Victory Valley has its own page (not built here): keep its Nearby block right after the owner form."""
+    f = os.path.join(ROOT, 'projects/ireo-victory-valley/index.html')
+    old = open(f, encoding='utf-8', newline='').read()
+    t = old.replace('\r\n', '\n')
+    t = re.sub(r'<!-- ff-nearby:start -->.*?<!-- ff-nearby:end -->\n\n?', '', t, flags=re.S)
+    blk = '<!-- ff-nearby:start -->\n' + near_block('IREO Victory Valley', nearby('ireo-victory-valley', '67', road)) + '\n<!-- ff-nearby:end -->\n\n'
+    a = '<section class="section" id="enquire">'
+    assert t.count(a) == 1
+    t = t.replace(a, blk + a, 1)
+    link = f'<link rel="stylesheet" href="/assets/css/ff-project-b.css?v={file_v("assets/css/ff-project-b.css")}">\n'
+    t = re.sub(r'<link rel="stylesheet" href="/assets/css/ff-project-b\.css[^>]*>\n', '', t)
+    t = t.replace('</head>', link + '</head>', 1)
+    if '\r\n' in old:
+        t = t.replace('\n', '\r\n')
+    if t != old and not CHECK and not OUT:
+        open(f, 'w', encoding='utf-8', newline='').write(t)
+        print('WROTE projects/ireo-victory-valley/index.html (nearby)')
+    return t != old
+
+
+def price_faqs(slug, P):
+    """24 Dec 2026 (Arun: "either combine them give best questions"): the price, rent and size questions Victory Valley
+    has, for every society in the photo design whose page carries a price table. Figures are read from that table."""
+    f = os.path.join(ROOT, 'projects', slug, 'index.html')
+    m = re.search(r'<!-- ff-prices:start.*?<!-- ff-prices:end -->', open(f, encoding='utf-8').read(), re.S) if P.get('fullFaq') and os.path.exists(f) else None
+    if not m:
+        return []
+    sec, name = m.group(0), P['name']
+    strip = lambda x: html.unescape(re.sub(r'<[^>]+>', '', x)).replace('/month', '').strip()
+    tab = lambda h: [[strip(c) for c in re.findall(r'<td[^>]*>(.*?)</td>', r, re.S)] for r in re.findall(r'<tr>(<td.*?)</tr>', (re.search(h + r'</h3>.*?</table>', sec, re.S) or [''])[0], re.S)]
+    when = re.search(r'read between (.+?)\. ', sec).group(1)
+    rent, sale = tab('Monthly rent'), tab('Asking price to buy')
+    out = []
+    if sale:
+        out.append([f"What is the price of flats in {name}?", '; '.join(f'{r[0]} typically about {r[1]}, most ads {r[2]}' for r in sale) + f". That is about {sale[0][3]} to {sale[-1][3]} per sq ft. These are asking prices from broker ads read between {when}; the final price depends on floor, view, condition and negotiation."])
+    if rent:
+        out.append([f"What is the rent for a flat in {name}?", '; '.join(f'{r[0]} typically about {r[1]} a month, most ads {r[2]}' for r in rent) + ". Furnishing, floor and view change the rent. Ask us and we confirm the current figure with the owner."])
+    if P.get('sizesText'):
+        out.append([f"What flat sizes are available in {name}?", P['sizesText']])
+    out.append([f"What else should I budget for in {name}?", "To buy: stamp duty, registration, society transfer charges and our service fee. To rent: the security deposit, monthly maintenance if it is not included, and our service fee. We share the exact figures for the flat you choose before you decide."])
+    return out
+
+
 def page(slug, P, road):
     name, sector = P['name'], P['sector']
     road_name = P.get('road') or 'Golf Course Extension Road'
@@ -329,6 +386,9 @@ def page(slug, P, road):
                                             + (f", from \u20b9{min(cr) / 1e7:.2f} Cr" if cr else "") + (f", rent from \u20b9{min(rn):,}/month" if rn else "")
                                             + ". Every enquiry handled by Family&Flats."))
     none_text = ("We share the developer's current price list and payment plan, and any bookings being resold (transfers), with what is still due. Tell us the BHK and budget." if uc else f"We have contacts in {E(name)}. Tell us the BHK and budget, and we check current homes with owners, then send photos, floor and final price on WhatsApp before any visit.")
+    extra = price_faqs(slug, P)
+    if extra:  # after the first question; the size answer replaces the short 'What homes are there'
+        faqs = faqs[:1] + extra + [q for q in faqs[1:] if not (P.get('sizesText') and q[0].startswith('What homes are there'))]
     P = dict(P, lead=P.get('lead') or lead, about=P.get('about') or about, facts=P.get('facts') or facts, faqs=P.get('faqs') or faqs,
              pills=P.get('pills') or ([P['size'].split(',')[0]] if P.get('size') else []) + [bhk_text(P['bhk'])],
              amenities=P.get('amenities'))
@@ -354,17 +414,10 @@ def page(slug, P, road):
     desc = fit_desc(re.sub(r'\s+', ' ', P.get('desc') or desc))
     title = P.get('title') or title
     pills = ''.join([f'<li class="{stage[1]}">{E(stage[0])}</li>'] if stage else []) + ''.join(f'<li>{E(p)}</li>' for p in P['pills'] if p)
-    near = nearby(slug, sector, road) if on_gce else []
+    near = nearby(slug, sector, road) if on_gce or P.get('nearby') else []
     crumb_mid = (f'<a href="/locations/golf-course-extension-road-gurugram/">Golf Course Extension Road</a><span aria-hidden="true">/</span><a href="/locations/golf-course-extension-road-gurugram/#sector-{sector.lower()}">Sector {E(sector)}</a>'
                  if on_gce else '<a href="/projects/">Projects</a>')
-    near_html = (f'''  <section class="section pjb-near" id="nearby" aria-labelledby="nearby-title">
-    <div class="wrap">
-      <h2 id="nearby-title">Nearby on Golf Course Extension Road</h2>
-      <p>Communities buyers often compare with {E(name)}.</p>
-      <div class="pjb-near-grid">{''.join(f'<a href="{E(u)}">' + (f'<img src="{E(img)}" alt="" width="72" height="72" loading="lazy">' if img else f'<span class="pjb-mono" aria-hidden="true">{E("".join(w[0] for w in n.split()[:2]).upper())}</span>') + f'<span><b>{E(n)}</b><small>Sector {E(sec)} · {E(meta)}</small></span></a>' for sec, u, n, meta, img in near)}</div>
-      <p class="pjb-also"><a href="/locations/golf-course-extension-road-gurugram/">All projects on Golf Course Extension Road</a></p>
-    </div>
-  </section>''' if near else '')
+    near_html = near_block(name, near)
     gallery = [{'src': p['src'], 'w': p['w'], 'h': p['h'], 'alt': p['alt']} for p in photos]
     og = SITE + (big['src'] if big else '/assets/main-logo.png')  # no approved photos: our logo, never another project's photo
     wa_text = f'Hi Family&Flats, I am looking for a flat in {name}, Sector {sector}.'
@@ -624,6 +677,8 @@ def keep_shell(new, old):
     # and the 'Flats by size' and 'Quick answers' rows (generate-area-pages.py).
     m = re.search(r'  <!-- ff-prices:start.*?<!-- ff-prices:end -->\r?\n', old, re.S)
     anchor = '  <section class="section pjb-near" id="nearby"'
+    if anchor not in new:  # societies off the Extension road have no 'Nearby' block (The Corridors)
+        anchor = '<section class="section" id="enquire">'
     if m and 'ff-prices:start' not in new and anchor in new:
         new = new.replace(anchor, m.group(0).replace('\r\n', '\n') + '\n' + anchor, 1)
     for S, END, before in (('<!-- ff-quick-answers:start', '<!-- ff-quick-answers:end -->', '<section class="section white vvx-faq" id="faq">'),
@@ -671,6 +726,8 @@ for slug, P in data.items():
             open(bk, 'w', encoding='utf-8', newline='').write(old)
     open(target, 'w', encoding='utf-8', newline='').write(new)
     print('WROTE', os.path.relpath(target, OUT or ROOT))
+if not only or 'ireo-victory-valley' in only:
+    stale += vv_nearby(road) and CHECK
 print(f'PROJECT_PAGES_{"CHECK" if CHECK else "DONE"} stale={stale}')
 if CHECK and stale:
     sys.exit(1)
