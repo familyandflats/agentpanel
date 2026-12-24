@@ -410,20 +410,26 @@
    "name": "Puri The Aravallis",
    "sector": "61",
    "developer": "Puri Constructions",
-   "stage": "",
+   "stage": "under-construction",
    "stageResearched": "under-construction",
-   "possession": "2026–27 (sources differ)",
+   "possession": "Jun 2029 (RERA)",
    "bhk": [
     "3 BHK",
     "4 BHK"
    ],
    "kind": "apartments",
-   "size": "About 9 acres",
+   "size": "About 10 acres; 2 towers of 42 floors, 324 homes, launched so far",
    "rera": "GGM/592/324/2022/67",
    "photos": [],
    "brochure": null,
    "amenities": null,
-   "aboutExtra": ""
+   "aboutExtra": "",
+   "factSources": [
+    "https://reratracker.com/puri-the-aravallis-in-gurugram-by-puri-construction-private-limited-rtid3999",
+    "https://www.squareyards.com/gurgaon-residential-property/puri-the-aravallis/164945/project",
+    "https://www.propium.ai/project/puri-the-aravallis"
+   ],
+   "factsChecked": "2026-12-24 (at least two public sources agree; conflicting figures left out)"
   },
   "smart-world-orchard": {
    "name": "SmartWorld Orchard",
@@ -745,19 +751,28 @@
    "name": "Laburnum Victory Floors",
    "sector": "63A",
    "developer": "Laburnum Developers",
-   "stage": "",
-   "stageResearched": "possession",
-   "possession": "About 2025",
+   "stage": "ready",
+   "stageResearched": "ready",
+   "possession": "Completed",
    "bhk": [
     "3 BHK + study"
    ],
    "kind": "independent floors",
-   "size": null,
+   "size": "About 2.5 acres, low-rise floors",
    "rera": null,
    "photos": [],
-   "brochure": null,
+   "brochure": "Laburnum-Victory-Floors-Family-and-Flats.pdf",
    "amenities": null,
-   "aboutExtra": "The floors are inside Anant Raj Estate."
+   "aboutExtra": "The floors are inside Anant Raj Estate. Sizes run from about 1,700 to 2,200 sq ft, as listed.",
+   "home": "floor",
+   "fullFaq": true,
+   "sizesText": "3 BHK + study floors of about 1,700 to 2,200 sq ft, as listed.",
+   "factSources": [
+    "https://laburnumdevelopers.com/builder-floor-in-sector-63a-3-bhk-gurgaon/",
+    "https://group3realtors.com/residential-projects/laburnum-victory-floors-sector-63a-gurgaon/",
+    "https://www.luxuryroof.in/gurgaon/laburnum-victory-floors"
+   ],
+   "factsChecked": "2026-12-24 (at least two public sources agree; conflicting figures left out)"
   },
   "silverglades-legacy": {
    "name": "Silverglades Legacy",
@@ -807,9 +822,9 @@
    "name": "M3M Altitude",
    "sector": "65",
    "developer": "M3M",
-   "stage": "",
+   "stage": "under-construction",
    "stageResearched": "under-construction",
-   "possession": "Sources say Jun 2026 or 2028",
+   "possession": "About 2028 (sources differ)",
    "bhk": [
     "4 BHK"
    ],
@@ -819,7 +834,12 @@
    "photos": [],
    "brochure": null,
    "amenities": null,
-   "aboutExtra": "Part of M3M Golf Estate."
+   "aboutExtra": "Part of M3M Golf Estate. Flats run from about 3,755 to 4,270 sq ft, as listed.",
+   "factSources": [
+    "https://www.triversehomes.com/m3m-altitude-sector-65-gurgaon/",
+    "https://www.m3mprojects.net.in/m3m-altitude/"
+   ],
+   "factsChecked": "2026-12-24 (at least two public sources agree; conflicting figures left out)"
   },
   "m3m-golf-estate": {
    "name": "M3M Golf Estate",
