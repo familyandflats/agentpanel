@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-23T17:24+05:30",
+ "updatedAt": "2026-12-24T17:29+05:30",
  "source": "Nightly promotion robot (ops/promo/collect.py): Search Console 28 days + post numbers from YouTube, Instagram, Facebook, Threads",
  "flats": {
   "FF-IVV-SALE-002": {
    "mark": "red",
    "name": "Victory Valley",
    "label": "Needs you",
-   "reason": "No Google views yet · 34 days",
+   "reason": "No Google views yet · 35 days",
    "handles": {
     "youtube": "g",
     "instagram": "a",
@@ -44,7 +44,7 @@
    "mark": "red",
    "name": "Princeton",
    "label": "Needs you",
-   "reason": "No Google views yet · 35 days",
+   "reason": "No Google views yet · 36 days",
    "handles": {
     "youtube": "a",
     "instagram": "a",
@@ -63,7 +63,7 @@
    "mark": "red",
    "name": "Corridors",
    "label": "Needs you",
-   "reason": "No Google views yet · 34 days",
+   "reason": "No Google views yet · 35 days",
    "handles": {
     "youtube": "a",
     "instagram": "g",
@@ -82,7 +82,7 @@
    "mark": "amber",
    "name": "Grand Arch",
    "label": "Watch",
-   "reason": "On Google · “grand arch rent” #21",
+   "reason": "On Google · “ireo grand arch rent” #20",
    "handles": {
     "youtube": "a",
     "instagram": "g",
@@ -101,7 +101,7 @@
    "mark": "green",
    "name": "Luminare",
    "label": "Doing well",
-   "reason": "On Google · “mahindra luminare rent” #21",
+   "reason": "On Google · “mahindra luminare rent” #22",
    "handles": {
     "youtube": "g",
     "instagram": "g",
@@ -120,7 +120,7 @@
    "mark": "amber",
    "name": "Enclave",
    "label": "Watch",
-   "reason": "New · waiting for Google (11 days)",
+   "reason": "New · waiting for Google (12 days)",
    "handles": {
     "youtube": "g",
     "instagram": "g",
@@ -139,7 +139,7 @@
    "mark": "amber",
    "name": "Palm Drive",
    "label": "Watch",
-   "reason": "New · waiting for Google (11 days)",
+   "reason": "New · waiting for Google (12 days)",
    "handles": {
     "youtube": "g",
     "instagram": "a",
@@ -177,7 +177,7 @@
    "mark": "red",
    "name": "Tulip Leaf",
    "label": "Needs you",
-   "reason": "New · waiting for Google (5 days) · YouTube + Instagram + Facebook + Threads post missing",
+   "reason": "New · waiting for Google (6 days) · YouTube + Instagram + Facebook + Threads post missing",
    "handles": {
     "youtube": "r",
     "instagram": "r",
@@ -196,7 +196,7 @@
    "mark": "red",
    "name": "Tulip Leaf",
    "label": "Needs you",
-   "reason": "New · waiting for Google (4 days) · YouTube + Instagram + Facebook + Threads post missing",
+   "reason": "New · waiting for Google (5 days) · YouTube + Instagram + Facebook + Threads post missing",
    "handles": {
     "youtube": "r",
     "instagram": "r",
@@ -215,8 +215,8 @@
  "totals": {
   "live": 11,
   "onGoogle": 4,
-  "igViews": 1337,
-  "ytViews": 1037,
+  "igViews": 1352,
+  "ytViews": 1041,
   "enquiries": null,
   "autoFixed": null
  },
