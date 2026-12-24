@@ -100,6 +100,34 @@ EPISODES = [
         ],
     },
 ]
+# 24 Dec 2026 (Arun: "this is not something which is related to mandates ... another category for festivals"; "Yes create
+# festive specials"): festival stories have their own category next to Mandates. A new special = one entry here + its
+# transcript file. Only story videos get a page; a plain greeting stays on social media.
+SPECIALS_SLUG, SPECIALS_NAME = 'festive-specials', 'Festive Specials'
+SPECIALS = [
+    {
+        'id': 'christmas-2026', 'slug': 'santa-gurgaon-mein', 'title': 'Santa Gurgaon Mein', 'english': 'a Christmas story from Gurgaon',
+        'festival': 'Christmas', 'video': '/assets/video/series/christmas-2026-santa-gurgaon-mein.mp4',
+        'poster': '/assets/video/series/christmas-2026-poster.jpg',
+        'duration': 'PT2M57S', 'length': '2:57', 'uploaded': '2026-12-25T00:00:00+05:30', 'social': 'XMAS2026',
+        'summary': ('Santa flies from the North Pole to India in ten minutes and then needs forty-five for one U-turn on Golf '
+                    'Course Road. He takes the metro with nine reindeer, waits at a society gate for an approval on the app, '
+                    'and gives the first gift to the guard. There is no chimney in the flat, so he rings a doorbell for the '
+                    'first time. Dadi opens the door, a little girl makes room on the sofa, and Santa stays for halwa.'),
+        'learn_h': 'What the story says',
+        'learn': [
+            'The people who look after a home all night deserve the first thank you.',
+            'Neki kar, dariya mein daal: give quietly, without your name on it.',
+            'A home feels bigger when everyone moves over a little.',
+            'Ghar wahi hai, jahan mehmaan aaye, aur jaane ka mann na kare.',
+        ],
+        'faqs': [
+            ('What is Santa Gurgaon Mein?', 'A short Christmas story by Family&Flats, Gurgaon, in Hinglish with subtitles. Santa spends an evening with a guard, a grandmother and a little girl in a Gurgaon society. It is a festive story and not an episode about selling a flat.'),
+            ('Who was Saint Nicholas in the story?', 'A bishop who is said to have lived about 1,700 years ago in what is now Turkey. The tradition says that he left gold for people in need at night, without giving his name.'),
+            ('Is this part of the Mandates series?', 'No. Mandates is our series about selling a flat. Festive Specials are separate short stories for festivals.'),
+        ],
+    },
+]
 PLATFORMS = [('youtube', 'YouTube'), ('instagram', 'Instagram'), ('facebook', 'Facebook'), ('x', 'X'), ('threads', 'Threads'),
              ('linkedin', 'LinkedIn'), ('pinterest', 'Pinterest'), ('telegram', 'Telegram'), ('bluesky', 'Bluesky'), ('tumblr', 'Tumblr')]
 
@@ -200,6 +228,69 @@ def hub_page(tpl):
                      'Hi Family&Flats, I watched the Mandates series. I want to talk about my flat: ', EPISODES[-1]['poster']), path
 
 
+def special_page(tpl, sp, social):
+    path = f'/series/{SPECIALS_SLUG}/{sp["slug"]}/'
+    full = f'{sp["festival"]} Special : {sp["title"]}'
+    soc = ''.join(f'<a href="{E(social[k])}" target="_blank" rel="noopener">{label}</a>' for k, label in PLATFORMS if social.get(k))
+    sections = f'''    <section class="ffloc-sec" aria-labelledby="ffs-watch">{STYLE}
+      <div class="ffs-two">
+        <div><video class="ffs-video" controls preload="none" playsinline poster="{E(sp["poster"])}"><source src="{E(sp["video"])}" type="video/mp4"></video></div>
+        <div>
+          <h2 id="ffs-watch">The story</h2>
+          <p>{E(sp["summary"])}</p>
+          <h2>{E(sp["learn_h"])}</h2>
+          <ul class="ffs-learn">{"".join(f"<li>{E(x)}</li>" for x in sp["learn"])}</ul>
+          {f'<h2>Watch on</h2><p class="ffs-soc">{soc}</p>' if soc else ''}
+        </div>
+      </div>
+    </section>
+    <section class="ffloc-sec ffs-tr" aria-labelledby="ffs-tr">
+      <h2 id="ffs-tr">Full transcript</h2>
+      <p class="ffloc-note">As subtitled in the video, in Roman Hinglish. Times are minutes:seconds.</p>
+      {transcript_html(sp)}
+      <p class="ffloc-browse"><a class="ffloc-btn ghost" href="/series/{SPECIALS_SLUG}/">All festive specials</a> <a class="ffloc-btn ghost" href="/series/{SERIES["slug"]}/">Our Mandates series</a></p>
+    </section>
+'''
+    n = area.page(tpl, path, f'{sp["title"]}: {sp["english"]} | Family&Flats',
+                  f'{sp["title"]}, a {sp["length"]} {sp["festival"]} story in Hinglish by Family&Flats, Gurgaon. Watch the video and read the full transcript.'[:160],
+                  [('Home', '/'), (SPECIALS_NAME, f'/series/{SPECIALS_SLUG}/'), (sp['title'], path)], full,
+                  f'{SPECIALS_NAME} · {sp["festival"]}', f'{sp["english"][0].upper()}{sp["english"][1:]}. {sp["length"]} minutes, in Hinglish, with subtitles.',
+                  [(sp['length'], 'minutes'), (sp['festival'], 'special')], sections, sp['faqs'],
+                  f'Hi Family&Flats, I watched {sp["title"]}. ', sp['poster'])
+    f = os.path.join(ROOT, path.strip('/'), 'index.html')
+    raw = open(f, encoding='utf-8').read()
+    vo = {'@context': 'https://schema.org', '@type': 'VideoObject', 'name': full, 'description': sp['summary'],
+          'thumbnailUrl': SITE + sp['poster'], 'uploadDate': sp['uploaded'], 'duration': sp['duration'],
+          'contentUrl': SITE + sp['video'], 'inLanguage': 'hi-Latn', 'publisher': {'@type': 'Organization', 'name': 'Family&Flats', 'url': SITE + '/'}}
+    tag = '<script type="application/ld+json" id="ffs-video-ld">' + json.dumps(vo, ensure_ascii=False).replace('</', '<\\/') + '</script>'
+    nxt = re.sub(r'<script type="application/ld\+json" id="ffs-video-ld">.*?</script>', lambda m: tag, raw, flags=re.S) if 'id="ffs-video-ld"' in raw else raw.replace('</head>', tag + '\n</head>', 1)
+    if nxt != raw:
+        open(f, 'w', encoding='utf-8', newline='\n').write(nxt)
+        n = 1
+    return n, path
+
+
+def specials_hub(tpl):
+    path = f'/series/{SPECIALS_SLUG}/'
+    items = ''.join(
+        f'<a class="ffloc-flat" href="/series/{SPECIALS_SLUG}/{e["slug"]}/"><img src="{E(e["poster"])}" alt="{E(e["festival"])} special: {E(e["title"])}" loading="lazy" width="320" height="568" style="aspect-ratio:9/16;object-fit:cover">'
+        f'<span class="ffloc-tag">{E(e["festival"])} · {E(e["length"])}</span><b>{E(e["title"])}</b><span>{E(e["english"][0].upper() + e["english"][1:])}</span></a>'
+        for e in reversed(SPECIALS))
+    sections = f'''    <section class="ffloc-sec" aria-labelledby="ffs-eps">
+      <h2 id="ffs-eps">Our festive stories</h2>
+      <div class="ffloc-flats">{items}</div>
+      <p class="ffloc-browse"><a class="ffloc-btn ghost" href="/series/{SERIES["slug"]}/">Our Mandates series: selling a flat</a></p>
+    </section>
+'''
+    faqs = [('What are Festive Specials?', 'Short Hinglish stories by Family&Flats, Gurgaon, made for festivals. They are about home, family and neighbours, and not about selling a flat.')]
+    return area.page(tpl, path, 'Festive Specials: short festival stories from Gurgaon | Family&Flats',
+                     'Festive Specials by Family&Flats, Gurgaon: short Hinglish stories about home and family for festivals, with subtitles and full transcripts.',
+                     [('Home', '/'), (SPECIALS_NAME, path)], 'Festive Specials', 'Short stories for festivals',
+                     'Small stories about home and family, with subtitles and full transcripts.',
+                     [(str(len(SPECIALS)), 'story' if len(SPECIALS) == 1 else 'stories'), ('~3 min', 'each')], sections, faqs,
+                     'Hi Family&Flats, I watched your festive story. ', SPECIALS[-1]['poster']), path
+
+
 def main():
     tpl = open(os.path.join(ROOT, 'locations/golf-course-extension-road-gurugram/index.html'), encoding='utf-8-sig').read()
     social = social_links()
@@ -207,6 +298,9 @@ def main():
     n, u = hub_page(tpl); written += n; urls.append(u)
     for ep in EPISODES:
         n, u = episode_page(tpl, ep, social.get(ep['social'], {})); written += n; urls.append(u)
+    n, u = specials_hub(tpl); written += n; urls.append(u)
+    for sp in SPECIALS:
+        n, u = special_page(tpl, sp, social.get(sp['social'], {})); written += n; urls.append(u)
     sm = os.path.join(ROOT, 'sitemap.xml')
     s = open(sm, encoding='utf-8').read()
     add = ''.join(f'  <url><loc>{SITE}{u}</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>\n' for u in urls if f'<loc>{SITE}{u}</loc>' not in s)

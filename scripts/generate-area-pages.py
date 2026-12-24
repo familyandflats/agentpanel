@@ -445,6 +445,11 @@ def llms_txt(fl_all, keys):
     if eps:
         lines += ['', '## Infotainment series: Mandates (selling a flat, Hinglish, full transcripts)', f'- All episodes: {SITE}/series/mandates/']
         lines += [f'- Episode page: {SITE}/series/mandates/{d}/' for d in eps]
+    fsd = os.path.join(ROOT, 'series', 'festive-specials')   # 24 Dec 2026: festival stories, own category
+    sps = sorted(d for d in os.listdir(fsd) if os.path.exists(os.path.join(fsd, d, 'index.html'))) if os.path.isdir(fsd) else []
+    if sps:
+        lines += ['', '## Festive Specials (short festival stories, Hinglish, full transcripts)', f'- All specials: {SITE}/series/festive-specials/']
+        lines += [f'- Story page: {SITE}/series/festive-specials/{d}/' for d in sps]
     block = S + '\n' + '\n'.join(lines) + '\n' + END
     nxt = re.sub(re.escape(S) + r'.*?' + re.escape(END), lambda m: block, raw, count=1, flags=re.S) if S in raw else raw.rstrip('\n') + '\n\n' + block + '\n'
     if nxt != raw:
