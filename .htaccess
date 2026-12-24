@@ -26,6 +26,8 @@ RewriteRule ^projects/[^/]+/thank-you\.php$ /thank-you/ [R=301,L]
 
 
 # Phase 4A URL governance aliases
+# 24 Dec 2026 (founder): clean address for IREO Uptown; the old one keeps working, photos included
+RewriteRule ^projects/ireouptown(?:/(.*))?$ /projects/ireo-uptown/$1 [R=301,L]
 RewriteRule ^projects/ireovictoryvalley/?$ /projects/ireo-victory-valley/ [R=301,L]
 # 23 Dec 2026 (approved): old BHK pages left on the server under the old folder name -> the current Victory Valley pages, one hop
 RewriteRule ^projects/ireovictoryvalley/4-bhk-for-sale(/.*)?$ /projects/ireo-victory-valley/4-bhk-for-sale/ [R=301,L]

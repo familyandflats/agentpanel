@@ -9,7 +9,7 @@ Polished the generated IREO project pages created from `_source_material/All-lan
 ## Pages Updated
 
 - `/projects/ireothecorridors/`
-- `/projects/ireouptown/`
+- `/projects/ireo-uptown/`
 
 ## Changes Completed
 

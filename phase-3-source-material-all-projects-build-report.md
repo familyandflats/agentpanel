@@ -63,7 +63,7 @@ This pass was done as one full project sweep instead of smaller batches.
 - `http://127.0.0.1:8091/projects/ireograndarch/`
 - `http://127.0.0.1:8091/projects/ireo-skyon/`
 - `http://127.0.0.1:8091/projects/ireothecorridors/`
-- `http://127.0.0.1:8091/projects/ireouptown/`
+- `http://127.0.0.1:8091/projects/ireo-uptown/`
 - `http://127.0.0.1:8091/projects/ireovictoryvalley/`
 - `http://127.0.0.1:8091/projects/laburnum-victory-floors/`
 - `http://127.0.0.1:8091/projects/m3m-altitude/`

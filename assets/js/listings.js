@@ -42,7 +42,7 @@
     "ireograndarch": "IREO Grand Arch",
     "ireoskyon": "IREO Skyon",
     "ireothecorridors": "IREO The Corridors",
-    "ireouptown": "IREO Uptown",
+    "ireo-uptown": "IREO Uptown",
     "ireovictoryvalley": "IREO Victory Valley",
     "laburnum-victory-floors": "Laburnum Victory Floors",
     "m3m-altitude": "M3M Altitude",
