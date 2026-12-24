@@ -36,6 +36,8 @@ RewriteRule ^projects/conscienthineselevate(?:/(.*))?$ /projects/conscient-hines
 RewriteRule ^projects/emaartheserenityhills(?:/(.*))?$ /projects/emaar-the-serenity-hills/$1 [R=301,L]
 RewriteRule ^projects/emaar-mgf-pal-terraces-select(?:/(.*))?$ /projects/emaar-mgf-palm-terraces-select/$1 [R=301,L]
 RewriteRule ^projects/emaar-digi-homes-2bhk-for-sale-gurgaon/?$ /projects/emaar-digi-homes/ [R=301,L]
+# 24 Dec 2026: the old "Emaar India" page is a developer, not a project -> the projects list
+RewriteRule ^projects/emaar-india-developer/?$ /projects/ [R=301,L]
 RewriteRule ^projects/ireovictoryvalley/?$ /projects/ireo-victory-valley/ [R=301,L]
 # 23 Dec 2026 (approved): old BHK pages left on the server under the old folder name -> the current Victory Valley pages, one hop
 RewriteRule ^projects/ireovictoryvalley/4-bhk-for-sale(/.*)?$ /projects/ireo-victory-valley/4-bhk-for-sale/ [R=301,L]
