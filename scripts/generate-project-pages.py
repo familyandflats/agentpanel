@@ -214,17 +214,16 @@ def are_texts(P):
     n = lambda k, t=None: sum(1 for a in ads if a['kind'] == k and (t is None or a['txn'] == t))
     num = lambda v: f"{v:.2f}".rstrip('0').rstrip('.')
     rng = lambda v: f"₹{num(min(v))}–{num(max(v))} Cr"
-    faqs = [["Is Anant Raj Estate ready to move?", "Yes. Plots, floors and villas in Anant Raj Estate, Sector 63A, are delivered. A floor newly built on a plot can still be unfinished, so Family&Flats confirms the stage of each home before you visit."],
-            ["What kind of property is there in Anant Raj Estate?", "Anant Raj Estate in Sector 63A is a large plotted community on Golf Course Extension Road with residential plots, villas and independent floors. Builders build about four floors on one plot, and each floor is sold or rented on its own."]]
+    faqs = [["Is Anant Raj Estate ready to move?", "Yes. Plots, floors and villas in Anant Raj Estate, Sector 63A, are delivered. It is a large plotted community: builders usually build about four floors on one plot, and each floor is sold or rented on its own. A newly built floor can still be unfinished, so Family&Flats confirms the stage of each home before you visit."]]
     if fl(3) or fl(4):
         faqs.append(["What is the price of an independent floor in Anant Raj Estate?", "In the listings on this page, " + " and ".join(f"{b} BHK floors are asked at about {rng(fl(b))}" for b in (3, 4) if fl(b)) + ". Plot size, floor, terrace rights and basement share change the price; Family&Flats confirms the final price with the owner side before your visit."])
     if rent:
         faqs.append(["What is the rent for a floor in Anant Raj Estate?", f"Floors listed for rent on this page are asked at about ₹{int(round(min(rent) * 1e5)):,}–{int(round(max(rent) * 1e5)):,} a month. Maintenance, deposit and furnishing terms vary; we confirm them before your visit."])
     if rates:
         faqs.append(["What is the price of a plot in Anant Raj Estate?", f"Plots on this page are asked at about ₹{min(rates):.2f}–{max(rates):.2f} lakh per sq yd. Plot sizes listed range from {min(sizes)} to {max(sizes)} sq yd. Corner, park-facing and road-width differences change the rate."])
-    faqs += [["Can I see photos or a video before visiting?", "Yes. For serious enquiries, Family&Flats shares current photos or a video of the actual floor, villa or plot on WhatsApp, so you only visit what fits."],
-             ["I own a floor, villa or plot in Anant Raj Estate. Can you help me sell or rent it?", "Yes. Share the block, plot size and floor with us on WhatsApp or in the form below. We suggest a realistic price and market it to verified buyers or tenants."],
-             ["Where is Anant Raj Estate?", "Sector 63A on Golf Course Extension Road, Gurugram (Gurgaon), Haryana."],
+    faqs += [["Where is Anant Raj Estate?", "Sector 63A on Golf Course Extension Road, Gurugram (Gurgaon), Haryana."],
+             ["Can I see photos or a video before visiting?", "Yes. For serious enquiries, Family&Flats shares current photos or a video of the actual floor, villa or plot on WhatsApp, so you only visit what fits."],
+             ["I own a floor in Anant Raj Estate. Can you help me sell or rent it?", "Yes. Share the block, plot size and floor with us on WhatsApp or in the form below. We suggest a realistic price and market it to verified buyers or tenants."],
              ["Who do I deal with?", "Always Family&Flats. We check availability, price and floor with the owner or agent, arrange the visit and support you through negotiation and paperwork."]]
     counts = f"{n('Independent floor', 'Sale')} floors for sale, {n('Independent floor', 'Rent')} for rent, {n('Plot')} plots and {n('Villa')} villas"
     lead = f"A ready plotted community by {P['developer']} in Sector 63A on Golf Course Extension Road. Listed now: {counts}. We check each one with the owner side before any visit."
@@ -292,7 +291,7 @@ def texts(P):
     faqs.append([f"Where is {name}?", f"Sector {sec}{at}, Gurugram (Gurgaon), Haryana."])
     faqs.append(["Can I see photos or a video before visiting?", "Yes. For serious enquiries, Family&Flats shares current photos or a video of the actual home on WhatsApp, so you only visit the homes that fit."])
     if not uc:
-        faqs.append([f"I own a home in {name}. Can you help me sell or rent it?", "Yes. Share the details privately and Family&Flats will suggest a realistic price, market it to verified buyers or tenants, and handle the enquiries."])
+        faqs.append([f"I own a {P.get('home', 'flat')} in {name}. Can you help me sell or rent it?", "Yes. Share the details privately and Family&Flats will suggest a realistic price, market it to verified buyers or tenants, and handle the enquiries."])
     faqs.append(["Who do I deal with?", "Always Family&Flats. We confirm availability and details, arrange the visit and support you through negotiation and closing."])
     return lead, about, facts, faqs
 
@@ -343,13 +342,17 @@ def price_faqs(slug, P):
         sec = m.group(0)
         strip = lambda x: html.unescape(re.sub(r'<[^>]+>', '', x)).replace('/month', '').strip()
         tab = lambda h: [[strip(c) for c in re.findall(r'<td[^>]*>(.*?)</td>', r, re.S)] for r in re.findall(r'<tr>(<td.*?)</tr>', (re.search(h + r'</h3>.*?</table>', sec, re.S) or [''])[0], re.S)]
-        when = re.search(r'read between (.+?)\. ', sec).group(1)
+        when = (re.search(r'read between (.+?)\. ', sec) or ['', ''])[1]
         rent, sale = tab('Monthly rent'), tab('Asking price to buy')
     out = []
     if sale:
         out.append([f"What is the price of {P.get("home", "flat")}s in {name}?", '; '.join(f'{r[0]} typically about {r[1]}, most ads {r[2]}' for r in sale) + ("" if len(sale[0]) < 5 else f". That is about {sale[0][3]} to {sale[-1][3]} per sq ft" if len(sale) > 1 and sale[0][3] != sale[-1][3] else f". That is about {sale[0][3]} per sq ft") + f". These are asking prices from broker ads read between {when}; the final price depends on floor, view, condition and negotiation."])
+    else:
+        out.append([f"What is the price of {P.get('home', 'flat')}s in {name}?", f"We do not have enough recent ads to publish a fair price for {name} yet, and we never guess. Tell us the size you want and we check today's asking price with the owner."])
     if rent:
         out.append([f"What is the rent for a {P.get("home", "flat")} in {name}?", '; '.join(f'{r[0]} typically about {r[1]} a month, most ads {r[2]}' for r in rent) + ". Furnishing, floor and view change the rent. Ask us and we confirm the current figure with the owner."])
+    else:
+        out.append([f"What is the rent for a {P.get('home', 'flat')} in {name}?", f"We do not have enough recent rental ads to publish a fair rent for {name} yet, and we never guess. Tell us the size you want and we check today's rent with the owner."])
     if P.get('sizesText'):
         out.append([f"What flat sizes are available in {name}?", P['sizesText']])
     out.append([f"What else should I budget for in {name}?", "To buy: stamp duty, registration, society transfer charges and our service fee. To rent: the security deposit, monthly maintenance if it is not included, and our service fee. We share the exact figures for the flat you choose before you decide."])

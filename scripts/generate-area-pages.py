@@ -316,7 +316,7 @@ def price_answers(live):
         strip = lambda x: html.unescape(re.sub(r'<[^>]+>', '', x)).replace('/month', '').strip()
         tab = lambda h: [[strip(c) for c in re.findall(r'<td[^>]*>(.*?)</td>', r, re.S)] for r in re.findall(r'<tr>(<td.*?)</tr>', (re.search(h + r'</h3>.*?</table>', sec, re.S) or [''])[0], re.S)]
         rent, sale = tab('Monthly rent'), tab('Asking price to buy')
-        when = re.search(r'read between (.+?)\. ', sec).group(1) if m else ''
+        when = (re.search(r'read between (.+?)\. ', sec) or ['', ''])[1] if m else ''
         name, rd = P['name'], P.get('road') or 'Golf Course Extension Road'
         slugify = lambda r: re.sub(r'[^a-z]+', '-', r.lower()).strip('-')
         lrd = rd if os.path.isdir(os.path.join(ROOT, 'flats/rent', slugify(rd))) or os.path.isdir(os.path.join(ROOT, 'flats/sale', slugify(rd))) else 'Golf Course Extension Road'   # only link area pages that exist
