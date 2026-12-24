@@ -127,7 +127,9 @@ function page(sale) {
   // 19 Dec 2026: with broker ads off, comms is empty and the old line read "homes for rent in , Golf Course...". Name our own flats' societies.
   const socs = [...new Set(mine.map((v) => v.project).filter(Boolean))];
   const socTxt = socs.length > 3 ? socs.slice(0, 3).join(", ") + " and more" : socs.join(", ").replace(/, ([^,]*)$/, " and $1");
-  const head = `${mine.length || total} verified flats for ${word} on Golf Course Road and Golf Course Extension Road, Gurgaon`;
+  // 24 Dec 2026 (Head of SEO): an under-construction resale is never called "verified" or "with real photos" (Arun 15 Dec 14:13).
+  const ucN = mine.filter((v) => v.underConstruction).length, okN = mine.length - ucN;
+  const head = `${okN || total} verified flats for ${word} on Golf Course Road and Golf Course Extension Road, Gurgaon`;
   const desc = [`${head}${socTxt ? ": " + socTxt : ""}. Real photos, one advisor.`, `${head}. Real photos, one advisor.`].find((d) => d.length <= 160) || head + ".";
   if (desc.length > 160) console.log(`NOTE description is ${desc.length} characters`);
   const withHomes = new Set(comms.map((c) => COMM[c].url));
@@ -144,7 +146,7 @@ function page(sale) {
     return links.length ? `<span class="sl-soc" aria-label="This flat on social media">${links.map((k) => `<a href="${esc(s[k[0]])}" target="_blank" rel="noopener" aria-label="${esc(String(v.bhk) + " in " + v.project + " on " + k[2])}"><i class="fa-brands ${k[1]}" aria-hidden="true"></i></a>`).join("")}</span>` : "";
   };
   const vcard = (v) => `<div class="sl-vcard" data-id="${esc(v.id)}" data-c="${v.projectSlug === "ireovictoryvalley" ? "ireo-victory-valley" : esc(v.projectSlug)}" data-k="flat" data-b="${parseInt(v.bhk, 10) || ""}" data-ps="${Math.round(toRupees(v.price))}"><a class="sl-vcover" href="${esc(v.detailUrl)}" aria-label="${esc(v.title)}"></a>
-<span class="sl-vphoto">${v.image ? `<img src="${esc(v.image)}" alt="${esc(v.title)}" width="800" height="600" loading="lazy">` : v.video && v.video.poster ? `<img class="sl-vposter" src="${esc(v.video.poster)}" alt="Video: ${esc(v.title)}" width="800" height="600" loading="lazy"><span class="sl-vplay" aria-hidden="true"></span>` : `<span class="sl-vnophoto">Photos on request<small>${esc(v.project)}</small></span>`}<span class="sl-badge">Verified</span>${v.photoCount ? `<span class="sl-count">${v.photoCount} photos</span>` : v.video && v.video.poster ? `<span class="sl-count">Video</span>` : ""}</span>
+<span class="sl-vphoto">${v.image ? `<img src="${esc(v.image)}" alt="${esc(v.title)}" width="800" height="600" loading="lazy">` : v.video && v.video.poster ? `<img class="sl-vposter" src="${esc(v.video.poster)}" alt="Video: ${esc(v.title)}" width="800" height="600" loading="lazy"><span class="sl-vplay" aria-hidden="true"></span>` : `<span class="sl-vnophoto">Photos on request<small>${esc(v.project)}</small></span>`}<span class="sl-badge">${v.underConstruction ? "Direct owner" : "Verified"}</span>${v.photoCount ? `<span class="sl-count">${v.photoCount} photos</span>` : v.video && v.video.poster ? `<span class="sl-count">Video</span>` : ""}</span>
 <span class="sl-vbody"><span class="sl-vprice">${esc(String(v.price).replace(/^Rs\.?\s*/i, "₹"))}${sale ? "" : ""}</span><span class="sl-vline">${esc(String(v.bhk).replace(/(\d)\s*BHK/i, "$1 BHK"))} · ${esc(String(v.size).replace(/(\d)(\d{3})\b/, "$1,$2").replace(/\s*Sq\.?\s*Ft\.?/i, " sq ft"))}</span>
 <span class="sl-vmeta">${[v.project, v.underConstruction ? "Under construction" : "", v.floor && (/floor/i.test(v.floor) ? v.floor : v.floor + " floor"), v.furnishing].filter(Boolean).map(esc).join(" · ")}</span><span class="sl-vlink">${!v.image && v.video ? "Watch the video →" : "View flat and photos →"}</span><span class="sl-seen" hidden></span>${socRow(v)}</span></div>`;
   const verifiedHtml = mine.length
@@ -210,8 +212,8 @@ function page(sale) {
 <section class="sl-hero"><div class="sl-wrap sl-hero-in">
 <div class="sl-hero-copy"><nav class="sl-crumb" aria-label="Breadcrumb"><a href="/">Home</a> / <span>${sale ? "Buy" : "Rent"}</span></nav>
 <h1>Homes for ${word} in Gurugram</h1>
-<p class="sl-lead">${total} homes for ${word} on Golf Course Extension Road. Every home here is verified by Family&amp;Flats, with real photos. Don&#39;t see your flat here? Tell us what you need. We check with owners and other agents on your behalf, and come back with homes that fit.</p>
-<div class="sl-facts"><span><b>${total}</b> homes</span>${mine.length ? `<span><b>${mine.length}</b> verified by us</span>` : ""}</div></div>
+<p class="sl-lead">${total} homes for ${word} on Golf Course Extension Road. ${ucN ? "Ready homes are verified by Family&amp;Flats, with real photos; under-construction resales are direct from the owner." : "Every home here is verified by Family&amp;Flats, with real photos."} Don&#39;t see your flat here? Tell us what you need. We check with owners and other agents on your behalf, and come back with homes that fit.</p>
+<div class="sl-facts"><span><b>${total}</b> homes</span>${mine.length ? `<span><b>${okN}</b> verified by us</span>` : ""}</div></div>
 <form class="sl-search" id="sl-filter" action="/${file}" method="get" role="search" aria-label="Filter homes">
 <div class="sl-seg"><a href="/sale.html"${sale ? ' class="on" aria-current="page"' : ""}>Buy</a><a href="/lease.html"${sale ? "" : ' class="on" aria-current="page"'}>Rent</a></div>
 <label>Project<select name="project"><option value="">All projects</option>${comms.map((c) => `<option value="${COMM[c].slug}">${esc(COMM[c].name)} (${byC(c).length})</option>`).join("")}</select></label>
@@ -222,7 +224,7 @@ function page(sale) {
 <p class="sl-live" aria-live="polite" data-live></p></form>
 </div></section>
 
-<section class="sl-sec" id="verified"><div class="sl-wrap"><p class="sl-eyebrow"><span class="sl-tick" aria-hidden="true">✓</span> Checked by our team · real photos</p><h2>Verified by Family&amp;Flats</h2>
+<section class="sl-sec" id="verified"><div class="sl-wrap"><p class="sl-eyebrow"><span class="sl-tick" aria-hidden="true">✓</span> ${ucN ? "Ready homes checked by our team · real photos" : "Checked by our team · real photos"}</p><h2>${ucN ? "Our homes for sale" : "Verified by Family&amp;Flats"}</h2>
 ${verifiedHtml}</div></section>
 
 ${comms.length ? `<section class="sl-sec soft" id="market"><div class="sl-wrap"><p class="sl-eyebrow grey">Listed by agents · confirmed by us before your visit</p><h2>From the market</h2>
