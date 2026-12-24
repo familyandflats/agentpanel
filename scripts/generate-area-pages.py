@@ -723,7 +723,7 @@ def main():
         n_uc = sum(1 for l in fl if l.get('underConstruction'))
         if n_uc:
             n_ok = len(fl) - n_uc
-            desc = fit(f'{what} for {word} on {rname}, Gurgaon: ' + (f'{n_ok} verified with real photos, {pr} {pr_lbl}, and ' if n_ok else '')
+            desc = fit(f'{what} for {word} on {rname}, Gurgaon: ' + (f'{n_ok} verified ({pr} asking) and ' if n_ok else '')
                        + f'{n_uc} under-construction resale direct from the owner.', 'One advisor.')
         else:
             desc = fit(f'Verified {what.lower() if not n else what} for {word} on {rname}, Gurgaon'
