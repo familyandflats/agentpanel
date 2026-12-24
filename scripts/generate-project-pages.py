@@ -2,7 +2,7 @@
 """Family&Flats: project pages on Golf Course Extension Road in the IREO Victory Valley design.
 
   python scripts/generate-project-pages.py                 write every project in scripts/project-pages.json
-  python scripts/generate-project-pages.py ireograndarch   only that project
+  python scripts/generate-project-pages.py ireo-grand-arch   only that project
   python scripts/generate-project-pages.py --check         report pages that are out of date (exit 1)
   python scripts/generate-project-pages.py --out DIR       write to DIR instead (preview)
 

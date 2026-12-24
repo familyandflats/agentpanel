@@ -1,7 +1,7 @@
 {
  "_about": "Project pages in the IREO Victory Valley design, built by scripts/generate-project-pages.py. Facts: Family&Flats research of 12 Nov 2026 (Haryana RERA portal, developer documents, listing portals) and the earlier pages; nothing guessed. stage is shown as a pill only when set; stageResearched is kept for the record. photos are files in projects/<slug>/images/.",
  "projects": {
-  "ireograndarch": {
+  "ireo-grand-arch": {
    "name": "IREO Grand Arch",
    "sector": "58",
    "developer": "IREO",
@@ -100,7 +100,7 @@
    ],
    "aboutExtra": "Homes come in simplex and duplex formats; 3 and 4 BHK have a servant room."
   },
-  "conscienthineselevate": {
+  "conscient-hines-elevate": {
    "name": "Conscient Hines Elevate",
    "sector": "59",
    "developer": "Conscient and Hines",
@@ -509,7 +509,7 @@
    "amenities": null,
    "aboutExtra": ""
   },
-  "emaardigihomes": {
+  "emaar-digi-homes": {
    "name": "Emaar DigiHomes",
    "sector": "62",
    "developer": "Emaar India",
@@ -805,7 +805,7 @@
    ],
    "factsChecked": "2026-12-22 (two sources; conflicting figures left out)"
   },
-  "m3mheights": {
+  "m3m-heights": {
    "name": "M3M Heights",
    "sector": "65",
    "developer": "M3M",
@@ -911,7 +911,7 @@
    ],
    "factsChecked": "2026-12-22 (two sources; conflicting figures left out)"
   },
-  "emaar-mgf-pal-terraces-select": {
+  "emaar-mgf-palm-terraces-select": {
    "name": "Emaar MGF Palm Terraces Select",
    "sector": "66",
    "developer": "Emaar India",

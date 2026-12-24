@@ -3,7 +3,7 @@
    Run from anywhere:  node scripts/generate-sale-lease.js [--check]
    Reads  assets/data/listings.js, verified-listings.js (our verified homes)
           assets/data/agent-ads.js (IREO Victory Valley agent ads), anant-raj-ads.js (Anant Raj Estate),
-          agent-ads-ireo-skyon.js and agent-ads-conscienthineselevate.js (T0191, Arun 18 Nov 2026)
+          agent-ads-ireo-skyon.js and agent-ads-conscient-hines-elevate.js (T0191, Arun 18 Nov 2026)
           locations/golf-course-extension-road-gurugram/index.html (the list of projects on the road)
    Writes plain HTML that Google and no-JavaScript visitors can read; assets/js/ff-sale-lease.js
    only adds the filters. After running: inject-shell.py --apply (rule 2.9), then the deploy check.
@@ -25,7 +25,7 @@ function load(files) {
   return ctx.window;
 }
 const W = load(["assets/data/listings.js", "assets/data/verified-listings.js", "assets/data/agent-ads.js", "assets/data/anant-raj-ads.js",
-  "assets/data/agent-ads-ireo-skyon.js", "assets/data/agent-ads-conscienthineselevate.js"]);
+  "assets/data/agent-ads-ireo-skyon.js", "assets/data/agent-ads-conscient-hines-elevate.js"]);
 const esc = (s) => String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const fmtCr = (v) => (v / 1e7).toFixed(2).replace(/\.?0+$/, "");
 const fmtRent = (v) => (v >= 1e5 ? (v / 1e5).toFixed(2).replace(/\.?0+$/, "") + " L" : Math.round(v / 1000) + "K");
@@ -43,7 +43,7 @@ const toRupees = (s) => { const m = String(s || "").replace(/,/g, "").match(/([\
 // Each home: {c: community key, t: "s"|"r", k: kind, b: bhk|null, p: price in rupees|0, z: size text}
 const held = [];
 const homes = [];
-const AD_COMM = { ireovictoryvalley: "vv", "ireo-skyon": "sk", conscienthineselevate: "ce" };
+const AD_COMM = { ireovictoryvalley: "vv", "ireo-skyon": "sk", "conscient-hines-elevate": "ce" };
 for (const a of W.FF_AGENT_ADS || []) {
   const c = AD_COMM[a.projectSlug];
   if (!c) continue;
@@ -66,8 +66,8 @@ const COMM = {
         img: "/projects/ireovictoryvalley/images/ff-vv-ov-04-800.jpg", slug: "ireo-victory-valley" },
   sk: { name: "IREO Skyon", url: "/projects/ireo-skyon/", line: "Sector 60 · high-rise apartments · ready to move",
         img: "/projects/ireo-skyon/images/ff-sky-ov-01-800.jpg", slug: "ireo-skyon" },
-  ce: { name: "Conscient Hines Elevate", url: "/projects/conscienthineselevate/", line: "Sector 59 · high-rise apartments",
-        img: "/projects/conscienthineselevate/images/banner-800.jpg", slug: "conscienthineselevate" },
+  ce: { name: "Conscient Hines Elevate", url: "/projects/conscient-hines-elevate/", line: "Sector 59 · high-rise apartments",
+        img: "/projects/conscient-hines-elevate/images/banner-800.jpg", slug: "conscient-hines-elevate" },
   are: { name: "Anant Raj Estate", url: "/projects/anant-raj-estate/", line: { s: "Sector 63A · independent floors, villas and plots · blocks A–L", r: "Sector 63A · independent floors and villas · blocks A–L" },
          mono: "AR", slug: "anant-raj-estate" },
 };

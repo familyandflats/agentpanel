@@ -20,10 +20,10 @@ DESC = ('Verified luxury flats for rent from ₹50,000/month on Golf Course Road
 # the premium societies where rents of Rs 50,000+ are usual (slug, name, sector, road)
 SOCIETIES = [
     ('ireo-skyon', 'IREO Skyon', '60', 'Golf Course Ext Road'),
-    ('ireograndarch', 'IREO Grand Arch', '58', 'Golf Course Ext Road'),
+    ('ireo-grand-arch', 'IREO Grand Arch', '58', 'Golf Course Ext Road'),
     ('ireo-victory-valley', 'IREO Victory Valley', '67', 'Golf Course Ext Road'),
     ('mahindra-luminare', 'Mahindra Luminare', '59', 'Golf Course Ext Road'),
-    ('conscienthineselevate', 'Conscient Hines Elevate', '59', 'Golf Course Ext Road'),
+    ('conscient-hines-elevate', 'Conscient Hines Elevate', '59', 'Golf Course Ext Road'),
     ('emaar-mgf-the-palm-drive', 'Emaar Palm Drive & The Enclave', '66', 'Golf Course Ext Road'),
     ('emaar-mgf-marbella', 'Emaar Marbella', '66', 'Golf Course Ext Road'),
     ('m3m-golf-estate', 'M3M Golf Estate', '65', 'Golf Course Ext Road'),

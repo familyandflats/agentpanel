@@ -190,7 +190,7 @@
     var PROJ = {
       "ireo-skyon": { name: "IREO Skyon", ads: "/assets/data/agent-ads-ireo-skyon.js", url: "/projects/ireo-skyon/", pics: range(1, 15, function (i) { return "/projects/ireo-skyon/images/ff-sky-ov-" + (i < 10 ? "0" : "") + i + "-800.jpg"; }) },
       "ireovictoryvalley": { name: "IREO Victory Valley", ads: "/assets/data/agent-ads.js", url: "/projects/ireo-victory-valley/", pics: ["01-sm", "03-800", "04-800", "06-800", "12-600", "05", "10", "20", "43", "24", "25", "34"].map(function (n) { return "/projects/ireovictoryvalley/images/ff-vv-ov-" + n + ".jpg"; }) },
-      "conscienthineselevate": { name: "Conscient Hines Elevate", ads: "/assets/data/agent-ads-conscienthineselevate.js", url: "/projects/conscienthineselevate/", pics: ["banner-800", "club-view-800", "elevate", "gallery-1", "gallery-2"].map(function (n) { return "/projects/conscienthineselevate/images/" + n + ".jpg"; }) }
+      "conscient-hines-elevate": { name: "Conscient Hines Elevate", ads: "/assets/data/agent-ads-conscient-hines-elevate.js", url: "/projects/conscient-hines-elevate/", pics: ["banner-800", "club-view-800", "elevate", "gallery-1", "gallery-2"].map(function (n) { return "/projects/conscient-hines-elevate/images/" + n + ".jpg"; }) }
     };
     var slugOf = function (i) { return i.projectSlug === "ireo-victory-valley" ? "ireovictoryvalley" : i.projectSlug; };
     var mySlug = slugOf(item), word = isLease ? "rent" : "sale";

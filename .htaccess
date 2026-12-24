@@ -28,6 +28,14 @@ RewriteRule ^projects/[^/]+/thank-you\.php$ /thank-you/ [R=301,L]
 # Phase 4A URL governance aliases
 # 24 Dec 2026 (founder): clean address for IREO Uptown; the old one keeps working, photos included
 RewriteRule ^projects/ireouptown(?:/(.*))?$ /projects/ireo-uptown/$1 [R=301,L]
+# 24 Dec 2026 (founder: "make all urls like ireo-uptown"): one spelling for every society address
+RewriteRule ^projects/ireograndarch(?:/(.*))?$ /projects/ireo-grand-arch/$1 [R=301,L]
+RewriteRule ^projects/ireothecorridors(?:/(.*))?$ /projects/ireo-the-corridors/$1 [R=301,L]
+RewriteRule ^projects/m3mheights(?:/(.*))?$ /projects/m3m-heights/$1 [R=301,L]
+RewriteRule ^projects/conscienthineselevate(?:/(.*))?$ /projects/conscient-hines-elevate/$1 [R=301,L]
+RewriteRule ^projects/emaartheserenityhills(?:/(.*))?$ /projects/emaar-the-serenity-hills/$1 [R=301,L]
+RewriteRule ^projects/emaar-mgf-pal-terraces-select(?:/(.*))?$ /projects/emaar-mgf-palm-terraces-select/$1 [R=301,L]
+RewriteRule ^projects/emaar-digi-homes-2bhk-for-sale-gurgaon/?$ /projects/emaar-digi-homes/ [R=301,L]
 RewriteRule ^projects/ireovictoryvalley/?$ /projects/ireo-victory-valley/ [R=301,L]
 # 23 Dec 2026 (approved): old BHK pages left on the server under the old folder name -> the current Victory Valley pages, one hop
 RewriteRule ^projects/ireovictoryvalley/4-bhk-for-sale(/.*)?$ /projects/ireo-victory-valley/4-bhk-for-sale/ [R=301,L]
@@ -58,9 +66,9 @@ RewriteRule ^projects/mahindraluminare/?$ /projects/mahindra-luminare/ [R=301,L]
 # Duplicate project folders -> canonical project pages (2026-11-09)
 RewriteRule ^projects/ireoskyon(/.*)?$ /projects/ireo-skyon/ [R=301,L]
 RewriteRule ^projects/victoryvalley(/.*)?$ /projects/ireo-victory-valley/ [R=301,L]
-RewriteRule ^projects/regrandarch(/.*)?$ /projects/ireograndarch/ [R=301,L]
-RewriteRule ^projects/re-conscienthineselevate(/.*)?$ /projects/conscienthineselevate/ [R=301,L]
-RewriteRule ^projects/emaar-digi-?homes(/.*)?$ /projects/emaardigihomes/ [R=301,L]
+RewriteRule ^projects/regrandarch(/.*)?$ /projects/ireo-grand-arch/ [R=301,L]
+RewriteRule ^projects/re-conscienthineselevate(/.*)?$ /projects/conscient-hines-elevate/ [R=301,L]
+RewriteRule ^projects/emaar-?digihomes(?:/(.*))?$ /projects/emaar-digi-homes/$1 [R=301,L]
 
 # Victory Valley flats taken off the website on 12 Nov 2026 (never marketed; starting fresh)
 RewriteRule ^listings/sale/ff-ivv-sale-00[134]\.html$ /projects/ireo-victory-valley/ [R=301,L]
