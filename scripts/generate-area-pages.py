@@ -210,16 +210,22 @@ def price_range(fl, kind):
     return ('₹' + (lo if lo == hi else f'{lo}–{hi}'), 'a month' if kind == 'rent' else 'asking price')
 
 
-def faqs_for(kind, road_name, n=None):
+# 24 Dec 2026 (Head of SEO): an under-construction resale is never called 'verified' or 'with real photos' (Arun 15 Dec 14:13).
+UC_LINE = 'Ready flats are verified by Family&Flats with real photos; under-construction resales are direct from the owner.'
+
+
+def faqs_for(kind, road_name, n=None, uc=False):
     what = f'{n} BHK flats' if n else 'flats'
     if kind == 'rent':
         return [
-            (f'Are these {what} on {road_name} verified?', 'Yes. Every flat on this page has been checked by our team with the owner side, with real photos. We confirm the rent and availability again before your visit.'),
+            (f'Are these {what} on {road_name} verified?', ('Ready flats are checked by our team with the owner side, with real photos. Under-construction resales come direct from the owner and are marked so. We confirm the price and availability again before your visit.' if uc
+              else 'Yes. Every flat on this page has been checked by our team with the owner side, with real photos. We confirm the rent and availability again before your visit.')),
             ('Can you find a flat that is not listed here?', 'Yes. Many good homes are rented before they are advertised. Tell us the society, BHK, furnishing and budget, and we check current homes with owners.'),
             ('Do you help with the agreement and move-in?', 'Yes. One advisor handles the shortlist, visits, negotiation, rent agreement, police verification and handover.'),
         ]
     return [
-        (f'Are these {what} on {road_name} verified?', 'Yes. Every flat on this page has been checked by our team with the owner side. We confirm the price and papers again before your visit.'),
+        (f'Are these {what} on {road_name} verified?', ('Ready flats are checked by our team with the owner side, with real photos. Under-construction resales come direct from the owner and are marked so. We confirm the price and papers again before you decide.' if uc
+          else 'Yes. Every flat on this page has been checked by our team with the owner side. We confirm the price and papers again before your visit.')),
         ('Can you find a flat that is not listed here?', 'Yes. Tell us the society, BHK and budget, and we check current homes with owners, including ones not yet advertised.'),
         ('Do you help with the papers and registry?', 'Yes. One advisor handles the shortlist, visits, negotiation, agreement to sell and the registry steps, with your lawyer or bank where needed.'),
     ]
@@ -380,7 +386,7 @@ def quick_answers(fl_all, keys):
             + (f', {E(l.get("furnishing"))}' if l.get('furnishing') else '')
             + (f', about {E(size_txt(l))}' if l.get('size') else '') + '</li>'
             for l in fl)
-        qa.append((f'Which flats does Family&Flats have in {name} right now?', f'<ul style="margin:6px 0 0;padding-left:20px">{items}</ul><p>Checked {month}. Every flat is verified with the owner side, with real photos.</p>'))
+        qa.append((f'Which flats does Family&Flats have in {name} right now?', f'<ul style="margin:6px 0 0;padding-left:20px">{items}</ul><p>Checked {month}. ' + ('Under construction, direct from the owner.' if all(l.get('underConstruction') for l in fl) else UC_LINE.replace('&', '&amp;') if any(l.get('underConstruction') for l in fl) else 'Every flat is verified with the owner side, with real photos.') + '</p>'))
         for l in fl:
             n = bhk_of(l)
             if not n or not money(l):
@@ -388,7 +394,7 @@ def quick_answers(fl_all, keys):
             k = kind_of(l)
             pn = l.get('project')
             q = f'What is the {"rent" if k == "rent" else "price"} of a {n} BHK in {pn}?'
-            a = (f'Our verified {n} BHK {"for rent" if k == "rent" else "for sale"} in {pn} is listed at {nice_price(l)} ({month}). '
+            a = (f'Our {"owner-direct" if l.get("underConstruction") else "verified"} {n} BHK {"for rent" if k == "rent" else "for sale"} in {pn} is listed at {nice_price(l)} ({month}). '
                  + ('Rents depend on floor, furnishing and view; ' if k == 'rent' else 'Prices depend on floor, size and view; ')
                  + 'we confirm the latest figure with the owner before your visit.')
             if q not in [x[0] for x in qa]:
@@ -422,11 +428,11 @@ def llms_txt(fl_all, keys):
     lines = ['## Area pages (verified flats by road and size)']
     for kind, road, n in sorted(keys, key=lambda k: (k[0], list(ROADS).index(k[1]), k[2] or 0)):
         lines.append(f'- {(str(n) + " BHK f") if n else "F"}lats for {WORD[kind][2]} on {ROADS[road][0]}: {SITE}{url(kind, road, n)}')
-    lines += ['', '## Verified flats available now']
+    lines += ['', '## Flats available now (verified unless marked under construction)']
     for l in sorted(fl_all, key=lambda l: (kind_of(l), l.get('project', ''))):
         bhk = re.sub(r'(\d)\s*BHK', r'\1 BHK', str(l.get('bhk', '')))
         loc = re.sub(r',\s*Gurugram$', '', str(l.get('location', '')))
-        lines.append(f'- {bhk} for {kind_of(l)} in {l.get("project")}, {loc}: {nice_price(l)}. {SITE}{l["detailUrl"]}')
+        lines.append(f'- {bhk} for {kind_of(l)} in {l.get("project")}, {loc}: {nice_price(l)}{" (under construction, direct from the owner)" if l.get("underConstruction") else ""}. {SITE}{l["detailUrl"]}')
     lines += ['', '## Project guides']
     seen = set()
     for l in fl_all:
@@ -768,14 +774,20 @@ def main():
         h1 = f'{what} for {word} on {rname}, Gurgaon'
         title = f'{what} for {Word} on {rname}, Gurgaon'   # 19 Dec: no brand tail, Google cuts at ~60
         pr, pr_lbl = price_range(fl, kind)
-        desc = fit(f'Verified {what.lower() if not n else what} for {word} on {rname}, Gurgaon'
-                   + (f': {len(fl)} available now, {pr} {pr_lbl}.' if fl else '.'),
-                   'Real photos, one advisor.', 'Visits arranged by Family&Flats.')
+        n_uc = sum(1 for l in fl if l.get('underConstruction'))
+        if n_uc:
+            n_ok = len(fl) - n_uc
+            desc = fit(f'{what} for {word} on {rname}, Gurgaon: ' + (f'{n_ok} verified with real photos, {pr} {pr_lbl}, and ' if n_ok else '')
+                       + f'{n_uc} under-construction resale direct from the owner.', 'One advisor.')
+        else:
+            desc = fit(f'Verified {what.lower() if not n else what} for {word} on {rname}, Gurgaon'
+                       + (f': {len(fl)} available now, {pr} {pr_lbl}.' if fl else '.'),
+                       'Real photos, one advisor.', 'Visits arranged by Family&Flats.')
         crumbs = [('Home', '/'), (f'Flats for {word}', url(kind)), (rname, url(kind, road))] + ([(f'{n} BHK', url(kind, road, n))] if n else [])
-        facts = [(str(len(fl)), 'verified flats now'), (pr, pr_lbl), (str(len(projects_of(fl))), 'societies')]
+        facts = [(str(len(fl)), 'flats now' if n_uc else 'verified flats now'), (pr, pr_lbl), (str(len(projects_of(fl))), 'societies')]
         size_chips = chips([(f'All sizes', url(kind, road), n is None)] + [(f'{s} BHK', url(kind, road, s), s == n) for s in sizes])
         swap = url(other, road, n) if (other, road, n) in keys else (url(other, road) if (other, road, None) in keys else None)
-        lede = (f'{intro} Every flat below is verified by Family&Flats with real photos. One advisor handles the visits, negotiation, '
+        lede = (f'{intro} {UC_LINE if n_uc else "Every flat below is verified by Family&Flats with real photos."} One advisor handles the visits, negotiation, '
                 + ('agreement and handover.' if kind == 'rent' else 'papers and registry.'))
         grid = ''.join(card(l) for l in fl) or (f'<p>No {what.lower() if not n else what} for {word} on {rname} on our list right now. '
                                                 'New verified flats are added every week. Tell us your budget and we check current homes with owners.</p>')
@@ -804,7 +816,7 @@ def main():
             if rows:
                 sections += f'''    <section class="ffloc-sec" aria-labelledby="ffa-size">
       <h2 id="ffa-size">{"Rents" if kind == "rent" else "Asking prices"} by size on {E(rname)}</h2>
-      <p class="ffloc-note">From the verified flats on our list today; it changes as flats are {"rented" if kind == "rent" else "sold"} and added.</p>
+      <p class="ffloc-note">From the {'' if n_uc else 'verified '}flats on our list today; it changes as flats are {"rented" if kind == "rent" else "sold"} and added.</p>
       <div style="overflow-x:auto"><table class="ffa-size-t" style="border-collapse:collapse;width:100%;max-width:640px"><thead><tr><th style="text-align:left;padding:8px">Size</th><th style="text-align:left;padding:8px">Flats now</th><th style="text-align:left;padding:8px">{"Rent a month" if kind == "rent" else "Asking price"}</th></tr></thead><tbody>{rows.replace('<td>', '<td style="padding:8px;border-top:1px solid rgba(0,0,0,.1)">')}</tbody></table></div>
     </section>
 '''
@@ -818,7 +830,7 @@ def main():
         enquiry = f'Hi Family&Flats, I am looking for {what.lower() if not n else what} for {word} on {rname}. Budget: '
         og = next((l['image'] for l in fl if l.get('image')), None)
         written += page(tpl, url(kind, road, n), title, desc, crumbs, h1, f'Gurugram · {rname}', lede, facts, sections,
-                        faqs_for(kind, rname, n), enquiry, og)
+                        faqs_for(kind, rname, n, bool(n_uc)), enquiry, og)
         urls.append(url(kind, road, n))
 
     # Hub pages: /flats/ and /flats/rent/, /flats/sale/
@@ -848,19 +860,23 @@ def main():
         hub_desc = {None: 'Verified flats for rent and sale on Golf Course Road and Golf Course Extension Road, Gurgaon, by road and BHK. ',
                     'rent': 'Verified flats for rent on Golf Course Road and Golf Course Extension Road, Gurgaon, by road and BHK. ',
                     'sale': 'Verified resale flats on Golf Course Road and Golf Course Extension Road, Gurgaon, by road and BHK. '}[kind]
+        hub_uc = any(l.get('underConstruction') for (k, r, s), v in groups.items() if k in kinds for l in v)
+        if hub_uc:
+            hub_desc = hub_desc.replace('Verified resale', 'Resale').replace('Verified flats', 'Flats')
         desc = (hub_desc + 'Real photos, one advisor.')[:160]
         crumbs = [('Home', '/')] + ([('Flats', '/flats/')] if not kind else [(f'Flats for {WORD[kind][2]}', url(kind))])
         if not kind:
             crumbs = [('Home', '/'), ('Flats by area', '/flats/')]
-        facts = [(str(total), 'verified flats now'), (str(len(ROADS)), 'roads covered'), ('2012', 'working since')]
-        lede = 'Pick a road and a size. Every flat is verified by Family&Flats with real photos, and one advisor handles the visits and papers.'
+        facts = [(str(total), 'flats now' if hub_uc else 'verified flats now'), (str(len(ROADS)), 'roads covered'), ('2012', 'working since')]
+        lede = ('Pick a road and a size. ' + UC_LINE + ' One advisor handles the visits and papers.' if hub_uc
+                else 'Pick a road and a size. Every flat is verified by Family&Flats with real photos, and one advisor handles the visits and papers.')
         blocks += '''    <section class="ffloc-sec" aria-labelledby="ffa-cmp">
       <h2 id="ffa-cmp">Golf Course Road or Golf Course Extension Road?</h2>
       <p style="line-height:1.6;max-width:760px"><b>Golf Course Road</b> (DLF Phase 5, Sectors 42 to 56) is the established address: shortest drive to Cyber City, Rapid Metro on the road, older premium societies. <b>Golf Course Extension Road</b> (Sectors 58 to 69) has newer, larger flats in gated societies with bigger clubhouses and green areas, usually at a lower rent or price per square foot, 10 to 20 minutes further out. Tell us where you work and where the children study, and we suggest the societies that fit.</p>
     </section>
 '''
         written += page(tpl, url(kind), title, desc, crumbs, h1, 'Gurugram', lede, facts, blocks,
-                        faqs_for(kind or 'rent', 'Golf Course Road and Extension Road'),
+                        faqs_for(kind or 'rent', 'Golf Course Road and Extension Road', uc=hub_uc),
                         'Hi Family&Flats, I am looking for a flat on Golf Course Road / Extension Road. Budget: ', None)
         urls.append(url(kind))
 
