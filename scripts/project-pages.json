@@ -1619,6 +1619,110 @@
     "https://housing.com/in/buy/projects/page/272916-royal-green-heights-by-royal-green-in-sector-62"
    ],
    "stageResearched": "under-construction"
+  },
+  "ireo-the-corridors": {
+   "name": "IREO The Corridors",
+   "sector": "67A",
+   "developer": "IREO",
+   "road": "Southern Peripheral Road",
+   "stage": "ready",
+   "stageResearched": "ready",
+   "possession": "Completed",
+   "bhk": [
+    "2 BHK",
+    "3 BHK",
+    "4 BHK"
+   ],
+   "kind": "apartments",
+   "size": "About 37.5 acres",
+   "rera": null,
+   "photosApproved": true,
+   "photos": [
+    [
+     "ff-cor-ov-01.jpg",
+     "Swimming pool and clubhouse at IREO The Corridors"
+    ],
+    [
+     "ff-cor-ov-02.jpg",
+     "Towers beside the central lawn"
+    ],
+    [
+     "ff-cor-ov-03.jpg",
+     "IREO The Corridors name sign at the entrance"
+    ],
+    [
+     "ff-cor-ov-04.jpg",
+     "Towers and the green from above"
+    ],
+    [
+     "ff-cor-ov-05.jpg",
+     "Lawns and walkways between the towers"
+    ],
+    [
+     "ff-cor-ov-06.jpg",
+     "Smaller pool with garden planting"
+    ],
+    [
+     "ff-cor-ov-07.jpg",
+     "Courtyard garden with a fountain"
+    ],
+    [
+     "ff-cor-ov-08.jpg",
+     "Internal road along the towers"
+    ],
+    [
+     "ff-cor-ov-09.jpg",
+     "Tennis courts"
+    ],
+    [
+     "ff-cor-ov-10.jpg",
+     "Paved walkway beside the lawn"
+    ],
+    [
+     "ff-cor-ov-11.jpg",
+     "Balcony flowers with the towers behind"
+    ],
+    [
+     "ff-cor-ov-12.jpg",
+     "Entrance sign lit up at night"
+    ],
+    [
+     "ff-cor-ov-13.jpg",
+     "Evening lights along the internal road"
+    ]
+   ],
+   "brochure": null,
+   "amenities": [
+    [
+     "fa-water-ladder",
+     "Pools and clubhouse",
+     "A large pool and a smaller one beside the clubhouse."
+    ],
+    [
+     "fa-seedling",
+     "Lawns and gardens",
+     "Open lawns, walkways and planted courtyards between the towers."
+    ],
+    [
+     "fa-table-tennis-paddle-ball",
+     "Tennis courts",
+     "Fenced outdoor courts inside the society."
+    ],
+    [
+     "fa-road",
+     "Sector 67A",
+     "On Southern Peripheral Road, close to Golf Course Extension Road."
+    ]
+   ],
+   "aboutExtra": "Flats run from about 1,296 sq ft (2 BHK) to about 2,740 sq ft (4 BHK), as listed.",
+   "inventory": "ads",
+   "title": "IREO The Corridors Rent & Resale | Sector 67A, Gurgaon",
+   "desc": "IREO The Corridors, Sector 67A, Southern Peripheral Road, Gurgaon: ready-to-move 2, 3 and 4 BHK flats to rent or buy. Real photos, checked with owners.",
+   "factSources": [
+    "https://www.squareyards.com/gurgaon-residential-property/ireo-the-corridors/309/project",
+    "https://www.nobroker.in/ireo-the-corridors-sector-67a_gurgaon-prjt-8a9fae8395f0dd410195f0e092120009"
+   ],
+   "factsChecked": "2026-12-24 (two sources agree on acres and sizes; tower, flat and possession figures conflict, left out)"
   }
  }
 }
