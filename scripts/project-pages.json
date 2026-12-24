@@ -147,12 +147,34 @@
     ]
    ],
    "brochure": "Conscient-Hines-Elevate-Family-and-Flats.pdf",
-   "amenities": null,
+   "amenities": [
+    [
+     "fa-water-ladder",
+     "Pools and clubhouse",
+     "Clubhouse with a resort-style pool."
+    ],
+    [
+     "fa-dumbbell",
+     "Gym",
+     "A large gym in the club."
+    ],
+    [
+     "fa-table-tennis-paddle-ball",
+     "Sports courts",
+     "Badminton and tennis courts."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 59, on Golf Course Extension Road."
+    ]
+   ],
    "aboutExtra": "A joint development of Conscient Infrastructure and Hines.",
    "inventory": "ads",
    "desc": "Conscient Hines Elevate, Sector 59 Gurgaon: rents about ₹1.3 L (3 BHK) to ₹1.8 L (4 BHK) a month, asking ₹5.85–9.1 Cr, from 235 ads.",
    "fullFaq": true,
-   "sizesText": "As advertised: 3 BHK about 2,095, 2,295 and 2,595 sq ft, and 4 BHK about 3,395 to 3,690 sq ft."
+   "sizesText": "As advertised: 3 BHK about 2,095, 2,295 and 2,595 sq ft, and 4 BHK about 3,395 to 3,690 sq ft.",
+   "amenitiesChecked": "2026-12-24: housing.com project page; Conscient project presentation"
   },
   "mahindra-luminare": {
    "name": "Mahindra Luminare",
@@ -277,7 +299,28 @@
    "rera": null,
    "photos": [],
    "brochure": "TATA-Raisina-Residency-Family-and-Flats.pdf",
-   "amenities": null,
+   "amenities": [
+    [
+     "fa-water-ladder",
+     "Pool and clubhouse",
+     "Clubhouse with a swimming pool, spa and sauna."
+    ],
+    [
+     "fa-dumbbell",
+     "Gym",
+     "Gym for residents."
+    ],
+    [
+     "fa-table-tennis-paddle-ball",
+     "Courts and games",
+     "Tennis, squash and table tennis."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 59, on Golf Course Extension Road."
+    ]
+   ],
    "aboutExtra": "Most homes are large 3 and 4 BHK apartments of about 2,900 to 3,400 sq ft (as listed), with some bigger units.",
    "factSources": [
     "https://housing.com/in/buy/projects/page/39215-raisina-residency-by-tata-housing-in-sector-59",
@@ -285,7 +328,8 @@
    ],
    "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
    "fullFaq": true,
-   "sizesText": "Most homes are large 3 and 4 BHK flats of about 2,900 to 3,400 sq ft, as listed, with some bigger units."
+   "sizesText": "Most homes are large 3 and 4 BHK flats of about 2,900 to 3,400 sq ft, as listed, with some bigger units.",
+   "amenitiesChecked": "2026-12-24: the two sources in factSources agree on each point"
   },
   "ireo-skyon": {
    "name": "IREO Skyon",
@@ -367,7 +411,28 @@
     ]
    ],
    "brochure": "IREO-Skyon-Family-and-Flats.pdf",
-   "amenities": null,
+   "amenities": [
+    [
+     "fa-building",
+     "Clubhouse",
+     "Clubhouse with a landscaped forecourt."
+    ],
+    [
+     "fa-seedling",
+     "Central gardens",
+     "Long garden courts and flowering trees between the towers."
+    ],
+    [
+     "fa-child",
+     "Children's play area",
+     "Outdoor play area inside the society."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 60, on Golf Course Extension Road."
+    ]
+   ],
    "aboutExtra": "Towers range from mid-rise to one 40-floor tower. Flat sizes run from about 1,365 sq ft (2 BHK) and 2,045 to 2,400 sq ft (3 BHK) to about 2,770 sq ft (4 BHK) and larger penthouses, as listed.",
    "inventory": "ads",
    "desc": "IREO Skyon, Sector 60 Gurgaon: rents from about ₹65k (2 BHK) to ₹1.28 L (4 BHK) a month, asking prices ₹2.9–5.95 Cr, from 200 ads. Verified flats.",
@@ -377,7 +442,8 @@
    ],
    "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
    "fullFaq": true,
-   "sizesText": "As listed: 2 BHK from about 1,365 sq ft, 3 BHK about 2,045 to 2,400 sq ft, 4 BHK about 2,770 sq ft, and larger penthouses."
+   "sizesText": "As listed: 2 BHK from about 1,365 sq ft, 3 BHK about 2,045 to 2,400 sq ft, 4 BHK about 2,770 sq ft, and larger penthouses.",
+   "amenitiesChecked": "2026-12-24: our own photos ff-sky-ov-03, 08, 10"
   },
   "pioneer-park": {
    "name": "Pioneer Park",
@@ -396,7 +462,28 @@
    "rera": null,
    "photos": [],
    "brochure": "Pioneer-Park-Family-and-Flats.pdf",
-   "amenities": null,
+   "amenities": [
+    [
+     "fa-water-ladder",
+     "Pool and clubhouse",
+     "Clubhouse with a swimming pool."
+    ],
+    [
+     "fa-dumbbell",
+     "Gym",
+     "Gym for residents."
+    ],
+    [
+     "fa-child",
+     "Children's play area",
+     "Outdoor play area inside the society."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 61, on Golf Course Extension Road."
+    ]
+   ],
    "aboutExtra": "Typical sizes (as listed): 2 BHK about 1,200 to 1,400 sq ft, 3 BHK about 1,580 to 2,250 sq ft, 4 BHK about 2,450 to 2,550 sq ft.",
    "factSources": [
     "https://housing.com/in/buy/projects/page/6513-pioneer-park-by-pioneer-urban-in-sector-61",
@@ -404,7 +491,8 @@
    ],
    "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
    "fullFaq": true,
-   "sizesText": "As listed: 2 BHK about 1,200 to 1,400 sq ft, 3 BHK about 1,650 to 2,440 sq ft and 4 BHK about 2,450 to 2,690 sq ft."
+   "sizesText": "As listed: 2 BHK about 1,200 to 1,400 sq ft, 3 BHK about 1,650 to 2,440 sq ft and 4 BHK about 2,450 to 2,690 sq ft.",
+   "amenitiesChecked": "2026-12-24: the two sources in factSources agree on each point"
   },
   "puri-the-aravallis": {
    "name": "Puri The Aravallis",
@@ -447,7 +535,28 @@
    "rera": "GGM/505/237/2021/73 and GGM/506/238/2021/74",
    "photos": [],
    "brochure": "SmartWorld-Orchard-Family-and-Flats.pdf",
-   "amenities": null,
+   "amenities": [
+    [
+     "fa-water-ladder",
+     "Pool and home club",
+     "Swimming pool and a residents' club."
+    ],
+    [
+     "fa-person-running",
+     "Jogging and cycling tracks",
+     "Tracks for walking, running and cycling."
+    ],
+    [
+     "fa-masks-theater",
+     "Amphitheatre and play areas",
+     "Open amphitheatre and children's play areas."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 61, on Golf Course Extension Road."
+    ]
+   ],
    "aboutExtra": "Homes are low-rise builder-style floors rather than high-rise towers. We confirm the status of each block before a visit.",
    "factSources": [
     "https://www.squareyards.com/gurgaon-residential-property/smart-world-orchard/103238/project",
@@ -456,7 +565,8 @@
    "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
    "fullFaq": true,
    "home": "floor",
-   "sizesText": "2 BHK floors of about 1,150 to 1,285 sq ft and 3 BHK floors of about 1,484 to 1,800 sq ft, as advertised."
+   "sizesText": "2 BHK floors of about 1,150 to 1,285 sq ft and 3 BHK floors of about 1,484 to 1,800 sq ft, as advertised.",
+   "amenitiesChecked": "2026-12-24: the two sources in factSources agree on each point"
   },
   "conscient-elevate-reserve": {
    "name": "Conscient Elevate Reserve",
@@ -502,7 +612,28 @@
     ]
    ],
    "brochure": "Conscient-Heritage-One-Family-and-Flats.pdf",
-   "amenities": null,
+   "amenities": [
+    [
+     "fa-water-ladder",
+     "Pool and clubhouse",
+     "Clubhouse with a swimming pool and spa."
+    ],
+    [
+     "fa-dumbbell",
+     "Gym",
+     "Gym for residents."
+    ],
+    [
+     "fa-seedling",
+     "Landscaped greens",
+     "Planted open areas inside the society."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 62, on Golf Course Extension Road."
+    ]
+   ],
    "aboutExtra": "Typical sizes (as listed): 3 BHK about 1,890 to 2,000 sq ft, 4 BHK about 2,390 to 2,530 sq ft.",
    "factSources": [
     "https://housing.com/in/buy/projects/page/35810-heritage-one-by-conscient-infrastructure-in-sector-62",
@@ -510,7 +641,8 @@
    ],
    "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
    "fullFaq": true,
-   "sizesText": "As listed: 3 BHK about 1,890 to 2,000 sq ft and 4 BHK about 2,390 to 2,630 sq ft."
+   "sizesText": "As listed: 3 BHK about 1,890 to 2,000 sq ft and 4 BHK about 2,390 to 2,630 sq ft.",
+   "amenitiesChecked": "2026-12-24: the two sources in factSources agree on each point"
   },
   "emaar-amaris": {
    "name": "Emaar Amaris",
@@ -633,7 +765,28 @@
    "rera": null,
    "photos": [],
    "brochure": "Pioneer-Araya-Family-and-Flats.pdf",
-   "amenities": null,
+   "amenities": [
+    [
+     "fa-water-ladder",
+     "Pool and clubhouse",
+     "Clubhouse with a swimming pool and spa."
+    ],
+    [
+     "fa-dumbbell",
+     "Gym and yoga",
+     "Gym with a yoga and meditation centre."
+    ],
+    [
+     "fa-table-tennis-paddle-ball",
+     "Squash and indoor games",
+     "Squash court, indoor games and entertainment rooms."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 62, on Golf Course Extension Road."
+    ]
+   ],
    "aboutExtra": "Very large homes: from about 3,500 sq ft for a 3 BHK up to about 9,600 to 10,000 sq ft for the biggest 5 BHK (as listed).",
    "factSources": [
     "https://housing.com/in/buy/projects/page/33093-pioneer-araya-by-pioneer-urban-in-sector-62",
@@ -641,7 +794,8 @@
    ],
    "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
    "fullFaq": true,
-   "sizesText": "Very large homes: about 3,500 sq ft for a 3 BHK, 4,280 to 4,980 sq ft for a 4 BHK, and from about 5,500 sq ft for a 5 BHK, as listed."
+   "sizesText": "Very large homes: about 3,500 sq ft for a 3 BHK, 4,280 to 4,980 sq ft for a 4 BHK, and from about 5,500 sq ft for a 5 BHK, as listed.",
+   "amenitiesChecked": "2026-12-24: the two sources in factSources agree on each point"
   },
   "pioneer-presidia": {
    "name": "Pioneer Presidia",
@@ -660,7 +814,28 @@
    "rera": null,
    "photos": [],
    "brochure": "Pioneer-Presidia-Family-and-Flats.pdf",
-   "amenities": null,
+   "amenities": [
+    [
+     "fa-water-ladder",
+     "Pool and clubhouse",
+     "Clubhouse with a swimming pool."
+    ],
+    [
+     "fa-dumbbell",
+     "Gym",
+     "Gym for residents."
+    ],
+    [
+     "fa-table-tennis-paddle-ball",
+     "Indoor games",
+     "Table tennis and billiards."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 62, on Golf Course Extension Road."
+    ]
+   ],
    "aboutExtra": "Large homes: 3 BHK from about 2,280 sq ft, and 4 and 5 BHK units up to about 4,500 sq ft and more (as listed).",
    "factSources": [
     "https://housing.com/in/buy/projects/page/1280-pioneer-presidia-by-pioneer-urban-in-sector-62",
@@ -668,7 +843,8 @@
    ],
    "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
    "fullFaq": true,
-   "sizesText": "Large homes: 3 BHK about 2,280 to 2,600 sq ft, and 4 and 5 BHK from about 3,890 to 4,950 sq ft and more, as listed."
+   "sizesText": "Large homes: 3 BHK about 2,280 to 2,600 sq ft, and 4 and 5 BHK from about 3,890 to 4,950 sq ft and more, as listed.",
+   "amenitiesChecked": "2026-12-24: the two sources in factSources agree on each point"
   },
   "adani-samsara-ivana": {
    "name": "Adani Samsara Ivana",
@@ -723,7 +899,28 @@
    "rera": null,
    "photos": [],
    "brochure": "Birla-Navya-Family-and-Flats.pdf",
-   "amenities": null,
+   "amenities": [
+    [
+     "fa-table-tennis-paddle-ball",
+     "Badminton and basketball",
+     "Outdoor sports courts."
+    ],
+    [
+     "fa-child",
+     "Kids and indoor games",
+     "Children's play areas and an indoor games arena."
+    ],
+    [
+     "fa-dumbbell",
+     "Yoga and fitness",
+     "Yoga space and fitness areas."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 63A, on Golf Course Extension Road."
+    ]
+   ],
    "aboutExtra": "Each building has a basement, stilt parking, four floors and a terrace, per Birla Estates. Pockets include Amoda, Drisha, Anaika and Avik.",
    "factSources": [
     "https://www.birlaestates.com/birla-navya-gurugram",
@@ -733,7 +930,8 @@
    "fullFaq": true,
    "home": "floor",
    "phased": true,
-   "sizesText": "As advertised: 3 BHK floors mostly about 1,600 to 2,050 sq ft and 4 BHK floors about 2,400 to 3,000 sq ft. Sizes differ by pocket, so we send the plan of the exact floor."
+   "sizesText": "As advertised: 3 BHK floors mostly about 1,600 to 2,050 sq ft and 4 BHK floors about 2,400 to 3,000 sq ft. Sizes differ by pocket, so we send the plan of the exact floor.",
+   "amenitiesChecked": "2026-12-24: the two sources in factSources agree on each point"
   },
   "birla-navya-avik": {
    "name": "Birla Navya Avik",
@@ -769,7 +967,28 @@
    "rera": null,
    "photos": [],
    "brochure": "Laburnum-Victory-Floors-Family-and-Flats.pdf",
-   "amenities": null,
+   "amenities": [
+    [
+     "fa-shield-halved",
+     "Gated and secure",
+     "Gated entry, CCTV and video door phone."
+    ],
+    [
+     "fa-building",
+     "Lift and stilt parking",
+     "Lift in each building and parking at stilt level."
+    ],
+    [
+     "fa-seedling",
+     "Landscaped common areas",
+     "Planted shared spaces and full power backup."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 63A, on Golf Course Extension Road."
+    ]
+   ],
    "aboutExtra": "The floors are inside Anant Raj Estate. Sizes run from about 1,700 to 2,200 sq ft, as listed.",
    "home": "floor",
    "fullFaq": true,
@@ -779,7 +998,8 @@
     "https://group3realtors.com/residential-projects/laburnum-victory-floors-sector-63a-gurgaon/",
     "https://www.luxuryroof.in/gurgaon/laburnum-victory-floors"
    ],
-   "factsChecked": "2026-12-24 (at least two public sources agree; conflicting figures left out)"
+   "factsChecked": "2026-12-24 (at least two public sources agree; conflicting figures left out)",
+   "amenitiesChecked": "2026-12-24: builder's own site (one portal also lists pool and gym; left out)"
   },
   "silverglades-legacy": {
    "name": "Silverglades Legacy",
@@ -1028,7 +1248,28 @@
     ]
    ],
    "brochure": "M3M-Latitude-Family-and-Flats.pdf",
-   "amenities": null,
+   "amenities": [
+    [
+     "fa-water-ladder",
+     "Pool and clubhouse",
+     "Clubhouse with a swimming pool and spa."
+    ],
+    [
+     "fa-dumbbell",
+     "Gym",
+     "Gym for residents."
+    ],
+    [
+     "fa-shield-halved",
+     "Security and power backup",
+     "Round-the-clock security and power backup."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 65, on Golf Course Extension Road."
+    ]
+   ],
    "aboutExtra": "Typical sizes (as listed): 3 BHK about 2,380 to 2,430 sq ft, 4 BHK about 2,875 to 2,955 sq ft.",
    "factSources": [
     "https://housing.com/in/buy/projects/page/38684-m3m-latitude-by-m3m-india-pvt-ltd-in-sector-65",
@@ -1037,7 +1278,8 @@
    "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
    "photosApproved": true,
    "fullFaq": true,
-   "sizesText": "As listed: 3 BHK about 2,380 to 2,500 sq ft and 4 BHK about 2,875 to 3,000 sq ft."
+   "sizesText": "As listed: 3 BHK about 2,380 to 2,500 sq ft and 4 BHK about 2,875 to 3,000 sq ft.",
+   "amenitiesChecked": "2026-12-24: the two sources in factSources agree on each point"
   },
   "trump-towers": {
    "name": "Trump Towers",
@@ -1055,7 +1297,28 @@
    "rera": null,
    "photos": [],
    "brochure": "Trump-Towers-Family-and-Flats.pdf",
-   "amenities": null,
+   "amenities": [
+    [
+     "fa-water-ladder",
+     "Pool and clubhouse",
+     "Clubhouse with a swimming pool, spa and sauna."
+    ],
+    [
+     "fa-dumbbell",
+     "Gym",
+     "Gym for residents."
+    ],
+    [
+     "fa-table-tennis-paddle-ball",
+     "Courts and indoor games",
+     "Badminton, basketball and indoor games."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 65, on Golf Course Extension Road."
+    ]
+   ],
    "aboutExtra": "Homes are about 3,525 sq ft (3 BHK) and about 4,550 to 6,050 sq ft (4 BHK), as listed.",
    "factSources": [
     "https://www.squareyards.com/gurgaon-residential-property/m3m-trump-tower/9666/project",
@@ -1063,7 +1326,8 @@
    ],
    "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
    "fullFaq": true,
-   "sizesText": "3 BHK about 3,525 sq ft; 4 BHK about 4,550 or 6,050 sq ft, as listed."
+   "sizesText": "3 BHK about 3,525 sq ft; 4 BHK about 4,550 or 6,050 sq ft, as listed.",
+   "amenitiesChecked": "2026-12-24: the two sources in factSources agree on each point"
   },
   "emaar-mgf-marbella": {
    "home": "villa",
@@ -1107,6 +1371,11 @@
      "Tree-lined streets with low-rise villas."
     ],
     [
+     "fa-person-running",
+     "Covered walkways",
+     "Shaded walkways beside the villas."
+    ],
+    [
      "fa-road",
      "Golf Course Extension Road",
      "Sector 66, on Golf Course Extension Road."
@@ -1138,7 +1407,28 @@
    "rera": "19 of 2018",
    "photos": [],
    "brochure": "Emaar-MGF-Palm-Terraces-Select-Family-and-Flats.pdf",
-   "amenities": null,
+   "amenities": [
+    [
+     "fa-water-ladder",
+     "Pool and clubhouse",
+     "Clubhouse with a swimming pool."
+    ],
+    [
+     "fa-dumbbell",
+     "Gym",
+     "Gym for residents."
+    ],
+    [
+     "fa-person-running",
+     "Jogging track",
+     "Track inside the society."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 66, on Golf Course Extension Road."
+    ]
+   ],
    "aboutExtra": "Low-rise homes: 4 BHK of about 2,410 sq ft and 5 BHK penthouses of about 3,670 sq ft (as listed).",
    "factSources": [
     "https://housing.com/in/buy/projects/page/33280-emaar-palm-terraces-by-emaar-in-sector-66",
@@ -1146,7 +1436,8 @@
    ],
    "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
    "fullFaq": true,
-   "sizesText": "As listed: 4 BHK about 2,410 sq ft and 5 BHK penthouses about 3,670 sq ft."
+   "sizesText": "As listed: 4 BHK about 2,410 sq ft and 5 BHK penthouses about 3,670 sq ft.",
+   "amenitiesChecked": "2026-12-24: the two sources in factSources agree on each point"
   },
   "emaar-mgf-the-palm-drive": {
    "name": "Emaar MGF The Palm Drive",
@@ -1183,7 +1474,28 @@
     ]
    ],
    "brochure": "Emaar-MGF-The-Palm-Drive-Family-and-Flats.pdf",
-   "amenities": null,
+   "amenities": [
+    [
+     "fa-water-ladder",
+     "Pool and clubhouse",
+     "Clubhouse with a swimming pool, spa and sauna."
+    ],
+    [
+     "fa-dumbbell",
+     "Gym and squash",
+     "Gym and a squash court."
+    ],
+    [
+     "fa-masks-theater",
+     "Theatre and hall",
+     "Mini theatre and a multipurpose hall."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 66, on Golf Course Extension Road."
+    ]
+   ],
    "aboutExtra": "2 BHK homes are about 1,125 to 1,200 sq ft; 3 and 4 BHK homes are larger, up to about 3,750 sq ft and more (as listed). The township also includes low-rise terrace homes, studios and villas.",
    "factSources": [
     "https://housing.com/in/buy/projects/page/33425-the-palm-drive-by-emaar-in-sector-66",
@@ -1191,7 +1503,8 @@
    ],
    "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
    "fullFaq": true,
-   "sizesText": "As listed: 2 BHK about 1,125 to 1,200 sq ft, 3 BHK about 1,900 to 2,000 sq ft, and larger 4 BHK homes. The township also has terrace homes, studios and villas."
+   "sizesText": "As listed: 2 BHK about 1,125 to 1,200 sq ft, 3 BHK about 1,900 to 2,000 sq ft, and larger 4 BHK homes. The township also has terrace homes, studios and villas.",
+   "amenitiesChecked": "2026-12-24: the two sources in factSources agree on each point"
   },
   "ireo-uptown": {
    "name": "IREO Uptown",
@@ -1298,7 +1611,28 @@
    "rera": null,
    "photos": [],
    "brochure": "M3M-Merlin-Family-and-Flats.pdf",
-   "amenities": null,
+   "amenities": [
+    [
+     "fa-water-ladder",
+     "Pool and clubhouse",
+     "Clubhouse with a swimming pool."
+    ],
+    [
+     "fa-dumbbell",
+     "Gym and badminton",
+     "Gym and a badminton court."
+    ],
+    [
+     "fa-child",
+     "Children's play area",
+     "Outdoor play area inside the society."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 67, on Golf Course Extension Road."
+    ]
+   ],
    "aboutExtra": "Typical sizes (as listed): 3 BHK about 1,850 to 2,730 sq ft, 4 BHK about 3,100 to 3,870 sq ft.",
    "factSources": [
     "https://housing.com/in/buy/projects/page/10392-m3m-merlin-by-m3m-india-pvt-ltd-in-sector-67",
@@ -1306,7 +1640,8 @@
    ],
    "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
    "fullFaq": true,
-   "sizesText": "As listed: 3 BHK about 1,850 to 2,730 sq ft and 4 BHK about 3,100 to 3,870 sq ft."
+   "sizesText": "As listed: 3 BHK about 1,850 to 2,730 sq ft and 4 BHK about 3,100 to 3,870 sq ft.",
+   "amenitiesChecked": "2026-12-24: the two sources in factSources agree on each point"
   },
   "anant-raj-estate": {
    "home": "floor",
@@ -1328,7 +1663,28 @@
    "rera": null,
    "photos": [],
    "brochure": "Anant-Raj-Estate-Family-and-Flats.pdf",
-   "amenities": null,
+   "amenities": [
+    [
+     "fa-building",
+     "Clubhouse at The Villas",
+     "Club with a pool and gym, as listed for the villas."
+    ],
+    [
+     "fa-child",
+     "Parks and play areas",
+     "Green areas and children's play areas."
+    ],
+    [
+     "fa-shield-halved",
+     "Security and power backup",
+     "Round-the-clock security and power backup."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 63A, on Golf Course Extension Road."
+    ]
+   ],
    "inventory": "are",
    "title": "Anant Raj Estate Sector 63A Gurgaon | Floors, Villas & Plots",
    "pills": [
@@ -1343,7 +1699,8 @@
    ],
    "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
    "fullFaq": true,
-   "sizesText": "Villas are about 4,500 to 7,500 sq ft, as listed. Plots and builder floors differ in size, so we share the exact details for each one."
+   "sizesText": "Villas are about 4,500 to 7,500 sq ft, as listed. Plots and builder floors differ in size, so we share the exact details for each one.",
+   "amenitiesChecked": "2026-12-24: squareyards and jllhomes, both for The Villas"
   },
   "dlf-princeton-estate": {
    "name": "DLF Princeton Estate",
@@ -1369,7 +1726,30 @@
    "sizesText": "Flats run from about 964 to 1,562 sq ft, as listed.",
    "brochure": "DLF-Princeton-Estate-Family-and-Flats.pdf",
    "nearby": true,
-   "nearbyTitle": "Also compare on Golf Course Extension Road"
+   "nearbyTitle": "Also compare on Golf Course Extension Road",
+   "amenities": [
+    [
+     "fa-seedling",
+     "Park and gardens",
+     "Landscaped green areas inside the society."
+    ],
+    [
+     "fa-child",
+     "Children's play area",
+     "Outdoor play area for children."
+    ],
+    [
+     "fa-shield-halved",
+     "Security and power backup",
+     "Round-the-clock security and power backup."
+    ],
+    [
+     "fa-road",
+     "Golf Course Road",
+     "Sector 53, on Golf Course Road."
+    ]
+   ],
+   "amenitiesChecked": "2026-12-24: nobroker, jllhomes, squareyards; a resident review on housing.com says there is no pool, club or gym inside, so those are left out"
   },
   "smart-world-sky-arc": {
    "name": "SmartWorld Sky Arc",
@@ -1407,17 +1787,60 @@
    "rera": "18 of 2019",
    "photos": [],
    "brochure": "Tulip-Leaf-Family-and-Flats.pdf",
-   "amenities": null,
+   "amenities": [
+    [
+     "fa-water-ladder",
+     "Swimming pool",
+     "Pool for residents."
+    ],
+    [
+     "fa-dumbbell",
+     "Gym and clubhouse",
+     "Clubhouse with a gym."
+    ],
+    [
+     "fa-child",
+     "Play area and jogging track",
+     "Children's play area and a jogging track."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 69, on Golf Course Extension Road."
+    ]
+   ],
    "aboutExtra": "A single 20-floor tower of 80 three-bedroom apartments (about 1,812 and 1,929 sq. ft.) on the 60-metre road in Sector 69, near Tulip Chowk. Haryana RERA registration 18 of 2019.",
    "desc": "Tulip Leaf, Sector 69, Golf Course Extension Road, Gurgaon: 3 BHK flats in one 20-floor tower by Tulip Infratech, near Tulip Chowk. Rent and resale.",
    "photoNote": "Photos after our next visit",
    "fullFaq": true,
-   "sizesText": "Three-bedroom flats of about 1,812 and 1,929 sq ft."
+   "sizesText": "Three-bedroom flats of about 1,812 and 1,929 sq ft.",
+   "amenitiesChecked": "2026-12-24: nobroker, housing.com, developer brochure"
   },
   "m3m-polo-suites": {
    "photos": [],
    "brochure": "M3M-Polo-Suites-Family-and-Flats.pdf",
-   "amenities": null,
+   "amenities": [
+    [
+     "fa-building",
+     "Clubhouse",
+     "Residents' clubhouse."
+    ],
+    [
+     "fa-dumbbell",
+     "Gym",
+     "Gym for residents."
+    ],
+    [
+     "fa-table-tennis-paddle-ball",
+     "Squash and badminton",
+     "Courts for squash and badminton."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 65, on Golf Course Extension Road."
+    ]
+   ],
    "noindex": true,
    "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
    "rera": null,
@@ -1439,12 +1862,34 @@
    ],
    "stageResearched": "ready",
    "fullFaq": true,
-   "sizesText": "As listed: 3 BHK about 3,980 to 4,010 sq ft and 4 BHK about 4,970 to 4,995 sq ft."
+   "sizesText": "As listed: 3 BHK about 3,980 to 4,010 sq ft and 4 BHK about 4,970 to 4,995 sq ft.",
+   "amenitiesChecked": "2026-12-24: the two sources in factSources agree on each point"
   },
   "m3m-skycity": {
    "photos": [],
    "brochure": "M3M-Skycity-Family-and-Flats.pdf",
-   "amenities": null,
+   "amenities": [
+    [
+     "fa-water-ladder",
+     "Pool and clubhouse",
+     "Clubhouse with a swimming pool."
+    ],
+    [
+     "fa-dumbbell",
+     "Gym and jogging track",
+     "Gym and a jogging track."
+    ],
+    [
+     "fa-masks-theater",
+     "Mini theatre",
+     "Mini theatre and an amphitheatre."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 65, on Golf Course Extension Road."
+    ]
+   ],
    "noindex": true,
    "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
    "rera": null,
@@ -1466,12 +1911,34 @@
    ],
    "stageResearched": "ready",
    "fullFaq": true,
-   "sizesText": "As listed: 2 BHK about 1,260 to 1,360 sq ft and 3 BHK about 1,830 to 2,050 sq ft."
+   "sizesText": "As listed: 2 BHK about 1,260 to 1,360 sq ft and 3 BHK about 1,830 to 2,050 sq ft.",
+   "amenitiesChecked": "2026-12-24: the two sources in factSources agree on each point"
   },
   "emaar-emerald-estate": {
    "photos": [],
    "brochure": "Emaar-Emerald-Estate-Family-and-Flats.pdf",
-   "amenities": null,
+   "amenities": [
+    [
+     "fa-water-ladder",
+     "Pool and clubhouse",
+     "Clubhouse with a swimming pool."
+    ],
+    [
+     "fa-dumbbell",
+     "Gym and tennis",
+     "Gym and a tennis court."
+    ],
+    [
+     "fa-building",
+     "Shops inside",
+     "Shopping arcade within the community."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 65, on Golf Course Extension Road."
+    ]
+   ],
    "noindex": true,
    "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
    "rera": "104 of 2017",
@@ -1493,12 +1960,34 @@
    ],
    "stageResearched": "ready",
    "fullFaq": true,
-   "sizesText": "As listed: 2 BHK about 1,020 sq ft and 3 BHK about 1,280 to 1,395 sq ft."
+   "sizesText": "As listed: 2 BHK about 1,020 sq ft and 3 BHK about 1,280 to 1,395 sq ft.",
+   "amenitiesChecked": "2026-12-24: the two sources in factSources agree on each point"
   },
   "emaar-emerald-floors": {
    "photos": [],
    "brochure": "Emaar-Emerald-Floors-Family-and-Flats.pdf",
-   "amenities": null,
+   "amenities": [
+    [
+     "fa-water-ladder",
+     "Pool and clubhouse",
+     "Clubhouse with a swimming pool."
+    ],
+    [
+     "fa-dumbbell",
+     "Gym and tennis",
+     "Gym and a tennis court."
+    ],
+    [
+     "fa-seedling",
+     "Landscaped greens",
+     "Planted open areas inside the community."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 65, on Golf Course Extension Road."
+    ]
+   ],
    "noindex": true,
    "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
    "rera": null,
@@ -1520,12 +2009,34 @@
    ],
    "stageResearched": "ready",
    "fullFaq": true,
-   "sizesText": "Sizes differ by phase (Premier, Select and Classic), so we share the exact plan for the home you like."
+   "sizesText": "Sizes differ by phase (Premier, Select and Classic), so we share the exact plan for the home you like.",
+   "amenitiesChecked": "2026-12-24: the two sources in factSources agree on each point"
   },
   "emaar-garden-terraces": {
    "photos": [],
    "brochure": "Emaar-Garden-Terraces-Family-and-Flats.pdf",
-   "amenities": null,
+   "amenities": [
+    [
+     "fa-water-ladder",
+     "Pool and clubhouse",
+     "Clubhouse with a swimming pool."
+    ],
+    [
+     "fa-dumbbell",
+     "Gym and jogging track",
+     "Gym and a jogging track."
+    ],
+    [
+     "fa-table-tennis-paddle-ball",
+     "Indoor games",
+     "Billiards and table tennis."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 66, on Golf Course Extension Road."
+    ]
+   ],
    "noindex": true,
    "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
    "rera": null,
@@ -1547,12 +2058,34 @@
    ],
    "stageResearched": "ready",
    "fullFaq": true,
-   "sizesText": "Sources differ on sizes, so we share the exact plan for the home you like."
+   "sizesText": "Sources differ on sizes, so we share the exact plan for the home you like.",
+   "amenitiesChecked": "2026-12-24: squareyards, brokersaathi"
   },
   "bptp-park-prime": {
    "photos": [],
    "brochure": "BPTP-Park-Prime-Family-and-Flats.pdf",
-   "amenities": null,
+   "amenities": [
+    [
+     "fa-water-ladder",
+     "Pool and clubhouse",
+     "Clubhouse with a swimming pool."
+    ],
+    [
+     "fa-dumbbell",
+     "Gym and jogging track",
+     "Gym and a jogging track."
+    ],
+    [
+     "fa-child",
+     "Play area and garden",
+     "Children's play area and a common garden."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 66, on Golf Course Extension Road."
+    ]
+   ],
    "noindex": true,
    "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
    "rera": null,
@@ -1574,12 +2107,34 @@
    ],
    "stageResearched": "ready",
    "fullFaq": true,
-   "sizesText": "Super area, as listed: 3 BHK about 1,360 to 1,440 sq ft and 4 BHK about 2,000 to 2,060 sq ft."
+   "sizesText": "Super area, as listed: 3 BHK about 1,360 to 1,440 sq ft and 4 BHK about 2,000 to 2,060 sq ft.",
+   "amenitiesChecked": "2026-12-24: squareyards, nobroker"
   },
   "bestech-park-view-spa-next": {
    "photos": [],
    "brochure": "Bestech-Park-View-Spa-Next-Family-and-Flats.pdf",
-   "amenities": null,
+   "amenities": [
+    [
+     "fa-water-ladder",
+     "Pool and clubhouse",
+     "Clubhouse with a swimming pool."
+    ],
+    [
+     "fa-dumbbell",
+     "Gym",
+     "Gym for residents."
+    ],
+    [
+     "fa-shield-halved",
+     "Security and power backup",
+     "Round-the-clock security, CCTV and power backup."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 67, on Golf Course Extension Road."
+    ]
+   ],
    "noindex": true,
    "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
    "rera": null,
@@ -1601,12 +2156,34 @@
    ],
    "stageResearched": "ready",
    "fullFaq": true,
-   "sizesText": "As listed: 3 BHK about 1,790 to 1,990 sq ft and 4 BHK about 2,350 to 2,690 sq ft."
+   "sizesText": "As listed: 3 BHK about 1,790 to 1,990 sq ft and 4 BHK about 2,350 to 2,690 sq ft.",
+   "amenitiesChecked": "2026-12-24: the two sources in factSources agree on each point"
   },
   "dhoot-time-residency": {
    "photos": [],
    "brochure": "Dhoot-Time-Residency-Family-and-Flats.pdf",
-   "amenities": null,
+   "amenities": [
+    [
+     "fa-water-ladder",
+     "Pool and clubhouse",
+     "Clubhouse with a swimming pool."
+    ],
+    [
+     "fa-dumbbell",
+     "Gym and yoga",
+     "Gym with a yoga and meditation space."
+    ],
+    [
+     "fa-child",
+     "Play area and garden",
+     "Children's play area and landscaped greens."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 63, on Golf Course Extension Road."
+    ]
+   ],
    "noindex": true,
    "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
    "rera": null,
@@ -1628,7 +2205,8 @@
    ],
    "stageResearched": "ready",
    "fullFaq": true,
-   "sizesText": "As listed: 3 BHK about 1,500 to 1,720 sq ft and 4 BHK about 2,290 to 2,300 sq ft."
+   "sizesText": "As listed: 3 BHK about 1,500 to 1,720 sq ft and 4 BHK about 2,290 to 2,300 sq ft.",
+   "amenitiesChecked": "2026-12-24: the two sources in factSources agree on each point"
   },
   "adani-samsara-avasa": {
    "photos": [],
@@ -2081,7 +2659,28 @@
    "rera": null,
    "photos": [],
    "brochure": "Signature-Global-City-Family-and-Flats.pdf",
-   "amenities": null,
+   "amenities": [
+    [
+     "fa-water-ladder",
+     "Swimming pools",
+     "Main pool and a kids' pool."
+    ],
+    [
+     "fa-table-tennis-paddle-ball",
+     "Sports courts",
+     "Badminton, basketball and a skating rink."
+    ],
+    [
+     "fa-person-running",
+     "Gym and jogging track",
+     "Gym, jogging and cycling tracks."
+    ],
+    [
+     "fa-road",
+     "Dwarka Expressway",
+     "Sector 37D, on Dwarka Expressway."
+    ]
+   ],
    "aboutExtra": "It has been built in phases: some are handed over and the rest follow, so we confirm the status of each block before a visit. The developer uses the same name in other sectors too; this page is for Sector 37D.",
    "nearby": true,
    "nearbyTitle": "Also compare on Golf Course Extension Road",
@@ -2093,7 +2692,8 @@
    "fullFaq": true,
    "home": "floor",
    "phased": true,
-   "sizesText": "As listed for the first phase: 2 BHK about 990 sq ft, 3 BHK about 1,250 to 1,440 sq ft. Later phases have slightly different sizes."
+   "sizesText": "As listed for the first phase: 2 BHK about 990 sq ft, 3 BHK about 1,250 to 1,440 sq ft. Later phases have slightly different sizes.",
+   "amenitiesChecked": "2026-12-24: the two sources in factSources agree on each point"
   }
  }
 }
