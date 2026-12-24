@@ -1,0 +1,38 @@
+/* Society pages: rent strip and owner form (scripts/society-lead-blocks.py, 24 Dec 2026) */
+.ffl-wrap{max-width:1180px;margin:0 auto;padding:0 16px;font-family:Manrope,Arial,sans-serif;color:#0B1B33}
+.ffl-wrap h2{margin:0;font:800 clamp(24px,3vw,34px)/1.2 Manrope,Arial,sans-serif;letter-spacing:-.02em;color:inherit}
+.ffl-rents{padding:36px 0 8px}
+.ffl-rents ul{list-style:none;margin:18px 0 14px;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.ffl-rents li a{display:block;background:#fff;border:1px solid #DCE3EC;border-radius:16px;padding:18px 20px;color:#0B1B33;text-decoration:none}
+.ffl-rents li a:hover,.ffl-rents li a:focus-visible{border-color:#13804A}
+.ffl-rents li span{display:block;font-weight:700;font-size:15px;color:#33445C}
+.ffl-rents li b{display:block;margin-top:4px;font-weight:800;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.ffl-rents li small{font-size:14px;color:#5A6B82}
+.ffl-rents li em{display:block;margin-top:12px;font-style:normal;font-weight:800;font-size:15px;color:#13804A}
+.ffl-rents p{margin:0;font-size:15px;line-height:1.6;color:#4A5B73}
+.ffl-rents p a{color:#13804A;font-weight:800;text-decoration:underline}
+.ffl-owner{margin:48px 0 0;padding:56px 0;background:#0F3D2A}
+.ffl-owner-in{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:48px;align-items:center;color:#fff}
+.ffl-owner p{font-size:17px;line-height:1.6;margin:12px 0 18px;color:#E3EFE8}
+.ffl-owner ul{margin:0;padding-left:20px}
+.ffl-owner li{font-size:16px;line-height:1.5;margin-bottom:9px;color:#fff}
+.ffl-owner .ffl-trust{font-size:15px;margin:18px 0 0;color:#fff;font-weight:700}
+.ffl-owner form{background:#fff;border-radius:20px;padding:26px;color:#0B1B33;display:grid;gap:14px}
+.ffl-owner fieldset{border:0;margin:0;padding:0;min-width:0}
+.ffl-owner legend{font-weight:800;font-size:20px;margin:0 0 10px;padding:0;float:none;width:auto}
+.ffl-seg{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px}
+.ffl-seg label{position:relative;display:block;cursor:pointer}
+.ffl-seg input{position:absolute;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}
+.ffl-seg span{display:grid;place-items:center;min-height:48px;border:1px solid #C9D3DF;border-radius:10px;font-weight:800;font-size:16px}
+.ffl-seg input:checked+span{background:#0F3D2A;border-color:#0F3D2A;color:#fff}
+.ffl-seg input:focus-visible+span{outline:3px solid #7CC59B;outline-offset:2px}
+.ffl-owner form>label{display:block;font-weight:700;font-size:15px}
+.ffl-owner form>label input,.ffl-owner form>label select{display:block;width:100%;min-height:48px;margin-top:6px;padding:0 14px;border:1px solid #C9D3DF;border-radius:10px;background:#fff;color:#0B1B33;font:500 16px Manrope,Arial,sans-serif}
+.ffl-owner button{min-height:52px;border:0;border-radius:10px;background:#13804A;color:#fff;font:800 17px Manrope,Arial,sans-serif;cursor:pointer}
+.ffl-owner button:hover{background:#0C5E36}
+.ffl-owner .ffl-small{font-size:14px;line-height:1.5;margin:0;color:#4A5B73}
+.ffl-owner .ffl-small a{color:#13804A;font-weight:800;text-decoration:underline}
+.ffl-owner .ffl-err{margin:0;font-size:15px;font-weight:700;color:#B42318}
+.ffl-owner .ffl-err:empty{display:none}
+@media(max-width:860px){.ffl-owner-in{grid-template-columns:minmax(0,1fr);gap:28px}.ffl-owner{padding:44px 0}}
+@media(max-width:600px){.ffl-rents ul{grid-template-columns:minmax(0,1fr);gap:10px}.ffl-rents li a{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:2px 14px;padding:14px 16px}.ffl-rents li b{margin:0;font-size:19px}.ffl-rents li small{display:none}.ffl-rents li em{margin:0;font-size:14px}.ffl-owner form{padding:20px}}

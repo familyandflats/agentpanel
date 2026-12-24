@@ -631,6 +631,19 @@ def keep_shell(new, old):
         m = re.search(re.escape(S) + r'.*?' + re.escape(END) + r'\r?\n?', old, re.S)
         if m and S not in new and before in new:
             new = new.replace(before, m.group(0).replace('\r\n', '\n') + ('  ' if before.startswith('<!--') else '') + before, 1)
+    # 24 Dec 2026: rent strip and owner form (society-lead-blocks.py) with their css and js
+    o = old.replace('\r\n', '\n')
+    for S, END, befores in (('<!-- ff-rent-strip:start -->', '<!-- ff-rent-strip:end -->\n', ['  <section id="Ready-to-move" class="section">']),
+                            ('<!-- ff-owner:start -->', '<!-- ff-owner:end -->\n\n', ['  <section class="section pjb-near" id="nearby"', '<section class="section" id="enquire">'])):
+        m = re.search(re.escape(S) + r'.*?' + re.escape(END), o, re.S)
+        for before in befores:
+            if m and S not in new and before in new:
+                new = new.replace(before, m.group(0) + before, 1)
+    for pat, before in ((r'<link rel="stylesheet" href="/assets/css/ff-society-leads\.css[^>]*>\n', '<meta property="og:type"'),
+                        (r'<script src="/assets/js/ff-society-leads\.js[^>]*></script>\n', '</body>')):
+        m = re.search(pat, o)
+        if m and m.group(0) not in new:
+            new = new.replace(before, m.group(0) + before, 1)
     return new
 
 
