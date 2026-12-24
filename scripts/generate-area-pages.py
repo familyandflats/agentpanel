@@ -318,7 +318,9 @@ def price_answers(live):
         rent, sale = tab('Monthly rent'), tab('Asking price to buy')
         when = re.search(r'read between (.+?)\. ', sec).group(1) if m else ''
         name, rd = P['name'], P.get('road') or 'Golf Course Extension Road'
-        key = re.sub(r'[^a-z]+', '-', rd.lower()).strip('-')
+        slugify = lambda r: re.sub(r'[^a-z]+', '-', r.lower()).strip('-')
+        lrd = rd if os.path.isdir(os.path.join(ROOT, 'flats/rent', slugify(rd))) or os.path.isdir(os.path.join(ROOT, 'flats/sale', slugify(rd))) else 'Golf Course Extension Road'   # only link area pages that exist
+        key = slugify(lrd)
         dt = '<dt style="font-weight:800;margin-top:14px">%s</dt><dd style="margin:4px 0 0">%s</dd>'
         join = lambda rows, u: '; '.join(f'{r[0]} about {r[1]}{u} (most ads {r[2]})' for r in rows)
         chips = ''.join(f'<a class="ffbl" href="#prices">{r[0]} rent {r[1]}</a>' for r in rent) + ''.join(f'<a class="ffbl" href="#prices">{r[0]} price {r[1]}</a>' for r in sale)
@@ -335,7 +337,7 @@ def price_answers(live):
               + ('' if rent or sale else dt % (f'What are the rent and price in {E(name)}?', 'We do not have enough recent ads to publish a fair figure here. <a href="#enquire">Tell us the size you want</a> and we check current asking figures with owners.'))
               + dt % (f'Which flats does Family&amp;Flats have in {E(name)} right now?', f'None is listed on our website today. <a href="#enquire">Tell us your size and budget</a> and we check current homes with owners.')
               + dt % (f'Where is {E(name)}?', E(f'{name} is in Sector {P["sector"]}, {rd}, Gurugram (Gurgaon).'))
-              + dt % (f'Where can I see similar flats near {E(name)}?', f'See our verified <a href="/flats/rent/{key}/">flats for rent on {E(rd)}</a> and <a href="/flats/sale/{key}/">flats for sale on {E(rd)}</a>.')
+              + dt % (f'Where can I see similar flats near {E(name)}?', f'See our verified <a href="/flats/rent/{key}/">flats for rent on {E(lrd)}</a> and <a href="/flats/sale/{key}/">flats for sale on {E(lrd)}</a>.')
               + dt % (f'Who can help me rent or buy a flat in {E(name)}?', 'Family&amp;Flats, a Gurgaon real estate advisory working since 2012 and rated 5.0 on Google by 100+ clients. One advisor handles the shortlist, visits, negotiation and papers. Call or WhatsApp +91 93193 05800.')
               + f'</dl></div></section>{E2}\n')
         t = re.sub(re.escape(S1) + r'.*?' + re.escape(E1) + r'\n? *', '', t, flags=re.S)

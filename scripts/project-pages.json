@@ -435,9 +435,9 @@
    "name": "SmartWorld Orchard",
    "sector": "61",
    "developer": "Smartworld Developers",
-   "stage": "possession",
-   "stageResearched": "possession",
-   "possession": "From Dec 2024",
+   "stage": "ready",
+   "stageResearched": "ready",
+   "possession": "Handed over from Dec 2024",
    "bhk": [
     "2 BHK",
     "3 BHK"
@@ -446,14 +446,17 @@
    "size": "Low-rise floors (stilt + 4), about 1,150 to 1,630 sq ft",
    "rera": "GGM/505/237/2021/73 and GGM/506/238/2021/74",
    "photos": [],
-   "brochure": null,
+   "brochure": "SmartWorld-Orchard-Family-and-Flats.pdf",
    "amenities": null,
-   "aboutExtra": "Homes are low-rise builder-style floors rather than high-rise towers. Sources differ on the possession date, so we confirm the current status of each block before a visit.",
+   "aboutExtra": "Homes are low-rise builder-style floors rather than high-rise towers. We confirm the status of each block before a visit.",
    "factSources": [
     "https://www.squareyards.com/gurgaon-residential-property/smart-world-orchard/103238/project",
     "https://www.nobroker.in/smart-world-orchard-sector-61_gurgaon-prjt-8a9fb2827b5435b2017b54cab394395a"
    ],
-   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)"
+   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
+   "fullFaq": true,
+   "home": "floor",
+   "sizesText": "2 BHK floors of about 1,150 to 1,285 sq ft and 3 BHK floors of about 1,484 to 1,800 sq ft, as advertised."
   },
   "conscient-elevate-reserve": {
    "name": "Conscient Elevate Reserve",
@@ -707,8 +710,8 @@
    "name": "Birla Navya",
    "sector": "63A",
    "developer": "Birla Estates",
-   "stage": "possession",
-   "stageResearched": "possession",
+   "stage": "ready",
+   "stageResearched": "ready",
    "possession": "Earlier pockets delivered from 2024",
    "bhk": [
     "2 BHK",
@@ -719,14 +722,18 @@
    "size": "About 47 acres across several pockets",
    "rera": null,
    "photos": [],
-   "brochure": null,
+   "brochure": "Birla-Navya-Family-and-Flats.pdf",
    "amenities": null,
    "aboutExtra": "Each building has a basement, stilt parking, four floors and a terrace, per Birla Estates. Pockets include Amoda, Drisha, Anaika and Avik.",
    "factSources": [
     "https://www.birlaestates.com/birla-navya-gurugram",
     "https://squareyards.com/gurgaon-residential-property/birla-navya/30384/project"
    ],
-   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)"
+   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
+   "fullFaq": true,
+   "home": "floor",
+   "phased": true,
+   "sizesText": "As advertised: 3 BHK floors mostly about 1,600 to 2,050 sq ft and 4 BHK floors about 2,400 to 3,000 sq ft. Sizes differ by pocket, so we send the plan of the exact floor."
   },
   "birla-navya-avik": {
    "name": "Birla Navya Avik",
@@ -907,9 +914,9 @@
    "name": "M3M Heights",
    "sector": "65",
    "developer": "M3M",
-   "stage": "possession",
-   "stageResearched": "possession",
-   "possession": "From mid 2024",
+   "stage": "ready",
+   "stageResearched": "ready",
+   "possession": "Handed over from mid 2024",
    "bhk": [
     "2 BHK",
     "3 BHK"
@@ -917,15 +924,80 @@
    "kind": "apartments",
    "size": "About 14.4 acres, about 800 homes",
    "rera": "GGM/688/420/2023/32",
-   "photos": [],
-   "brochure": null,
-   "amenities": null,
-   "aboutExtra": "Typical sizes (as listed): 2 BHK about 1,260 to 1,450 sq ft, 3 BHK about 2,000 to 2,040 sq ft.",
+   "photos": [
+    [
+     "ff-hts-ov-01.jpg",
+     "M3M Heights towers above Sector 65"
+    ],
+    [
+     "ff-hts-ov-02.jpg",
+     "Double-height entrance lobby"
+    ],
+    [
+     "ff-hts-ov-03.jpg",
+     "Club lounge with seating and a bar counter"
+    ],
+    [
+     "ff-hts-ov-04.jpg",
+     "Tower with the Heights sign at dusk"
+    ],
+    [
+     "ff-hts-ov-05.jpg",
+     "Gym with free weights and large windows"
+    ],
+    [
+     "ff-hts-ov-06.jpg",
+     "Gym with treadmills and machines"
+    ],
+    [
+     "ff-hts-ov-07.jpg",
+     "Indoor squash court"
+    ],
+    [
+     "ff-hts-ov-08.jpg",
+     "Green lawn, play area and open view from a tower"
+    ],
+    [
+     "ff-hts-ov-09.jpg",
+     "Club lounge, second view"
+    ],
+    [
+     "ff-hts-ov-10.jpg",
+     "Balcony over the podium garden"
+    ]
+   ],
+   "brochure": "M3M-Heights-Family-and-Flats.pdf",
+   "amenities": [
+    [
+     "fa-couch",
+     "Lobby and lounge",
+     "A double-height lobby and a club lounge."
+    ],
+    [
+     "fa-dumbbell",
+     "Gym",
+     "Treadmills, machines and free weights."
+    ],
+    [
+     "fa-table-tennis-paddle-ball",
+     "Squash court",
+     "An indoor court inside the club."
+    ],
+    [
+     "fa-seedling",
+     "Lawn and play area",
+     "Green lawn and children's play area by the towers."
+    ]
+   ],
+   "aboutExtra": "Flat sizes run from about 1,261 sq ft (2 BHK) to about 2,054 sq ft (3 BHK).",
    "factSources": [
     "https://www.jllhomes.co.in/apartments-new/gurgaon/m3m-heights",
     "https://www.squareyards.com/gurgaon-residential-property/m3m-heights/8920/project"
    ],
-   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)"
+   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
+   "fullFaq": true,
+   "photosApproved": true,
+   "sizesText": "2 BHK about 1,261 to 1,516 sq ft and 3 BHK about 1,828 to 2,054 sq ft (super area, as advertised)."
   },
   "m3m-latitude": {
    "name": "M3M Latitude",
@@ -971,8 +1043,8 @@
    "name": "Trump Towers",
    "sector": "65",
    "developer": "Tribeca and M3M",
-   "stage": "possession",
-   "stageResearched": "possession",
+   "stage": "ready",
+   "stageResearched": "ready",
    "possession": "Handed over from 2025",
    "bhk": [
     "3 BHK",
@@ -982,14 +1054,16 @@
    "size": "2 towers, 47 floors",
    "rera": null,
    "photos": [],
-   "brochure": null,
+   "brochure": "Trump-Towers-Family-and-Flats.pdf",
    "amenities": null,
    "aboutExtra": "Homes are about 3,525 sq ft (3 BHK) and about 4,550 to 6,050 sq ft (4 BHK), as listed.",
    "factSources": [
     "https://www.squareyards.com/gurgaon-residential-property/m3m-trump-tower/9666/project",
     "https://www.jllhomes.co.in/apartments-new/gurgaon/trump-tower"
    ],
-   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)"
+   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
+   "fullFaq": true,
+   "sizesText": "3 BHK about 3,525 sq ft; 4 BHK about 4,550 or 6,050 sq ft, as listed."
   },
   "emaar-mgf-marbella": {
    "home": "villa",
@@ -1995,9 +2069,9 @@
    "sector": "37D",
    "developer": "Signature Global",
    "road": "Dwarka Expressway",
-   "stage": "possession",
-   "stageResearched": "possession",
-   "possession": "In phases, from 2024",
+   "stage": "ready",
+   "stageResearched": "ready",
+   "possession": "First phases handed over from 2024",
    "bhk": [
     "2 BHK",
     "3 BHK"
@@ -2006,7 +2080,7 @@
    "size": "Low-rise floors (stilt + 4)",
    "rera": null,
    "photos": [],
-   "brochure": null,
+   "brochure": "Signature-Global-City-Family-and-Flats.pdf",
    "amenities": null,
    "aboutExtra": "It has been built in phases: some are handed over and the rest follow, so we confirm the status of each block before a visit. The developer uses the same name in other sectors too; this page is for Sector 37D.",
    "nearby": true,
@@ -2015,7 +2089,11 @@
     "https://www.99acres.com/signature-global-city-sector-37d-gurgaon-npxid-r378934",
     "https://www.squareyards.com/gurgaon-residential-property/signature-global-city/108011/project"
    ],
-   "factsChecked": "2026-12-24 (at least two public sources agree; conflicting figures left out)"
+   "factsChecked": "2026-12-24 (at least two public sources agree; conflicting figures left out)",
+   "fullFaq": true,
+   "home": "floor",
+   "phased": true,
+   "sizesText": "As listed for the first phase: 2 BHK about 990 sq ft, 3 BHK about 1,250 to 1,440 sq ft. Later phases have slightly different sizes."
   }
  }
 }

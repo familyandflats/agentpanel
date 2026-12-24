@@ -278,7 +278,7 @@ def texts(P):
         facts.append(["RERA no.", P.get('rera') or "Ask us: we check it on HARERA"])
     faqs = []
     if st == 'ready':
-        faqs.append([f"Is {name} ready to move?", f"Yes. {name} is a completed project in Sector {sec}, Gurugram, so homes here are resales and rentals with no construction wait. Family&Flats confirms each home with the owner before you visit."])
+        faqs.append([f"Is {name} ready to move?", f"Yes. Homes in the finished phases of {name}, Sector {sec}, Gurugram, are ready to move into, as resales and rentals. Some later phases may still be under construction, so Family&Flats confirms the stage of each home before you visit." if P.get('phased') else f"Yes. {name} is a completed project in Sector {sec}, Gurugram, so homes here are resales and rentals with no construction wait. Family&Flats confirms each home with the owner before you visit."])
     elif st == 'possession':
         faqs.append([f"Has possession started in {name}?", f"Yes. Possession started ({P['possession']}). Homes are brand new: some are sold or rented by first owners, and the developer may still have units. We confirm which before a visit."])
     elif uc:
