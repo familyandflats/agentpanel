@@ -296,12 +296,12 @@ def texts(P):
     return lead, about, facts, faqs
 
 
-def near_block(name, near):
+def near_block(name, near, title='Nearby on Golf Course Extension Road'):
     """'Nearby' cards: every society page, and The Corridors and Victory Valley from 24 Dec 2026 (Arun: "Victory Valley
     should also show nearby projects like uptown")."""
     return (f'''  <section class="section pjb-near" id="nearby" aria-labelledby="nearby-title">
     <div class="wrap">
-      <h2 id="nearby-title">Nearby on Golf Course Extension Road</h2>
+      <h2 id="nearby-title">{E(title)}</h2>
       <p>Communities buyers often compare with {E(name)}.</p>
       <div class="pjb-near-grid">{''.join(f'<a href="{E(u)}">' + (f'<img src="{E(img)}" alt="" width="72" height="72" loading="lazy">' if img else f'<span class="pjb-mono" aria-hidden="true">{E("".join(w[0] for w in n.split()[:2]).upper())}</span>') + f'<span><b>{E(n)}</b><small>Sector {E(sec)} · {E(meta)}</small></span></a>' for sec, u, n, meta, img in near)}</div>
       <p class="pjb-also"><a href="/locations/golf-course-extension-road-gurugram/">All projects on Golf Course Extension Road</a></p>
@@ -334,17 +334,19 @@ def price_faqs(slug, P):
     """24 Dec 2026 (Arun: "either combine them give best questions"): the price, rent and size questions Victory Valley
     has, for every society in the photo design whose page carries a price table. Figures are read from that table."""
     f = os.path.join(ROOT, 'projects', slug, 'index.html')
-    m = re.search(r'<!-- ff-prices:start.*?<!-- ff-prices:end -->', open(f, encoding='utf-8').read(), re.S) if P.get('fullFaq') and os.path.exists(f) else None
-    if not m:
+    if not P.get('fullFaq'):
         return []
-    sec, name = m.group(0), P['name']
-    strip = lambda x: html.unescape(re.sub(r'<[^>]+>', '', x)).replace('/month', '').strip()
-    tab = lambda h: [[strip(c) for c in re.findall(r'<td[^>]*>(.*?)</td>', r, re.S)] for r in re.findall(r'<tr>(<td.*?)</tr>', (re.search(h + r'</h3>.*?</table>', sec, re.S) or [''])[0], re.S)]
-    when = re.search(r'read between (.+?)\. ', sec).group(1)
-    rent, sale = tab('Monthly rent'), tab('Asking price to buy')
+    m = re.search(r'<!-- ff-prices:start.*?<!-- ff-prices:end -->', open(f, encoding='utf-8').read(), re.S) if os.path.exists(f) else None
+    name, rent, sale, when = P['name'], [], [], ''
+    if m:
+        sec = m.group(0)
+        strip = lambda x: html.unescape(re.sub(r'<[^>]+>', '', x)).replace('/month', '').strip()
+        tab = lambda h: [[strip(c) for c in re.findall(r'<td[^>]*>(.*?)</td>', r, re.S)] for r in re.findall(r'<tr>(<td.*?)</tr>', (re.search(h + r'</h3>.*?</table>', sec, re.S) or [''])[0], re.S)]
+        when = re.search(r'read between (.+?)\. ', sec).group(1)
+        rent, sale = tab('Monthly rent'), tab('Asking price to buy')
     out = []
     if sale:
-        out.append([f"What is the price of flats in {name}?", '; '.join(f'{r[0]} typically about {r[1]}, most ads {r[2]}' for r in sale) + f". That is about {sale[0][3]} to {sale[-1][3]} per sq ft. These are asking prices from broker ads read between {when}; the final price depends on floor, view, condition and negotiation."])
+        out.append([f"What is the price of flats in {name}?", '; '.join(f'{r[0]} typically about {r[1]}, most ads {r[2]}' for r in sale) + (f". That is about {sale[0][3]} to {sale[-1][3]} per sq ft" if len(sale) > 1 and sale[0][3] != sale[-1][3] else f". That is about {sale[0][3]} per sq ft") + f". These are asking prices from broker ads read between {when}; the final price depends on floor, view, condition and negotiation."])
     if rent:
         out.append([f"What is the rent for a flat in {name}?", '; '.join(f'{r[0]} typically about {r[1]} a month, most ads {r[2]}' for r in rent) + ". Furnishing, floor and view change the rent. Ask us and we confirm the current figure with the owner."])
     if P.get('sizesText'):
@@ -417,7 +419,7 @@ def page(slug, P, road):
     near = nearby(slug, sector, road) if on_gce or P.get('nearby') else []
     crumb_mid = (f'<a href="/locations/golf-course-extension-road-gurugram/">Golf Course Extension Road</a><span aria-hidden="true">/</span><a href="/locations/golf-course-extension-road-gurugram/#sector-{sector.lower()}">Sector {E(sector)}</a>'
                  if on_gce else '<a href="/projects/">Projects</a>')
-    near_html = near_block(name, near)
+    near_html = near_block(name, near, P.get('nearbyTitle') or 'Nearby on Golf Course Extension Road')
     gallery = [{'src': p['src'], 'w': p['w'], 'h': p['h'], 'alt': p['alt']} for p in photos]
     og = SITE + (big['src'] if big else '/assets/main-logo.png')  # no approved photos: our logo, never another project's photo
     wa_text = f'Hi Family&Flats, I am looking for a flat in {name}, Sector {sector}.'

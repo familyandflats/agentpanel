@@ -98,7 +98,9 @@
      "Sector 58, on Golf Course Extension Road."
     ]
    ],
-   "aboutExtra": "Homes come in simplex and duplex formats; 3 and 4 BHK have a servant room."
+   "aboutExtra": "Homes come in simplex and duplex formats; 3 and 4 BHK have a servant room.",
+   "fullFaq": true,
+   "sizesText": "As advertised: 2 BHK about 1,300 to 1,640 sq ft, 3 BHK about 2,160 to 2,440 sq ft and 4 BHK about 2,860 to 3,100 sq ft. Homes come in simplex and duplex formats."
   },
   "conscient-hines-elevate": {
    "name": "Conscient Hines Elevate",
@@ -144,11 +146,13 @@
      "Clubhouse waterfall pool (developer image)"
     ]
    ],
-   "brochure": null,
+   "brochure": "Conscient-Hines-Elevate-Family-and-Flats.pdf",
    "amenities": null,
    "aboutExtra": "A joint development of Conscient Infrastructure and Hines.",
    "inventory": "ads",
-   "desc": "Conscient Hines Elevate, Sector 59 Gurgaon: rents about ₹1.3 L (3 BHK) to ₹1.8 L (4 BHK) a month, asking ₹5.85–9.1 Cr, from 235 ads."
+   "desc": "Conscient Hines Elevate, Sector 59 Gurgaon: rents about ₹1.3 L (3 BHK) to ₹1.8 L (4 BHK) a month, asking ₹5.85–9.1 Cr, from 235 ads.",
+   "fullFaq": true,
+   "sizesText": "As advertised: 3 BHK about 2,095, 2,295 and 2,595 sq ft, and 4 BHK about 3,395 to 3,690 sq ft."
   },
   "mahindra-luminare": {
    "name": "Mahindra Luminare",
@@ -210,7 +214,7 @@
      "Bedroom"
     ]
    ],
-   "brochure": null,
+   "brochure": "Mahindra-Luminare-Family-and-Flats.pdf",
    "amenities": [
     [
      "fa-water-ladder",
@@ -233,7 +237,9 @@
      "Sector 59, on Golf Course Extension Road."
     ]
    ],
-   "aboutExtra": ""
+   "aboutExtra": "",
+   "fullFaq": true,
+   "sizesText": "As advertised: 3 BHK about 2,985 to 3,100 sq ft and 4 BHK about 3,625 sq ft."
   },
   "paras-floret": {
    "name": "Paras Floret",
@@ -270,14 +276,16 @@
    "size": "About 12 acres, 9 towers, about 340 homes",
    "rera": null,
    "photos": [],
-   "brochure": null,
+   "brochure": "TATA-Raisina-Residency-Family-and-Flats.pdf",
    "amenities": null,
    "aboutExtra": "Most homes are large 3 and 4 BHK apartments of about 2,900 to 3,400 sq ft (as listed), with some bigger units.",
    "factSources": [
     "https://housing.com/in/buy/projects/page/39215-raisina-residency-by-tata-housing-in-sector-59",
     "https://www.squareyards.com/gurgaon-residential-property/tata-raheja-raisina-residency/80/project"
    ],
-   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)"
+   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
+   "fullFaq": true,
+   "sizesText": "Most homes are large 3 and 4 BHK flats of about 2,900 to 3,400 sq ft, as listed, with some bigger units."
   },
   "ireo-skyon": {
    "name": "IREO Skyon",
@@ -358,7 +366,7 @@
      "Gardens and clubhouse below a tower"
     ]
    ],
-   "brochure": null,
+   "brochure": "IREO-Skyon-Family-and-Flats.pdf",
    "amenities": null,
    "aboutExtra": "Towers range from mid-rise to one 40-floor tower. Flat sizes run from about 1,365 sq ft (2 BHK) and 2,045 to 2,400 sq ft (3 BHK) to about 2,770 sq ft (4 BHK) and larger penthouses, as listed.",
    "inventory": "ads",
@@ -367,7 +375,9 @@
     "https://housing.com/in/buy/projects/page/1644-ireo-skyon-by-ireo-in-sector-60",
     "https://www.jllhomes.co.in/apartments-new/gurgaon/ireo-skyon"
    ],
-   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)"
+   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
+   "fullFaq": true,
+   "sizesText": "As listed: 2 BHK from about 1,365 sq ft, 3 BHK about 2,045 to 2,400 sq ft, 4 BHK about 2,770 sq ft, and larger penthouses."
   },
   "pioneer-park": {
    "name": "Pioneer Park",
@@ -377,22 +387,24 @@
    "stageResearched": "ready",
    "possession": "Completed (handed over from about 2015)",
    "bhk": [
+    "2 BHK",
     "3 BHK",
-    "4 BHK",
-    "5 BHK"
+    "4 BHK"
    ],
    "kind": "apartments",
    "size": "14 towers of 32 floors, about 900 homes",
    "rera": null,
    "photos": [],
-   "brochure": null,
+   "brochure": "Pioneer-Park-Family-and-Flats.pdf",
    "amenities": null,
    "aboutExtra": "Typical sizes (as listed): 2 BHK about 1,200 to 1,400 sq ft, 3 BHK about 1,580 to 2,250 sq ft, 4 BHK about 2,450 to 2,550 sq ft.",
    "factSources": [
     "https://housing.com/in/buy/projects/page/6513-pioneer-park-by-pioneer-urban-in-sector-61",
     "https://www.jllhomes.co.in/apartments-new/gurgaon/pioneer-park"
    ],
-   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)"
+   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
+   "fullFaq": true,
+   "sizesText": "As listed: 2 BHK about 1,200 to 1,400 sq ft, 3 BHK about 1,650 to 2,440 sq ft and 4 BHK about 2,450 to 2,690 sq ft."
   },
   "puri-the-aravallis": {
    "name": "Puri The Aravallis",
@@ -480,14 +492,16 @@
      "Fountain lawn and towers"
     ]
    ],
-   "brochure": null,
+   "brochure": "Conscient-Heritage-One-Family-and-Flats.pdf",
    "amenities": null,
    "aboutExtra": "Typical sizes (as listed): 3 BHK about 1,890 to 2,000 sq ft, 4 BHK about 2,390 to 2,530 sq ft.",
    "factSources": [
     "https://housing.com/in/buy/projects/page/35810-heritage-one-by-conscient-infrastructure-in-sector-62",
     "https://www.jllhomes.co.in/apartments-new/gurgaon/heritage-one"
    ],
-   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)"
+   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
+   "fullFaq": true,
+   "sizesText": "As listed: 3 BHK about 1,890 to 2,000 sq ft and 4 BHK about 2,390 to 2,630 sq ft."
   },
   "emaar-amaris": {
    "name": "Emaar Amaris",
@@ -525,26 +539,54 @@
    "rera": "GGM/337/69/2019/31",
    "photos": [
     [
-     "club-view.webp",
-     "Clubhouse (developer image)"
+     "ff-dig-ov-01.jpg",
+     "Swimming pool under the timber pergola"
     ],
     [
-     "banner.jpg",
-     "Entrance lobby (developer image)"
+     "ff-dig-ov-02.jpg",
+     "Emaar DigiHomes towers"
     ],
     [
-     "3bhk.jpeg",
-     "Inside a 3 BHK"
+     "ff-dig-ov-03.jpg",
+     "Pool deck and garden court from above"
+    ],
+    [
+     "ff-dig-ov-04.jpg",
+     "Private theatre room"
     ]
    ],
-   "brochure": null,
-   "amenities": null,
+   "brochure": "Emaar-DigiHomes-Family-and-Flats.pdf",
+   "amenities": [
+    [
+     "fa-water-ladder",
+     "Swimming pool",
+     "A long pool under a timber pergola, with a deck."
+    ],
+    [
+     "fa-film",
+     "Private theatre",
+     "A small cinema room with recliner seats."
+    ],
+    [
+     "fa-seedling",
+     "Garden court",
+     "Planted court with seating between the towers."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 62, on Golf Course Extension Road."
+    ]
+   ],
    "aboutExtra": "Homes have smart-home controls. Sizes run from about 1,510 sq ft (2 BHK) to about 2,590 sq ft (3 BHK and study), as listed.",
    "factSources": [
     "https://housing.com/in/buy/projects/page/198354-emaar-digi-homes-by-emaar-in-sector-62",
     "https://proptiger.com/gurgaon/sector-62/emaar-india-digi-homes-1940297"
    ],
-   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)"
+   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
+   "photosApproved": true,
+   "fullFaq": true,
+   "sizesText": "As listed: 2 BHK about 1,510 sq ft, and 3 BHK up to about 2,590 sq ft with a study."
   },
   "emaar-urban-oasis": {
    "name": "Emaar Urban Oasis",
@@ -581,14 +623,16 @@
    "size": "About 14 acres, about 270 homes",
    "rera": null,
    "photos": [],
-   "brochure": null,
+   "brochure": "Pioneer-Araya-Family-and-Flats.pdf",
    "amenities": null,
    "aboutExtra": "Very large homes: from about 3,500 sq ft for a 3 BHK up to about 9,600 to 10,000 sq ft for the biggest 5 BHK (as listed).",
    "factSources": [
     "https://housing.com/in/buy/projects/page/33093-pioneer-araya-by-pioneer-urban-in-sector-62",
     "https://www.jllhomes.co.in/apartments-new/gurgaon/pioneer-araya"
    ],
-   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)"
+   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
+   "fullFaq": true,
+   "sizesText": "Very large homes: about 3,500 sq ft for a 3 BHK, 4,280 to 4,980 sq ft for a 4 BHK, and from about 5,500 sq ft for a 5 BHK, as listed."
   },
   "pioneer-presidia": {
    "name": "Pioneer Presidia",
@@ -606,14 +650,16 @@
    "size": "About 11 acres, 5 towers",
    "rera": null,
    "photos": [],
-   "brochure": null,
+   "brochure": "Pioneer-Presidia-Family-and-Flats.pdf",
    "amenities": null,
    "aboutExtra": "Large homes: 3 BHK from about 2,280 sq ft, and 4 and 5 BHK units up to about 4,500 sq ft and more (as listed).",
    "factSources": [
     "https://housing.com/in/buy/projects/page/1280-pioneer-presidia-by-pioneer-urban-in-sector-62",
     "https://www.jllhomes.co.in/apartments-new/gurgaon/pioneer-presidia"
    ],
-   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)"
+   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
+   "fullFaq": true,
+   "sizesText": "Large homes: 3 BHK about 2,280 to 2,600 sq ft, and 4 and 5 BHK from about 3,890 to 4,950 sq ft and more, as listed."
   },
   "adani-samsara-ivana": {
    "name": "Adani Samsara Ivana",
@@ -792,18 +838,50 @@
    "rera": null,
    "photos": [
     [
-     "source-5.jpg",
-     "Golf greens and towers (developer image)"
+     "ff-mge-ov-01.jpg",
+     "Golf greens and lake between the towers"
+    ],
+    [
+     "ff-mge-ov-02.jpg",
+     "Golf course, pool and clubhouse from above"
+    ],
+    [
+     "ff-mge-ov-03.jpg",
+     "Towers around the golf greens"
     ]
    ],
-   "brochure": null,
-   "amenities": null,
+   "brochure": "M3M-Golf-Estate-Family-and-Flats.pdf",
+   "amenities": [
+    [
+     "fa-golf-ball-tee",
+     "Golf greens",
+     "Greens, bunkers and lakes inside the estate."
+    ],
+    [
+     "fa-water-ladder",
+     "Pool and clubhouse",
+     "Clubhouse with an outdoor pool."
+    ],
+    [
+     "fa-seedling",
+     "Landscaped paths",
+     "Walking paths and planting between the towers."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 65, on Golf Course Extension Road."
+    ]
+   ],
    "aboutExtra": "Flat sizes run from about 2,900 sq ft for a 3 BHK to about 5,900 sq ft for the largest 5 BHK (as listed).",
    "factSources": [
     "https://www.squareyards.com/gurgaon-residential-property/m3m-golf-estate/68/project",
     "https://www.jllhomes.co.in/apartments-new/gurgaon/m3m-golfestate"
    ],
-   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)"
+   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
+   "photosApproved": true,
+   "fullFaq": true,
+   "sizesText": "From about 2,900 sq ft for a 3 BHK to about 5,900 sq ft for the largest 5 BHK, as listed."
   },
   "m3m-heights": {
    "name": "M3M Heights",
@@ -845,18 +923,29 @@
    "rera": "56 of 2017",
    "photos": [
     [
-     "source-5.jpg",
-     "Latitude tower (developer image)"
+     "ff-lat-ov-01.jpg",
+     "M3M Latitude tower"
+    ],
+    [
+     "ff-lat-ov-02.jpg",
+     "Entrance gate and planting"
+    ],
+    [
+     "ff-lat-ov-03.jpg",
+     "View over Sector 65 and 66 from the tower"
     ]
    ],
-   "brochure": null,
+   "brochure": "M3M-Latitude-Family-and-Flats.pdf",
    "amenities": null,
    "aboutExtra": "Typical sizes (as listed): 3 BHK about 2,380 to 2,430 sq ft, 4 BHK about 2,875 to 2,955 sq ft.",
    "factSources": [
     "https://housing.com/in/buy/projects/page/38684-m3m-latitude-by-m3m-india-pvt-ltd-in-sector-65",
     "https://www.jllhomes.co.in/apartments-new/gurgaon/m3m-lattitude"
    ],
-   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)"
+   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
+   "photosApproved": true,
+   "fullFaq": true,
+   "sizesText": "As listed: 3 BHK about 2,380 to 2,500 sq ft and 4 BHK about 2,875 to 3,000 sq ft."
   },
   "trump-towers": {
    "name": "Trump Towers",
@@ -898,18 +987,45 @@
    "rera": "307 of 2017",
    "photos": [
     [
-     "source-4.jpg",
-     "Marbella villas (developer image)"
+     "ff-mar-ov-01.jpg",
+     "Central lawn at Emaar Marbella"
+    ],
+    [
+     "ff-mar-ov-02.jpg",
+     "Villas along a tree-lined street"
+    ],
+    [
+     "ff-mar-ov-03.jpg",
+     "Covered walkway beside a villa"
     ]
    ],
-   "brochure": null,
-   "amenities": null,
+   "brochure": "Emaar-MGF-Marbella-Family-and-Flats.pdf",
+   "amenities": [
+    [
+     "fa-seedling",
+     "Central lawn",
+     "A large lawn with trees and a walking path."
+    ],
+    [
+     "fa-house",
+     "Villa streets",
+     "Tree-lined streets with low-rise villas."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 66, on Golf Course Extension Road."
+    ]
+   ],
    "aboutExtra": "Villas are large: about 5,600 sq ft (4 BHK) and about 8,100 sq ft (5 BHK), as listed. A new phase, Marbella Terraces, launched in 2026.",
    "factSources": [
     "https://housing.com/in/buy/projects/page/33411-emaar-marbella-by-emaar-in-sector-66",
     "https://www.jllhomes.co.in/villas-new/gurgaon/emaar-mgf-marbella"
    ],
-   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)"
+   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
+   "photosApproved": true,
+   "fullFaq": true,
+   "sizesText": "Villas are large: about 5,600 sq ft for a 4 BHK and about 8,100 sq ft for a 5 BHK, as listed. Plots differ in size."
   },
   "emaar-mgf-palm-terraces-select": {
    "name": "Emaar MGF Palm Terraces Select",
@@ -926,14 +1042,16 @@
    "size": null,
    "rera": "19 of 2018",
    "photos": [],
-   "brochure": null,
+   "brochure": "Emaar-MGF-Palm-Terraces-Select-Family-and-Flats.pdf",
    "amenities": null,
    "aboutExtra": "Low-rise homes: 4 BHK of about 2,410 sq ft and 5 BHK penthouses of about 3,670 sq ft (as listed).",
    "factSources": [
     "https://housing.com/in/buy/projects/page/33280-emaar-palm-terraces-by-emaar-in-sector-66",
     "https://squareyards.com/gurgaon-residential-property/emaar-palm-terraces-select/58/project"
    ],
-   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)"
+   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
+   "fullFaq": true,
+   "sizesText": "As listed: 4 BHK about 2,410 sq ft and 5 BHK penthouses about 3,670 sq ft."
   },
   "emaar-mgf-the-palm-drive": {
    "name": "Emaar MGF The Palm Drive",
@@ -969,14 +1087,16 @@
      "Towers and clubhouse (developer image)"
     ]
    ],
-   "brochure": null,
+   "brochure": "Emaar-MGF-The-Palm-Drive-Family-and-Flats.pdf",
    "amenities": null,
    "aboutExtra": "2 BHK homes are about 1,125 to 1,200 sq ft; 3 and 4 BHK homes are larger, up to about 3,750 sq ft and more (as listed). The township also includes low-rise terrace homes, studios and villas.",
    "factSources": [
     "https://housing.com/in/buy/projects/page/33425-the-palm-drive-by-emaar-in-sector-66",
     "https://housing.com/news/emaar-mgf-palm-drive-sector-66-gurgaon-overview"
    ],
-   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)"
+   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
+   "fullFaq": true,
+   "sizesText": "As listed: 2 BHK about 1,125 to 1,200 sq ft, 3 BHK about 1,900 to 2,000 sq ft, and larger 4 BHK homes. The township also has terrace homes, studios and villas."
   },
   "ireo-uptown": {
    "name": "IREO Uptown",
@@ -1082,14 +1202,16 @@
    "size": "About 13.3 acres, towers up to 21 floors",
    "rera": null,
    "photos": [],
-   "brochure": null,
+   "brochure": "M3M-Merlin-Family-and-Flats.pdf",
    "amenities": null,
    "aboutExtra": "Typical sizes (as listed): 3 BHK about 1,850 to 2,730 sq ft, 4 BHK about 3,100 to 3,870 sq ft.",
    "factSources": [
     "https://housing.com/in/buy/projects/page/10392-m3m-merlin-by-m3m-india-pvt-ltd-in-sector-67",
     "https://www.jllhomes.co.in/apartments-new/gurgaon/m3m-merlin"
    ],
-   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)"
+   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
+   "fullFaq": true,
+   "sizesText": "As listed: 3 BHK about 1,850 to 2,730 sq ft and 4 BHK about 3,100 to 3,870 sq ft."
   },
   "anant-raj-estate": {
    "name": "Anant Raj Estate",
@@ -1109,7 +1231,7 @@
    "size": null,
    "rera": null,
    "photos": [],
-   "brochure": null,
+   "brochure": "Anant-Raj-Estate-Family-and-Flats.pdf",
    "amenities": null,
    "inventory": "are",
    "title": "Anant Raj Estate Sector 63A Gurgaon | Floors, Villas & Plots",
@@ -1123,7 +1245,9 @@
     "https://www.squareyards.com/gurgaon-residential-property/anant-raj-estate-the-villas/79/project",
     "https://www.jllhomes.co.in/villas-new/gurgaon/anant-raj-estates-villas"
    ],
-   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)"
+   "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
+   "fullFaq": true,
+   "sizesText": "Villas are about 4,500 to 7,500 sq ft, as listed. Plots and builder floors differ in size, so we share the exact details for each one."
   },
   "dlf-princeton-estate": {
    "name": "DLF Princeton Estate",
@@ -1144,7 +1268,12 @@
    "rera": null,
    "photosApproved": false,
    "photos": [],
-   "inventory": "ads"
+   "inventory": "ads",
+   "fullFaq": true,
+   "sizesText": "Flats run from about 964 to 1,562 sq ft, as listed.",
+   "brochure": "DLF-Princeton-Estate-Family-and-Flats.pdf",
+   "nearby": true,
+   "nearbyTitle": "Also compare on Golf Course Extension Road"
   },
   "smart-world-sky-arc": {
    "name": "SmartWorld Sky Arc",
@@ -1181,15 +1310,17 @@
    "size": "About 3 acres, 1 tower of 20 floors, 80 apartments (4 per floor)",
    "rera": "18 of 2019",
    "photos": [],
-   "brochure": null,
+   "brochure": "Tulip-Leaf-Family-and-Flats.pdf",
    "amenities": null,
    "aboutExtra": "A single 20-floor tower of 80 three-bedroom apartments (about 1,812 and 1,929 sq. ft.) on the 60-metre road in Sector 69, near Tulip Chowk. Haryana RERA registration 18 of 2019.",
    "desc": "Tulip Leaf, Sector 69, Golf Course Extension Road, Gurgaon: 3 BHK flats in one 20-floor tower by Tulip Infratech, near Tulip Chowk. Rent and resale.",
-   "photoNote": "Photos after our next visit"
+   "photoNote": "Photos after our next visit",
+   "fullFaq": true,
+   "sizesText": "Three-bedroom flats of about 1,812 and 1,929 sq ft."
   },
   "m3m-polo-suites": {
    "photos": [],
-   "brochure": null,
+   "brochure": "M3M-Polo-Suites-Family-and-Flats.pdf",
    "amenities": null,
    "noindex": true,
    "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
@@ -1210,11 +1341,13 @@
     "https://www.squareyards.com/gurgaon-residential-property/m3m-polo-suites/81/project",
     "https://www.realestateindia.com/projects/m3m-polo-suites-by-m3m-india-ltd-in-golf-course-road-gurgaon/"
    ],
-   "stageResearched": "ready"
+   "stageResearched": "ready",
+   "fullFaq": true,
+   "sizesText": "As listed: 3 BHK about 3,980 to 4,010 sq ft and 4 BHK about 4,970 to 4,995 sq ft."
   },
   "m3m-skycity": {
    "photos": [],
-   "brochure": null,
+   "brochure": "M3M-Skycity-Family-and-Flats.pdf",
    "amenities": null,
    "noindex": true,
    "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
@@ -1235,11 +1368,13 @@
     "https://housing.com/in/buy/projects/page/134216-m3m-skycity-by-m3m-india-pvt-ltd-in-sector-65",
     "https://www.squareyards.com/gurgaon-residential-property/m3m-sky-city/10917/project"
    ],
-   "stageResearched": "ready"
+   "stageResearched": "ready",
+   "fullFaq": true,
+   "sizesText": "As listed: 2 BHK about 1,260 to 1,360 sq ft and 3 BHK about 1,830 to 2,050 sq ft."
   },
   "emaar-emerald-estate": {
    "photos": [],
-   "brochure": null,
+   "brochure": "Emaar-Emerald-Estate-Family-and-Flats.pdf",
    "amenities": null,
    "noindex": true,
    "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
@@ -1260,11 +1395,13 @@
     "https://www.housing.com/in/buy/projects/page/33328-emaar-emerald-estate-by-emaar-in-sector-65",
     "https://www.jllhomes.co.in/apartments-new/gurgaon/emaar-mgf-emerald-estate"
    ],
-   "stageResearched": "ready"
+   "stageResearched": "ready",
+   "fullFaq": true,
+   "sizesText": "As listed: 2 BHK about 1,020 sq ft and 3 BHK about 1,280 to 1,395 sq ft."
   },
   "emaar-emerald-floors": {
    "photos": [],
-   "brochure": null,
+   "brochure": "Emaar-Emerald-Floors-Family-and-Flats.pdf",
    "amenities": null,
    "noindex": true,
    "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
@@ -1285,11 +1422,13 @@
     "https://housing.com/in/buy/projects/page/33291-emaar-emerald-floors-by-emaar-in-sector-65",
     "https://squareyards.com/gurgaon-residential-property/emaar-emerald-floors/82/project"
    ],
-   "stageResearched": "ready"
+   "stageResearched": "ready",
+   "fullFaq": true,
+   "sizesText": "Sizes differ by phase (Premier, Select and Classic), so we share the exact plan for the home you like."
   },
   "emaar-garden-terraces": {
    "photos": [],
-   "brochure": null,
+   "brochure": "Emaar-Garden-Terraces-Family-and-Flats.pdf",
    "amenities": null,
    "noindex": true,
    "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
@@ -1310,11 +1449,13 @@
     "https://www.squareyards.com/gurgaon-residential-property/emaar-mgf-garden-terraces/20895/project",
     "https://brokersaathi.com/property/emaar-mgf-garden-terraces--sector-66-gurugram-228"
    ],
-   "stageResearched": "ready"
+   "stageResearched": "ready",
+   "fullFaq": true,
+   "sizesText": "Sources differ on sizes, so we share the exact plan for the home you like."
   },
   "bptp-park-prime": {
    "photos": [],
-   "brochure": null,
+   "brochure": "BPTP-Park-Prime-Family-and-Flats.pdf",
    "amenities": null,
    "noindex": true,
    "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
@@ -1335,11 +1476,13 @@
     "https://www.squareyards.com/gurgaon-residential-property/bptp-park-prime/88/project",
     "https://www.nobroker.in/bptp-park-prime-sector-66_gurgaon-prjt-5ba00ebd714b5687a7dc8bee"
    ],
-   "stageResearched": "ready"
+   "stageResearched": "ready",
+   "fullFaq": true,
+   "sizesText": "Super area, as listed: 3 BHK about 1,360 to 1,440 sq ft and 4 BHK about 2,000 to 2,060 sq ft."
   },
   "bestech-park-view-spa-next": {
    "photos": [],
-   "brochure": null,
+   "brochure": "Bestech-Park-View-Spa-Next-Family-and-Flats.pdf",
    "amenities": null,
    "noindex": true,
    "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
@@ -1360,11 +1503,13 @@
     "https://www.squareyards.com/gurgaon-residential-property/bestech-park-view-spa-next/53/project",
     "https://www.nobroker.in/bestech-park-view-spa-next-sector-67_gurgaon-prjt-5ba00ebd714b5687a7dc8dc4"
    ],
-   "stageResearched": "ready"
+   "stageResearched": "ready",
+   "fullFaq": true,
+   "sizesText": "As listed: 3 BHK about 1,790 to 1,990 sq ft and 4 BHK about 2,350 to 2,690 sq ft."
   },
   "dhoot-time-residency": {
    "photos": [],
-   "brochure": null,
+   "brochure": "Dhoot-Time-Residency-Family-and-Flats.pdf",
    "amenities": null,
    "noindex": true,
    "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
@@ -1385,7 +1530,9 @@
     "https://www.squareyards.com/gurgaon-residential-property/dhoot-time-residency/60/project",
     "https://www.360realtors.com/dhoot-time-residency-sector-63-gurgaon-uid-603"
    ],
-   "stageResearched": "ready"
+   "stageResearched": "ready",
+   "fullFaq": true,
+   "sizesText": "As listed: 3 BHK about 1,500 to 1,720 sq ft and 4 BHK about 2,290 to 2,300 sq ft."
   },
   "adani-samsara-avasa": {
    "photos": [],

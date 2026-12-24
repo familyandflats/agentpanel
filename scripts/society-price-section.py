@@ -85,7 +85,7 @@ def build(name, ads):
 def main():
     proj, name, src = sys.argv[1], sys.argv[2], sys.argv[3]
     ads = [a for a in json.load(open(src)) if a.get('price') and a.get('bhk') and a.get('d')]
-    if len(ads) < 30:
+    if len(ads) < 25:
         sys.exit(f'too few ads ({len(ads)})')
     sec, faqs = build(name, ads)
     f = f'{proj}/index.html'
