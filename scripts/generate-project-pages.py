@@ -281,7 +281,7 @@ def texts(P):
     elif st == 'possession':
         faqs.append([f"Has possession started in {name}?", f"Yes. Possession started ({P['possession']}). Homes are brand new: some are sold or rented by first owners, and the developer may still have units. We confirm which before a visit."])
     elif uc:
-        faqs.append([f"When is possession of {name}?", f"Expected possession is {P['possession']}. Dates can move, so we share the latest from the developer and the RERA filing before you book."])
+        faqs.append([f"When is possession of {name}?", f"Expected possession: {P['possession']}. Dates can move, so we share the latest from the developer and the RERA filing before you book."])
         faqs.append([f"Can I buy a resale (transfer) in {name}?", "Yes. Some buyers sell their booking before possession. We check what they paid, what is still due to the developer and the transfer charges, so you compare it with a fresh booking."])
     else:
         faqs.append([f"What is the current status of {name}?", "Ask us: we confirm the current stage, possession and availability with the developer and owners before you visit."])
@@ -292,6 +292,8 @@ def texts(P):
     faqs.append(["Can I see photos or a video before visiting?", "Yes. For serious enquiries, Family&Flats shares current photos or a video of the actual home on WhatsApp, so you only visit the homes that fit."])
     if not uc:
         faqs.append([f"I own a {P.get('home', 'flat')} in {name}. Can you help me sell or rent it?", "Yes. Share the details privately and Family&Flats will suggest a realistic price, market it to verified buyers or tenants, and handle the enquiries."])
+    else:
+        faqs.append([f"I booked a {P.get('home', 'flat')} in {name}. Can you help me sell it?", "Yes. Share the size, what you have paid and what is still due. Family&Flats will suggest a realistic price, find a buyer and help with the transfer at the developer's office."])
     faqs.append(["Who do I deal with?", "Always Family&Flats. We confirm availability and details, arrange the visit and support you through negotiation and closing."])
     return lead, about, facts, faqs
 
@@ -345,16 +347,22 @@ def price_faqs(slug, P):
         when = (re.search(r'read between (.+?)\. ', sec) or ['', ''])[1]
         rent, sale = tab('Monthly rent'), tab('Asking price to buy')
     out = []
+    uc = P.get('stage') in ('under-construction', 'new-launch')
     if sale:
         out.append([f"What is the price of {P.get("home", "flat")}s in {name}?", '; '.join(f'{r[0]} typically about {r[1]}, most ads {r[2]}' for r in sale) + ("" if len(sale[0]) < 5 else f". That is about {sale[0][3]} to {sale[-1][3]} per sq ft" if len(sale) > 1 and sale[0][3] != sale[-1][3] else f". That is about {sale[0][3]} per sq ft") + f". These are asking prices from broker ads read between {when}; the final price depends on floor, view, condition and negotiation."])
     else:
-        out.append([f"What is the price of {P.get('home', 'flat')}s in {name}?", f"We do not have enough recent ads to publish a fair price for {name} yet, and we never guess. Tell us the size you want and we check today's asking price with the owner."])
-    if rent:
+        out.append([f"What is the price of {P.get('home', 'flat')}s in {name}?", f"We do not have enough recent ads to publish a fair price for {name} yet, and we never guess. Tell us the size you want and we check today's " + ("price with the developer, or with an owner reselling a booking." if uc else "asking price with the owner.")])
+    if uc:
+        out.append([f"What is the rent for a {P.get('home', 'flat')} in {name}?", f"There is no rent yet, because {name} is not ready. Homes can be rented out only after possession, expected: {P['possession']}. We share rents in ready societies nearby if you want to compare."])
+    elif rent:
         out.append([f"What is the rent for a {P.get("home", "flat")} in {name}?", '; '.join(f'{r[0]} typically about {r[1]} a month, most ads {r[2]}' for r in rent) + ". Furnishing, floor and view change the rent. Ask us and we confirm the current figure with the owner."])
     else:
         out.append([f"What is the rent for a {P.get('home', 'flat')} in {name}?", f"We do not have enough recent rental ads to publish a fair rent for {name} yet, and we never guess. Tell us the size you want and we check today's rent with the owner."])
     if P.get('sizesText'):
         out.append([f"What flat sizes are available in {name}?", P['sizesText']])
+    if uc:
+        out.append([f"What else should I budget for in {name}?", "GST on an under-construction home where it applies, stamp duty and registration, the developer's other charges (club, parking, maintenance deposit), the transfer charge if you buy an existing booking, and our service fee. We share the exact figures for the home you choose before you decide."])
+        return out
     out.append([f"What else should I budget for in {name}?", "To buy: stamp duty, registration, society transfer charges and our service fee. To rent: the security deposit, monthly maintenance if it is not included, and our service fee. We share the exact figures for the flat you choose before you decide."])
     return out
 
@@ -587,7 +595,7 @@ def page(slug, P, road):
         </dl>
       </div>
       <div class="vvx-amenities">
-        <h3>{'Amenities' if P['amenities'] else 'How Family&amp;Flats helps'}</h3>
+        <h3>{('What is planned' if uc else 'Amenities') if P['amenities'] else 'How Family&amp;Flats helps'}</h3>
         <ul>
           {''.join(f'<li><i class="fa-solid {E(i)}" aria-hidden="true"></i><div><b>{E(t)}</b><span>{E(d)}</span></div></li>' for i, t, d in (P['amenities'] or HELP))}
         </ul>

@@ -27,7 +27,9 @@ def css():
     return c.replace('</style>', '.ffpr .ask td{color:#4b5563}.ffpr .ask a{color:#13804A;font-weight:700}</style>')
 
 
-def table(kind, old, labels):
+def table(kind, old, labels, uc=False):
+    """uc (Arun 24 Dec 2026 11:54): under-construction and new-launch societies show the same two tables; nobody can rent
+    a flat that is not built, so every rent row says "After possession"."""
     title, heads = HEAD[kind]
     n = len(heads)
     real = {}
@@ -41,6 +43,9 @@ def table(kind, old, labels):
         if num(lab) != '99' and any(num(r) == num(lab) for r in real):
             continue
         mid = '<td>On request</td>' + ('<td>–</td>' if n == 5 else '')
+        if uc and kind == 'rent':
+            rows.setdefault(lab, f'<tr class="ask"><td>{E(lab)}</td><td>After possession</td><td>–</td><td class="sz">–</td></tr>')
+            continue
         rows.setdefault(lab, f'<tr class="ask"><td>{E(lab)}</td><td><a href="#enquire">Ask us</a></td>{mid}<td class="sz">–</td></tr>')
     order = sorted(rows, key=lambda x: (int(num(x)), x))
     th = ''.join(f'<th class="sz">{h}</th>' if i == n - 1 else f'<th>{h}</th>' for i, h in enumerate(heads))
@@ -56,24 +61,25 @@ def section(s, P):
     lab = lambda b: b if home == 'flat' or home in b.lower() or not b[0].isdigit() else f'{b} {home}'
     sale_l = [lab(b) for b in base]
     rent_l = [x for x in sale_l if x != 'Plot']
+    uc = P.get('stage') in ('under-construction', 'new-launch')
     note = re.search(r'<p class="ffpr-note">.*?</p>', old, re.S)
     if 'read between' in old:
         note, how = note.group(0), re.search(r'<p class="ffpr-how">.*?</p>', old, re.S).group(0)
     else:
         note = (f'<p class="ffpr-note">We do not have enough recent ads for {E(name)} to publish a fair figure yet. Tell us the size you want and '
-                'we check today’s asking rent or price with the owner.</p>')
+                + ('we check today’s price with the developer, or with an owner reselling a booking.</p>' if uc else 'we check today’s asking rent or price with the owner.</p>'))
         how = ('<p class="ffpr-how">We publish a figure only when enough recent ads support it, and we never guess. No flat number, tower, floor or '
                'broker is shown. We confirm the current figure with the owner before any visit.</p>')
     part = old.split('<h3>Asking price to buy</h3>')
     return ('<!-- ff-prices:start (scripts/society-price-section.py + society-price-fill.py; private ads, published as medians only) -->'
             f'<section class="ffpr" id="prices" aria-labelledby="ffpr-title">{css()}<div class="wrap"><h2 id="ffpr-title">Rent and prices in {E(name)}</h2>'
-            + note + table('rent', part[0], rent_l) + table('sale', part[1] if len(part) > 1 else '', sale_l) + how
+            + note + table('rent', part[0] if not uc else '', rent_l, uc) + table('sale', part[1] if len(part) > 1 else '', sale_l) + how
             + '</div></section><!-- ff-prices:end -->')
 
 
 def main():
     data = json.load(open(os.path.join(ROOT, 'scripts/project-pages.json'), encoding='utf-8'))['projects']
-    todo = {k: v for k, v in data.items() if v.get('stage') == 'ready'}
+    todo = {k: v for k, v in data.items() if v.get('stage') in ('ready', 'under-construction', 'new-launch') and v.get('fullFaq')}
     todo['ireo-victory-valley'] = {'name': 'IREO Victory Valley', 'bhk': ['2 BHK', '3 BHK', '4 BHK', '5 BHK']}
     changed = 0
     for slug, P in todo.items():

@@ -306,11 +306,12 @@ def price_answers(live):
     in the ready-to-move category without a live flat of ours (the whole category, Arun 24 Dec 11:02). Every figure is read from that table on the page."""
     done = 0
     allp = json.load(open(os.path.join(ROOT, 'scripts/project-pages.json'), encoding='utf-8'))['projects']
-    for slug in sorted({k for k, v in allp.items() if v.get('stage') == 'ready' and v.get('fullFaq')} - set(live)):
+    for slug in sorted({k for k, v in allp.items() if v.get('stage') in ('ready', 'under-construction', 'new-launch') and v.get('fullFaq')} - set(live)):
         f = os.path.join(ROOT, 'projects', slug, 'index.html')
         old = open(f, encoding='utf-8', newline='').read()
         t = old.replace('\r\n', '\n')
         P = allp[slug]
+        uc = P['stage'] != 'ready'
         m = re.search(r'<!-- ff-prices:start.*?<!-- ff-prices:end -->', t, re.S)
         sec = m.group(0) if m else ''
         strip = lambda x: html.unescape(re.sub(r'<[^>]+>', '', x)).replace('/month', '').strip()
@@ -334,11 +335,12 @@ def price_answers(live):
               + (dt % (f'What is the rent in {E(name)}?', E(f'{join(rent, " a month")}. These are asking rents from broker ads read between {when}.')) if rent else '')
               + (dt % (f'What is the price of a {P.get("home", "flat")} in {E(name)}?', E(f'{join(sale, "")}. These are asking prices; final figures depend on floor, view and negotiation.')) if sale else '')
               + (dt % (f'What are the flat sizes in {E(name)}?', E(P['sizesText'])) if P.get('sizesText') else '')
-              + ('' if rent or sale else dt % (f'What are the rent and price in {E(name)}?', 'We do not have enough recent ads to publish a fair figure here. <a href="#enquire">Tell us the size you want</a> and we check current asking figures with owners.'))
-              + dt % (f'Which flats does Family&amp;Flats have in {E(name)} right now?', f'None is listed on our website today. <a href="#enquire">Tell us your size and budget</a> and we check current homes with owners.')
+              + (dt % (f'When is possession of {E(P["name"])}?', E(f'Expected possession: {P["possession"]}. Dates can move, so we share the latest before you book.')) if uc else '')
+              + ('' if rent or sale else dt % (f'What is the price of a {P.get("home", "flat")} in {E(name)}?', 'We do not have enough recent ads to publish a fair figure here. <a href="#enquire">Tell us the size you want</a> and we check the current price with the developer or an owner reselling a booking.') if uc else dt % (f'What are the rent and price in {E(name)}?', 'We do not have enough recent ads to publish a fair figure here. <a href="#enquire">Tell us the size you want</a> and we check current asking figures with owners.'))
+              + dt % (f'Which flats does Family&amp;Flats have in {E(name)} right now?', f'None is listed on our website today. <a href="#enquire">Tell us your size and budget</a> and we check current homes with ' + ('the developer and with owners reselling a booking.' if uc else 'owners.'))
               + dt % (f'Where is {E(name)}?', E(f'{name} is in Sector {P["sector"]}, {rd}, Gurugram (Gurgaon).'))
               + dt % (f'Where can I see similar flats near {E(name)}?', f'See our verified <a href="/flats/rent/{key}/">flats for rent on {E(lrd)}</a> and <a href="/flats/sale/{key}/">flats for sale on {E(lrd)}</a>.')
-              + dt % (f'Who can help me rent or buy a flat in {E(name)}?', 'Family&amp;Flats, a Gurgaon real estate advisory working since 2012 and rated 5.0 on Google by 100+ clients. One advisor handles the shortlist, visits, negotiation and papers. Call or WhatsApp +91 93193 05800.')
+              + dt % (f'Who can help me {"buy" if uc else "rent or buy"} a flat in {E(name)}?', 'Family&amp;Flats, a Gurgaon real estate advisory working since 2012 and rated 5.0 on Google by 100+ clients. One advisor handles the shortlist, visits, negotiation and papers. Call or WhatsApp +91 93193 05800.')
               + f'</dl></div></section>{E2}\n')
         t = re.sub(re.escape(S1) + r'.*?' + re.escape(E1) + r'\n? *', '', t, flags=re.S)
         t = re.sub(re.escape(S2) + r'.*?' + re.escape(E2) + r'\n?', '', t, flags=re.S)

@@ -29,16 +29,25 @@ def rows(sec, title):
     return out
 
 
-def rent_strip(s, name, bhk=(), home='flat'):
+def rent_strip(s, name, bhk=(), home='flat', uc=False):
     """The same strip on every ready-to-move page (Arun 24 Dec 2026 11:36). Rents only from the page's own price table;
     a society without a rent table shows its flat sizes with "Ask for today's rent". Never a guessed figure."""
     m = re.search(r'<!-- ff-prices:start.*?<!-- ff-prices:end -->', s, re.S)
     sec = m.group(0) if m else ''
-    rent = rows(sec, 'Monthly rent')
+    rent = rows(sec, 'Monthly rent') if not uc else []
     w = re.search(r'What (\w+)s in ', sec)
     home = w.group(1) if w else home
     card = lambda b, big, small: (f'<li><a href="#enquire" data-lead-type="LEASE" data-lead-bhk="{E(b)}"><span>{E(b)}</span><b>{E(big)}</b>'
                                   f'<small>{E(small)}</small><em>Ask for this</em></a></li>')
+    if uc:   # Arun 24 Dec 2026 11:54: the same strip, with sale prices, because these homes cannot be rented yet
+        sale = {r[0]: r[2] for r in rows(sec, 'Asking price to buy')}
+        cards = ''.join(card(b, sale.get(b, 'Ask for today\u2019s price'), 'to buy, most ads' if b in sale else 'checked for you') for b in bhk)
+        cards = cards.replace('data-lead-type="LEASE"', 'data-lead-type="BUY"')
+        note = ('This project is not ready yet, so there is no rent until possession. We check the current price and payment plan before you book. '
+                + ('<a href="#prices">See all prices</a>' if sale else '<a href="#enquire">Ask for the current price</a>'))
+        return ('<!-- ff-rent-strip:start -->\n  <section class="ffl-rents" aria-labelledby="ffl-rents-h"><div class="ffl-wrap">'
+                f'<h2 id="ffl-rents-h">What {home}s in {E(name)} cost</h2><ul>{cards}</ul><p>{note}</p>'
+                '</div></section>\n<!-- ff-rent-strip:end -->\n')
     if rent:
         upto = re.search(r' and ((?:\d+ )?\w+ \d{4})\.', sec)
         cards = ''.join(card(b, r, 'a month') for b, _, r in rent)
@@ -98,7 +107,7 @@ def apply(slug, P):
         near_ = next(x for x in ('<!-- ff-nearby:start -->', '  <section class="section pjb-near" id="nearby"', '<section class="section" id="enquire">') if x in s)
         s = s.replace(near_, pm.group(0) + near_, 1)
     ready = P.get('stage') == 'ready'
-    s = s.replace(a, (rent_strip(s, name, P['bhk'] if ready else (), P.get('home', 'flat')) if ready or 'ff-prices:start' in s else '') + a)
+    s = s.replace(a, (rent_strip(s, name, P['bhk'] if ready or uc else (), P.get('home', 'flat'), uc) if ready or 'ff-prices:start' in s else '') + a)
     b = '<!-- ff-nearby:start -->' if '<!-- ff-nearby:start -->' in s else '  <section class="section pjb-near" id="nearby"' if 'id="nearby"' in s else '<section class="section" id="enquire">'
     assert s.count(b) == 1, slug
     s = s.replace(b, owner_block(name, uc, P['bhk'], 'home' if re.search('villa|plot|floor', P.get('kind') or '') else 'flat') + b)

@@ -278,9 +278,34 @@
    "size": "About 6.25 acres",
    "rera": "GGM/628/360/2022/103",
    "photos": [],
-   "brochure": null,
-   "amenities": null,
-   "aboutExtra": ""
+   "brochure": "Paras-Floret-Family-and-Flats.pdf",
+   "amenities": [
+    [
+     "fa-house",
+     "Low-rise floors",
+     "Four floors to a building, not a high-rise tower."
+    ],
+    [
+     "fa-building",
+     "2 and 3 BHK choices",
+     "Three sizes, from 1,121 to 1,750 sq ft."
+    ],
+    [
+     "fa-shield-halved",
+     "RERA registered",
+     "The number is in the facts beside this box, so you can check it on HARERA."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 59, on Golf Course Extension Road."
+    ]
+   ],
+   "aboutExtra": "",
+   "sizesText": "2 BHK floors of about 1,121 and 1,390 sq ft and 3 BHK floors of about 1,750 sq ft, as listed.",
+   "fullFaq": true,
+   "home": "floor",
+   "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out"
   },
   "tata-raisina-residency": {
    "name": "TATA Raisina Residency",
@@ -509,15 +534,40 @@
    "size": "About 10 acres; 2 towers of 42 floors, 324 homes, launched so far",
    "rera": "GGM/592/324/2022/67",
    "photos": [],
-   "brochure": null,
-   "amenities": null,
+   "brochure": "Puri-The-Aravallis-Family-and-Flats.pdf",
+   "amenities": [
+    [
+     "fa-champagne-glasses",
+     "Clubhouse",
+     "A clubhouse with leisure and wellness areas, as listed."
+    ],
+    [
+     "fa-dumbbell",
+     "Tennis and jogging",
+     "Tennis court, jogging track and yoga area, as listed."
+    ],
+    [
+     "fa-building",
+     "Two tall towers",
+     "2 towers of 42 floors launched so far."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 61, on Golf Course Extension Road."
+    ]
+   ],
    "aboutExtra": "",
    "factSources": [
     "https://reratracker.com/puri-the-aravallis-in-gurugram-by-puri-construction-private-limited-rtid3999",
     "https://www.squareyards.com/gurgaon-residential-property/puri-the-aravallis/164945/project",
     "https://www.propium.ai/project/puri-the-aravallis"
    ],
-   "factsChecked": "2026-12-24 (at least two public sources agree; conflicting figures left out)"
+   "factsChecked": "2026-12-24 (at least two public sources agree; conflicting figures left out)",
+   "sizesText": "3 BHK mostly about 2,250 to 2,300 sq ft and 4 BHK about 2,750 sq ft, as listed.",
+   "fullFaq": true,
+   "home": "flat",
+   "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out"
   },
   "smart-world-orchard": {
    "name": "SmartWorld Orchard",
@@ -583,9 +633,34 @@
    "size": "About 4.85 acres, 2 towers",
    "rera": "GGM/757/489/2023/101",
    "photos": [],
-   "brochure": null,
-   "amenities": null,
-   "aboutExtra": ""
+   "brochure": "Conscient-Elevate-Reserve-Family-and-Flats.pdf",
+   "amenities": [
+    [
+     "fa-water-ladder",
+     "Pool and clubhouse",
+     "Clubhouse on three levels with a swimming pool."
+    ],
+    [
+     "fa-dumbbell",
+     "Gym",
+     "Gym for residents."
+    ],
+    [
+     "fa-film",
+     "Mini theatre and games",
+     "Mini theatre and an indoor games room."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 62, on Golf Course Extension Road."
+    ]
+   ],
+   "aboutExtra": "",
+   "sizesText": "3 BHK about 2,745 sq ft and 4 BHK about 3,395 sq ft, as listed.",
+   "fullFaq": true,
+   "home": "flat",
+   "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out"
   },
   "conscient-heritage-one": {
    "name": "Conscient Heritage One",
@@ -660,9 +735,34 @@
    "size": "About 6 acres, 4 towers",
    "rera": "GGM/885/617/2024/112",
    "photos": [],
-   "brochure": null,
-   "amenities": null,
-   "aboutExtra": ""
+   "brochure": "Emaar-Amaris-Family-and-Flats.pdf",
+   "amenities": [
+    [
+     "fa-building",
+     "Four towers",
+     "About 522 homes on about 6 acres."
+    ],
+    [
+     "fa-house",
+     "2, 3 and 4 BHK",
+     "A choice of sizes in one project."
+    ],
+    [
+     "fa-shield-halved",
+     "RERA registered",
+     "The number is in the facts beside this box, so you can check it on HARERA."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 62, on Golf Course Extension Road."
+    ]
+   ],
+   "aboutExtra": "",
+   "sizesText": "As advertised: 3 BHK about 2,130 to 2,200 sq ft and 4 BHK about 2,750 or 3,100 to 3,150 sq ft. Carpet area runs from about 1,239 sq ft (2 BHK) to 2,133 sq ft (4 BHK).",
+   "fullFaq": true,
+   "home": "flat",
+   "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out"
   },
   "emaar-digi-homes": {
    "name": "Emaar DigiHomes",
@@ -737,6 +837,7 @@
    "stageResearched": "under-construction",
    "possession": "About Jul 2027",
    "bhk": [
+    "2 BHK",
     "3 BHK",
     "4 BHK"
    ],
@@ -744,9 +845,34 @@
    "size": null,
    "rera": null,
    "photos": [],
-   "brochure": null,
-   "amenities": null,
-   "aboutExtra": ""
+   "brochure": "Emaar-Urban-Oasis-Family-and-Flats.pdf",
+   "amenities": [
+    [
+     "fa-champagne-glasses",
+     "Clubhouse",
+     "A clubhouse of about 30,000 sq ft."
+    ],
+    [
+     "fa-water-ladder",
+     "Pool and gym",
+     "Swimming pool and a gym."
+    ],
+    [
+     "fa-user-group",
+     "Four homes a floor",
+     "Only four flats around each lift core, as listed."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 62, on Golf Course Extension Road."
+    ]
+   ],
+   "aboutExtra": "",
+   "sizesText": "As advertised: 2 BHK about 1,500 to 1,550 sq ft, 3 BHK about 2,122 to 2,410 sq ft and 4 BHK about 3,039 sq ft.",
+   "fullFaq": true,
+   "home": "flat",
+   "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out"
   },
   "pioneer-araya": {
    "name": "Pioneer Araya",
@@ -860,9 +986,34 @@
    "size": "About 7 acres",
    "rera": "GGM/896/628/2024/123",
    "photos": [],
-   "brochure": null,
-   "amenities": null,
-   "aboutExtra": ""
+   "brochure": "Adani-Samsara-Ivana-Family-and-Flats.pdf",
+   "amenities": [
+    [
+     "fa-house",
+     "Low-rise floors",
+     "Stilt parking and four floors to a building."
+    ],
+    [
+     "fa-building",
+     "Only 4 BHK homes",
+     "Large family floors, one type."
+    ],
+    [
+     "fa-shield-halved",
+     "RERA registered",
+     "The number is in the facts beside this box, so you can check it on HARERA."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 63, on Golf Course Extension Road."
+    ]
+   ],
+   "aboutExtra": "",
+   "sizesText": "4 BHK floors of about 2,800 to 3,200 sq ft, as listed.",
+   "fullFaq": true,
+   "home": "floor",
+   "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out"
   },
   "dlf-the-arbour": {
    "name": "DLF The Arbour",
@@ -878,9 +1029,34 @@
    "size": "About 25 acres, 5 towers",
    "rera": "GGM/671/403/2023/15",
    "photos": [],
-   "brochure": null,
-   "amenities": null,
-   "aboutExtra": ""
+   "brochure": "DLF-The-Arbour-Family-and-Flats.pdf",
+   "amenities": [
+    [
+     "fa-champagne-glasses",
+     "Large clubhouse",
+     "A clubhouse of about 1.25 lakh sq ft, as listed."
+    ],
+    [
+     "fa-water-ladder",
+     "Pool and fitness",
+     "Swimming pool and a fitness centre."
+    ],
+    [
+     "fa-seedling",
+     "Open and green",
+     "About 85% of the site kept open and green, as listed."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 63, on Golf Course Extension Road."
+    ]
+   ],
+   "aboutExtra": "",
+   "sizesText": "All homes are 4 BHK of about 3,900 to 3,956 sq ft, as listed.",
+   "fullFaq": true,
+   "home": "flat",
+   "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out"
   },
   "birla-navya": {
    "name": "Birla Navya",
@@ -948,9 +1124,34 @@
    "size": null,
    "rera": "GGM/673/405/2023/17; GGM/909/641/2025/12",
    "photos": [],
-   "brochure": null,
-   "amenities": null,
-   "aboutExtra": ""
+   "brochure": "Birla-Navya-Avik-Family-and-Flats.pdf",
+   "amenities": [
+    [
+     "fa-champagne-glasses",
+     "Shared clubhouse",
+     "A clubhouse of about 1.5 lakh sq ft for the Birla Navya community, as listed."
+    ],
+    [
+     "fa-house",
+     "Low-rise floors",
+     "Stilt parking and four floors to a building."
+    ],
+    [
+     "fa-shield-halved",
+     "RERA registered",
+     "The number is in the facts beside this box, so you can check it on HARERA."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 63A, on Golf Course Extension Road."
+    ]
+   ],
+   "aboutExtra": "",
+   "sizesText": "3 BHK floors of about 2,250 sq ft; larger homes go up to about 4,050 sq ft, as listed.",
+   "fullFaq": true,
+   "home": "floor",
+   "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out"
   },
   "laburnum-victory-floors": {
    "name": "Laburnum Victory Floors",
@@ -1017,9 +1218,34 @@
    "size": "About 10.5 acres, 5 towers",
    "rera": "GGM/861/593/2024/88",
    "photos": [],
-   "brochure": null,
-   "amenities": null,
-   "aboutExtra": ""
+   "brochure": "Silverglades-Legacy-Family-and-Flats.pdf",
+   "amenities": [
+    [
+     "fa-water-ladder",
+     "Pool and clubhouse",
+     "Clubhouse with a swimming pool, as listed."
+    ],
+    [
+     "fa-building",
+     "Five towers",
+     "3, 4 and 5 BHK homes, with penthouses."
+    ],
+    [
+     "fa-shield-halved",
+     "RERA registered",
+     "The number is in the facts beside this box, so you can check it on HARERA."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 63A, on Golf Course Extension Road."
+    ]
+   ],
+   "aboutExtra": "",
+   "sizesText": "3 BHK about 2,800 sq ft and 4 BHK about 4,800 sq ft, as listed. Penthouses are larger.",
+   "fullFaq": true,
+   "home": "flat",
+   "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out"
   },
   "tarc-ishva": {
    "name": "TARC Ishva",
@@ -1041,9 +1267,34 @@
      "Entrance court (developer image)"
     ]
    ],
-   "brochure": null,
-   "amenities": null,
-   "aboutExtra": "Its last phase, Ishvara, launched in March 2026."
+   "brochure": "TARC-Ishva-Family-and-Flats.pdf",
+   "amenities": [
+    [
+     "fa-champagne-glasses",
+     "Large clubhouse",
+     "One of the bigger clubhouses on this road, as listed."
+    ],
+    [
+     "fa-water-ladder",
+     "Pool and gym",
+     "Swimming pool and a gym."
+    ],
+    [
+     "fa-table-tennis-paddle-ball",
+     "Courts and yoga",
+     "Badminton court and a yoga area, as listed."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 63A, on Golf Course Extension Road."
+    ]
+   ],
+   "aboutExtra": "Its last phase, Ishvara, launched in March 2026.",
+   "sizesText": "3 BHK about 2,850 to 2,950 sq ft and 4 BHK about 3,883 to 3,900 sq ft, as listed.",
+   "fullFaq": true,
+   "home": "flat",
+   "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out"
   },
   "m3m-altitude": {
    "name": "M3M Altitude",
@@ -1059,14 +1310,39 @@
    "size": "About 4 acres, 3 towers",
    "rera": "GGM/821/553/2024/48",
    "photos": [],
-   "brochure": null,
-   "amenities": null,
+   "brochure": "M3M-Altitude-Family-and-Flats.pdf",
+   "amenities": [
+    [
+     "fa-dumbbell",
+     "Gym and spa",
+     "Gym, sauna and steam, as listed."
+    ],
+    [
+     "fa-water-ladder",
+     "Swimming pool",
+     "Pool area for residents, as listed."
+    ],
+    [
+     "fa-building",
+     "Three towers",
+     "Part of M3M Golf Estate."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 65, on Golf Course Extension Road."
+    ]
+   ],
    "aboutExtra": "Part of M3M Golf Estate. Flats run from about 3,755 to 4,270 sq ft, as listed.",
    "factSources": [
     "https://www.triversehomes.com/m3m-altitude-sector-65-gurgaon/",
     "https://www.m3mprojects.net.in/m3m-altitude/"
    ],
-   "factsChecked": "2026-12-24 (at least two public sources agree; conflicting figures left out)"
+   "factsChecked": "2026-12-24 (at least two public sources agree; conflicting figures left out)",
+   "sizesText": "4 BHK of about 3,712 to 4,270 sq ft, as listed.",
+   "fullFaq": true,
+   "home": "flat",
+   "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out"
   },
   "m3m-golf-estate": {
    "name": "M3M Golf Estate",
@@ -1591,9 +1867,34 @@
    "size": "About 10 acres",
    "rera": "GGM/756/488/2023/100",
    "photos": [],
-   "brochure": null,
-   "amenities": null,
-   "aboutExtra": ""
+   "brochure": "SmartWorld-The-Edition-Family-and-Flats.pdf",
+   "amenities": [
+    [
+     "fa-champagne-glasses",
+     "Clubhouse",
+     "A clubhouse of about 1.2 lakh sq ft, as listed."
+    ],
+    [
+     "fa-water-ladder",
+     "Pool and gym",
+     "Swimming pool and a gym, as listed."
+    ],
+    [
+     "fa-person-running",
+     "Jogging and play",
+     "Jogging track and children's play area, as listed."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 66, on Golf Course Extension Road."
+    ]
+   ],
+   "aboutExtra": "",
+   "sizesText": "3 BHK (sold as 3.5 BHK) about 2,945 sq ft and 4 BHK (sold as 4.5 BHK) about 3,505 to 3,660 sq ft, as listed.",
+   "fullFaq": true,
+   "home": "flat",
+   "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out"
   },
   "m3m-merlin": {
    "name": "M3M Merlin",
@@ -1766,11 +2067,36 @@
    "size": "About 7 acres, 6 towers, 952 apartments",
    "rera": "GGM/878/610/2024/105",
    "photos": [],
-   "brochure": null,
-   "amenities": null,
+   "brochure": "SmartWorld-Sky-Arc-Family-and-Flats.pdf",
+   "amenities": [
+    [
+     "fa-water-ladder",
+     "Rooftop pool",
+     "Swimming pool on the rooftop, as listed."
+    ],
+    [
+     "fa-person-running",
+     "Rooftop track",
+     "A jogging track on the rooftop, as listed."
+    ],
+    [
+     "fa-champagne-glasses",
+     "Clubhouse and play area",
+     "Clubhouse and a children's play area."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 69, on Golf Course Extension Road."
+    ]
+   ],
    "aboutExtra": "Registered with Haryana RERA on 11 Oct 2024; construction start 1 Oct 2024 as filed.",
    "desc": "SmartWorld Sky Arc, Sector 69, Golf Course Extension Road, Gurgaon: under-construction 3 & 4 BHK flats, owner resale, RERA possession date and payment plan.",
-   "photoNote": "Floor plans and payment details on WhatsApp"
+   "photoNote": "Floor plans and payment details on WhatsApp",
+   "sizesText": "3 BHK about 2,355 to 2,690 sq ft and 4 BHK about 3,270 sq ft, as listed.",
+   "fullFaq": true,
+   "home": "flat",
+   "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out"
   },
   "tulip-leaf": {
    "name": "Tulip Leaf",
@@ -2210,8 +2536,29 @@
   },
   "adani-samsara-avasa": {
    "photos": [],
-   "brochure": null,
-   "amenities": null,
+   "brochure": "Adani-Samsara-Avasa-Family-and-Flats.pdf",
+   "amenities": [
+    [
+     "fa-seedling",
+     "Central greens",
+     "Green area in the middle of the community."
+    ],
+    [
+     "fa-couch",
+     "Common terrace",
+     "A shared terrace on top of each building."
+    ],
+    [
+     "fa-dumbbell",
+     "Gym",
+     "Gym for residents, as listed."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 63, on Golf Course Extension Road."
+    ]
+   ],
    "noindex": true,
    "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
    "rera": "GGM/648/380/2022/123",
@@ -2230,12 +2577,37 @@
     "https://adanirealty.com/residential-projects/gurugram/samsara-avasa",
     "https://www.jllhomes.co.in/apartments-new/gurgaon/adani-samsara-avasa"
    ],
-   "stageResearched": "under-construction"
+   "stageResearched": "under-construction",
+   "sizesText": "4 BHK floors with a RERA carpet area of about 1,361 to 2,089 sq ft; advertised at about 2,700 sq ft.",
+   "fullFaq": true,
+   "home": "floor",
+   "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out"
   },
   "oberoi-three-sixty-north": {
    "photos": [],
-   "brochure": null,
-   "amenities": null,
+   "brochure": "Oberoi-Three-Sixty-North-Family-and-Flats.pdf",
+   "amenities": [
+    [
+     "fa-champagne-glasses",
+     "Clubhouse",
+     "A large clubhouse for residents."
+    ],
+    [
+     "fa-seedling",
+     "Landscaped gardens",
+     "Gardens between the towers."
+    ],
+    [
+     "fa-table-tennis-paddle-ball",
+     "Tennis and squash",
+     "Tennis and squash courts, as listed."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 58, on Golf Course Extension Road."
+    ]
+   ],
    "noindex": true,
    "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
    "rera": null,
@@ -2254,12 +2626,37 @@
     "https://www.businesstoday.in/real-estate/story/oberoi-realty-forays-into-ncr-market-with-rs-6000-crore-three-sixty-north-project-in-gurugram-539837-2026-06-29",
     "https://www.squareyards.com/oberoi-three-sixty-north-sector-58-gurgaon-npd-344437"
    ],
-   "stageResearched": "new-launch"
+   "stageResearched": "new-launch",
+   "sizesText": "4 BHK from about 5,500 sq ft, as listed.",
+   "fullFaq": true,
+   "home": "flat",
+   "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out"
   },
   "dlf-the-aureva": {
    "photos": [],
-   "brochure": null,
-   "amenities": null,
+   "brochure": "DLF-The-Aureva-Family-and-Flats.pdf",
+   "amenities": [
+    [
+     "fa-heart",
+     "Senior living",
+     "Planned for older residents and their families."
+    ],
+    [
+     "fa-building",
+     "One tower",
+     "Only 172 homes."
+    ],
+    [
+     "fa-house",
+     "Large homes",
+     "Every home is a 4 BHK."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 63, on Golf Course Extension Road."
+    ]
+   ],
    "noindex": true,
    "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
    "rera": null,
@@ -2279,12 +2676,37 @@
     "https://www.tribuneindia.com/news/gurugram/gurugram-dlfs-172-home-senior-citizen-living-project-the-aureva-sold-out-for-rs-1985-crore/amp/",
     "https://www.squareyards.com/dlf-the-aureva-sector-63-gurgaon-npd-344229"
    ],
-   "stageResearched": "new-launch"
+   "stageResearched": "new-launch",
+   "sizesText": "4 BHK of about 4,180 to 4,200 sq ft, as listed.",
+   "fullFaq": true,
+   "home": "flat",
+   "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out"
   },
   "godrej-verano": {
    "photos": [],
-   "brochure": null,
-   "amenities": null,
+   "brochure": "Godrej-Verano-Family-and-Flats.pdf",
+   "amenities": [
+    [
+     "fa-champagne-glasses",
+     "Clubhouses",
+     "Clubhouses inside the community."
+    ],
+    [
+     "fa-dumbbell",
+     "Gym",
+     "Gym for residents, as listed."
+    ],
+    [
+     "fa-building",
+     "Four towers",
+     "About 625 homes."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 63A, on Golf Course Extension Road."
+    ]
+   ],
    "noindex": true,
    "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
    "rera": null,
@@ -2305,12 +2727,37 @@
     "https://haryanarera.gov.in/view_project/project_preview_open/4204",
     "https://www.squareyards.com/godrej-verano-sector-63a-gurgaon-npd-345158"
    ],
-   "stageResearched": "new-launch"
+   "stageResearched": "new-launch",
+   "sizesText": "Launch figures: from about 2,150 sq ft for a 3 BHK to about 3,900 sq ft for a 5 BHK. These can still change.",
+   "fullFaq": true,
+   "home": "flat",
+   "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out"
   },
   "sobha-crescent": {
    "photos": [],
-   "brochure": null,
-   "amenities": null,
+   "brochure": "Sobha-Crescent-Family-and-Flats.pdf",
+   "amenities": [
+    [
+     "fa-champagne-glasses",
+     "Clubhouse",
+     "A clubhouse of over 1 lakh sq ft, per the developer."
+    ],
+    [
+     "fa-seedling",
+     "Open space",
+     "About 80% open space, per the developer."
+    ],
+    [
+     "fa-mountain",
+     "Aravalli side",
+     "Homes that look towards the Aravallis."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 63A, on Golf Course Extension Road."
+    ]
+   ],
    "noindex": true,
    "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
    "rera": "GGM/1054/786/2026/26",
@@ -2330,12 +2777,37 @@
     "https://www.sobha.com/delhi-ncr/sobha-crescent-sector-63a-gurgaon/",
     "https://www.squareyards.com/sobha-crescent-sector-63a-gurgaon-npd-343921"
    ],
-   "stageResearched": "new-launch"
+   "stageResearched": "new-launch",
+   "sizesText": "3 BHK from about 2,277 sq ft and 4 BHK about 2,669 or 2,966 sq ft, as listed.",
+   "fullFaq": true,
+   "home": "flat",
+   "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out"
   },
   "m3m-opus": {
    "photos": [],
-   "brochure": null,
-   "amenities": null,
+   "brochure": "M3M-Opus-Family-and-Flats.pdf",
+   "amenities": [
+    [
+     "fa-building",
+     "Part of M3M Merlin",
+     "Built inside the finished Merlin campus."
+    ],
+    [
+     "fa-house",
+     "Only 134 homes",
+     "A small project, all 3 BHK with a study."
+    ],
+    [
+     "fa-shield-halved",
+     "RERA registered",
+     "The number is in the facts beside this box, so you can check it on HARERA."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 67, on Golf Course Extension Road."
+    ]
+   ],
    "noindex": true,
    "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
    "rera": "GGM/876/608/2024/103",
@@ -2355,12 +2827,37 @@
     "https://www.squareyards.com/gurgaon-residential-property/m3m-opus/312090/project",
     "https://www.ghar.tv/m3m-opus-sector-67-gurgaon-okiw948780534"
    ],
-   "stageResearched": "under-construction"
+   "stageResearched": "under-construction",
+   "sizesText": "3 BHK with a study, about 2,398 sq ft, as listed.",
+   "fullFaq": true,
+   "home": "flat",
+   "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out"
   },
   "pioneer-alura": {
    "photos": [],
-   "brochure": null,
-   "amenities": null,
+   "brochure": "Pioneer-Alura-Family-and-Flats.pdf",
+   "amenities": [
+    [
+     "fa-building",
+     "Two towers",
+     "245 homes on about 7 acres."
+    ],
+    [
+     "fa-house",
+     "Very large homes",
+     "4 BHK homes for big families."
+    ],
+    [
+     "fa-location-dot",
+     "Beside Araya and Presidia",
+     "Next to two finished Pioneer communities."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 62, on Golf Course Extension Road."
+    ]
+   ],
    "noindex": true,
    "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
    "rera": null,
@@ -2379,12 +2876,37 @@
     "https://haryanarera.gov.in/view_project/project_preview_open/3683",
     "https://www.propertypistol.com/projects/pioneer-alura-sector-62-pid-21933"
    ],
-   "stageResearched": "new-launch"
+   "stageResearched": "new-launch",
+   "sizesText": "4 BHK of about 7,000 sq ft, as listed.",
+   "fullFaq": true,
+   "home": "flat",
+   "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out"
   },
   "bptp-downtown-66": {
    "photos": [],
-   "brochure": null,
-   "amenities": null,
+   "brochure": "BPTP-Downtown-66-Family-and-Flats.pdf",
+   "amenities": [
+    [
+     "fa-water-ladder",
+     "Pool and clubhouse",
+     "Clubhouse with a swimming pool."
+    ],
+    [
+     "fa-dumbbell",
+     "Gym",
+     "Gym for residents."
+    ],
+    [
+     "fa-user-group",
+     "Four homes a floor",
+     "Three towers with four homes on each floor."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 66, on Golf Course Extension Road."
+    ]
+   ],
    "noindex": true,
    "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
    "rera": null,
@@ -2404,12 +2926,37 @@
     "https://haryanarera.gov.in/view_project/project_preview_open/3592",
     "https://www.squareyards.com/gurgaon-residential-property/bptp-downtown-66/340990/project"
    ],
-   "stageResearched": "under-construction"
+   "stageResearched": "under-construction",
+   "sizesText": "3 BHK about 2,600 sq ft, 3 BHK with a study about 2,900 sq ft and 4 BHK about 3,400 sq ft, as listed.",
+   "fullFaq": true,
+   "home": "flat",
+   "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out"
   },
   "conscient-hines-elevate-vista": {
    "photos": [],
-   "brochure": null,
-   "amenities": null,
+   "brochure": "Elevate-Vista-Family-and-Flats.pdf",
+   "amenities": [
+    [
+     "fa-house",
+     "3.5 and 4.5 BHK",
+     "Homes with an extra room for study or staff."
+    ],
+    [
+     "fa-building",
+     "By Hines and Conscient",
+     "The team behind Hines Elevate."
+    ],
+    [
+     "fa-shield-halved",
+     "RERA registered",
+     "The number is in the facts beside this box, so you can check it on HARERA."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 63A, on Golf Course Extension Road."
+    ]
+   ],
    "noindex": true,
    "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
    "rera": "69 of 2026",
@@ -2429,12 +2976,37 @@
     "https://www.outlookbusiness.com/spotlight/pr-wire/elevate-homes-launches-elevate-vista-luxury-residences-on-golf-course-extension-road-gurugram",
     "https://www.squareyards.com/conscient-hines-elevate-vista-sector-63a-gurgaon-npd-347394"
    ],
-   "stageResearched": "new-launch"
+   "stageResearched": "new-launch",
+   "sizesText": "Carpet area of about 1,608 to 2,251 sq ft, per the developer's launch note.",
+   "fullFaq": true,
+   "home": "flat",
+   "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out"
   },
   "4s-the-aurrum": {
    "photos": [],
-   "brochure": null,
-   "amenities": null,
+   "brochure": "4S-The-Aurrum-Family-and-Flats.pdf",
+   "amenities": [
+    [
+     "fa-water-ladder",
+     "Pool and clubhouse",
+     "Clubhouse with a swimming pool."
+    ],
+    [
+     "fa-dumbbell",
+     "Gym and spa",
+     "Gym and a spa."
+    ],
+    [
+     "fa-child",
+     "Children's play area",
+     "Outdoor play area for children."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 59, on Golf Course Extension Road."
+    ]
+   ],
    "noindex": true,
    "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
    "rera": "GGM/849/581/2024/76",
@@ -2454,12 +3026,37 @@
     "https://www.squareyards.com/gurgaon-residential-property/4s-the-aurrum/308051/project",
     "https://www.realestateindia.com/projects/4s-the-aurrum-in-sector-59-gurgaon-pjid-50226/"
    ],
-   "stageResearched": "under-construction"
+   "stageResearched": "under-construction",
+   "sizesText": "3 BHK about 2,407 to 2,624 sq ft and 4 BHK about 3,257 to 3,562 sq ft, as listed.",
+   "fullFaq": true,
+   "home": "flat",
+   "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out"
   },
   "royal-green-heights": {
    "photos": [],
-   "brochure": null,
-   "amenities": null,
+   "brochure": "Royal-Green-Heights-Family-and-Flats.pdf",
+   "amenities": [
+    [
+     "fa-dumbbell",
+     "Gym and yoga",
+     "Gym and a yoga area, as listed."
+    ],
+    [
+     "fa-child",
+     "Children's play area",
+     "Outdoor play area for children."
+    ],
+    [
+     "fa-elevator",
+     "Lifts and power backup",
+     "Lifts and power backup."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 62, on Golf Course Extension Road."
+    ]
+   ],
    "noindex": true,
    "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
    "rera": "GGM/534/266/2022/09",
@@ -2479,7 +3076,11 @@
     "https://www.squareyards.com/gurgaon-residential-property/royal-green-heights/113432/project",
     "https://housing.com/in/buy/projects/page/272916-royal-green-heights-by-royal-green-in-sector-62"
    ],
-   "stageResearched": "under-construction"
+   "stageResearched": "under-construction",
+   "sizesText": "Compact 2 and 3 BHK homes of about 500 to 650 sq ft carpet area, as listed.",
+   "fullFaq": true,
+   "home": "flat",
+   "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out"
   },
   "ireo-the-corridors": {
    "name": "IREO The Corridors",
@@ -2604,8 +3205,29 @@
    "size": "About 25.9 acres, 13 towers in two phases",
    "rera": "GGM/993/725/2025/96 (Phase 1)",
    "photos": [],
-   "brochure": null,
-   "amenities": null,
+   "brochure": "Emaar-Serenity-Hills-Family-and-Flats.pdf",
+   "amenities": [
+    [
+     "fa-water-ladder",
+     "Pool and clubhouse",
+     "Clubhouse with a half-Olympic pool."
+    ],
+    [
+     "fa-table-tennis-paddle-ball",
+     "Sports courts",
+     "Badminton and other courts."
+    ],
+    [
+     "fa-seedling",
+     "Tree groves and lawns",
+     "Groves, an event lawn and a party lawn, as listed."
+    ],
+    [
+     "fa-road",
+     "Sector 86",
+     "Near NH-48 in New Gurgaon."
+    ]
+   ],
    "aboutExtra": "Sizes run from about 1,751 sq ft for a 3 BHK to about 3,081 sq ft for a 4 BHK, as listed.",
    "nearby": true,
    "nearbyTitle": "Also compare on Golf Course Extension Road",
@@ -2614,7 +3236,11 @@
     "https://www.realestateindia.com/projects/emaar-serenity-hills-by-emaar-india-in-sector-86-gurgaon-pjid-56973/",
     "https://investorsavenue.co.in/gurugram/emaar-serenity-hills"
    ],
-   "factsChecked": "2026-12-24 (at least two public sources agree; conflicting figures left out)"
+   "factsChecked": "2026-12-24 (at least two public sources agree; conflicting figures left out)",
+   "sizesText": "3 BHK from about 1,751 sq ft to 4 BHK of about 3,081 sq ft, as listed.",
+   "fullFaq": true,
+   "home": "flat",
+   "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out"
   },
   "godrej-aristocrat": {
    "name": "Godrej Aristocrat",
@@ -2632,15 +3258,40 @@
    "size": "About 9.57 acres, 6 towers of 31 floors, 728 homes",
    "rera": "GGM/767/499/2023/111",
    "photos": [],
-   "brochure": null,
-   "amenities": null,
+   "brochure": "Godrej-Aristocrat-Family-and-Flats.pdf",
+   "amenities": [
+    [
+     "fa-champagne-glasses",
+     "Large clubhouse",
+     "A clubhouse of about 63,000 sq ft, per the developer."
+    ],
+    [
+     "fa-water-ladder",
+     "Pool and gym",
+     "Swimming pool and a gym."
+    ],
+    [
+     "fa-seedling",
+     "Landscaped gardens",
+     "Gardens between the six towers."
+    ],
+    [
+     "fa-road",
+     "Sector 49",
+     "Close to Golf Course Extension Road and Sohna Road."
+    ]
+   ],
    "aboutExtra": "Sizes run from about 1,651 to 3,416 sq ft, as listed.",
    "factSources": [
     "https://group3realtors.com/residential-projects/godrej-aristocrat-sector-49-gurgaon/",
     "https://reratracker.com/-in--by--rtid3700",
     "https://realtyhunting.com/residential/godrej-aristocrat/"
    ],
-   "factsChecked": "2026-12-24 (at least two public sources agree; conflicting figures left out)"
+   "factsChecked": "2026-12-24 (at least two public sources agree; conflicting figures left out)",
+   "sizesText": "From about 1,651 to 3,416 sq ft, as listed. The size depends on the layout, so we send the exact plan.",
+   "fullFaq": true,
+   "home": "flat",
+   "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out"
   },
   "signature-global-city": {
    "name": "Signature Global City",
