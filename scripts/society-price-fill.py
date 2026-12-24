@@ -40,7 +40,7 @@ def table(kind, old, labels):
     for lab in labels:
         if num(lab) != '99' and any(num(r) == num(lab) for r in real):
             continue
-        mid = '<td>Checked with the owner</td>' + ('<td>–</td>' if n == 5 else '')
+        mid = '<td>On request</td>' + ('<td>–</td>' if n == 5 else '')
         rows.setdefault(lab, f'<tr class="ask"><td>{E(lab)}</td><td><a href="#enquire">Ask us</a></td>{mid}<td class="sz">–</td></tr>')
     order = sorted(rows, key=lambda x: (int(num(x)), x))
     th = ''.join(f'<th class="sz">{h}</th>' if i == n - 1 else f'<th>{h}</th>' for i, h in enumerate(heads))

@@ -47,7 +47,7 @@ def rent_strip(s, name, bhk=(), home='flat'):
     else:
         cards = ''.join(card(b, 'Ask for today\u2019s rent', 'checked with the owner') for b in bhk)
         note = ('Tell us the size and budget. We check the current rent with the owner before you visit. '
-                + ('<a href="#prices">See sale prices</a>' if sec else '<a href="#enquire">Ask for current rents</a>'))
+                + ('<a href="#prices">See sale prices</a>' if 'read between' in sec else '<a href="#enquire">Ask for current rents</a>'))
     if not cards:
         return ''
     return ('<!-- ff-rent-strip:start -->\n  <section class="ffl-rents" aria-labelledby="ffl-rents-h"><div class="ffl-wrap">'
