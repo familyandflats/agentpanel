@@ -1915,6 +1915,87 @@
    "nearby": true,
    "fullFaq": true,
    "sizesText": "As listed: from about 1,296 sq ft for a 2 BHK to about 2,740 sq ft for a 4 BHK. Our own listed flat is a 2 BHK with a study, about 1,480 sq ft. Layouts and servant or study rooms differ from flat to flat, so we send the floor plan or photos first."
+  },
+  "emaar-the-serenity-hills": {
+   "name": "Emaar Serenity Hills",
+   "sector": "86",
+   "developer": "Emaar India",
+   "road": "NH-48",
+   "stage": "under-construction",
+   "stageResearched": "under-construction",
+   "possession": "Sep 2032 (RERA)",
+   "bhk": [
+    "3 BHK",
+    "4 BHK"
+   ],
+   "kind": "apartments",
+   "size": "About 25.9 acres, 13 towers in two phases",
+   "rera": "GGM/993/725/2025/96 (Phase 1)",
+   "photos": [],
+   "brochure": null,
+   "amenities": null,
+   "aboutExtra": "Sizes run from about 1,751 sq ft for a 3 BHK to about 3,081 sq ft for a 4 BHK, as listed.",
+   "nearby": true,
+   "nearbyTitle": "Also compare on Golf Course Extension Road",
+   "factSources": [
+    "https://www.propsaltlandbase.com/property/emaar-serenity-hills-sector-86-gurgaon/",
+    "https://www.realestateindia.com/projects/emaar-serenity-hills-by-emaar-india-in-sector-86-gurgaon-pjid-56973/",
+    "https://investorsavenue.co.in/gurugram/emaar-serenity-hills"
+   ],
+   "factsChecked": "2026-12-24 (at least two public sources agree; conflicting figures left out)"
+  },
+  "godrej-aristocrat": {
+   "name": "Godrej Aristocrat",
+   "sector": "49",
+   "developer": "Godrej Properties",
+   "stage": "under-construction",
+   "stageResearched": "under-construction",
+   "possession": "Dec 2030 (RERA)",
+   "bhk": [
+    "2 BHK",
+    "3 BHK",
+    "4 BHK"
+   ],
+   "kind": "apartments",
+   "size": "About 9.57 acres, 6 towers of 31 floors, 728 homes",
+   "rera": "GGM/767/499/2023/111",
+   "photos": [],
+   "brochure": null,
+   "amenities": null,
+   "aboutExtra": "Sizes run from about 1,651 to 3,416 sq ft, as listed.",
+   "factSources": [
+    "https://group3realtors.com/residential-projects/godrej-aristocrat-sector-49-gurgaon/",
+    "https://reratracker.com/-in--by--rtid3700",
+    "https://realtyhunting.com/residential/godrej-aristocrat/"
+   ],
+   "factsChecked": "2026-12-24 (at least two public sources agree; conflicting figures left out)"
+  },
+  "signature-global-city": {
+   "name": "Signature Global City",
+   "sector": "37D",
+   "developer": "Signature Global",
+   "road": "Dwarka Expressway",
+   "stage": "possession",
+   "stageResearched": "possession",
+   "possession": "In phases, from 2024",
+   "bhk": [
+    "2 BHK",
+    "3 BHK"
+   ],
+   "kind": "low-rise floors",
+   "size": "Low-rise floors (stilt + 4)",
+   "rera": null,
+   "photos": [],
+   "brochure": null,
+   "amenities": null,
+   "aboutExtra": "It has been built in phases: some are handed over and the rest follow, so we confirm the status of each block before a visit. The developer uses the same name in other sectors too; this page is for Sector 37D.",
+   "nearby": true,
+   "nearbyTitle": "Also compare on Golf Course Extension Road",
+   "factSources": [
+    "https://www.99acres.com/signature-global-city-sector-37d-gurgaon-npxid-r378934",
+    "https://www.squareyards.com/gurgaon-residential-property/signature-global-city/108011/project"
+   ],
+   "factsChecked": "2026-12-24 (at least two public sources agree; conflicting figures left out)"
   }
  }
 }
