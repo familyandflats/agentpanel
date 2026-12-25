@@ -379,8 +379,8 @@ window.FF_LISTINGS = [
   },
   {
     id: "FF-TL-RENT-A14269",
-    story: {"card":"Main 3 BHK hoon, 1800 sqft.","labels":["Living room","Bedroom","Bedroom","Bathroom"],"hook":{"label":"Badi family ke liye","text":"3 BHK mein sabke liye apni jagah, aur living room mein family movie nights ka full scope. Semi-furnished set up se bas apne style ka touch dena baki hai."}},
-    captions: ["Do blue sofas aur ek coffee table.", "Blue-grey wardrobe aur bed hai.", "Brown bed, wooden floor aur curtains.", "Brown marble wall tiles dikh rahe hain."],
+    story: {"card":"Main 3 BHK hoon, 1800 sqft.","labels":["Living room","Living room","Bedroom","Bedroom","Bathroom"],"hook":{"label":"Badi family ke liye","text":"3 BHK mein sabke liye apni jagah, aur living room mein family movie nights ka full scope. Semi-furnished set up se bas apne style ka touch dena baki hai."}},
+    captions: ["Do blue sofas aur ek coffee table.", "Blue-grey sofa, designer wall aur AC.", "Blue-grey wardrobe aur bed hai.", "Brown bed, wooden floor aur curtains.", "Brown marble wall tiles dikh rahe hain."],
     wa: "919319305800",
     bhk: "3 BHK",
     ref: "14269",
@@ -389,9 +389,10 @@ window.FF_LISTINGS = [
     floor: "",
     price: "Rs. 70,000/month",
     image: "/projects/tulip-leaf/images/14269-v2-01-wm2.jpg",
-    photoCount: 4,
+    photoCount: 5,
     gallery: [
       "/projects/tulip-leaf/images/14269-v2-01-wm2.jpg",
+      "/projects/tulip-leaf/images/14269-v2-02-wm4.jpg",
       "/projects/tulip-leaf/images/14269-v1-03-r1-wm2.jpg",
       "/projects/tulip-leaf/images/14269-v2-04-wm2.jpg",
       "/projects/tulip-leaf/images/14269-v1-06-r1-wm2.jpg",
@@ -436,8 +437,8 @@ window.FF_LISTINGS = [
     projectSlug: "tulip-leaf",
     availability: "",
     image: "/projects/tulip-leaf/images/14269-v2-01-wm2.jpg",
-    gallery: ["/projects/tulip-leaf/images/14269-v2-01-wm2.jpg", "/projects/tulip-leaf/images/14269-v1-03-r1-wm2.jpg", "/projects/tulip-leaf/images/14269-v2-04-wm2.jpg", "/projects/tulip-leaf/images/14269-v1-06-r1-wm2.jpg"],
-    captions: ["Do blue sofas aur ek coffee table.", "Blue-grey wardrobe aur bed hai.", "Brown bed, wooden floor aur curtains.", "Brown marble wall tiles dikh rahe hain."]
+    gallery: ["/projects/tulip-leaf/images/14269-v2-01-wm2.jpg", "/projects/tulip-leaf/images/14269-v2-02-wm4.jpg", "/projects/tulip-leaf/images/14269-v1-03-r1-wm2.jpg", "/projects/tulip-leaf/images/14269-v2-04-wm2.jpg", "/projects/tulip-leaf/images/14269-v1-06-r1-wm2.jpg"],
+    captions: ["Do blue sofas aur ek coffee table.", "Blue-grey sofa, designer wall aur AC.", "Blue-grey wardrobe aur bed hai.", "Brown bed, wooden floor aur curtains.", "Brown marble wall tiles dikh rahe hain."]
   }
 ];
 
