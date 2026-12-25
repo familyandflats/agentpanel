@@ -23,7 +23,7 @@
 .hb-hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .hb-hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,18,34,.88) 0%,rgba(8,18,34,.66) 42%,rgba(8,18,34,.12) 78%),linear-gradient(0deg,rgba(8,18,34,.55),rgba(8,18,34,0) 40%)}
 .hb-hero-in{position:relative;width:100%;padding-top:72px;padding-bottom:72px}
-.hb-hero h1{margin:0;max-width:720px;font:800 clamp(38px,5.4vw,66px)/1.04 Manrope,Arial,sans-serif;letter-spacing:-.03em;color:#fff}
+.hb-hero h1{margin:0;max-width:820px;font:800 clamp(30px,4.6vw,56px)/1.08 Manrope,Arial,sans-serif;letter-spacing:-.03em;color:#fff}
 .hb-hero-lead{margin:20px 0 0;max-width:600px;font-size:18px;line-height:1.6;color:#D9E1EA}
 .hb-search{margin-top:32px;max-width:860px;display:grid;grid-template-columns:auto 1fr 200px auto;gap:10px;align-items:center;background:#fff;border-radius:16px;padding:10px;box-shadow:0 24px 60px rgba(0,0,0,.28)}
 .hb-seg{display:inline-grid;grid-auto-flow:column;background:#F2F4F8;border-radius:10px;padding:4px}
