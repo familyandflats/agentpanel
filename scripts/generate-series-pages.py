@@ -255,7 +255,7 @@ def special_page(tpl, sp, social):
                   f'{sp["title"]}, a {sp["length"]} {sp["festival"]} story in Hinglish by Family&Flats, Gurgaon. Watch the video and read the full transcript.'[:160],
                   [('Home', '/'), (SPECIALS_NAME, f'/series/{SPECIALS_SLUG}/'), (sp['title'], path)], full,
                   f'{SPECIALS_NAME} · {sp["festival"]}', f'{sp["english"][0].upper()}{sp["english"][1:]}. {sp["length"]} minutes, in Hinglish, with subtitles.',
-                  [(sp['length'], 'minutes'), (sp['festival'], 'special')], sections, sp['faqs'],
+                  [(sp['length'], 'minutes'), (sp['uploaded'][8:10] + ' ' + ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][int(sp['uploaded'][5:7]) - 1], sp['festival'])], sections, sp['faqs'],
                   f'Hi Family&Flats, I watched {sp["title"]}. ', sp['poster'])
     f = os.path.join(ROOT, path.strip('/'), 'index.html')
     raw = open(f, encoding='utf-8').read()
