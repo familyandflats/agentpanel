@@ -245,6 +245,9 @@ def texts(P):
     at = f' on {rn}' if rn == 'Golf Course Extension Road' else f', {rn}'
     homes = bhk_text(P['bhk']).replace(' BHK and', ' and').replace(' BHK,', ',') if P['bhk'] else ''
     kind = P.get('kind') or 'homes'
+    if len(P['bhk']) > 1 and P['bhk'][-1] == 'Penthouse':  # not "2, 3, 4 and Penthouse apartments" (26 Dec 2026)
+        nums = [b.replace(' BHK', '') for b in P['bhk'][:-1]]
+        homes, kind = (', '.join(nums[:-1]) + ' and ' + nums[-1] if len(nums) > 1 else nums[0]) + ' BHK', kind + ' and penthouses'
     uc = st in ('under-construction', 'new-launch')
     word = STAGE_WORD.get(st, '')
     art = lambda w: ('an ' if w[:1] in 'aeiou' else 'a ') + w
@@ -332,6 +335,37 @@ def vv_nearby(road):
     return t != old
 
 
+def psf_text(sale):
+    """26 Dec 2026: lowest to highest rate in the table (before: first row to last row, which could read "21,000 to 19,800"
+    or leave out the highest one). Rows without a rate are skipped; no rate at all = no sentence."""
+    rates = sorted({r[3] for r in sale if len(r) >= 5 and re.search(r'\d', r[3])}, key=lambda x: int(re.sub(r'\D', '', x)))
+    return '' if not rates else f". That is about {rates[0]}{' to ' + rates[-1] if len(rates) > 1 else ''} per sq ft"
+
+
+def rupees(n):
+    return f'\u20b9{n / 100000:.2f} L' if n >= 100000 else f'\u20b9{n / 1000:.0f}k'
+
+
+def monthly_cost(name, P, rent):
+    """26 Dec 2026: "maintenance": {"low", "high"} in project-pages.json = the listed rate per sq ft a month. The monthly
+    total is worked out from the rent table of the same page, so it always follows the published rents."""
+    m, rows = P.get('maintenance'), []
+    for r in rent:
+        v = re.match(r'\u20b9([\d.]+)(k| L)$', r[1])
+        z = re.match(r'([\d,]+) sq ft', r[3]) if len(r) > 3 else None
+        if v and z:
+            a = float(v[1]) * (1000 if v[2] == 'k' else 100000)
+            c = round(int(z[1].replace(',', '')) * (m['low'] + m['high']) / 2 / 100) * 100 if m else 0
+            rows.append((r[0], c, a + c))
+    if not (m and rows):
+        return []
+    join = lambda x: ', '.join(x[:-1]) + ' and ' + x[-1] if len(x) > 1 else x[0]
+    return [[f"What are the maintenance charges in {name}, and what is the total per month?",
+             f"Maintenance is listed at about \u20b9{m['low']:g} to \u20b9{m['high']:g} per sq ft a month, before GST. That is about " + join([f'\u20b9{c:,} for a {b}' for b, c, _ in rows])
+             + ". Together with the typical rent, plan about " + join([f'{rupees(t)} for a {b}' for b, _, t in rows])
+             + " a month, plus electricity. The society can change the rate, and some owners include maintenance in the rent, so we confirm both for the flat you choose."]]
+
+
 def price_faqs(slug, P):
     """24 Dec 2026 (Arun: "either combine them give best questions"): the price, rent and size questions Victory Valley
     has, for every society in the photo design whose page carries a price table. Figures are read from that table."""
@@ -349,13 +383,14 @@ def price_faqs(slug, P):
     out = []
     uc = P.get('stage') in ('under-construction', 'new-launch')
     if sale:
-        out.append([f"What is the price of {P.get("home", "flat")}s in {name}?", '; '.join(f'{r[0]} typically about {r[1]}, most ads {r[2]}' for r in sale) + ("" if len(sale[0]) < 5 else f". That is about {sale[0][3]} to {sale[-1][3]} per sq ft" if len(sale) > 1 and sale[0][3] != sale[-1][3] else f". That is about {sale[0][3]} per sq ft") + f". These are asking prices from broker ads read between {when}; the final price depends on floor, view, condition and negotiation."])
+        out.append([f"What is the price of {P.get("home", "flat")}s in {name}?", '; '.join(f'{r[0]} typically about {r[1]}, most ads {r[2]}' for r in sale) + psf_text(sale) + f". These are asking prices from broker ads read between {when}; the final price depends on floor, view, condition and negotiation."])
     else:
         out.append([f"What is the price of {P.get('home', 'flat')}s in {name}?", f"We do not have enough recent ads to publish a fair price for {name} yet, and we never guess. Tell us the size you want and we check today's " + ("price with the developer, or with an owner reselling a booking." if uc else "asking price with the owner.")])
     if uc:
         out.append([f"What is the rent for a {P.get('home', 'flat')} in {name}?", f"There is no rent yet, because {name} is not ready. Homes can be rented out only after possession, expected: {P['possession']}. We share rents in ready societies nearby if you want to compare."])
     elif rent:
         out.append([f"What is the rent for a {P.get("home", "flat")} in {name}?", '; '.join(f'{r[0]} typically about {r[1]} a month, most ads {r[2]}' for r in rent) + ". Furnishing, floor and view change the rent. Ask us and we confirm the current figure with the owner."])
+        out += monthly_cost(name, P, rent)
     else:
         out.append([f"What is the rent for a {P.get('home', 'flat')} in {name}?", f"We do not have enough recent rental ads to publish a fair rent for {name} yet, and we never guess. Tell us the size you want and we check today's rent with the owner."])
     if P.get('sizesText'):
@@ -402,6 +437,9 @@ def page(slug, P, road):
     none_text = ("We share the developer's current price list and payment plan, and any bookings being resold (transfers), with what is still due. Tell us the BHK and budget." if uc else f"We have contacts in {E(name)}. Tell us the BHK and budget, and we check current homes with owners, then send photos, floor and final price on WhatsApp before any visit.")
     extra = price_faqs(slug, P)
     if extra:  # after the first question; the size answer replaces the short 'What homes are there'
+        # 26 Dec 2026: "extraFaqs" in project-pages.json = checked answers for this society; "ownerAnswer" = its own answer for owners
+        extra += [q for q in P.get('extraFaqs') or []]
+        faqs = [[q, P['ownerAnswer']] if P.get('ownerAnswer') and q.startswith('I own a') else [q, a] for q, a in faqs]
         faqs = faqs[:1] + extra + [q for q in faqs[1:] if not (P.get('sizesText') and q[0].startswith('What homes are there'))]
     P = dict(P, lead=P.get('lead') or lead, about=P.get('about') or about, facts=P.get('facts') or facts, faqs=P.get('faqs') or faqs,
              pills=P.get('pills') or ([P['size'].split(',')[0]] if P.get('size') else []) + [bhk_text(P['bhk'])],
