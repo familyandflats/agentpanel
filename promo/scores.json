@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-25T17:21+05:30",
+ "updatedAt": "2026-12-26T16:51+05:30",
  "source": "Nightly promotion robot (ops/promo/collect.py): Search Console 28 days + post numbers from YouTube, Instagram, Facebook, Threads",
  "flats": {
   "FF-IVV-SALE-002": {
    "mark": "red",
    "name": "Victory Valley",
    "label": "Needs you",
-   "reason": "No Google views yet · 36 days",
+   "reason": "No Google views yet · 37 days",
    "handles": {
     "youtube": "g",
     "instagram": "a",
@@ -44,7 +44,7 @@
    "mark": "red",
    "name": "Princeton",
    "label": "Needs you",
-   "reason": "No Google views yet · 37 days",
+   "reason": "No Google views yet · 38 days",
    "handles": {
     "youtube": "a",
     "instagram": "a",
@@ -63,7 +63,7 @@
    "mark": "red",
    "name": "Corridors",
    "label": "Needs you",
-   "reason": "No Google views yet · 36 days",
+   "reason": "No Google views yet · 37 days",
    "handles": {
     "youtube": "a",
     "instagram": "g",
@@ -120,7 +120,7 @@
    "mark": "amber",
    "name": "Enclave",
    "label": "Watch",
-   "reason": "New · waiting for Google (13 days)",
+   "reason": "No Google views yet · 14 days",
    "handles": {
     "youtube": "g",
     "instagram": "g",
@@ -139,10 +139,10 @@
    "mark": "amber",
    "name": "Palm Drive",
    "label": "Watch",
-   "reason": "New · waiting for Google (13 days)",
+   "reason": "No Google views yet · 14 days",
    "handles": {
     "youtube": "g",
-    "instagram": "a",
+    "instagram": "g",
     "facebook": "a",
     "x": "x",
     "threads": "a",
@@ -177,7 +177,7 @@
    "mark": "red",
    "name": "Tulip Leaf",
    "label": "Needs you",
-   "reason": "New · waiting for Google (7 days) · YouTube + Instagram + Facebook + Threads post missing",
+   "reason": "New · waiting for Google (8 days) · YouTube + Instagram + Facebook + Threads post missing",
    "handles": {
     "youtube": "r",
     "instagram": "r",
@@ -196,7 +196,7 @@
    "mark": "red",
    "name": "Tulip Leaf",
    "label": "Needs you",
-   "reason": "New · waiting for Google (6 days) · YouTube + Instagram + Facebook + Threads post missing",
+   "reason": "New · waiting for Google (7 days) · YouTube + Instagram + Facebook + Threads post missing",
    "handles": {
     "youtube": "r",
     "instagram": "r",
@@ -215,8 +215,8 @@
  "totals": {
   "live": 11,
   "onGoogle": 4,
-  "igViews": 1377,
-  "ytViews": 1045,
+  "igViews": 1403,
+  "ytViews": 1049,
   "enquiries": null,
   "autoFixed": null
  },
