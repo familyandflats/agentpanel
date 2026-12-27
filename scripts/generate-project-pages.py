@@ -275,6 +275,8 @@ def texts(P):
              ["Status", label if st else "Ask us for the current status"]]
     if st == 'ready':
         facts.append(["Completed", P.get('possession') or "Ask us"])
+        if P.get('rera'):  # 27 Dec 2026 (Arun: "we will not publish anything without rera"): shown on ready pages too
+            facts.append(["RERA no.", P['rera']])
     else:
         facts.append(["Possession", P.get('possession') or "Ask us"])
         facts.append(["RERA no.", P.get('rera') or "Ask us: we check it on HARERA"])
