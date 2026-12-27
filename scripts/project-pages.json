@@ -470,9 +470,26 @@
    "sizesText": "As listed: 2 BHK from about 1,365 sq ft, 3 BHK about 2,045 to 2,400 sq ft, 4 BHK about 2,770 sq ft, and larger penthouses.",
    "amenitiesChecked": "2026-12-24: our own photos ff-sky-ov-03, 08, 10",
    "title": "IREO Skyon Rent & Resale Prices | Sector 60 Gurgaon",
-   "maintenance": {"low": 3.9, "high": 4, "checked": "2026-12-26: ireoskyon.in (community site, 3.92 + GST, no date) and apartmentingurgaon.in (3.9 to 4.0, Sept 2025)"},
+   "maintenance": {
+    "low": 3.9,
+    "high": 4,
+    "checked": "2026-12-26: ireoskyon.in (community site, 3.92 + GST, no date) and apartmentingurgaon.in (3.9 to 4.0, Sept 2025)"
+   },
    "ownerAnswer": "Yes. We start from what similar flats in IREO Skyon are asking now, then look at your floor, view, condition and furnishing, and tell you honestly what to ask. A price far above the others usually means a flat that stays empty. We take the photos and video, bring tenants or buyers, handle the visits and the paperwork, and you deal with one person.",
-   "extraFaqs": [["Do flats in IREO Skyon have a servant room?", "The larger ones do, as listed: 4 BHK flats of about 2,800 sq ft and most 3 BHK flats of about 2,045 sq ft. The 2 BHK comes in two sizes: about 1,365 sq ft without a servant room, and about 1,524 sq ft with one. We check the plan of the exact flat before you visit."], ["How much is the security deposit for a flat in IREO Skyon?", "Usually two months' rent, paid to the owner when the lease is signed. The exact amount, the lock-in and the notice period are agreed with the owner and written in the lease, so you know them before you pay anything."], ["What is close to IREO Skyon?", "The Sector 55-56 Rapid Metro station is about 3 to 4 km away and Marengo Asia Hospital about 2 to 3 km, as listed on public sites. Golf Course Road is a short drive away. Tell us where you work or which school you need, and we tell you if Skyon is the right place for you."]]
+   "extraFaqs": [
+    [
+     "Do flats in IREO Skyon have a servant room?",
+     "The larger ones do, as listed: 4 BHK flats of about 2,800 sq ft and most 3 BHK flats of about 2,045 sq ft. The 2 BHK comes in two sizes: about 1,365 sq ft without a servant room, and about 1,524 sq ft with one. We check the plan of the exact flat before you visit."
+    ],
+    [
+     "How much is the security deposit for a flat in IREO Skyon?",
+     "Usually two months' rent, paid to the owner when the lease is signed. The exact amount, the lock-in and the notice period are agreed with the owner and written in the lease, so you know them before you pay anything."
+    ],
+    [
+     "What is close to IREO Skyon?",
+     "The Sector 55-56 Rapid Metro station is about 3 to 4 km away and Marengo Asia Hospital about 2 to 3 km, as listed on public sites. Golf Course Road is a short drive away. Tell us where you work or which school you need, and we tell you if Skyon is the right place for you."
+    ]
+   ]
   },
   "pioneer-park": {
    "name": "Pioneer Park",
@@ -3349,6 +3366,647 @@
    "phased": true,
    "sizesText": "As listed for the first phase: 2 BHK about 990 sq ft, 3 BHK about 1,250 to 1,440 sq ft. Later phases have slightly different sizes.",
    "amenitiesChecked": "2026-12-24: the two sources in factSources agree on each point"
+  },
+  "max-the-bungalows": {
+   "photos": [],
+   "amenities": [
+    [
+     "fa-shield-halved",
+     "RERA registered",
+     "The number is in the facts beside this box, so you can check it on HARERA."
+    ],
+    [
+     "fa-building",
+     "Two towers",
+     "About 240 large homes on about 7.25 acres, as listed."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 59, on Golf Course Extension Road."
+    ]
+   ],
+   "noindex": true,
+   "factsChecked": "2026-12-27 (two sources; conflicting figures left out)",
+   "rera": "GGM/1099/831/2026/71",
+   "aboutExtra": "Despite the name, these are large apartments in two towers, not separate houses. A few penthouses and townhouses are listed too.",
+   "name": "Max The Bungalows",
+   "developer": "Max Estates",
+   "sector": "59",
+   "stage": "new-launch",
+   "possession": "May 2034 (as listed)",
+   "bhk": [
+    "4 BHK",
+    "5 BHK"
+   ],
+   "kind": "apartments",
+   "size": "About 7.25 acres, 2 towers, about 240 homes",
+   "factSources": [
+    "https://www.homeworxindia.com/projects/max-estate-59",
+    "https://www.maxthebungalowsgurgaon.com/",
+    "https://haryanarera.gov.in/admincontrol/registered_projects/2"
+   ],
+   "stageResearched": "new-launch",
+   "sizesText": "As listed: 4 BHK about 5,000 sq ft and 5 BHK about 6,000 sq ft. Penthouses and townhouses are larger.",
+   "fullFaq": true,
+   "home": "flat",
+   "amenitiesChecked": "2026-12-27: only points found on the register or in the listings; no pool, club or gym claimed"
+  },
+  "adani-samsara": {
+   "photos": [],
+   "amenities": [
+    [
+     "fa-shield-halved",
+     "On the RERA register",
+     "The project is on the Haryana RERA (Gurugram) list of registered projects."
+    ],
+    [
+     "fa-house",
+     "Independent floors",
+     "Low-rise homes with their own floor, not high-rise towers."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 60, on Golf Course Extension Road."
+    ]
+   ],
+   "noindex": true,
+   "factsChecked": "2026-12-27 (two sources; conflicting figures left out)",
+   "rera": null,
+   "aboutExtra": "It is part of the Samsara township by Adani Realty and Brahma, registered with RERA in several parts.",
+   "name": "Adani Samsara",
+   "developer": "Adani Realty",
+   "sector": "60",
+   "stage": "ready",
+   "possession": "Completed",
+   "bhk": [
+    "3 BHK",
+    "4 BHK"
+   ],
+   "kind": "independent floors",
+   "size": null,
+   "factSources": [
+    "https://www.squareyards.com/projects-in-sector-60-gurgaon",
+    "https://haryanarera.gov.in/admincontrol/registered_projects/2"
+   ],
+   "stageResearched": "ready",
+   "sizesText": "As listed: 3 BHK floors about 1,715 to 2,130 sq ft and 4 BHK floors about 2,235 to 2,670 sq ft.",
+   "fullFaq": true,
+   "home": "floor",
+   "amenitiesChecked": "2026-12-27: only points found on the register or in the listings; no pool, club or gym claimed"
+  },
+  "adani-samsara-vilasa": {
+   "photos": [],
+   "amenities": [
+    [
+     "fa-shield-halved",
+     "On the RERA register",
+     "The project is on the Haryana RERA (Gurugram) list of registered projects."
+    ],
+    [
+     "fa-house",
+     "Independent floors",
+     "Low-rise homes with their own floor, not high-rise towers."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 63, on Golf Course Extension Road."
+    ]
+   ],
+   "noindex": true,
+   "factsChecked": "2026-12-27 (two sources; conflicting figures left out)",
+   "rera": null,
+   "aboutExtra": "The first phase is RERA no. 13 of 2019. Vilasa 2.0 is a later phase, RERA no. 122 of 2022. The developer lists both as sold out, so homes here come from owners.",
+   "name": "Adani Samsara Vilasa",
+   "developer": "Adani Realty",
+   "sector": "63",
+   "stage": "ready",
+   "possession": "First phase completed; ask us for Vilasa 2.0",
+   "bhk": [
+    "3 BHK",
+    "4 BHK"
+   ],
+   "kind": "independent floors",
+   "size": null,
+   "factSources": [
+    "https://www.adanirealty.com/residential-projects/samsara-vilasa",
+    "https://www.adanirealty.com/residential-projects/gurugram/samsara-vilasa-2-0",
+    "https://www.jllhomes.co.in/builder-new/gurgaon/adani-samsara-vilasa"
+   ],
+   "stageResearched": "ready",
+   "sizesText": "As listed: 3 BHK floors about 1,800 to 2,080 sq ft and 4 BHK floors about 2,750 sq ft. Homes in Vilasa 2.0 are larger.",
+   "fullFaq": true,
+   "home": "floor",
+   "amenitiesChecked": "2026-12-27: only points found on the register or in the listings; no pool, club or gym claimed",
+   "phased": true
+  },
+  "adani-samsara-arya": {
+   "photos": [],
+   "amenities": [
+    [
+     "fa-shield-halved",
+     "RERA registered",
+     "The number is in the facts beside this box, so you can check it on HARERA."
+    ],
+    [
+     "fa-house",
+     "Independent floors",
+     "Low-rise homes with their own floor, not high-rise towers."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 60, on Golf Course Extension Road."
+    ]
+   ],
+   "noindex": true,
+   "factsChecked": "2026-12-27 (two sources; conflicting figures left out)",
+   "rera": "GGM/647/379/2022/122",
+   "aboutExtra": "The developer lists Samsara Arya as sold out, so homes here are bookings that owners resell.",
+   "name": "Adani Samsara Arya",
+   "developer": "Adani Realty",
+   "sector": "60",
+   "stage": "under-construction",
+   "possession": "Around Dec 2026 to Jan 2027 (as listed)",
+   "bhk": [
+    "3 BHK",
+    "4 BHK"
+   ],
+   "kind": "independent floors",
+   "size": null,
+   "factSources": [
+    "https://www.adanirealty.com/residential-projects/gurugram/samsara-arya",
+    "https://www.housing.com/in/buy/projects/page/310222-adani-samsara-arya-by-adani-realty-in-sector-60"
+   ],
+   "stageResearched": "under-construction",
+   "sizesText": "4 BHK floors have a RERA carpet area of about 1,587 to 2,094 sq ft. The area quoted in adverts is higher, so compare the same measure.",
+   "fullFaq": true,
+   "home": "floor",
+   "amenitiesChecked": "2026-12-27: only points found on the register or in the listings; no pool, club or gym claimed"
+  },
+  "anant-raj-the-estate-one": {
+   "photos": [],
+   "amenities": [
+    [
+     "fa-shield-halved",
+     "RERA registered",
+     "The number is in the facts beside this box, so you can check it on HARERA."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 63A, on Golf Course Extension Road."
+    ]
+   ],
+   "noindex": true,
+   "factsChecked": "2026-12-27 (two sources; conflicting figures left out)",
+   "rera": "GGM/1084/816/2026/56",
+   "aboutExtra": "",
+   "name": "Anant Raj The Estate One",
+   "developer": "Anant Raj",
+   "sector": "63A",
+   "stage": "new-launch",
+   "possession": "Jul 2033 (as listed)",
+   "bhk": [
+    "3 BHK",
+    "4 BHK"
+   ],
+   "kind": "apartments",
+   "size": "About 5 acres, about 414 homes (as listed)",
+   "factSources": [
+    "https://www.squareyards.com/projects-in-sector-63a-gurgaon",
+    "https://www.triversehomes.com/rera/"
+   ],
+   "stageResearched": "new-launch",
+   "sizesText": "As listed: 3 BHK about 2,400 to 2,700 sq ft and 4 BHK about 2,800 to 3,100 sq ft.",
+   "fullFaq": true,
+   "home": "flat",
+   "amenitiesChecked": "2026-12-27: only points found on the register or in the listings; no pool, club or gym claimed"
+  },
+  "anant-raj-the-estate-residences": {
+   "photos": [],
+   "amenities": [
+    [
+     "fa-expand",
+     "Large 4 BHK homes",
+     "About 3,710 to 4,780 sq ft, as listed."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 63A, on Golf Course Extension Road."
+    ]
+   ],
+   "noindex": true,
+   "factsChecked": "2026-12-27 (two sources; conflicting figures left out)",
+   "rera": null,
+   "aboutExtra": "",
+   "name": "Anant Raj The Estate Residences",
+   "developer": "Anant Raj",
+   "sector": "63A",
+   "stage": "under-construction",
+   "possession": "Mar 2030 (as listed)",
+   "bhk": [
+    "4 BHK"
+   ],
+   "kind": "apartments",
+   "size": "About 5.5 acres, about 292 homes (as listed)",
+   "factSources": [
+    "https://www.squareyards.com/projects-in-sector-63a-gurgaon",
+    "https://housing.com/in/buy/projects/sector_63a"
+   ],
+   "stageResearched": "under-construction",
+   "sizesText": "As listed: 4 BHK about 3,710 to 4,780 sq ft.",
+   "fullFaq": true,
+   "home": "flat",
+   "amenitiesChecked": "2026-12-27: only points found on the register or in the listings; no pool, club or gym claimed"
+  },
+  "birla-navya-anaika": {
+   "photos": [],
+   "amenities": [
+    [
+     "fa-shield-halved",
+     "On the RERA register",
+     "The project is on the Haryana RERA (Gurugram) list of registered projects."
+    ],
+    [
+     "fa-people-roof",
+     "Part of Birla Navya",
+     "One phase of the larger Birla Navya community."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 63A, on Golf Course Extension Road."
+    ]
+   ],
+   "noindex": true,
+   "factsChecked": "2026-12-27 (two sources; conflicting figures left out)",
+   "rera": null,
+   "aboutExtra": "Anaika is one phase of the larger Birla Navya community. Its RERA registration is GGM/596/328/2022/71.",
+   "name": "Birla Navya Anaika",
+   "developer": "Birla Estates",
+   "sector": "63A",
+   "stage": "ready",
+   "possession": "Completed",
+   "bhk": [
+    "3 BHK",
+    "4 BHK"
+   ],
+   "kind": "low-rise floors",
+   "size": "About 2 acres, about 120 homes",
+   "factSources": [
+    "https://www.squareyards.com/projects-in-sector-63a-gurgaon",
+    "https://haryanarera.gov.in/admincontrol/registered_projects/2"
+   ],
+   "stageResearched": "ready",
+   "sizesText": "As listed: 3 BHK floors about 1,600 to 1,650 sq ft and 4 BHK floors about 1,840 to 1,900 sq ft.",
+   "fullFaq": true,
+   "home": "floor",
+   "amenitiesChecked": "2026-12-27: only points found on the register or in the listings; no pool, club or gym claimed"
+  },
+  "signature-global-city-63a": {
+   "photos": [],
+   "amenities": [
+    [
+     "fa-shield-halved",
+     "On the RERA register",
+     "The project is on the Haryana RERA (Gurugram) list of registered projects."
+    ],
+    [
+     "fa-house",
+     "Independent floors",
+     "Low-rise homes with their own floor, not high-rise towers."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 63A, on Golf Course Extension Road."
+    ]
+   ],
+   "noindex": true,
+   "factsChecked": "2026-12-27 (two sources; conflicting figures left out)",
+   "rera": null,
+   "aboutExtra": "It is a separate project from Signature Global City in Sector 37D.",
+   "name": "Signature Global City 63A",
+   "developer": "Signature Global",
+   "sector": "63A",
+   "stage": "ready",
+   "possession": "Handed over in phases",
+   "bhk": [
+    "2 BHK",
+    "3 BHK"
+   ],
+   "kind": "low-rise floors",
+   "size": "About 5 acres, about 254 homes",
+   "factSources": [
+    "https://www.squareyards.com/gurgaon-residential-property/signature-global-city-63a/160059/project",
+    "https://housing.com/in/buy/projects/page/280638-signature-global-city-63a-by-signature-global-builders-pvt-ltd-in-sector-63",
+    "https://haryanarera.gov.in/admincontrol/registered_projects/2"
+   ],
+   "stageResearched": "ready",
+   "sizesText": "As listed: 2 BHK floors about 1,070 sq ft and 3 BHK floors about 1,305 to 1,470 sq ft.",
+   "fullFaq": true,
+   "home": "floor",
+   "amenitiesChecked": "2026-12-27: only points found on the register or in the listings; no pool, club or gym claimed",
+   "phased": true
+  },
+  "signature-global-prime": {
+   "photos": [],
+   "amenities": [
+    [
+     "fa-shield-halved",
+     "On the RERA register",
+     "The project is on the Haryana RERA (Gurugram) list of registered projects."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 63A, on Golf Course Extension Road."
+    ]
+   ],
+   "noindex": true,
+   "factsChecked": "2026-12-27 (two sources; conflicting figures left out)",
+   "rera": null,
+   "aboutExtra": "",
+   "name": "Signature Global Prime",
+   "developer": "Signature Global",
+   "sector": "63A",
+   "stage": "ready",
+   "possession": "Completed",
+   "bhk": [
+    "2 BHK"
+   ],
+   "kind": "apartments",
+   "size": "About 5 acres (as listed)",
+   "factSources": [
+    "https://www.squareyards.com/projects-in-sector-63a-gurgaon",
+    "https://haryanarera.gov.in/admincontrol/registered_projects/2",
+    "https://housing.com/in/buy/gurgaon/sector-63-gid/projects/"
+   ],
+   "stageResearched": "ready",
+   "sizesText": "Mostly 2 BHK flats. Listings give different sizes, because some quote carpet area and some the larger saleable area. We confirm the size of the flat you choose.",
+   "fullFaq": true,
+   "home": "flat",
+   "amenitiesChecked": "2026-12-27: only points found on the register or in the listings; no pool, club or gym claimed"
+  },
+  "countryside-prime-residences": {
+   "photos": [],
+   "amenities": [
+    [
+     "fa-shield-halved",
+     "On the RERA register",
+     "The project is on the Haryana RERA (Gurugram) list of registered projects."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 65, on Golf Course Extension Road."
+    ]
+   ],
+   "noindex": true,
+   "factsChecked": "2026-12-27 (two sources; conflicting figures left out)",
+   "rera": null,
+   "aboutExtra": "It is also listed simply as Prime Residences.",
+   "name": "Countryside Prime Residences",
+   "developer": "Countryside Properties",
+   "sector": "65",
+   "stage": "under-construction",
+   "possession": "Dec 2029 (as listed)",
+   "bhk": [
+    "2 BHK",
+    "3 BHK"
+   ],
+   "kind": "residences",
+   "size": "About 2 acres, about 236 homes (as listed)",
+   "factSources": [
+    "https://www.squareyards.com/projects-in-sector-65-gurgaon",
+    "https://haryanarera.gov.in/admincontrol/registered_projects/2",
+    "https://www.housing.com/in/buy/projects/sector_65_gurgaon"
+   ],
+   "stageResearched": "under-construction",
+   "sizesText": "As listed: 2 BHK about 1,275 sq ft and 3 BHK about 1,740 sq ft.",
+   "fullFaq": true,
+   "home": "flat",
+   "amenitiesChecked": "2026-12-27: only points found on the register or in the listings; no pool, club or gym claimed"
+  },
+  "ansal-esencia": {
+   "photos": [],
+   "amenities": [
+    [
+     "fa-shield-halved",
+     "On the RERA register",
+     "The project is on the Haryana RERA (Gurugram) list of registered projects."
+    ],
+    [
+     "fa-house",
+     "Independent floors",
+     "Low-rise homes with their own floor, not high-rise towers."
+    ],
+    [
+     "fa-city",
+     "A township",
+     "Floors, villas and plots in one community."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 67, on Golf Course Extension Road."
+    ]
+   ],
+   "noindex": true,
+   "factsChecked": "2026-12-27 (two sources; conflicting figures left out)",
+   "rera": null,
+   "aboutExtra": "It is a township with several parts: Sovereign Floors, Mulberry Homes, Wood Winds, Amara Villas and plots with newer builder floors.",
+   "name": "Ansal Esencia",
+   "developer": "Ansal API",
+   "sector": "67",
+   "stage": "ready",
+   "possession": "Older parts completed; newer floors vary",
+   "bhk": [
+    "3 BHK",
+    "4 BHK"
+   ],
+   "kind": "independent floors",
+   "size": null,
+   "factSources": [
+    "https://www.squareyards.com/projects-in-sector-67-gurgaon",
+    "https://housing.com/in/buy/projects/sector_67_haryana",
+    "https://haryanarera.gov.in/admincontrol/registered_projects/2"
+   ],
+   "stageResearched": "ready",
+   "sizesText": "As listed: 3 and 4 BHK floors from about 1,320 to 2,200 sq ft in the older parts. Newer builder floors are larger, and the Amara villas are far larger.",
+   "fullFaq": true,
+   "home": "floor",
+   "amenitiesChecked": "2026-12-27: only points found on the register or in the listings; no pool, club or gym claimed",
+   "phased": true
+  },
+  "ansal-versalia": {
+   "photos": [],
+   "amenities": [
+    [
+     "fa-house",
+     "Independent floors",
+     "Low-rise homes with their own floor, not high-rise towers."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 67A, on Golf Course Extension Road."
+    ]
+   ],
+   "noindex": true,
+   "factsChecked": "2026-12-27 (two sources; conflicting figures left out)",
+   "rera": null,
+   "aboutExtra": "It is a plotted community where builders put floors on single plots, so age, finish and layout differ from one building to the next.",
+   "name": "Ansal Versalia",
+   "developer": "Ansal API",
+   "sector": "67A",
+   "stage": "ready",
+   "possession": "Older parts completed; newer floors vary",
+   "bhk": [
+    "3 BHK",
+    "4 BHK"
+   ],
+   "kind": "independent floors",
+   "size": null,
+   "factSources": [
+    "https://www.squareyards.com/rera-registered-projects-in-gurgaon?page=10",
+    "https://housing.com/in/buy/gurgaon/sector_67_haryana?page=4"
+   ],
+   "stageResearched": "ready",
+   "sizesText": "3 and 4 BHK floors. Each building has its own layout, so sizes differ. We share the size of each floor before you visit.",
+   "fullFaq": true,
+   "home": "floor",
+   "amenitiesChecked": "2026-12-27: only points found on the register or in the listings; no pool, club or gym claimed",
+   "phased": true
+  },
+  "4s-aradhya-homes": {
+   "photos": [],
+   "amenities": [
+    [
+     "fa-shield-halved",
+     "On the RERA register",
+     "The project is on the Haryana RERA (Gurugram) list of registered projects."
+    ],
+    [
+     "fa-house",
+     "Independent floors",
+     "Low-rise homes with their own floor, not high-rise towers."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 67A, on Golf Course Extension Road."
+    ]
+   ],
+   "noindex": true,
+   "factsChecked": "2026-12-27 (two sources; conflicting figures left out)",
+   "rera": null,
+   "aboutExtra": "The floors stand inside the Ansal Versalia community in Sector 67A.",
+   "name": "4S Aradhya Homes",
+   "developer": "4S Developers",
+   "sector": "67A",
+   "stage": "ready",
+   "possession": "Completed",
+   "bhk": [
+    "4 BHK"
+   ],
+   "kind": "independent floors",
+   "size": null,
+   "factSources": [
+    "https://houssed.com/gurgaon-sector.67a/sale/flats/4bhk",
+    "https://www.nobroker.in/aradhya-homes-sector-67_gurgaon-prjt-8a9fb0827bc51bd6017bc550997f1408",
+    "https://haryanarera.gov.in/admincontrol/registered_projects/2"
+   ],
+   "stageResearched": "ready",
+   "sizesText": "4 BHK floors. Listings give different sizes, up to about 2,980 sq ft, so we confirm the size of the floor you choose.",
+   "fullFaq": true,
+   "home": "floor",
+   "amenitiesChecked": "2026-12-27: only points found on the register or in the listings; no pool, club or gym claimed"
+  },
+  "shree-vardhman-mantra": {
+   "photos": [],
+   "amenities": [
+    [
+     "fa-shield-halved",
+     "On the RERA register",
+     "The project is on the Haryana RERA (Gurugram) list of registered projects."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 67, on Golf Course Extension Road."
+    ]
+   ],
+   "noindex": true,
+   "factsChecked": "2026-12-27 (two sources; conflicting figures left out)",
+   "rera": null,
+   "aboutExtra": "",
+   "name": "Shree Vardhman Mantra",
+   "developer": "Shree Vardhman",
+   "sector": "67",
+   "stage": "ready",
+   "possession": "Completed in phases",
+   "bhk": [
+    "2 BHK"
+   ],
+   "kind": "apartments",
+   "size": "About 11 acres, about 1,300 homes (as listed)",
+   "factSources": [
+    "https://www.squareyards.com/projects-in-sector-67-gurgaon",
+    "https://housing.com/in/buy/gurgaon/sector_67_haryana?page=4",
+    "https://haryanarera.gov.in/admincontrol/registered_projects/2"
+   ],
+   "stageResearched": "ready",
+   "sizesText": "As listed: 2 BHK flats of about 800 sq ft.",
+   "fullFaq": true,
+   "home": "flat",
+   "amenitiesChecked": "2026-12-27: only points found on the register or in the listings; no pool, club or gym claimed",
+   "phased": true
+  },
+  "pivotal-paradise": {
+   "photos": [],
+   "amenities": [
+    [
+     "fa-shield-halved",
+     "On the RERA register",
+     "The project is on the Haryana RERA (Gurugram) list of registered projects."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 62, on Golf Course Extension Road."
+    ]
+   ],
+   "noindex": true,
+   "factsChecked": "2026-12-27 (two sources; conflicting figures left out)",
+   "rera": null,
+   "aboutExtra": "",
+   "name": "Pivotal Paradise",
+   "developer": "Pivotal Infrastructure",
+   "sector": "62",
+   "stage": "ready",
+   "possession": "Completed",
+   "bhk": [
+    "1 BHK",
+    "2 BHK",
+    "3 BHK"
+   ],
+   "kind": "apartments",
+   "size": "About 5 acres (as listed)",
+   "factSources": [
+    "https://www.squareyards.com/projects-in-sector-62-gurgaon",
+    "https://www1.housing.com/in/buy/gurgaon/ready_to_move_projects-sector_62_gurgaon",
+    "https://haryanarera.gov.in/admincontrol/registered_projects/2"
+   ],
+   "stageResearched": "ready",
+   "sizesText": "As listed: 1 BHK about 360 sq ft, 2 BHK about 660 to 690 sq ft and 3 BHK about 715 sq ft.",
+   "fullFaq": true,
+   "home": "flat",
+   "amenitiesChecked": "2026-12-27: only points found on the register or in the listings; no pool, club or gym claimed"
   }
  }
 }

@@ -71,7 +71,7 @@ def nearby(slug, sector, road, n=6):
     rows = []
     for sec, items in road.items():
         for it in items:
-            if it[0].strip('/').split('/')[-1] == slug:
+            if it[0].strip('/').split('/')[-1] == slug or data.get(it[0].strip('/').split('/')[-1], {}).get('noindex'):  # nearby boxes link only to pages Google may show
                 continue
             rows.append((abs(sec_num(sec) - sec_num(sector)), sec_num(sec), sec, it))
     rows.sort(key=lambda r: (r[0], r[1], r[3][1]))

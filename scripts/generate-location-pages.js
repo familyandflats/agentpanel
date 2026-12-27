@@ -13,11 +13,11 @@ const check = process.argv.includes("--check");
 const ROADS = [{
   slug: "golf-course-extension-road-gurugram",
   name: "Golf Course Extension Road",
-  sectors: ["58", "59", "60", "61", "62", "63", "63A", "64", "65", "66", "67", "69"],
+  sectors: ["58", "59", "60", "61", "62", "63", "63A", "64", "65", "66", "67", "67A", "69"],
   mustMention: /golf course extension/i,
 }];
 const NOT_PROJECTS = new Set(["emaar-india-developer", "emaar-digi-homes-2bhk-for-sale-gurgaon"]); // a developer guide and a BHK sub-page
-const DEVELOPERS = [["M3M", "M3M"], ["Emaar", "Emaar"], ["DLF", "DLF"], ["IREO", "IREO"], ["Mahindra", "Mahindra Lifespaces"], ["Conscient", "Conscient"], ["Pioneer", "Pioneer Urban"], ["Birla", "Birla Estates"], ["TATA", "Tata Housing"], ["Tata", "Tata Housing"], ["SmartWorld", "Smartworld"], ["TARC", "TARC"], ["Adani", "Adani Realty"], ["Paras", "Paras Buildtech"], ["Puri", "Puri Constructions"], ["Silverglades", "Silverglades"]];
+const DEVELOPERS = [["M3M", "M3M"], ["Emaar", "Emaar"], ["DLF", "DLF"], ["IREO", "IREO"], ["Mahindra", "Mahindra Lifespaces"], ["Conscient", "Conscient"], ["Pioneer", "Pioneer Urban"], ["Birla", "Birla Estates"], ["TATA", "Tata Housing"], ["Tata", "Tata Housing"], ["SmartWorld", "Smartworld"], ["TARC", "TARC"], ["Adani", "Adani Realty"], ["Paras", "Paras Buildtech"], ["Puri", "Puri Constructions"], ["Silverglades", "Silverglades"], ["Anant Raj", "Anant Raj"], ["Ansal", "Ansal API"], ["4S", "4S Developers"], ["Max ", "Max Estates"], ["Signature Global", "Signature Global"], ["BPTP", "BPTP"], ["Bestech", "Bestech"], ["Godrej", "Godrej Properties"], ["Sobha", "Sobha"], ["Oberoi", "Oberoi Realty"]];
 
 const esc = (s) => String(s == null ? "" : s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const unesc = (s) => String(s || "").replace(/&amp;/g, "&").replace(/&#x27;/g, "'").replace(/&quot;/g, '"');
@@ -34,7 +34,7 @@ function projects() {
     const f = path.join(ROOT, "projects", slug, "index.html");
     if (!fs.existsSync(f) || skip.has(slug) || NOT_PROJECTS.has(slug)) continue;
     const h = fs.readFileSync(f, "utf8");
-    if (/name="robots" content="[^"]*noindex/i.test(h)) continue;
+    // 27 Dec 2026 (Arun: "list each and every residential project ... 58 to 67A"): pages still kept off Google are listed here too.
     const canon = (h.match(/rel="canonical" href="([^"]+)"/) || [])[1] || "";
     if (canon && !canon.endsWith(`/projects/${slug}/`)) continue;
     const desc = unesc((h.match(/name="description" content="([^"]+)"/) || [])[1]);
