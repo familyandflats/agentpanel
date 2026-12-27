@@ -16,6 +16,7 @@ const ROADS = [{
   sectors: ["58", "59", "60", "61", "62", "63", "63A", "64", "65", "66", "67", "67A", "69"],
   mustMention: /golf course extension/i,
 }];
+const RERA = JSON.parse(fs.readFileSync(path.join(ROOT, "scripts/project-pages.json"), "utf8")).projects;
 const NOT_PROJECTS = new Set(["emaar-india-developer", "emaar-digi-homes-2bhk-for-sale-gurgaon"]); // a developer guide and a BHK sub-page
 const DEVELOPERS = [["M3M", "M3M"], ["Emaar", "Emaar"], ["DLF", "DLF"], ["IREO", "IREO"], ["Mahindra", "Mahindra Lifespaces"], ["Conscient", "Conscient"], ["Pioneer", "Pioneer Urban"], ["Birla", "Birla Estates"], ["TATA", "Tata Housing"], ["Tata", "Tata Housing"], ["SmartWorld", "Smartworld"], ["TARC", "TARC"], ["Adani", "Adani Realty"], ["Paras", "Paras Buildtech"], ["Puri", "Puri Constructions"], ["Silverglades", "Silverglades"], ["Anant Raj", "Anant Raj"], ["Ansal", "Ansal API"], ["4S", "4S Developers"], ["Max ", "Max Estates"], ["Signature Global", "Signature Global"], ["BPTP", "BPTP"], ["Bestech", "Bestech"], ["Godrej", "Godrej Properties"], ["Sobha", "Sobha"], ["Oberoi", "Oberoi Realty"]];
 
@@ -34,7 +35,8 @@ function projects() {
     const f = path.join(ROOT, "projects", slug, "index.html");
     if (!fs.existsSync(f) || skip.has(slug) || NOT_PROJECTS.has(slug)) continue;
     const h = fs.readFileSync(f, "utf8");
-    // 27 Dec 2026 (Arun: "list each and every residential project ... 58 to 67A"): pages still kept off Google are listed here too.
+    // 27 Dec 2026 (Arun: "list each and every residential project ... 58 to 67A"): pages still kept off Google are listed here too. But a hidden page without a RERA number is not (Arun, 27 Dec: "we will not publish anything without rera").
+    if (/name="robots" content="[^"]*noindex/i.test(h) && !(RERA[slug] || {}).rera) continue;
     const canon = (h.match(/rel="canonical" href="([^"]+)"/) || [])[1] || "";
     if (canon && !canon.endsWith(`/projects/${slug}/`)) continue;
     const desc = unesc((h.match(/name="description" content="([^"]+)"/) || [])[1]);
