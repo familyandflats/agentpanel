@@ -248,7 +248,7 @@
    ],
    "kind": "apartments",
    "size": "About 7 acres, 3 towers",
-   "rera": "47 of 2017 and 42 of 2017 (Phases 1 and 2), GGM/551/283/2022/26 (Phase 3, Tower B)",
+   "rera": "47 of 2017 and 42 of 2017 (Phases 1 and 2); GGM/551/283/2022/26 (Tower B, its registration period ended in August 2026)",
    "photos": [
     [
      "med-mu7bwls7-g128g-desktop.webp",
@@ -352,7 +352,7 @@
     "https://luminare.mahindralifespaces.com/ps/ps_g-mahindra_luminare.html",
     "https://haryanarera.gov.in/view_project/searchprojectDetail/1729"
    ],
-   "reraChecked": "2026-12-28: Phase 1 = 47 of 2017, Phase 2 = 42 of 2017, Phase 3 = 26 of 2022 (Mahindra site and brochure); Tower B = GGM/551/283/2022/26 (HARERA)",
+   "reraChecked": "2026-12-28: Phase 1 = 47 of 2017, Phase 2 = 42 of 2017, Phase 3 = 26 of 2022 (Mahindra site and brochure); Tower B = GGM/551/283/2022/26 (HARERA). 2026-12-28: the full HARERA list marks Tower B (26 of 2022) as lapsed since 23 Aug 2026; said openly on the page",
    "extraChecked": "2026-12-28: Tower B: directors' report of Mahindra Lifespace, 28 April 2026 (occupation certificate received, handover approvals pending); no later proof of handover found; two older towers have their occupation certificate (HARERA record 1729); maintenance = what 3 housing.com ads for a 3 BHK say (₹9,999, ₹14,900, ₹18,000). Left out: number of flats (240, 360, 380 or 500 in different sources)"
   },
   "paras-floret": {
@@ -697,7 +697,7 @@
    ],
    "kind": "low-rise floors",
    "size": "Low-rise floors (stilt + 4)",
-   "rera": "GGM/505/237/2021/73 and GGM/506/238/2021/74",
+   "rera": "GGM/616/348/2022/91 and GGM/617/349/2022/92",
    "photos": [],
    "brochure": "SmartWorld-Orchard-Family-and-Flats.pdf",
    "amenities": [
@@ -731,7 +731,8 @@
    "fullFaq": true,
    "home": "floor",
    "sizesText": "2 BHK floors of about 1,150 to 1,285 sq ft and 3 BHK floors of about 1,484 to 1,800 sq ft, as advertised.",
-   "amenitiesChecked": "2026-12-24: the two sources in factSources agree on each point"
+   "amenitiesChecked": "2026-12-24: the two sources in factSources agree on each point",
+   "reraChecked": "2026-12-28: 91 and 92 of 2022 are not marked lapsed; the older 73 and 74 of 2021 are, so they came off"
   },
   "conscient-elevate-reserve": {
    "name": "Conscient Elevate Reserve",
@@ -1719,7 +1720,7 @@
    ],
    "kind": "apartments",
    "size": "2 towers, 47 floors",
-   "rera": "375 of 2017 and GGM/734/466/2023/78",
+   "rera": "GGM/734/466/2023/78",
    "photos": [],
    "brochure": "Trump-Towers-Family-and-Flats.pdf",
    "amenities": [
@@ -1753,7 +1754,7 @@
    "fullFaq": true,
    "sizesText": "3 BHK about 3,525 sq ft; 4 BHK about 4,550 or 6,050 sq ft, as listed.",
    "amenitiesChecked": "2026-12-24: the two sources in factSources agree on each point",
-   "reraChecked": "2026-12-27: Haryana RERA (Gurugram) list of registered projects"
+   "reraChecked": "2026-12-28: 78 of 2023 is not marked lapsed; the older 375 of 2017 is, so it came off"
   },
   "emaar-mgf-marbella": {
    "home": "villa",
@@ -4040,6 +4041,131 @@
    "amenitiesChecked": "2026-12-27: only points found on the register or in the listings; no pool, club or gym claimed",
    "phased": true,
    "reraChecked": "2026-12-27: Haryana RERA (Gurugram) list of registered projects"
+  },
+  "smartworld-nivara": {
+   "photos": [],
+   "amenities": [
+    [
+     "fa-shield-halved",
+     "RERA registered",
+     "The number is in the facts beside this box, so you can check it on HARERA."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 67A, on Golf Course Extension Road."
+    ]
+   ],
+   "noindex": true,
+   "factsChecked": "2026-12-28 (two sources; conflicting figures left out)",
+   "aboutExtra": "It was registered with Haryana RERA in December 2026, and the registration runs to December 2034.",
+   "sector": "67A",
+   "fullFaq": true,
+   "home": "flat",
+   "amenitiesChecked": "2026-12-28: only points found on the register or in the listings; no pool, club or gym claimed",
+   "reraChecked": "2026-12-28: complete Haryana RERA (Gurugram) list of registered projects, not marked lapsed",
+   "name": "SmartWorld Nivara",
+   "developer": "Smartworld Developers",
+   "stage": "new-launch",
+   "possession": "2030 to 2033 (listings differ)",
+   "bhk": [
+    "2 BHK",
+    "3 BHK"
+   ],
+   "kind": "apartments",
+   "size": "3 towers, about 350 homes planned (as listed)",
+   "rera": "GGM/1116/848/2026/88",
+   "sizesText": "Listings give different sizes for the 2 and 3 BHK flats, so we confirm the size from the approved plan before you book.",
+   "factSources": [
+    "https://www.gurugram-projects.com/projects/smartworld/nivara-sector-67a-gurgaon",
+    "https://www.smartworldbuilder.com/projects/gurgaon/smartworld-nivara-sector-67a",
+    "https://haryanarera.gov.in/admincontrol/registered_projects/2"
+   ],
+   "leftOut": "land area (6 or 2.66 acres in different sources), sizes, prices",
+   "stageResearched": "new-launch"
+  },
+  "pyramid-midtown": {
+   "photos": [],
+   "amenities": [
+    [
+     "fa-shield-halved",
+     "RERA registered",
+     "The number is in the facts beside this box, so you can check it on HARERA."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 59, on Golf Course Extension Road."
+    ]
+   ],
+   "noindex": true,
+   "factsChecked": "2026-12-28 (two sources; conflicting figures left out)",
+   "aboutExtra": "It was built under Haryana's affordable housing policy, so the flats are compact and special rules can apply to a resale. We check the papers of the flat with you before you decide.",
+   "sector": "59",
+   "fullFaq": true,
+   "home": "flat",
+   "amenitiesChecked": "2026-12-28: only points found on the register or in the listings; no pool, club or gym claimed",
+   "reraChecked": "2026-12-28: complete Haryana RERA (Gurugram) list of registered projects, not marked lapsed",
+   "name": "Pyramid Midtown",
+   "developer": "Pyramid Infratech",
+   "stage": "ready",
+   "possession": "Completed",
+   "bhk": [
+    "2 BHK"
+   ],
+   "kind": "affordable apartments",
+   "size": "About 5.7 acres, 8 towers, 824 homes (as listed)",
+   "rera": "GGM/398/130/2020/14",
+   "sizesText": "As listed: 2 BHK flats of about 578 to 599 sq ft carpet area.",
+   "factSources": [
+    "https://www1.housing.com/in/buy/projects/page/236571-pyramid-midtown-by-pyramid-infratech-private-limited-in-sector-59",
+    "https://www.addressofchoice.com/pyramid-midtown-sector-59-gurgaon-p62330",
+    "https://haryanarera.gov.in/view_project/view_certificate/ODE5",
+    "https://haryanarera.gov.in/admincontrol/registered_projects/2"
+   ],
+   "stageResearched": "ready",
+   "contacts": false
+  },
+  "pyramid-urban-67a": {
+   "photos": [],
+   "amenities": [
+    [
+     "fa-shield-halved",
+     "RERA registered",
+     "The number is in the facts beside this box, so you can check it on HARERA."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 67A, on Golf Course Extension Road."
+    ]
+   ],
+   "noindex": true,
+   "factsChecked": "2026-12-28 (two sources; conflicting figures left out)",
+   "aboutExtra": "It was built under Haryana's affordable housing policy, so the flats are compact and special rules can apply to a resale. We check the papers of the flat with you before you decide.",
+   "sector": "67A",
+   "fullFaq": true,
+   "home": "flat",
+   "amenitiesChecked": "2026-12-28: only points found on the register or in the listings; no pool, club or gym claimed",
+   "reraChecked": "2026-12-28: complete Haryana RERA (Gurugram) list of registered projects, not marked lapsed",
+   "name": "Pyramid Urban 67A",
+   "developer": "Pyramid Infratech",
+   "stage": "ready",
+   "possession": "Completed",
+   "bhk": [
+    "2 BHK"
+   ],
+   "kind": "affordable apartments",
+   "size": "About 10 acres, about 1,330 homes (as listed)",
+   "rera": "350 of 2017",
+   "sizesText": "As listed: 2 BHK flats of about 578 to 598 sq ft carpet area, balconies not counted.",
+   "factSources": [
+    "https://www.housing.com/in/buy/projects/page/52596-pyramid-urban-67a-by-pyramid-infratech-private-limited-in-sector-67",
+    "https://housing.com/news/pyramid-urban-67a-sector-67-gurugram-project-overview",
+    "https://haryanarera.gov.in/admincontrol/registered_projects/2"
+   ],
+   "stageResearched": "ready",
+   "contacts": false
   }
  }
 }

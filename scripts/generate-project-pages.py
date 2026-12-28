@@ -441,7 +441,7 @@ def page(slug, P, road):
                      desc=P.get('desc') or (f"{n_s} flats for sale & {n_r} for rent in {name}, Sector {sector} Gurgaon"
                                             + (f", from \u20b9{min(cr) / 1e7:.2f} Cr" if cr else "") + (f", rent from \u20b9{min(rn):,}/month" if rn else "")
                                             + ". Every enquiry handled by Family&Flats."))
-    none_text = ("We share the developer's current price list and payment plan, and any bookings being resold (transfers), with what is still due. Tell us the BHK and budget." if uc else f"We have contacts in {E(name)}. Tell us the BHK and budget, and we check current homes with owners, then send photos, floor and final price on WhatsApp before any visit.")
+    none_text = ("We share the developer's current price list and payment plan, and any bookings being resold (transfers), with what is still due. Tell us the BHK and budget." if uc else ("" if P.get("contacts") is False else f"We have contacts in {E(name)}. ") + "Tell us the BHK and budget, and we check current homes with owners, then send photos, floor and final price on WhatsApp before any visit.")
     extra = price_faqs(slug, P)
     if extra:  # after the first question; the size answer replaces the short 'What homes are there'
         # 26 Dec 2026: "extraFaqs" in project-pages.json = checked answers for this society; "ownerAnswer" = its own answer for owners
