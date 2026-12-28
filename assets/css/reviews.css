@@ -208,6 +208,14 @@
   color: #475569;
 }
 
+.review-text {
+  white-space: pre-line;
+}
+
+.show-toggle[hidden] {
+  display: none;
+}
+
 .review-text.expanded {
   max-height: none;
 }

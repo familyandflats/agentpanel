@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <!-- Page only for owners who want to sell in IREO Victory Valley (asked by 03, Arun 28 Dec 2026 11:55 "okay." to a preview).
-     On purpose: own short header and footer, no menu, no search, not in the sitemap, noindex. Do not add rent, prices or flat numbers. -->
+     Same header and footer as every page (Arun 28 Dec 13:52); not in the sitemap, noindex. No floating WhatsApp button: the big one is counted. Do not add rent, prices or flat numbers. -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-FEF64E6YTW"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -20,13 +20,15 @@
 <link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/svg+xml" href="/assets/brand/ff-icon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+<link rel="stylesheet" href="/assets/css/header.css?v=phase3-batch2">
+<link rel="stylesheet" href="/assets/css/footer.css?v=t0195">
 <style>
 *{box-sizing:border-box}
 body{margin:0;font:500 17px/1.6 Manrope,Arial,sans-serif;color:#14213d;background:#fff}
 a{color:inherit}
+html body[data-page] a.ff-whatsapp-float{display:none!important}
 .w{max-width:1080px;margin:0 auto;padding:0 20px}
-.top{padding:16px 0;border-bottom:1px solid #e2e8f0}
-.logo{font-weight:800;font-size:20px;letter-spacing:.06em;color:#103f7a} .logo i{font-style:normal;color:#c89b3c}
 .hero{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center;padding:56px 20px}
 h1{font-size:46px;line-height:1.14;font-weight:800;letter-spacing:-.02em;margin:0 0 16px;color:#0b315f}
 .lead{margin:0 0 26px;font-size:19px;color:#3b4a63}
@@ -36,24 +38,50 @@ h1{font-size:46px;line-height:1.14;font-weight:800;letter-spacing:-.02em;margin:
 .go:hover{background:#096540} .go svg{flex:none} a:focus-visible{outline:3px solid #c89b3c;outline-offset:3px}
 .note{margin:12px 0 0;font-size:15px;color:#56647b}
 .steps{background:#f6f8fb;padding:52px 0}
-h2{font-size:28px;line-height:1.25;font-weight:800;margin:0 0 24px;color:#0b315f}
-ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:s}
-li{background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:22px;counter-increment:s}
-li::before{content:counter(s);display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:#103f7a;color:#fff;font-weight:800;margin-bottom:12px}
-li b{display:block;font-weight:800;margin-bottom:4px} li span{color:#3b4a63}
+main h2{font-size:28px;line-height:1.25;font-weight:800;margin:0 0 24px;color:#0b315f}
+.steps ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:s}
+.steps li{background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:22px;counter-increment:s}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:#103f7a;color:#fff;font-weight:800;margin-bottom:12px}
+.steps li b{display:block;font-weight:800;margin-bottom:4px} .steps li span{color:#3b4a63}
 .proof{padding:48px 20px;display:grid;grid-template-columns:1fr 1fr;gap:20px}
 .proof div{border-left:4px solid #c89b3c;padding:4px 0 4px 18px} .proof b{display:block;font-size:22px;font-weight:800;color:#0b315f;line-height:1.3} .proof div>span{color:#3b4a63;overflow-wrap:anywhere}
 .buy{border-top:1px solid #e2e8f0;padding:20px 0;font-size:16px;color:#3b4a63} .buy a{font-weight:700;color:#103f7a;display:inline-block;padding:6px 0}
-footer{border-top:1px solid #e2e8f0;padding:20px 0 32px;font-size:14px;color:#56647b}
 @media(max-width:820px){
  .hero{grid-template-columns:1fr;gap:26px;padding:28px 20px 36px} h1{font-size:34px} .lead{font-size:18px;margin-bottom:20px}
- .go{width:100%;padding:12px 18px;font-size:18px} ol,.proof{grid-template-columns:1fr;gap:14px} .steps{padding:38px 0} .proof{padding:36px 20px} h2{font-size:25px;margin-bottom:18px}
- .go.stuck{position:fixed;left:14px;right:14px;bottom:14px;width:auto;z-index:5;box-shadow:0 8px 28px rgba(11,49,95,.35)} footer{padding-bottom:104px}
+ .go{width:100%;padding:12px 18px;font-size:18px} .steps ol,.proof{grid-template-columns:1fr;gap:14px} .steps{padding:38px 0} .proof{padding:36px 20px} main h2{font-size:25px;margin-bottom:18px}
+ .go.stuck{position:fixed;left:14px;right:14px;bottom:14px;width:auto;z-index:5;box-shadow:0 8px 28px rgba(11,49,95,.35)} .site-footer{padding-bottom:104px!important}
 }
 </style>
 </head>
 <body data-page="sell-ireo-victory-valley">
-<div class="top"><div class="w"><span class="logo">FAMILY<i>&amp;</i>FLATS</span></div></div>
+<div id="header-placeholder" data-ff-prerender="a0b9fc6a75">
+<header class="ff-site-header" data-ui-kind="public-header" role="banner">
+  <div class="ff-site-header-inner">
+    <a aria-label="Family &amp; Flats Gurgaon Real Estate, home" class="ff-brand" href="/">
+      <span class="ff-brand-wordmark">
+        <span>FAMILY</span><span class="ff-brand-amp">&amp;</span><span>FLATS</span>
+      </span>
+      <span class="ff-brand-tagline">GURGAON REAL ESTATE</span>
+    </a>
+    <form class="ff-header-finder" id="ff-header-finder" role="search" action="/search/" aria-label="Find available flats">
+<input type="hidden" name="transaction" value="buy">
+<div class="ff-header-transaction" role="group" aria-label="Buy or Rent"><button type="button" data-transaction="buy" class="is-active" aria-pressed="true">Buy</button><button type="button" data-transaction="rent" aria-pressed="false">Rent</button></div>
+<label class="ff-header-project-field"><span class="ff-header-sr-only">Search project</span><input id="ff-header-project" name="query" list="ff-header-projects" autocomplete="off" placeholder="Search Project" required><datalist id="ff-header-projects"><option value="Mahindra Luminare"></option><option value="IREO Victory Valley"></option></datalist></label>
+<label class="ff-header-sr-only" for="ff-header-bhk">BHK</label><select id="ff-header-bhk" name="bhk" aria-label="BHK"><option value="">BHK</option><option>2 BHK</option><option>3 BHK</option><option>4 BHK</option><option>5 BHK</option></select>
+<label class="ff-header-sr-only" for="ff-header-furnishing">Furnishing</label><select id="ff-header-furnishing" name="furnishing" aria-label="Furnishing"><option value="">Furnishing</option><option>Furnished</option><option>Semi-Furnished</option><option>Unfurnished</option></select>
+<button type="submit" class="ff-header-submit">View Flats</button></form>
+    <div class="ff-header-actions">
+      <span class="ff-saved-link"><span aria-hidden="true">♡</span><span>Saved</span></span>
+      <a class="ff-sign-in" href="/login">Sign In</a>
+      <a class="ff-post-property" href="/register">New User</a>
+      <details class="ff-header-menu">
+        <summary aria-label="Open navigation">☰</summary>
+        <nav aria-label="Account navigation" class="ff-header-menu-panel"><a class="ff-header-link" href="/login">Sign In</a><a class="ff-header-link" href="/register">New User</a><a class="ff-header-link" href="/flats/">Flats by area</a></nav>
+      </details>
+    </div>
+  </div>
+</header>
+</div><!--/ff-header-->
 <main id="main-content">
 <section class="w hero">
   <div>
@@ -78,7 +106,100 @@ footer{border-top:1px solid #e2e8f0;padding:20px 0 32px;font-size:14px;color:#56
 </section>
 <div class="w"><p class="buy">Looking to buy instead? <a data-tap="buyer_tap" rel="noopener" href="https://wa.me/919319305800?text=I%20want%20to%20buy%20a%20flat%20in%20Victory%20Valley.">Tell us on WhatsApp what you need</a></p></div>
 </main>
-<footer><div class="w">Family&amp;Flats, Gurgaon. An independent real estate consultancy, not the developer's official website. <a href="/privacy-policy.html">Privacy policy</a></div></footer>
+<div id="footer-placeholder" data-ff-prerender="33abd9425d">
+<footer class="site-footer" role="contentinfo">
+  <div class="footer-container">
+    <div class="footer-grid footer-grid-final">
+      <div class="footer-col footer-brand">
+        <a class="footer-logo" href="/" aria-label="Family&amp;Flats home">
+          <img src="/assets/logo-new.png" alt="Family&Flats">
+        </a>
+        <p data-site-footer-summary>
+          Family&Flats is a Gurugram-based real estate advisory firm for premium homes,
+          resale inventory, leasing and NRI property support. We combine local market
+          depth with clear, relationship-first guidance.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4 aria-level="2">Explore</h4>
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/projects/">Projects</a></li>
+          <li><a href="/sale.html">Sale</a></li>
+          <li><a href="/lease.html">Lease</a></li>
+          <li><a href="/register">List your flat</a></li>
+          <li><a href="/requirements.html">Buyer &amp; Tenant Requirements</a></li>
+          <li><a href="/founder.html">Founders</a></li>
+          <li><a href="/team/anand.html">Team</a></li>
+          <li><a href="/whyus.html">Why Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 aria-level="2">Company</h4>
+        <ul>
+          <li><a href="/about-company.html">About Us</a></li>
+          <li><a href="/services.html">Services</a></li>
+          <li><a href="/reviews.html">Reviews</a></li>
+          <li><a href="/nri-services.html">NRI Services</a></li>
+          <li><a href="/faqs.html">FAQs</a></li>
+          <li><a href="/privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="/data-deletion.html">Data Deletion</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 aria-level="2">Contact Us</h4>
+        <p>
+          Phone: <a href="tel:+919319305800" data-site-phone-link><span data-site-phone>+91 93193 05800</span></a><br>
+          Email: <a href="mailto:admin@familyandflats.com" data-site-email-link><span data-site-email>admin@familyandflats.com</span></a>
+        </p>
+
+        <div class="footer-socials">
+          <a href="https://www.facebook.com/profile.php?id=61581464053790" target="_blank" rel="noopener" aria-label="Family&amp;Flats on Facebook" data-site-social="facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://www.instagram.com/family_and_flats/" target="_blank" rel="noopener" aria-label="Family&amp;Flats on Instagram" data-site-social="instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.youtube.com/@familyandflats" target="_blank" rel="noopener" aria-label="Family&amp;Flats on YouTube" data-site-social="youtube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="https://x.com/familyandflats" target="_blank" rel="noopener" aria-label="Family&amp;Flats on X" data-site-social="x"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="https://www.threads.com/@family_and_flats" target="_blank" rel="noopener" aria-label="Family&amp;Flats on Threads" data-site-social="threads"><i class="fa-brands fa-threads"></i></a>
+          <a href="https://t.me/family_and_flats" target="_blank" rel="noopener" aria-label="Family&amp;Flats on Telegram" data-site-social="telegram"><i class="fa-brands fa-telegram"></i></a>
+          <a href="https://www.linkedin.com/company/family-and-flats/" target="_blank" rel="noopener" aria-label="Family&amp;Flats on LinkedIn" data-site-social="linkedin"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://in.pinterest.com/familyandflats/" target="_blank" rel="noopener" aria-label="Family&amp;Flats on Pinterest" data-site-social="pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+          <a href="https://bsky.app/profile/familyandflats.bsky.social" target="_blank" rel="noopener" aria-label="Family&amp;Flats on Bluesky" data-site-social="bluesky"><i class="fa-brands fa-bluesky"></i></a>
+          <a href="https://www.tumblr.com/family-and-flats" target="_blank" rel="noopener" aria-label="Family&amp;Flats on Tumblr" data-site-social="tumblr"><i class="fa-brands fa-tumblr"></i></a>
+          <a href="https://www.google.com/maps/place/?q=place_id:ChIJb8AKtO0jDTkRE4GWvUA_n0I" target="_blank" rel="noopener" aria-label="Family&amp;Flats on Google (reviews and posts)" data-site-social="google"><i class="fa-brands fa-google"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-disclaimer">
+      <p data-site-footer-disclaimer>
+        <strong>Disclaimer:</strong> This website is for informational purposes only and is not the
+        official website of any project or developer. Family&amp;Flats is an independent real estate
+        consultancy and an authorised channel partner. All property details are
+        for reference and may vary. Agent-advertised listings come from third-party sources;
+        Family&amp;Flats confirms price and availability when you enquire.
+      </p>
+    </div>
+
+    <div class="footer-bottom-row">
+      <p>&copy; 2026 Family&Flats. All rights reserved.</p>
+      <a href="/contact-us.html">Contact Us</a>
+    </div>
+  </div>
+</footer>
+
+<a
+  class="ff-whatsapp-float"
+  href="https://wa.me/919319305800?text=Hi%20Family%26Flats,%20I%20need%20property%20guidance%20in%20Gurugram."
+  target="_blank"
+  rel="noopener"
+  aria-label="Chat with Family&Flats on WhatsApp"
+  data-site-whatsapp-link
+>
+  <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+</a>
+</div><!--/ff-footer-->
 <script>
 /* Two separate counts in Google Analytics: owner_sell_tap (big button) and buyer_tap (small line). No personal data. */
 document.addEventListener('click', function (e) {
@@ -92,5 +213,6 @@ document.addEventListener('click', function (e) {
   new IntersectionObserver(function (x) { b.classList.toggle('stuck', !x[0].isIntersecting && x[0].boundingClientRect.top < 0); }).observe(b.parentNode);
 })();
 </script>
+<script src="/assets/js/main.js?v=track-20261219"></script>
 </body>
 </html>
