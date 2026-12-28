@@ -442,6 +442,8 @@ def page(slug, P, road):
         # 26 Dec 2026: "extraFaqs" in project-pages.json = checked answers for this society; "ownerAnswer" = its own answer for owners
         extra += [q for q in P.get('extraFaqs') or []]
         faqs = [[q, P['ownerAnswer']] if P.get('ownerAnswer') and q.startswith('I own a') else [q, a] for q, a in faqs]
+        if P.get('readyAnswer') and faqs[0][0].endswith('ready to move?'):  # 28 Dec 2026: a society where one tower is newer than the rest
+            faqs[0] = [faqs[0][0], P['readyAnswer']]
         faqs = faqs[:1] + extra + [q for q in faqs[1:] if not (P.get('sizesText') and q[0].startswith('What homes are there'))]
     P = dict(P, lead=P.get('lead') or lead, about=P.get('about') or about, facts=P.get('facts') or facts, faqs=P.get('faqs') or faqs,
              pills=P.get('pills') or ([P['size'].split(',')[0]] if P.get('size') else []) + [bhk_text(P['bhk'])],

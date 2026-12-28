@@ -101,7 +101,36 @@
    "aboutExtra": "Homes come in simplex and duplex formats; 3 and 4 BHK have a servant room.",
    "fullFaq": true,
    "sizesText": "As advertised: 2 BHK about 1,300 to 1,640 sq ft, 3 BHK about 2,160 to 2,440 sq ft and 4 BHK about 2,860 to 3,100 sq ft. Homes come in simplex and duplex formats.",
-   "reraBefore": "Arun, 27 Dec 2026: finished before RERA; not on the RERA list"
+   "reraBefore": "Arun, 27 Dec 2026: finished before RERA; not on the RERA list",
+   "title": "IREO Grand Arch Rent & Resale Prices | Sector 58 Gurgaon",
+   "desc": "IREO Grand Arch, Sector 58 Gurgaon: typical rents ₹80k (2 BHK), ₹1.25 L (3 BHK) and ₹1.6 L (4 BHK) a month, asking prices ₹3.35 to 8.15 Cr.",
+   "ownerAnswer": "Yes. We start from what similar flats in IREO Grand Arch are asking now, then look at whether yours is a simplex or a duplex, in a low or a high tower, and at its floor, view and furnishing, and tell you honestly what to ask. A price far above the others usually means a flat that stays empty. We take the photos and video, bring tenants or buyers, handle the visits and the paperwork, and you deal with one person.",
+   "extraFaqs": [
+    [
+     "What is the difference between a simplex and a duplex in IREO Grand Arch?",
+     "A simplex is all on one floor. A duplex has two levels with stairs inside your home. The usual 2 BHK simplex is about 1,375 sq ft and the 2 BHK duplex about 1,632 sq ft. If stairs are a problem for small children or older parents, ask us for a simplex."
+    ],
+    [
+     "How tall are the towers in IREO Grand Arch?",
+     "There are two kinds: mid-rise blocks of about 7 floors and high towers of up to about 29 floors, as advertised. Tell us which you prefer and we look there first."
+    ],
+    [
+     "Do flats in IREO Grand Arch have a servant room?",
+     "The 3 BHK and 4 BHK flats do. The 2 BHK flats are mostly advertised without one, so ask us to check the plan if you need a room for a helper."
+    ],
+    [
+     "What are the maintenance charges in IREO Grand Arch?",
+     "In public ads, a 2 BHK duplex of about 1,632 sq ft was quoted at ₹6,800 a month and a 3 BHK at about ₹10,000. The society decides the rate and can change it, so we confirm it from the latest bill of the flat you choose."
+    ],
+    [
+     "What is near IREO Grand Arch?",
+     "The Sector 55-56 Rapid Metro station is about 5 km away and Cloudnine Hospital on Golf Course Road about 4 km, as listed on a public property site."
+    ]
+   ],
+   "factSources": [
+    "https://housing.com/in/buy/projects/page/227-ireo-the-grand-arch-by-ireo-in-sector-58"
+   ],
+   "extraChecked": "2026-12-28: 2 BHK sizes 1,375 and 1,632 (IREO project slides, our own flat 14263 and ads); mid-rise 7 and high 29 floors in 4 housing.com ads (one ad says 33); maintenance = what housing.com ads say (₹6,800 twice, ₹10,000 twice); metro 4.7 km, hospital 3.9 km. Left out: servant room in the 2 BHK duplex (sources differ)"
   },
   "conscient-hines-elevate": {
    "name": "Conscient Hines Elevate",
@@ -176,7 +205,35 @@
    "fullFaq": true,
    "sizesText": "As advertised: 3 BHK about 2,095, 2,295 and 2,595 sq ft, and 4 BHK about 3,395 to 3,690 sq ft.",
    "amenitiesChecked": "2026-12-24: housing.com project page; Conscient project presentation",
-   "reraChecked": "2026-12-27: Haryana RERA (Gurugram) list of registered projects"
+   "reraChecked": "2026-12-27: Haryana RERA (Gurugram) list of registered projects",
+   "title": "Conscient Hines Elevate Rent & Resale | Sector 59 Gurgaon",
+   "ownerAnswer": "Yes. We start from what similar flats in Conscient Hines Elevate are asking now, then look at which of the sizes you own, the tower, floor, view and furnishing, and tell you honestly what to ask. A price far above the others usually means a flat that stays empty. We take the photos and video, bring tenants or buyers, handle the visits and the paperwork, and you deal with one person.",
+   "extraFaqs": [
+    [
+     "What is the rent for each 3 BHK size in Conscient Hines Elevate?",
+     "In the ads we read in 2026: about ₹1.15 L to ₹1.2 L a month for 2,095 sq ft, about ₹1.25 L to ₹1.3 L for 2,295 sq ft, and about ₹1.5 L to ₹1.55 L for 2,595 sq ft, usually plus maintenance. Fully furnished flats ask more."
+    ],
+    [
+     "Do the flats in Conscient Hines Elevate have a servant room?",
+     "Yes, as advertised: all three 3 BHK sizes and the 4 BHK are offered with a servant room. Brokers often write it as \"3 BHK + S\". We still check the plan of the exact flat before you visit."
+    ],
+    [
+     "What are the maintenance charges in Conscient Hines Elevate?",
+     "Public ads do not agree: for a 3 BHK they quote from about ₹10,000 to about ₹16,500 a month. Rent is usually asked without maintenance here, so we get the current bill from the owner and give you the full monthly cost first."
+    ],
+    [
+     "Is Conscient Hines Elevate the same as Elevate Reserve?",
+     "No. Conscient Hines Elevate is the completed society in Sector 59, registered with RERA in two phases. Elevate Reserve is a separate, newer project in Sector 62. If an ad only says \"Elevate\", ask which one it is."
+    ],
+    [
+     "How far is Conscient Hines Elevate from the metro and a hospital?",
+     "The Sector 55-56 Rapid Metro station is about 4 km away and Marengo Asia Hospital about 3 km, as listed on a public property site."
+    ]
+   ],
+   "factSources": [
+    "https://www.housing.com/in/buy/projects/page/199121-conscient-hines-elevate-by-conscient-infrastructure-in-sector-59"
+   ],
+   "extraChecked": "2026-12-28: rents by size from our saved broker ads, two counts (6, 11 and 13 different senders); servant room in our ads and in 9 housing.com ads for all sizes; maintenance = what 6 housing.com ads say (₹10,000 to ₹16,500); metro 4.2 km, hospital 3.1 km on housing.com. Left out: one maintenance rate"
   },
   "mahindra-luminare": {
    "name": "Mahindra Luminare",
@@ -184,14 +241,14 @@
    "developer": "Mahindra Lifespaces",
    "stage": "ready",
    "stageResearched": "ready",
-   "possession": "Completed",
+   "possession": "Towers A and C completed; we confirm Tower B",
    "bhk": [
     "3 BHK",
     "4 BHK"
    ],
    "kind": "apartments",
    "size": "About 7 acres, 3 towers",
-   "rera": "GGM/551/283/2022/26",
+   "rera": "47 of 2017 and 42 of 2017 (Phases 1 and 2), GGM/551/283/2022/26 (Phase 3, Tower B)",
    "photos": [
     [
      "med-mu7bwls7-g128g-desktop.webp",
@@ -263,7 +320,40 @@
    ],
    "aboutExtra": "",
    "fullFaq": true,
-   "sizesText": "As advertised: 3 BHK about 2,985 to 3,100 sq ft and 4 BHK about 3,625 sq ft."
+   "sizesText": "As advertised: 3 BHK about 2,985 to 3,100 sq ft and 4 BHK about 3,625 sq ft.",
+   "title": "Mahindra Luminare Rent & Resale Prices | Sector 59 Gurgaon",
+   "desc": "Mahindra Luminare, Sector 59 Gurgaon: typical rents ₹1.6 L (3 BHK) and ₹2 L (4 BHK) a month, 3 BHK asking price about ₹7.4 Cr, from 111 ads.",
+   "readyAnswer": "Yes, with one point to check. Towers A and C are complete and lived in. Tower B is the newest: Mahindra's report of April 2026 says it has its occupation certificate, with the last approvals for handover still in progress at that time. Flats in Tower B are already being advertised, so we confirm with the owner that the flat is handed over before you visit.",
+   "ownerAnswer": "Yes. We start from what similar flats in Mahindra Luminare are asking now, then look at your tower, floor, view and furnishing, and tell you honestly what to ask. A price far above the others usually means a flat that stays empty. We take the photos and video, bring tenants or buyers, handle the visits and the paperwork, and you deal with one person.",
+   "extraFaqs": [
+    [
+     "What makes the flats in Mahindra Luminare different?",
+     "Every flat is a corner home with a private lift lobby and a balcony that wraps around it, as described by Mahindra. There are only three towers on about 7 acres, and the smallest 3 BHK is about 2,985 sq ft, larger than most 3 BHK flats on this road."
+    ],
+    [
+     "Is there a servant room in Mahindra Luminare flats?",
+     "Yes, as advertised: both the 3 BHK and the 4 BHK flats come with a servant room. We check the plan of the exact flat before you visit."
+    ],
+    [
+     "How much maintenance do flats in Mahindra Luminare pay?",
+     "The figures in public ads run from about ₹10,000 to ₹18,000 a month for a 3 BHK, too wide to rely on. The flats are large, so this is a real part of the monthly cost. We ask for the latest bill and tell you rent and maintenance together."
+    ],
+    [
+     "Which tower is better, A, B or C?",
+     "It depends on what you want. A and C have been lived in for some years, so you can see how they are kept. B is the newest, so flats there have had little or no use. Rents asked in A and B are close to each other in the ads we read. We compare floor and view with you."
+    ],
+    [
+     "Which metro station is closest to Mahindra Luminare?",
+     "Sector 55-56 on the Rapid Metro, about 3 to 4 km away. Marengo Asia Hospital is about 2 to 3 km away. Both distances are as listed on a public property site."
+    ]
+   ],
+   "factSources": [
+    "https://www.housing.com/in/buy/projects/page/33499-mahindra-luminare-by-mahindra-lifespaces-in-sector-59",
+    "https://luminare.mahindralifespaces.com/ps/ps_g-mahindra_luminare.html",
+    "https://haryanarera.gov.in/view_project/searchprojectDetail/1729"
+   ],
+   "reraChecked": "2026-12-28: Phase 1 = 47 of 2017, Phase 2 = 42 of 2017, Phase 3 = 26 of 2022 (Mahindra site and brochure); Tower B = GGM/551/283/2022/26 (HARERA)",
+   "extraChecked": "2026-12-28: Tower B: directors' report of Mahindra Lifespace, 28 April 2026 (occupation certificate received, handover approvals pending); no later proof of handover found; two older towers have their occupation certificate (HARERA record 1729); maintenance = what 3 housing.com ads for a 3 BHK say (₹9,999, ₹14,900, ₹18,000). Left out: number of flats (240, 360, 380 or 500 in different sources)"
   },
   "paras-floret": {
    "name": "Paras Floret",
@@ -1437,7 +1527,32 @@
    "title": "M3M Golf Estate Rent & Resale Prices | Sector 65 Gurgaon",
    "desc": "M3M Golf Estate, Sector 65 Gurgaon: typical rents ₹1.77 L (3 BHK) and ₹2.5 L (4 BHK) a month, asking prices ₹8.5 Cr and ₹11.7 Cr, from 234 ads.",
    "ownerAnswer": "Yes. We start from what similar flats in M3M Golf Estate are asking now, then look at your part of the estate, golf view, floor, condition and furnishing, and tell you honestly what to ask. A price far above the others usually means a flat that stays empty. We take the photos and video, bring tenants or buyers, handle the visits and the paperwork, and you deal with one person.",
-   "extraFaqs": [["What are the maintenance charges in M3M Golf Estate?", "Public websites give very different figures, so we do not print one we cannot stand behind. Maintenance is charged per sq ft a month plus GST, and flats here are large: on 3,420 sq ft, every ₹1 of the rate is about ₹3,420 a month. We ask the owner for the latest bill and tell you the full monthly cost before you visit."], ["What are Fairway East, Fairway West, Panorama Suites and St Andrews?", "They are names of different parts of the golf estate, as listed on public sites. Towers, flat sizes, golf views and prices differ from one part to another, so compare flats in the same part. Tell us what matters most to you and we suggest where to look first."], ["Is there really a golf course inside M3M Golf Estate?", "Yes. The towers stand around a 9-hole executive golf course with lakes, and many flats look over it. Our own photos on this page show it. Who may play and what it costs is decided by the estate, and we ask for you if golf matters to you."], ["What does 3.5 BHK or 4.5 BHK mean here?", "It means a 3 or 4 BHK with one extra room, usually used as a study or den. Brokers use the word in different ways, so we check the plan of the exact flat before you visit."], ["How much is the security deposit for a flat in M3M Golf Estate?", "Usually two months' rent, paid to the owner when the lease is signed. The exact amount, the lock-in and the notice period are agreed with the owner and written in the lease, so you know them before you pay anything."], ["How far is the metro from M3M Golf Estate?", "The Sector 55-56 Rapid Metro station is about 6 to 7 km away, as listed on public sites, so a car is useful here. Tell us where you work or which school you need, and we tell you if the estate is the right place for you."]],
+   "extraFaqs": [
+    [
+     "What are the maintenance charges in M3M Golf Estate?",
+     "Public websites give very different figures, so we do not print one we cannot stand behind. Maintenance is charged per sq ft a month plus GST, and flats here are large: on 3,420 sq ft, every ₹1 of the rate is about ₹3,420 a month. We ask the owner for the latest bill and tell you the full monthly cost before you visit."
+    ],
+    [
+     "What are Fairway East, Fairway West, Panorama Suites and St Andrews?",
+     "They are names of different parts of the golf estate, as listed on public sites. Towers, flat sizes, golf views and prices differ from one part to another, so compare flats in the same part. Tell us what matters most to you and we suggest where to look first."
+    ],
+    [
+     "Is there really a golf course inside M3M Golf Estate?",
+     "Yes. The towers stand around a 9-hole executive golf course with lakes, and many flats look over it. Our own photos on this page show it. Who may play and what it costs is decided by the estate, and we ask for you if golf matters to you."
+    ],
+    [
+     "What does 3.5 BHK or 4.5 BHK mean here?",
+     "It means a 3 or 4 BHK with one extra room, usually used as a study or den. Brokers use the word in different ways, so we check the plan of the exact flat before you visit."
+    ],
+    [
+     "How much is the security deposit for a flat in M3M Golf Estate?",
+     "Usually two months' rent, paid to the owner when the lease is signed. The exact amount, the lock-in and the notice period are agreed with the owner and written in the lease, so you know them before you pay anything."
+    ],
+    [
+     "How far is the metro from M3M Golf Estate?",
+     "The Sector 55-56 Rapid Metro station is about 6 to 7 km away, as listed on public sites, so a car is useful here. Tell us where you work or which school you need, and we tell you if the estate is the right place for you."
+    ]
+   ],
    "extraChecked": "2026-12-26: maintenance left out, sources contradict (4.5 to 5 against 15 to 20 per sq ft); golf course 9 holes in 6+ sources; metro 6.4 km in 2 sources; photos: other 10 pictures of the Overview folder looked at and not used"
   },
   "m3m-heights": {
@@ -1885,7 +2000,33 @@
    "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
    "photosApproved": true,
    "fullFaq": true,
-   "sizesText": "As listed: 2 BHK about 1,130 to 1,460 sq ft, 3 BHK about 1,660 to 1,870 sq ft and 4 BHK about 2,000 to 3,430 sq ft. Layouts and servant or study rooms differ from flat to flat, so we send the floor plan or photos first."
+   "sizesText": "As listed: 2 BHK about 1,130 to 1,460 sq ft, 3 BHK about 1,660 to 1,870 sq ft and 4 BHK about 2,000 to 3,430 sq ft. Layouts and servant or study rooms differ from flat to flat, so we send the floor plan or photos first.",
+   "title": "IREO Uptown Rent & Resale Prices | Sector 66 Gurgaon",
+   "desc": "IREO Uptown, Sector 66 Gurgaon: typical rents ₹52k (2 BHK), ₹65k (3 BHK) and ₹70k (4 BHK) a month, asking prices from ₹2.4 Cr to ₹3.98 Cr.",
+   "ownerAnswer": "Yes. We start from what similar flats in IREO Uptown are asking now, then look at your exact size, the servant room, floor, view of the lawn or pool, and furnishing, and tell you honestly what to ask. A price far above the others usually means a flat that stays empty. We take the photos and video, bring tenants or buyers, handle the visits and the paperwork, and you deal with one person.",
+   "extraFaqs": [
+    [
+     "Why does a 4 BHK in IREO Uptown rent for only a little more than a 3 BHK?",
+     "Because many 4 BHK flats here are compact, about 2,000 sq ft, while a 3 BHK can be about 1,870 sq ft. The 4 BHK gives you one more room, not much more space. There are also far larger 4 BHK flats, up to about 3,430 sq ft, and those cost more. Always compare the sq ft."
+    ],
+    [
+     "Can I get a servant room in IREO Uptown?",
+     "Yes. The 3 BHK of about 1,870 sq ft is usually advertised with a servant room, and some brokers call it a 3.5 BHK. In the 2 BHK flats it differs from size to size, so we check the plan first."
+    ],
+    [
+     "What do flats in IREO Uptown pay for maintenance?",
+     "We found too few reliable figures to print a rate. One public ad of December 2025 quoted ₹6,000 a month for a 3 BHK of about 1,870 sq ft. Some owners also ask for club charges, so we get both amounts from the owner before you visit."
+    ],
+    [
+     "What will I pay at the start if I rent in IREO Uptown?",
+     "Usually the first month's rent, two months' rent as security deposit, and our service fee. For a 3 BHK at ₹65,000 the deposit is ₹1.3 L, and it goes to the owner. You see every amount in writing before you pay."
+    ],
+    [
+     "Is IREO Uptown good for families without a car?",
+     "It is possible, but a car helps. Shiksha Bharti Public School is about 1 km away. The Sector 55-56 Rapid Metro station is about 8 km away, as listed on a public property site."
+    ]
+   ],
+   "extraChecked": "2026-12-28: 4 BHK of 2,010 and 2,026 sq ft and 3 BHK of 1,871 with servant room in housing.com and our saved ads; maintenance: one ad only; club charges in one saved ad; metro 8.4 km, school 1 km. Left out: tower heights (18 to 23 floors) and handover year (2012 or 2015)"
   },
   "smart-world-the-edition": {
    "name": "SmartWorld The Edition",
@@ -1977,7 +2118,33 @@
    "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
    "fullFaq": true,
    "sizesText": "As listed: 3 BHK about 1,850 to 2,730 sq ft and 4 BHK about 3,100 to 3,870 sq ft.",
-   "amenitiesChecked": "2026-12-24: the two sources in factSources agree on each point"
+   "amenitiesChecked": "2026-12-24: the two sources in factSources agree on each point",
+   "title": "M3M Merlin Rent & Resale Prices | Sector 67 Gurgaon",
+   "desc": "M3M Merlin, Sector 67 Gurgaon: typical rents ₹80k (3 BHK) and ₹1.2 L (4 BHK) a month, asking prices ₹4.17 Cr and ₹6.22 Cr, from 150 ads.",
+   "ownerAnswer": "Yes. We start from what similar flats in M3M Merlin are asking now, then look at the size, the servant room, floor, view and furnishing of yours, and tell you honestly what to ask. A price far above the others usually means a flat that stays empty. We take the photos and video, bring tenants or buyers, handle the visits and the paperwork, and you deal with one person.",
+   "extraFaqs": [
+    [
+     "Why do 3 BHK rents in M3M Merlin differ so much?",
+     "Mostly because of size. In the ads we read in 2026, 3 BHK flats of about 2,050 sq ft were asked at about ₹70,000 to ₹75,000 a month, and those of about 2,350 to 2,400 sq ft at about ₹85,000 to ₹90,000, usually plus maintenance. So compare the size first, then the floor and the furnishing."
+    ],
+    [
+     "Which flats in M3M Merlin have a servant room?",
+     "As advertised, the 4 BHK flats and the larger 3 BHK flats of about 2,350 sq ft and above. The 3 BHK of about 2,050 sq ft is mostly advertised without one. We check the plan of the exact flat before you visit."
+    ],
+    [
+     "How much is maintenance in M3M Merlin?",
+     "Public ads quoted about ₹9,500 to ₹12,000 a month for a 3 BHK and ₹10,000 to ₹15,000 for a 4 BHK in 2025. These are figures from sellers and brokers, not from the society, so we ask the owner for the latest bill before you decide."
+    ],
+    [
+     "What deposit should I keep ready to rent in M3M Merlin?",
+     "Usually two months' rent. On a 4 BHK at ₹1.2 L a month that is ₹2.4 L, paid to the owner when the lease is signed. The exact amount, the lock-in and the notice period are written in the lease."
+    ],
+    [
+     "Is there a school or a metro station near M3M Merlin?",
+     "VIBGYOR High is about 1 km away. The Sector 55-56 Rapid Metro station is about 8 to 9 km away by road, so most families here use a car. Distances are as listed on a public property site."
+    ]
+   ],
+   "extraChecked": "2026-12-28: rents by size and servant rooms from our saved broker ads (Apr to Dec 2026); maintenance = figures in 5 housing.com ads of 2025, given as what ads say, not as the society rate; metro 8.6 km and school on the housing.com project page. Left out: number of towers and floors (10 or 11 towers, 21 to 35 floors in different sources)"
   },
   "anant-raj-estate": {
    "home": "floor",
