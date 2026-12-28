@@ -735,7 +735,30 @@
    "sizesText": "3 BHK mostly about 2,250 to 2,300 sq ft and 4 BHK about 2,750 sq ft, as listed.",
    "fullFaq": true,
    "home": "flat",
-   "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out"
+   "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out",
+   "desc": "Puri The Aravallis, Sector 61 Gurgaon: 3 and 4 BHK flats with servant room, under construction. RERA date June 2029, carpet area and resale explained.",
+   "extraFaqs": [
+    [
+     "What is the real carpet area of a flat in Puri The Aravallis?",
+     "A 3 BHK sold as 2,250 sq ft has a carpet area of about 1,570 sq ft, and a 4 BHK sold as 2,750 sq ft has about 1,960 sq ft, as listed. That is about 70% of the size in the ad. Compare projects by carpet area, not by the larger number."
+    ],
+    [
+     "Do flats in Puri The Aravallis have a servant room?",
+     "Yes, both sizes are advertised with one. This is why brokers also call them 3.5 BHK and 4.5 BHK."
+    ],
+    [
+     "Will there be more towers in Puri The Aravallis later?",
+     "It is possible. Two towers with 324 homes are launched, and public listings speak of more towers in later phases. So ask which side your flat faces and what may be built there. We check the approved layout with you."
+    ],
+    [
+     "How far are the metro and a hospital from Puri The Aravallis?",
+     "The Sector 55-56 Rapid Metro station is about 3.2 km away and Marengo Asia Hospital about 2 km, as listed on a public property site."
+    ]
+   ],
+   "extraChecked": "2026-12-28: RERA dates = \"valid to\" date in the full HARERA Gurugram list, none marked lapsed; carpet area jllhomes.co.in, megarealtymax.com, housing.com; servant room in 5 listings; distances housing.com. Left out: price (saved ads mix societies)",
+   "readyAnswer": "Plan with 30 June 2029, the date up to which the project is registered with Haryana RERA. Some ads name 2026 or 2027; those are older target dates. We ask for the latest stage of the building before you book.",
+   "ownerAnswer": "Yes. Send us the size, what you have paid and what is still due. We compare it with other bookings on offer in Puri The Aravallis, look at the tower and the side it faces, and tell you honestly what a buyer will pay on top. Then we find the buyer and go with you through the transfer at the builder's office.",
+   "reraChecked": "2026-12-28: full Haryana RERA (Gurugram) list"
   },
   "smart-world-orchard": {
    "name": "SmartWorld Orchard",
@@ -829,7 +852,34 @@
    "sizesText": "3 BHK about 2,745 sq ft and 4 BHK about 3,395 sq ft, as listed.",
    "fullFaq": true,
    "home": "flat",
-   "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out"
+   "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out",
+   "desc": "Conscient Elevate Reserve, Sector 62 Gurgaon: 240 homes in two towers, 3 and 4 BHK, under construction. RERA date October 2030, sizes, shops and resale.",
+   "extraFaqs": [
+    [
+     "Is Elevate Reserve the same as Hines Elevate or Elevate Vista?",
+     "No, these are three projects. Conscient Hines Elevate in Sector 59 is finished, so you can see the real flat. Elevate Reserve in Sector 62 is under construction. Elevate Vista in Sector 63A was launched in November 2026. Some ads mix the names, so check the sector first."
+    ],
+    [
+     "How many homes will Conscient Elevate Reserve have?",
+     "240 homes in two high towers on about 4.85 acres, so about 50 homes an acre."
+    ],
+    [
+     "Will there be shops inside Conscient Elevate Reserve?",
+     "Yes. The RERA certificate describes a mixed project with 190 commercial units next to the homes. That is handy for daily needs, but ask where their entrance and parking are. We show you this on the layout."
+    ],
+    [
+     "What is the difference between the 3 BHK and the 4 BHK in Conscient Elevate Reserve?",
+     "About 650 sq ft: the 3 BHK has about 2,745 sq ft and the 4 BHK about 3,395 sq ft, as listed. We send both floor plans, so that you compare room sizes and not only the total."
+    ],
+    [
+     "How do I pay for a flat in Conscient Elevate Reserve?",
+     "It is listed with a construction-linked plan: you pay in steps as the building grows. If you buy from an earlier buyer, you take over the steps that are still open, so we ask for the statement of payments first."
+    ]
+   ],
+   "extraChecked": "2026-12-28: RERA dates = \"valid to\" date in the full HARERA Gurugram list, none marked lapsed; 240 residential and 190 commercial units on the HARERA certificate; plan 100acress.com. Left out: servant room, floors (sources differ)",
+   "title": "Conscient Elevate Reserve Sector 62 Gurgaon | Resale",
+   "ownerAnswer": "Yes. Send us the size, what you have paid and what is still due. We compare it with other bookings on offer in Conscient Elevate Reserve, look at the tower, the floor and the view, and tell you honestly what a buyer will pay on top. Then we find the buyer and go with you through the transfer at the builder's office.",
+   "reraChecked": "2026-12-28: full Haryana RERA (Gurugram) list"
   },
   "conscient-heritage-one": {
    "name": "Conscient Heritage One",
@@ -921,7 +971,7 @@
    "developer": "Emaar India",
    "stage": "under-construction",
    "stageResearched": "under-construction",
-   "possession": "Builder target 2028; RERA Aug 2029",
+   "possession": "Builder target 2028; RERA Aug 2030",
    "bhk": [
     "2 BHK",
     "3 BHK",
@@ -958,7 +1008,31 @@
    "sizesText": "As advertised: 3 BHK about 2,130 to 2,200 sq ft and 4 BHK about 2,750 or 3,100 to 3,150 sq ft. Carpet area runs from about 1,239 sq ft (2 BHK) to 2,133 sq ft (4 BHK).",
    "fullFaq": true,
    "home": "flat",
-   "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out"
+   "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out",
+   "desc": "Emaar Amaris, Sector 62 Gurgaon: 3 BHK typically ₹4.23 Cr and 4 BHK ₹6.3 Cr in 2026 ads. Under construction, RERA date August 2030. Sizes and resale.",
+   "extraFaqs": [
+    [
+     "Why are there two prices for a 4 BHK in Emaar Amaris?",
+     "Because there are two sizes. In 2026 ads the 4 BHK of about 2,750 sq ft was asked at about ₹5.55 Cr, and the one of about 3,100 to 3,150 sq ft at about ₹6.35 Cr."
+    ],
+    [
+     "Does Emaar Amaris have flats with a servant room?",
+     "The 3 BHK and 4 BHK flats are advertised with one. For the 2 BHK we check the plan first."
+    ],
+    [
+     "Should I look at Emaar Amaris or Emaar Urban Oasis?",
+     "Both are by Emaar in Sector 62. Urban Oasis has the earlier RERA date, September 2028 for its first two phases, and its typical 3 BHK asks about ₹3.97 Cr against ₹4.23 Cr here. Amaris is the newer project with 522 homes. If time matters, start with Urban Oasis."
+    ],
+    [
+     "How many flats are on one floor in Emaar Amaris?",
+     "Four, as advertised. There are four towers with 522 homes in total on about 6 acres."
+    ]
+   ],
+   "extraChecked": "2026-12-28: RERA dates = \"valid to\" date in the full HARERA Gurugram list, none marked lapsed; 112 of 2024 valid to 30 Aug 2030 (page said Aug 2029); 4 BHK sizes: 25 and 19 saved ads; servant room and 4 a floor in luxuryresidences.in and megarealtymax.com. Left out: metro distance (conflicts)",
+   "title": "Emaar Amaris Sector 62 Gurgaon | Price, Booking & Resale",
+   "readyAnswer": "You will read 2028, 2029 and 2030. The builder target is listed as 2028, but the Haryana RERA registration runs to 30 August 2030. If you pay rent today, plan your budget up to the RERA date.",
+   "ownerAnswer": "Yes. Send us the size, what you have paid and what is still due. We compare it with other bookings on offer in Emaar Amaris, look at the size and the open sides, and tell you honestly what a buyer will pay on top. Then we find the buyer and go with you through the transfer at the builder's office.",
+   "reraChecked": "2026-12-28: full Haryana RERA (Gurugram) list"
   },
   "emaar-digi-homes": {
    "name": "Emaar DigiHomes",
@@ -1057,7 +1131,7 @@
    "developer": "Emaar India",
    "stage": "under-construction",
    "stageResearched": "under-construction",
-   "possession": "About Jul 2027",
+   "possession": "Builder target Jul 2027; RERA Sep 2028 (Phases 1 and 2) and Sep 2029 (Phase 4)",
    "bhk": [
     "2 BHK",
     "3 BHK",
@@ -1095,7 +1169,33 @@
    "fullFaq": true,
    "home": "flat",
    "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out",
-   "reraChecked": "2026-12-27: Haryana RERA (Gurugram) list of registered projects"
+   "reraChecked": "2026-12-28: full Haryana RERA (Gurugram) list",
+   "desc": "Emaar Urban Oasis, Sector 62 Gurgaon: 2 BHK about ₹3.12 Cr, 3 BHK ₹3.97 Cr, 4 BHK ₹5.56 Cr in 2026 ads. RERA dates by phase, sizes and resale.",
+   "extraFaqs": [
+    [
+     "Which phase of Emaar Urban Oasis should I choose?",
+     "The phase decides how long you wait. Phases 1 and 2 have a RERA date of 30 September 2028, Phase 4 one of 30 September 2029. An ad often does not name the phase, so we look it up in the allotment papers before you talk about the price."
+    ],
+    [
+     "Is a 2 BHK in Emaar Urban Oasis cheaper than a ready one nearby?",
+     "Yes. It typically asks about ₹3.12 Cr, and a ready 2 BHK of the same size in Emaar DigiHomes about ₹3.48 Cr. But the ready flat can be used or rented out at once. Compare the saving with the rent you miss until possession."
+    ],
+    [
+     "What do the different 3 BHK sizes in Emaar Urban Oasis cost?",
+     "In 2026 ads the 3 BHK of about 2,120 sq ft was asked at about ₹3.96 Cr and the one of about 2,410 sq ft at about ₹4.38 Cr."
+    ],
+    [
+     "Do I need the permission of Emaar to buy a resale in Urban Oasis?",
+     "Yes. The builder must agree to the transfer and charges a fee for it. We get this fee and the open instalments in writing before you agree on a price."
+    ],
+    [
+     "Is there a servant room in Emaar Urban Oasis?",
+     "Many 3 BHK and 4 BHK flats are advertised with one. The layouts differ, so ask for the plan of the exact flat."
+    ]
+   ],
+   "extraChecked": "2026-12-28: RERA dates = \"valid to\" date in the full HARERA Gurugram list, none marked lapsed; 85 of 2023 (Phases 1 and 2) valid to 30 Sep 2028, 115 of 2024 (Phase 4) to 30 Sep 2029 (page said about Jul 2027); 2,120 sq ft 99 ads, 2,410 sq ft 7 ads; servant room in 3 housing.com ads",
+   "title": "Emaar Urban Oasis Sector 62 Gurgaon | Price & Resale",
+   "ownerAnswer": "Yes. Send us the size, what you have paid and what is still due. We compare it with other bookings on offer in Emaar Urban Oasis, look at the phase and its RERA date, and tell you honestly what a buyer will pay on top. Then we find the buyer and go with you through the transfer at the builder's office."
   },
   "pioneer-araya": {
    "name": "Pioneer Araya",
@@ -1298,7 +1398,7 @@
    "developer": "DLF",
    "stage": "under-construction",
    "stageResearched": "under-construction",
-   "possession": "31 Mar 2030 (DLF allotment letter)",
+   "possession": "31 Mar 2030 (RERA and DLF allotment letter)",
    "bhk": [
     "4 BHK"
    ],
@@ -1333,7 +1433,33 @@
    "sizesText": "All homes are 4 BHK of about 3,900 to 3,956 sq ft, as listed.",
    "fullFaq": true,
    "home": "flat",
-   "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out"
+   "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out",
+   "desc": "DLF The Arbour, Sector 63 Gurgaon: 1,137 homes, all 4 BHK of about 3,950 sq ft, under construction. RERA date March 2030, resale and transfer explained.",
+   "extraFaqs": [
+    [
+     "Can I still book a flat in The Arbour directly from DLF?",
+     "Most likely not. In the RERA filing of March 2025, DLF showed all 1,137 homes as booked. So you normally buy from someone who has booked, and DLF transfers the flat to your name."
+    ],
+    [
+     "Why do I not find DLF The Arbour in the RERA list?",
+     "Because the list still shows it as \"The Sixty Three\", the earlier name. The number GGM/671/403/2023/15 is the same. Search by the number, not by the name."
+    ],
+    [
+     "All flats in The Arbour are the same size. What should I compare?",
+     "The tower, the floor, the view and the parking, and above all how much is already paid. Two flats with the same asking price can need very different cash today. We put both side by side for you."
+    ],
+    [
+     "What is the difference between The Arbour and The Aureva?",
+     "Both are by DLF in Sector 63 with only 4 BHK flats. The Arbour has five towers and a RERA date of March 2030. The Aureva is a new launch planned for older residents and their families: one tower, 172 homes, RERA date October 2033."
+    ],
+    [
+     "What is near DLF The Arbour?",
+     "Heritage Xperiential Learning School is about 2.4 km away and the Sector 55-56 Rapid Metro station about 3.4 km, as listed on a public property site."
+    ]
+   ],
+   "extraChecked": "2026-12-28: RERA dates = \"valid to\" date in the full HARERA Gurugram list, none marked lapsed; 15 of 2023 stands in the list as THE SIXTY THREE, addendum of 1 May 2025 names it The Arbour; 1,137 homes booked in the HARERA filing of 27 Mar 2025; distances housing.com. Left out: price (saved ads mix projects), servant room (not in the sources read)",
+   "ownerAnswer": "Yes. Send us the size, what you have paid and what is still due. We compare it with other bookings on offer in DLF The Arbour, look at the tower, floor and parking, and tell you honestly what a buyer will pay on top. Then we find the buyer and go with you through the transfer at the builder's office.",
+   "reraChecked": "2026-12-28: full Haryana RERA (Gurugram) list"
   },
   "birla-navya": {
    "name": "Birla Navya",
@@ -1393,7 +1519,7 @@
    "developer": "Birla Estates",
    "stage": "under-construction",
    "stageResearched": "under-construction",
-   "possession": "Phase 1 Apr 2027; Phase 2 about 2029–30",
+   "possession": "RERA Apr 2027 (Phase 1) and Apr 2030 (Phase 2)",
    "bhk": [
     "3 BHK",
     "4 BHK"
@@ -1429,7 +1555,8 @@
    "sizesText": "3 BHK floors of about 2,250 sq ft; larger homes go up to about 4,050 sq ft, as listed.",
    "fullFaq": true,
    "home": "floor",
-   "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out"
+   "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out",
+   "possessionChecked": "2026-12-28: valid-to date in the full Haryana RERA (Gurugram) list"
   },
   "laburnum-victory-floors": {
    "name": "Laburnum Victory Floors",
@@ -1486,7 +1613,7 @@
    "developer": "Silverglades",
    "stage": "under-construction",
    "stageResearched": "under-construction",
-   "possession": "Builder target Dec 2030; RERA Dec 2031",
+   "possession": "Builder target Dec 2030; RERA May 2031 (Phase 1)",
    "bhk": [
     "3 BHK",
     "4 BHK",
@@ -1520,10 +1647,37 @@
     ]
    ],
    "aboutExtra": "",
-   "sizesText": "3 BHK about 2,800 sq ft and 4 BHK about 4,800 sq ft, as listed. Penthouses are larger.",
+   "sizesText": "As listed: 3 BHK about 2,800 sq ft, 4 BHK about 3,800 and 4,800 sq ft, and penthouses of about 5,900 to 7,700 sq ft.",
    "fullFaq": true,
    "home": "flat",
-   "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out"
+   "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out",
+   "desc": "Silverglades Legacy, Sector 63A Gurgaon: 3, 4 and 5 BHK homes in five towers, under construction. RERA date May 2031, carpet area and room plan explained.",
+   "extraFaqs": [
+    [
+     "How much carpet area does the 3 BHK in Silverglades Legacy have?",
+     "About 1,614 sq ft, as listed, for a flat sold as 2,800 sq ft. That is about 58%. The rest is walls, balconies and shared areas. Ask every project for the carpet area before you compare the rate per sq ft."
+    ],
+    [
+     "What rooms does a flat in Silverglades Legacy have besides the bedrooms?",
+     "The plans are listed with a family room, a powder room and a servant room. The 4 BHK of about 4,800 sq ft also has a study."
+    ],
+    [
+     "What is Silverglades Legacy Primo?",
+     "A part of the same project, not another society. It is sold with only 4 BHK flats of about 4,800 sq ft. If you want a 3 BHK, ask for the other towers."
+    ],
+    [
+     "Which homes does the RERA number of Silverglades Legacy cover?",
+     "It is registered as \"The Legacy Phase-I\", valid to 31 May 2031. Before you book, we check that the tower you like belongs to this phase."
+    ],
+    [
+     "Who is the builder Silverglades?",
+     "A smaller Gurgaon builder. The Laburnum, The IVY and Tarudhan Valley are listed among its earlier projects. You can visit one of them to see how a finished building looks after years of use."
+    ]
+   ],
+   "extraChecked": "2026-12-28: RERA dates = \"valid to\" date in the full HARERA Gurugram list, none marked lapsed; 88 of 2024, THE LEGACY PHASE-I, valid to 31 May 2031 (page said Dec 2031); carpet housiey.com and addressofchoice.com; rooms luxuryresidences.in, winworldrealty.in; Primo realtyhunting.com, realestateindia.com",
+   "title": "Silverglades Legacy Sector 63A Gurgaon | Booking & Resale",
+   "ownerAnswer": "Yes. Send us the size, what you have paid and what is still due. We compare it with other bookings on offer in Silverglades Legacy, look at the tower and the room plan, and tell you honestly what a buyer will pay on top. Then we find the buyer and go with you through the transfer at the builder's office.",
+   "reraChecked": "2026-12-28: full Haryana RERA (Gurugram) list"
   },
   "tarc-ishva": {
    "name": "TARC Ishva",
@@ -1531,7 +1685,7 @@
    "developer": "TARC",
    "stage": "under-construction",
    "stageResearched": "under-construction",
-   "possession": "About 2028–29",
+   "possession": "RERA Dec 2031; listings name 2028 to 2029",
    "bhk": [
     "3 BHK",
     "4 BHK"
@@ -1572,7 +1726,34 @@
    "sizesText": "3 BHK about 2,850 to 2,950 sq ft and 4 BHK about 3,883 to 3,900 sq ft, as listed.",
    "fullFaq": true,
    "home": "flat",
-   "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out"
+   "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out",
+   "desc": "TARC Ishva, Sector 63A Gurgaon: 386 homes in five towers, 3 BHK from about 2,850 sq ft and 4 BHK, under construction. RERA date December 2031 explained.",
+   "extraFaqs": [
+    [
+     "How many homes will share the space in TARC Ishva?",
+     "386 homes in five towers on about 7 acres, by the RERA certificate. That is about 55 homes an acre."
+    ],
+    [
+     "Is there a helper's room in the 3 BHK of TARC Ishva?",
+     "Yes, it is listed with one, so some ads call it a 3.5 BHK."
+    ],
+    [
+     "What does a payment plan in TARC Ishva look like?",
+     "A public listing shows 10% at booking, 10% within 60 days and the rest in steps as the building grows. Plans change with every offer, so the one in your booking papers counts."
+    ],
+    [
+     "How does TARC Ishva compare with Silverglades Legacy?",
+     "Both are in Sector 63A with a 3 BHK of about 2,800 to 2,850 sq ft. Legacy has the earlier RERA date, May 2031 against December 2031. See both sites on one day and compare the carpet area and the open instalments."
+    ],
+    [
+     "What can I reach from TARC Ishva?",
+     "WorldMark mall is about 3 km away and the Sector 55-56 Rapid Metro station about 4 km, as listed on a public property site."
+    ]
+   ],
+   "extraChecked": "2026-12-28: RERA dates = \"valid to\" date in the full HARERA Gurugram list, none marked lapsed; 92 of 2024 valid to 31 Dec 2031 (page said about 2028-29); 386 homes on the HARERA certificate; helper room 100acress.com; plan brokersaathi.com; distances housing.com. Left out: floors (34 to 45), price",
+   "readyAnswer": "Listings name 2028 or 2029, but the Haryana RERA registration runs to 31 December 2031. Take the RERA date for your loan and your rent, and ask at each visit how many floors are built.",
+   "ownerAnswer": "Yes. Send us the size, what you have paid and what is still due. We compare it with other bookings on offer in TARC Ishva, look at the floor, the view and the stage of the tower, and tell you honestly what a buyer will pay on top. Then we find the buyer and go with you through the transfer at the builder's office.",
+   "reraChecked": "2026-12-28: full Haryana RERA (Gurugram) list"
   },
   "m3m-altitude": {
    "name": "M3M Altitude",
@@ -1580,7 +1761,7 @@
    "developer": "M3M",
    "stage": "under-construction",
    "stageResearched": "under-construction",
-   "possession": "About 2028 (sources differ)",
+   "possession": "RERA Jul 2031; listings name 2028",
    "bhk": [
     "4 BHK"
    ],
@@ -1620,7 +1801,30 @@
    "sizesText": "4 BHK of about 3,712 to 4,270 sq ft, as listed.",
    "fullFaq": true,
    "home": "flat",
-   "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out"
+   "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out",
+   "desc": "M3M Altitude, Sector 65 Gurgaon: 4 BHK flats of about 3,700 to 4,270 sq ft inside M3M Golf Estate, under construction. RERA date July 2031 explained.",
+   "extraFaqs": [
+    [
+     "Is it better to buy in M3M Altitude or a ready flat in M3M Golf Estate?",
+     "Both are on the same estate in Sector 65. In Golf Estate you see the real flat and can move in or rent it out. In Altitude you get a new building and pay in steps, but you wait. Tell us which matters more and we show you both."
+    ],
+    [
+     "Does the 4 BHK in M3M Altitude have a servant room and a study?",
+     "A separate servant room is listed for all flats, and a study for most of them. This is why ads say 4.5 BHK."
+    ],
+    [
+     "I saw a smaller flat in an ad for M3M Altitude. Does it exist?",
+     "We know no plan smaller than about 3,685 sq ft. An ad for a smaller flat most likely means another M3M society in Sector 65, so ask for the floor plan first."
+    ],
+    [
+     "Which school is close to M3M Altitude?",
+     "Pragyanam School in Sector 65 is about 500 m away, as listed on a public property site."
+    ]
+   ],
+   "extraChecked": "2026-12-28: RERA dates = \"valid to\" date in the full HARERA Gurugram list, none marked lapsed; 48 of 2024 valid to 31 July 2031 (page said about 2028); servant room and study 100acress.com and a housing.com ad; school housing.com. Left out: number of homes (128 or 750), price",
+   "readyAnswer": "Plan with 31 July 2031, the date up to which the project is registered with Haryana RERA. Many listings say 2028. If you need the flat earlier, a ready one in the same estate is the safer choice.",
+   "ownerAnswer": "Yes. Send us the size, what you have paid and what is still due. We compare it with other bookings on offer in M3M Altitude, look at the floor and the view over the estate, and tell you honestly what a buyer will pay on top. Then we find the buyer and go with you through the transfer at the builder's office.",
+   "reraChecked": "2026-12-28: full Haryana RERA (Gurugram) list"
   },
   "m3m-golf-estate": {
    "name": "M3M Golf Estate",
@@ -2324,7 +2528,7 @@
    "developer": "Smartworld Developers",
    "stage": "under-construction",
    "stageResearched": "under-construction",
-   "possession": "Builder target 2028; RERA 2031",
+   "possession": "Builder target 2028; RERA Feb 2031",
    "bhk": [
     "3 BHK",
     "4 BHK"
@@ -2357,10 +2561,34 @@
     ]
    ],
    "aboutExtra": "",
-   "sizesText": "3 BHK (sold as 3.5 BHK) about 2,945 sq ft and 4 BHK (sold as 4.5 BHK) about 3,505 to 3,660 sq ft, as listed.",
+   "sizesText": "As listed: 3 BHK (sold as 3.5 BHK) about 2,945 and 3,035 sq ft, and 4 BHK (sold as 4.5 BHK) about 3,505 and 3,660 sq ft.",
    "fullFaq": true,
    "home": "flat",
-   "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out"
+   "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out",
+   "desc": "SmartWorld The Edition, Sector 66 Gurgaon: 956 homes in six towers, 3.5 and 4.5 BHK, under construction. RERA date February 2031, plans and resale.",
+   "extraFaqs": [
+    [
+     "How many families will live in SmartWorld The Edition?",
+     "956 homes are planned in six towers of about 42 floors on about 10 acres. That is about 90 homes an acre, which is dense for this road. In return the clubhouse is large. If you want few neighbours, tell us and we show you smaller projects too."
+    ],
+    [
+     "What is the \"half\" room in a 3.5 BHK in SmartWorld The Edition?",
+     "The smaller extra room. The flats are advertised with a servant room, and one listed plan also shows a study. We send you the plan with the room sizes."
+    ],
+    [
+     "Which payment plan does SmartWorld The Edition have?",
+     "Listings show 20:80, 30:70 and 30:40:30, because the offers changed over time. In a resale only the plan of the first buyer counts. We read it with you and add up what is still due."
+    ],
+    [
+     "Which school is near SmartWorld The Edition?",
+     "St. Xavier's High School is about 1.6 km away, as listed on a public property site."
+    ]
+   ],
+   "extraChecked": "2026-12-28: RERA dates = \"valid to\" date in the full HARERA Gurugram list, none marked lapsed; 100 of 2023 valid to 1 Feb 2031; 956 homes, 6 towers in 6 listings; plans issuu, bestluxuryresidences.in, sites.google.com; school housing.com. Left out: metro (5.3 or 7.8 km), price",
+   "title": "SmartWorld The Edition Sector 66 Gurgaon | Resale",
+   "readyAnswer": "The builder target is listed as 2028, some ads even say December 2027. The Haryana RERA registration runs to 1 February 2031, so do not give up your present home before the occupation certificate is there.",
+   "ownerAnswer": "Yes. Send us the size, what you have paid and what is still due. We compare it with other bookings on offer in SmartWorld The Edition, look at your payment plan and the floor, and tell you honestly what a buyer will pay on top. Then we find the buyer and go with you through the transfer at the builder's office.",
+   "reraChecked": "2026-12-28: full Haryana RERA (Gurugram) list"
   },
   "m3m-merlin": {
    "name": "M3M Merlin",
@@ -3115,7 +3343,7 @@
    "developer": "Oberoi Realty",
    "sector": "58",
    "stage": "new-launch",
-   "possession": "to be confirmed (launched 2026)",
+   "possession": "Dec 2033 (RERA)",
    "bhk": [
     "4 BHK"
    ],
@@ -3130,7 +3358,8 @@
    "fullFaq": true,
    "home": "flat",
    "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out",
-   "reraChecked": "2026-12-27: Haryana RERA (Gurugram) list of registered projects"
+   "reraChecked": "2026-12-27: Haryana RERA (Gurugram) list of registered projects",
+   "possessionChecked": "2026-12-28: valid-to date in the full Haryana RERA (Gurugram) list"
   },
   "dlf-the-aureva": {
    "photos": [],
@@ -3216,7 +3445,7 @@
    "developer": "Godrej Properties",
    "sector": "63A",
    "stage": "new-launch",
-   "possession": "Aug 2033 (RERA filing)",
+   "possession": "Jun 2033 (RERA)",
    "bhk": [
     "3 BHK",
     "4 BHK",
@@ -3233,7 +3462,8 @@
    "fullFaq": true,
    "home": "flat",
    "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out",
-   "reraChecked": "2026-12-27: Haryana RERA (Gurugram) list of registered projects"
+   "reraChecked": "2026-12-27: Haryana RERA (Gurugram) list of registered projects",
+   "possessionChecked": "2026-12-28: valid-to date in the full Haryana RERA (Gurugram) list"
   },
   "sobha-crescent": {
    "photos": [],
@@ -3318,7 +3548,7 @@
    "developer": "M3M",
    "sector": "67",
    "stage": "under-construction",
-   "possession": "2029-30 (listings differ)",
+   "possession": "Nov 2029 (RERA)",
    "bhk": [
     "3 BHK"
    ],
@@ -3333,7 +3563,8 @@
    "sizesText": "3 BHK with a study, about 2,398 sq ft, as listed.",
    "fullFaq": true,
    "home": "flat",
-   "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out"
+   "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out",
+   "possessionChecked": "2026-12-28: valid-to date in the full Haryana RERA (Gurugram) list"
   },
   "pioneer-alura": {
    "photos": [],
@@ -3469,7 +3700,7 @@
    "developer": "Hines & Conscient (Elevate Homes)",
    "sector": "63A",
    "stage": "new-launch",
-   "possession": "to be confirmed (launched Nov 2026)",
+   "possession": "Sep 2034 (RERA)",
    "bhk": [
     "3.5 BHK",
     "4.5 BHK"
@@ -3485,7 +3716,8 @@
    "fullFaq": true,
    "home": "flat",
    "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out",
-   "reraChecked": "2026-12-27: Haryana RERA (Gurugram) list of registered projects"
+   "reraChecked": "2026-12-27: Haryana RERA (Gurugram) list of registered projects",
+   "possessionChecked": "2026-12-28: valid-to date in the full Haryana RERA (Gurugram) list"
   },
   "4s-the-aurrum": {
    "photos": [],
@@ -3520,7 +3752,7 @@
    "developer": "4S Developers",
    "sector": "59",
    "stage": "under-construction",
-   "possession": "2029-30 (listings differ)",
+   "possession": "Oct 2029 (RERA)",
    "bhk": [
     "3 BHK",
     "4 BHK"
@@ -3535,7 +3767,8 @@
    "sizesText": "3 BHK about 2,407 to 2,624 sq ft and 4 BHK about 3,257 to 3,562 sq ft, as listed.",
    "fullFaq": true,
    "home": "flat",
-   "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out"
+   "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out",
+   "possessionChecked": "2026-12-28: valid-to date in the full Haryana RERA (Gurugram) list"
   },
   "royal-green-heights": {
    "photos": [],
@@ -3570,7 +3803,7 @@
    "developer": "Royal Green Realty",
    "sector": "62",
    "stage": "under-construction",
-   "possession": "2026-27 (listings differ)",
+   "possession": "Nov 2027 (RERA)",
    "bhk": [
     "2 BHK",
     "3 BHK"
@@ -3585,7 +3818,8 @@
    "sizesText": "Compact 2 and 3 BHK homes of about 500 to 650 sq ft carpet area, as listed.",
    "fullFaq": true,
    "home": "flat",
-   "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out"
+   "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out",
+   "possessionChecked": "2026-12-28: valid-to date in the full Haryana RERA (Gurugram) list"
   },
   "ireo-the-corridors": {
    "name": "IREO The Corridors",
@@ -4381,7 +4615,7 @@
    "name": "SmartWorld Nivara",
    "developer": "Smartworld Developers",
    "stage": "new-launch",
-   "possession": "2030 to 2033 (listings differ)",
+   "possession": "Dec 2034 (RERA); builder dates differ",
    "bhk": [
     "2 BHK",
     "3 BHK"
@@ -4396,7 +4630,8 @@
     "https://haryanarera.gov.in/admincontrol/registered_projects/2"
    ],
    "leftOut": "land area (6 or 2.66 acres in different sources), sizes, prices",
-   "stageResearched": "new-launch"
+   "stageResearched": "new-launch",
+   "possessionChecked": "2026-12-28: valid-to date in the full Haryana RERA (Gurugram) list"
   },
   "pyramid-midtown": {
    "photos": [],
