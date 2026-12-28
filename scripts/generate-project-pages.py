@@ -224,7 +224,7 @@ def are_texts(P):
     faqs += [["Where is Anant Raj Estate?", "Sector 63A on Golf Course Extension Road, Gurugram (Gurgaon), Haryana."],
              ["Can I see photos or a video before visiting?", "Yes. For serious enquiries, Family&Flats shares current photos or a video of the actual floor, villa or plot on WhatsApp, so you only visit what fits."],
              ["I own a floor in Anant Raj Estate. Can you help me sell or rent it?", "Yes. Share the block, plot size and floor with us on WhatsApp or in the form below. We suggest a realistic price and market it to verified buyers or tenants."],
-             ["Who do I deal with?", "Always Family&Flats. We check availability, price and floor with the owner or agent, arrange the visit and support you through negotiation and paperwork."]]
+             who_help(P['name'])]
     counts = f"{n('Independent floor', 'Sale')} floors for sale, {n('Independent floor', 'Rent')} for rent, {n('Plot')} plots and {n('Villa')} villas"
     lead = f"A ready plotted community by {P['developer']} in Sector 63A on Golf Course Extension Road. Listed now: {counts}. We check each one with the owner side before any visit."
     if not are_ads()[0]:   # 19 Dec 2026 (Head of SEO): broker ads are off the website; never print "Listed now: 0 floors ..."
@@ -236,6 +236,11 @@ def are_texts(P):
     facts = [["Developer", P['developer']], ["Location", "Sector 63A, Golf Course Extension Road"], ["Size", P.get('size') or "Ask us"],
              ["Homes", "Independent floors, villas and plots"], ["Status", "Ready to move"], ["Completed", P.get('possession') or "Ask us"]]
     return lead, about, facts, faqs
+
+
+def who_help(name, home='flat', uc=False):
+    """28 Dec 2026: one closing question; before, 'Who do I deal with?' here and 'Who can help me' in the quick answers."""
+    return [f"Who can help me {'buy' if uc else 'rent or buy'} a {home} in {name}?", "Family&Flats, a Gurgaon real estate advisory working since 2012 and rated 5.0 on Google by 100+ clients. We confirm availability with the owner, and one advisor handles the shortlist, visits, negotiation and papers. Call or WhatsApp +91 93193 05800."]
 
 
 def texts(P):
@@ -299,7 +304,7 @@ def texts(P):
         faqs.append([f"I own a {P.get('home', 'flat')} in {name}. Can you help me sell or rent it?", "Yes. Share the details privately and Family&Flats will suggest a realistic price, market it to verified buyers or tenants, and handle the enquiries."])
     else:
         faqs.append([f"I booked a {P.get('home', 'flat')} in {name}. Can you help me sell it?", "Yes. Share the size, what you have paid and what is still due. Family&Flats will suggest a realistic price, find a buyer and help with the transfer at the developer's office."])
-    faqs.append(["Who do I deal with?", "Always Family&Flats. We confirm availability and details, arrange the visit and support you through negotiation and closing."])
+    faqs.append(who_help(name, P.get('home', 'flat'), uc))
     return lead, about, facts, faqs
 
 
@@ -730,18 +735,22 @@ def keep_shell(new, old):
             new = new.replace(f'<div id="{k}-placeholder"></div>', m.group(0), 1)
     # 22 Dec 2026: keep blocks other scripts add to the page, so re-running this never wipes them:
     # the rent & price section (society-price-section.py, from private ad data that is not in the repo),
-    # and the 'Flats by size' and 'Quick answers' rows (generate-area-pages.py).
+    # and the 'Flats by size' row and our own answers (generate-area-pages.py).
     m = re.search(r'  <!-- ff-prices:start.*?<!-- ff-prices:end -->\r?\n', old, re.S)
     anchor = '  <section class="section pjb-near" id="nearby"'
     if anchor not in new:  # societies off the Extension road have no 'Nearby' block (The Corridors)
         anchor = '<section class="section" id="enquire">'
     if m and 'ff-prices:start' not in new and anchor in new:
         new = new.replace(anchor, m.group(0).replace('\r\n', '\n') + '\n' + anchor, 1)
-    for S, END, before in (('<!-- ff-quick-answers:start', '<!-- ff-quick-answers:end -->', '<section class="section white vvx-faq" id="faq">'),
-                           ('<!-- ff-bhk-links:start', '<!-- ff-bhk-links:end -->', '<!-- ff-quick-answers:start')):
+    for S, END, before in (('<!-- ff-bhk-links:start', '<!-- ff-bhk-links:end -->', '<section class="section white vvx-faq" id="faq">'),):
         m = re.search(re.escape(S) + r'.*?' + re.escape(END) + r'\r?\n?', old, re.S)
         if m and S not in new and before in new:
             new = new.replace(before, m.group(0).replace('\r\n', '\n') + ('  ' if before.startswith('<!--') else '') + before, 1)
+    # 28 Dec 2026: the answers of generate-area-pages.py stand inside the question list, after the first question
+    m = re.search(r'[ ]*<!-- ff-quick-answers:start.*?<!-- ff-quick-answers:end -->\r?\n', old, re.S)
+    first = re.search(r'<div class="vv-faq">\s*<article>.*?</article>\n', new, re.S)
+    if m and first and 'ff-quick-answers:start' not in new:
+        new = new[:first.end()] + m.group(0).replace('\r\n', '\n') + new[first.end():]
     # 24 Dec 2026: rent strip and owner form (society-lead-blocks.py) with their css and js
     o = old.replace('\r\n', '\n')
     for S, END, befores in (('<!-- ff-rent-strip:start -->', '<!-- ff-rent-strip:end -->\n', ['  <section id="Ready-to-move" class="section">']),
