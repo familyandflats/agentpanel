@@ -361,14 +361,14 @@
    "developer": "Paras Buildtech",
    "stage": "under-construction",
    "stageResearched": "under-construction",
-   "possession": "Builder target 2027; RERA May 2028",
+   "possession": "Builder target 2027; RERA July 2028",
    "bhk": [
     "2 BHK",
     "3 BHK"
    ],
    "kind": "low-rise floors",
    "size": "About 6.25 acres",
-   "rera": "GGM/628/360/2022/103",
+   "rera": "GGM/856/588/2024/83 (floors) and GGM/628/360/2022/103 (plots)",
    "photos": [],
    "brochure": "Paras-Floret-Family-and-Flats.pdf",
    "amenities": [
@@ -397,7 +397,8 @@
    "sizesText": "2 BHK floors of about 1,121 and 1,390 sq ft and 3 BHK floors of about 1,750 sq ft, as listed.",
    "fullFaq": true,
    "home": "floor",
-   "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out"
+   "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out",
+   "reraChecked": "2026-12-28: floors = The Florett Enqlave, 83 of 2024, valid to 31 July 2028; plotted colony 103 of 2022, valid to 31 Mar 2027; neither marked lapsed"
   },
   "tata-raisina-residency": {
    "name": "TATA Raisina Residency",
@@ -438,16 +439,42 @@
      "Sector 59, on Golf Course Extension Road."
     ]
    ],
-   "aboutExtra": "Most homes are large 3 and 4 BHK apartments of about 2,900 to 3,400 sq ft (as listed), with some bigger units.",
+   "aboutExtra": "Most homes are large 3 and 4 BHK apartments; there is a smaller 3 BHK too.",
    "factSources": [
     "https://housing.com/in/buy/projects/page/39215-raisina-residency-by-tata-housing-in-sector-59",
     "https://www.squareyards.com/gurgaon-residential-property/tata-raheja-raisina-residency/80/project"
    ],
    "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
    "fullFaq": true,
-   "sizesText": "Most homes are large 3 and 4 BHK flats of about 2,900 to 3,400 sq ft, as listed, with some bigger units.",
+   "sizesText": "As listed: 3 BHK in three sizes of about 1,705, 2,320 and 2,910 sq ft, 4 BHK about 3,375 to 3,830 sq ft, and large 5 BHK homes of about 5,950 sq ft.",
    "amenitiesChecked": "2026-12-24: the two sources in factSources agree on each point",
-   "reraBefore": "handed over from about 2013; not on the RERA list"
+   "reraBefore": "handed over from about 2013; not on the RERA list",
+   "title": "TATA Raisina Residency Resale & Rent | Sector 59 Gurgaon",
+   "desc": "TATA Raisina Residency, Sector 59 Gurgaon: 3 BHK typically ₹5.35 Cr and 4 BHK ₹5.95 Cr in broker ads of 2026. Sizes, servant room and maintenance explained.",
+   "ownerAnswer": "Yes. We start from what similar flats in TATA Raisina Residency are asking now, then look at which of the three 3 BHK sizes or which 4 BHK you have, and at its floor, view and furnishing, and tell you honestly what to ask. A price far above the others usually means a flat that stays empty. We take the photos and video, bring tenants or buyers, handle the visits and the paperwork, and you deal with one person.",
+   "extraFaqs": [
+    [
+     "Why are some 3 BHK flats in TATA Raisina Residency so much cheaper than others?",
+     "Because there are three sizes. In the ads we read in 2026, a 3 BHK of about 1,700 sq ft was asked at about ₹3 Cr, one of about 2,400 sq ft at about ₹4.25 Cr, and one of about 2,970 sq ft at about ₹5.35 Cr. So ask for the sq ft first, then compare the price."
+    ],
+    [
+     "Do flats in TATA Raisina Residency have a servant room?",
+     "The 4 BHK and the 3 BHK of about 2,100 sq ft and above are usually advertised with one. For the smallest 3 BHK we check the plan before you visit."
+    ],
+    [
+     "How much is the monthly maintenance in TATA Raisina Residency?",
+     "Sellers quoted about ₹7,000 for a 3 BHK of about 2,320 sq ft, ₹8,000 for a 4 BHK of about 3,400 sq ft and ₹22,000 for a home of about 6,000 sq ft in public ads of 2024 and 2025. These are not official society rates, so we ask for the latest bill."
+    ],
+    [
+     "Is TATA Raisina Residency a crowded society?",
+     "No, it is one of the less dense ones: about 340 homes on about 12 acres, so roughly 28 homes an acre. The 9 towers have about 18 to 20 floors, as listed."
+    ],
+    [
+     "How far are the metro and a hospital from TATA Raisina Residency?",
+     "The Sector 55-56 Rapid Metro station is about 4.5 km away and Marengo Asia Hospital about 3.4 km, as listed on a public property site."
+    ]
+   ],
+   "extraChecked": "2026-12-28: size bands and rents = medians of our saved broker ads (Apr to Dec 2026, implausible prices and repeats out); sizes on squareyards.com and housing.com; maintenance = figures in 3 housing.com ads (2024-25). Left out: rents (too few ads)"
   },
   "ireo-skyon": {
    "name": "IREO Skyon",
@@ -632,7 +659,33 @@
    "fullFaq": true,
    "sizesText": "As listed: 2 BHK about 1,200 to 1,400 sq ft, 3 BHK about 1,650 to 2,440 sq ft and 4 BHK about 2,450 to 2,690 sq ft.",
    "amenitiesChecked": "2026-12-24: the two sources in factSources agree on each point",
-   "reraBefore": "handed over from about 2015; not on the RERA list"
+   "reraBefore": "handed over from about 2015; not on the RERA list",
+   "title": "Pioneer Park Rent & Resale Prices | Sector 61 Gurgaon",
+   "desc": "Pioneer Park, Sector 61 Gurgaon: typical rents ₹53k (2 BHK), ₹64k (3 BHK) and ₹85k (4 BHK) a month, asking prices ₹2.35 to 5.1 Cr, from 240 ads.",
+   "ownerAnswer": "Yes. We start from what similar flats in Pioneer Park are asking now, then look at the exact size, whether there is a servant room, and the floor, view and furnishing, and tell you honestly what to ask. A price far above the others usually means a flat that stays empty. We take the photos and video, bring tenants or buyers, handle the visits and the paperwork, and you deal with one person.",
+   "extraFaqs": [
+    [
+     "What is a 3.5 BHK in Pioneer Park?",
+     "It is the largest 3 BHK, about 2,440 sq ft, with one extra smaller room. Some brokers call it a 3 BHK, some a 3.5 or even a 4 BHK. In 2026 ads it rented for about ₹75,000 a month, about ₹10,000 more than a 3 BHK of about 2,000 sq ft, and was offered for sale at about ₹4.6 Cr."
+    ],
+    [
+     "Which 3 BHK flats in Pioneer Park come with a servant room?",
+     "Many of those from about 1,800 sq ft upwards are advertised with one. For the smaller 3 BHK and the 2 BHK flats the ads differ, so we check the plan of the exact flat."
+    ],
+    [
+     "What do residents pay for maintenance in Pioneer Park?",
+     "Public ads of 2025 quoted about ₹5,000 to ₹6,500 a month for a 3 BHK up to about 2,050 sq ft, and ₹8,200 for the one of about 2,440 sq ft. We confirm it from the latest bill, because the society can change it."
+    ],
+    [
+     "Are Pioneer Park, Presidia and Araya the same society?",
+     "No. All three are by Pioneer Urban and stand close together, but they are separate societies. Pioneer Park in Sector 61 is the largest, with about 900 homes, and has the lowest rents. Presidia and Araya in Sector 62 have fewer and much larger flats. Some ads mix the names, so we check which one a flat is really in."
+    ],
+    [
+     "What is close to Pioneer Park?",
+     "Heritage Xperiential Learning School is about 1 km away, Marengo Asia Hospital about 2 km and the Sector 55-56 Rapid Metro station about 4 km, as listed on a public property site."
+    ]
+   ],
+   "extraChecked": "2026-12-28: size bands and rents = medians of our saved broker ads (Apr to Dec 2026, implausible prices and repeats out); servant rooms, maintenance (5 ads) and distances from housing.com ads of 2025; 900 homes on the project page"
   },
   "puri-the-aravallis": {
    "name": "Puri The Aravallis",
@@ -834,7 +887,33 @@
    "fullFaq": true,
    "sizesText": "As listed: 3 BHK about 1,890 to 2,000 sq ft and 4 BHK about 2,390 to 2,630 sq ft.",
    "amenitiesChecked": "2026-12-24: the two sources in factSources agree on each point",
-   "reraBefore": "since about 2015; not on the RERA list"
+   "reraBefore": "since about 2015; not on the RERA list",
+   "title": "Conscient Heritage One Rent & Resale | Sector 62 Gurgaon",
+   "desc": "Conscient Heritage One, Sector 62 Gurgaon: typical rents ₹72k (3 BHK) and ₹85k (4 BHK) a month, asking prices ₹4.2 Cr and ₹5.08 Cr, from 67 ads.",
+   "ownerAnswer": "Yes. We start from what similar flats in Conscient Heritage One are asking now, then look at whether it is the 3 BHK or the 4 BHK, and at the tower, floor, view and furnishing, and tell you honestly what to ask. A price far above the others usually means a flat that stays empty. We take the photos and video, bring tenants or buyers, handle the visits and the paperwork, and you deal with one person.",
+   "extraFaqs": [
+    [
+     "How much more does a 4 BHK cost than a 3 BHK in Conscient Heritage One?",
+     "For about 500 sq ft more, the typical 4 BHK asks about ₹13,000 more rent a month, or about ₹90 lakh more to buy. That is a small step for an extra bedroom, so it is worth seeing both."
+    ],
+    [
+     "Is there a servant room in Conscient Heritage One?",
+     "The listed floor plan of the 3 BHK of about 1,890 sq ft shows one. For the larger flats we check the plan with the owner before you visit."
+    ],
+    [
+     "What should I know about maintenance in Conscient Heritage One?",
+     "We found no reliable figure to print. Some reviews on a public property site call the charges high and mention extra cost for power backup. So ask for the last maintenance and electricity bills. We get them for you before you decide."
+    ],
+    [
+     "How many towers does Conscient Heritage One have?",
+     "Three, with about 22, 24 and 26 floors and 288 homes in total, as listed. It is a small society by the standards of this road, with a clubhouse and a pool."
+    ],
+    [
+     "Which places are near Conscient Heritage One?",
+     "WorldMark mall is about 3 km away and the Sector 55-56 Rapid Metro station about 5 km, as listed on a public property site."
+    ]
+   ],
+   "extraChecked": "2026-12-28: size bands and rents = medians of our saved broker ads (Apr to Dec 2026, implausible prices and repeats out); floors, servant room and distances on the housing.com project page; reviews there. Left out: maintenance amount"
   },
   "emaar-amaris": {
    "name": "Emaar Amaris",
@@ -944,7 +1023,33 @@
    "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
    "photosApproved": true,
    "fullFaq": true,
-   "sizesText": "As listed: 2 BHK about 1,510 sq ft, and 3 BHK up to about 2,590 sq ft with a study."
+   "sizesText": "As listed: 2 BHK about 1,510 sq ft, and 3 BHK up to about 2,590 sq ft with a study.",
+   "title": "Emaar DigiHomes Rent & Resale Prices | Sector 62 Gurgaon",
+   "desc": "Emaar DigiHomes, Sector 62 Gurgaon: typical rents ₹82k (2 BHK) and ₹1.23 L (3 BHK) a month, asking prices ₹3.48 Cr and ₹5.8 Cr, from 55 ads.",
+   "ownerAnswer": "Yes. We start from what similar flats in Emaar DigiHomes are asking now, then look at the floor, the view, the furnishing and whether the smart-home system works, and tell you honestly what to ask. A price far above the others usually means a flat that stays empty. We take the photos and video, bring tenants or buyers, handle the visits and the paperwork, and you deal with one person.",
+   "extraFaqs": [
+    [
+     "How much more is the rent for a furnished 2 BHK in Emaar DigiHomes?",
+     "About ₹10,000 a month. In the ads we read in 2026, fully furnished 2 BHK flats were asked at about ₹90,000 and semi-furnished ones at about ₹80,000. We tell you what exactly is included before you compare."
+    ],
+    [
+     "Why is a 2 BHK in Emaar DigiHomes more expensive than in older societies?",
+     "It is newer, handed over from 2023, and larger: about 1,510 sq ft, while many 2 BHK flats on this road are about 1,200 to 1,400 sq ft."
+    ],
+    [
+     "What is smart about the flats in Emaar DigiHomes?",
+     "As listed: control of lights and devices by touch or voice, a video door phone, a biometric lock, motion sensors and a panic button. Owners may have changed or switched off parts of it, so we ask what works in the flat you choose."
+    ],
+    [
+     "What maintenance do 2 BHK flats in Emaar DigiHomes pay?",
+     "Two public ads quoted ₹6,000 and ₹7,000 a month for a 2 BHK. That is too few to rely on, so we confirm it from the latest bill."
+    ],
+    [
+     "What is within reach of Emaar DigiHomes?",
+     "Heritage Xperiential Learning School is about 1.4 km away, WorldMark mall about 2.5 km and the Sector 55-56 Rapid Metro station about 5 km, as listed on a public property site."
+    ]
+   ],
+   "extraChecked": "2026-12-28: size bands and rents = medians of our saved broker ads (Apr to Dec 2026, implausible prices and repeats out); furnished 7 ads, semi 5 ads; smart-home points and distances on housing.com; maintenance 2 ads. Left out: servant room or study (sources differ)"
   },
   "emaar-urban-oasis": {
    "name": "Emaar Urban Oasis",
@@ -1006,7 +1111,7 @@
    ],
    "kind": "apartments",
    "size": "About 14 acres, about 270 homes",
-   "rera": null,
+   "rera": "101 of 2017",
    "photos": [],
    "brochure": "Pioneer-Araya-Family-and-Flats.pdf",
    "amenities": [
@@ -1039,7 +1144,34 @@
    "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
    "fullFaq": true,
    "sizesText": "Very large homes: about 3,500 sq ft for a 3 BHK, 4,280 to 4,980 sq ft for a 4 BHK, and from about 5,500 sq ft for a 5 BHK, as listed.",
-   "amenitiesChecked": "2026-12-24: the two sources in factSources agree on each point"
+   "amenitiesChecked": "2026-12-24: the two sources in factSources agree on each point",
+   "title": "Pioneer Araya Rent & Resale Prices | Sector 62 Gurgaon",
+   "desc": "Pioneer Araya, Sector 62 Gurgaon: typical rents ₹1.93 L (3 BHK), ₹2.8 L (4 BHK) and ₹3.25 L (5 BHK) a month, asking prices from ₹12 Cr.",
+   "reraChecked": "2026-12-28: in the Haryana RERA (Gurugram) list as Group Housing Colony by Pioneer Urban, Sector 62, not marked lapsed; the same number stands on the housing.com page of Araya",
+   "ownerAnswer": "Yes. We start from what similar flats in Pioneer Araya are asking now, then look at the size, the open sides, the view, the interiors and the parking, and tell you honestly what to ask. A price far above the others usually means a flat that stays empty. We take the photos and video, bring tenants or buyers, handle the visits and the paperwork, and you deal with one person.",
+   "extraFaqs": [
+    [
+     "Why do 4 BHK rents in Pioneer Araya run from ₹2.5 lakh to more than ₹3 lakh?",
+     "Mostly because of size. In 2026 ads, 4 BHK flats of about 4,300 sq ft were asked at about ₹2.7 L a month and those of about 5,000 sq ft at about ₹3.2 L, almost always plus maintenance."
+    ],
+    [
+     "What do I pay at the start to rent in Pioneer Araya?",
+     "Usually the first rent, two months of rent as deposit and our service fee. For a 4 BHK at ₹2.8 L the deposit is ₹5.6 L. It goes to the owner, and the lease says when you get it back."
+    ],
+    [
+     "How high is the maintenance in Pioneer Araya?",
+     "We found no figure we can rely on. Reviews on a public property site call it high, and for flats of 3,500 sq ft and more it is a real part of the monthly cost. We ask for the latest bill, so that you see rent and maintenance together."
+    ],
+    [
+     "What is special about the flats in Pioneer Araya?",
+     "The space and the light. The smallest 3 BHK has about 3,500 sq ft, and the flats are described as open on three sides with wide views. There are only about 270 homes on about 14 acres."
+    ],
+    [
+     "How close are a hospital and the metro to Pioneer Araya?",
+     "Marengo Asia Hospital is about 1.7 km away and the Sector 55-56 Rapid Metro station about 3.8 km, as listed on a public property site."
+    ]
+   ],
+   "extraChecked": "2026-12-28: size bands and rents = medians of our saved broker ads (Apr to Dec 2026, implausible prices and repeats out); 4,300 sq ft 17 ads, 5,000 sq ft 6 ads; design points and distances on housing.com. Left out: servant room, private lift, maintenance amount"
   },
   "pioneer-presidia": {
    "name": "Pioneer Presidia",
@@ -1087,9 +1219,35 @@
    ],
    "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
    "fullFaq": true,
-   "sizesText": "Large homes: 3 BHK about 2,280 to 2,600 sq ft, and 4 and 5 BHK from about 3,890 to 4,950 sq ft and more, as listed.",
+   "sizesText": "Large homes, as listed: 3 BHK about 2,280 to 2,600 sq ft, 4 BHK from about 2,820 to 4,950 sq ft, and 5 BHK from about 4,110 sq ft.",
    "amenitiesChecked": "2026-12-24: the two sources in factSources agree on each point",
-   "reraChecked": "2026-12-27: Haryana RERA (Gurugram) list of registered projects"
+   "reraChecked": "2026-12-27: Haryana RERA (Gurugram) list of registered projects",
+   "title": "Pioneer Presidia Rent & Resale Prices | Sector 62 Gurgaon",
+   "desc": "Pioneer Presidia, Sector 62 Gurgaon: typical rents ₹1.32 L (3 BHK), ₹2 L (4 BHK) and ₹2.38 L (5 BHK) a month, asking prices from ₹6.72 Cr.",
+   "ownerAnswer": "Yes. We start from what similar flats in Pioneer Presidia are asking now, then look at the size, the study or servant room, the open sides, the floor and the furnishing, and tell you honestly what to ask. A price far above the others usually means a flat that stays empty. We take the photos and video, bring tenants or buyers, handle the visits and the paperwork, and you deal with one person.",
+   "extraFaqs": [
+    [
+     "Is there a smaller 4 BHK in Pioneer Presidia?",
+     "Yes. Besides the large ones of about 3,900 to 4,350 sq ft there are 4 BHK flats of about 3,000 sq ft. In 2026 ads they were asked at about ₹1.7 L a month to rent and about ₹8 Cr to buy, well below the typical 4 BHK."
+    ],
+    [
+     "I saw a 3 BHK in Pioneer Presidia for about ₹60,000. Is that real?",
+     "Please check it first. The 3 BHK flats here start at about 2,280 sq ft and typically rent for about ₹1.3 L. An ad for about 2,060 sq ft at about ₹60,000 fits Pioneer Park next door much better. Some ads mix the two names."
+    ],
+    [
+     "Do flats in Pioneer Presidia have a servant room and a study?",
+     "The listed plans show a servant room. The 3 BHK of about 2,590 sq ft is advertised with a study as well, so it is often called a 3.5 BHK."
+    ],
+    [
+     "What maintenance should I expect in Pioneer Presidia?",
+     "One public ad of 2024 quoted ₹15,000 a month for a flat of about 4,400 sq ft. One figure is not enough to plan with, so we get the latest bill of the flat you choose."
+    ],
+    [
+     "What is around Pioneer Presidia?",
+     "Marengo Asia Hospital is about 1.5 km away and the Sector 55-56 Rapid Metro station about 3.6 km, as listed on a public property site. The society has about 240 homes in 5 towers."
+    ]
+   ],
+   "extraChecked": "2026-12-28: size bands and rents = medians of our saved broker ads (Apr to Dec 2026, implausible prices and repeats out); 4 BHK 3,000 sq ft: 14 rent, 7 sale ads; housing.com ads show 2,060 sq ft at ₹58,000 under this name; servant room and study in housing.com plans and ads; maintenance one ad"
   },
   "adani-samsara-ivana": {
    "name": "Adani Samsara Ivana",
@@ -1643,7 +1801,33 @@
    "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
    "fullFaq": true,
    "photosApproved": true,
-   "sizesText": "2 BHK about 1,261 to 1,516 sq ft and 3 BHK about 1,828 to 2,054 sq ft (super area, as advertised)."
+   "sizesText": "2 BHK about 1,261 to 1,516 sq ft and 3 BHK about 1,828 to 2,054 sq ft (super area, as advertised).",
+   "title": "M3M Heights Rent & Resale Prices | Sector 65 Gurgaon",
+   "desc": "M3M Heights, Sector 65 Gurgaon: typical rents ₹65k (2 BHK) and ₹80k (3 BHK) a month, asking prices ₹2.77 Cr and ₹3.76 Cr, from 349 ads.",
+   "ownerAnswer": "Yes. We start from what similar flats in M3M Heights are asking now, then look at the exact size, the tower, floor, view and furnishing, and tell you honestly what to ask. A price far above the others usually means a flat that stays empty. We take the photos and video, bring tenants or buyers, handle the visits and the paperwork, and you deal with one person.",
+   "extraFaqs": [
+    [
+     "Which 2 BHK in M3M Heights is better value, the small or the large one?",
+     "To rent, the large one. In 2026 ads the 2 BHK of about 1,516 sq ft was asked at about ₹65,000 a month and the one of about 1,261 sq ft at about ₹63,000, so about 250 sq ft more for little money. To buy, the gap is bigger: about ₹3.1 Cr against ₹2.6 Cr."
+    ],
+    [
+     "What is the difference between the 3 BHK sizes in M3M Heights?",
+     "There are two main sizes. The one of about 1,830 sq ft was asked at about ₹80,000 a month or ₹3.56 Cr, and the one of about 2,050 sq ft at about ₹85,000 or ₹3.87 Cr in 2026 ads."
+    ],
+    [
+     "Is there a servant room in the 3 BHK flats of M3M Heights?",
+     "Many 3 BHK flats here are advertised with one. Layouts differ, so we check the plan of the exact flat first."
+    ],
+    [
+     "What does maintenance cost in M3M Heights?",
+     "One public ad of June 2025 quoted ₹9,000 a month for a 3 BHK of about 1,930 sq ft. We confirm the amount from the latest bill. Some owners include it in the rent, most do not."
+    ],
+    [
+     "What can I reach from M3M Heights without a long drive?",
+     "The shops of M3M 65th Avenue are next to the society, a hospital is under 1 km away and DAV Public School about 1.3 km. The Sector 55-56 Rapid Metro station is about 6.4 km away. Distances are as listed on public property sites."
+    ]
+   ],
+   "extraChecked": "2026-12-28: size bands and rents = medians of our saved broker ads (Apr to Dec 2026, implausible prices and repeats out); 1,250 sq ft 27, 1,500 sq ft 33, 1,850 sq ft 36, 2,050 sq ft 56 rent ads; servant room in 5 housing.com ads; distances jllhomes.co.in and housing.com; maintenance one ad"
   },
   "m3m-latitude": {
    "name": "M3M Latitude",
@@ -1705,7 +1889,33 @@
    "photosApproved": true,
    "fullFaq": true,
    "sizesText": "As listed: 3 BHK about 2,380 to 2,500 sq ft and 4 BHK about 2,875 to 3,000 sq ft.",
-   "amenitiesChecked": "2026-12-24: the two sources in factSources agree on each point"
+   "amenitiesChecked": "2026-12-24: the two sources in factSources agree on each point",
+   "title": "M3M Latitude Rent & Resale Prices | Sector 65 Gurgaon",
+   "desc": "M3M Latitude, Sector 65 Gurgaon: typical rents ₹1.4 L (3 BHK) and ₹1.65 L (4 BHK) a month, asking prices ₹6 Cr and ₹7.65 Cr, from 61 ads.",
+   "ownerAnswer": "Yes. We start from what similar flats in M3M Latitude are asking now, then look at the floor, the view, the furnishing and the air conditioning, and tell you honestly what to ask. A price far above the others usually means a flat that stays empty. We take the photos and video, bring tenants or buyers, handle the visits and the paperwork, and you deal with one person.",
+   "extraFaqs": [
+    [
+     "Is the 4 BHK in M3M Latitude worth the extra money?",
+     "For a tenant, often yes: about ₹25,000 more a month brings about 500 sq ft and one more bedroom. For a buyer the step is about ₹1.65 Cr, so it depends on whether you really need the fourth room."
+    ],
+    [
+     "Do flats in M3M Latitude have a servant room?",
+     "The listed floor plans show a servant room, and also a small pooja room. We confirm it for the exact flat before you visit."
+    ],
+    [
+     "What is it like to live in a society with one tower?",
+     "M3M Latitude is a single high tower with about 160 homes on about 2 acres. You have few neighbours and short walks to the pool, gym and clubhouse, but less open ground than in a large society. If a big park matters to you, tell us and we show you both kinds."
+    ],
+    [
+     "Does the rent in M3M Latitude include maintenance?",
+     "Mostly not. In almost all the rental ads we read in 2026, maintenance comes on top of the rent. No reliable amount is published, so we ask the owner for the latest bill."
+    ],
+    [
+     "Which school and metro station are near M3M Latitude?",
+     "Lotus Valley International School is about 1.1 km away and the Sector 55-56 Rapid Metro station about 5 km. WorldMark mall is about 2.2 km away. All as listed on a public property site."
+    ]
+   ],
+   "extraChecked": "2026-12-28: size bands and rents = medians of our saved broker ads (Apr to Dec 2026, implausible prices and repeats out); maintenance on top in 54 of 58 rent ads; plans, units and distances on the housing.com project page. Left out: 42 floors (one source)"
   },
   "trump-towers": {
    "name": "Trump Towers",
@@ -1754,7 +1964,33 @@
    "fullFaq": true,
    "sizesText": "3 BHK about 3,525 sq ft; 4 BHK about 4,550 or 6,050 sq ft, as listed.",
    "amenitiesChecked": "2026-12-24: the two sources in factSources agree on each point",
-   "reraChecked": "2026-12-28: 78 of 2023 is not marked lapsed; the older 375 of 2017 is, so it came off"
+   "reraChecked": "2026-12-28: 78 of 2023 is not marked lapsed; the older 375 of 2017 is, so it came off",
+   "title": "Trump Towers Rent & Resale Prices | Sector 65 Gurgaon",
+   "desc": "Trump Towers, Sector 65 Gurgaon: typical rents ₹2.85 L (3 BHK) and ₹4.12 L (4 BHK) a month, asking prices ₹13.4 Cr and ₹18 Cr, from 86 ads.",
+   "ownerAnswer": "Yes. We start from what similar flats in Trump Towers are asking now, then look at whether it has the double-height living room, and at the floor, view and interiors, and tell you honestly what to ask. A price far above the others usually means a flat that stays empty. We take the photos and video, bring tenants or buyers, handle the visits and the paperwork, and you deal with one person.",
+   "extraFaqs": [
+    [
+     "Why is one 4 BHK in Trump Towers so much more expensive than another?",
+     "There are two types. The one of about 4,550 sq ft was asked at about ₹4 L a month or ₹17.25 Cr in 2026 ads. The one of about 6,050 sq ft has a double-height living room and was asked at about ₹4.9 L a month or ₹23 Cr."
+    ],
+    [
+     "Which flats in Trump Towers have the double-height living room?",
+     "The 4 BHK of about 6,050 sq ft, as advertised, with a ceiling of about 22 feet in the living room. The 3 BHK and the smaller 4 BHK are normally offered without it."
+    ],
+    [
+     "Does the lift in Trump Towers open into the flat?",
+     "It is advertised that way: a private lift that opens at your own home. We check how it works in the exact flat before you visit."
+    ],
+    [
+     "What deposit is usual in Trump Towers?",
+     "Usually two months of rent. For a 3 BHK at ₹2.85 L that is ₹5.7 L. Maintenance comes on top of the rent in most ads, and no reliable rate is published, so we get the current bill."
+    ],
+    [
+     "What is near Trump Towers?",
+     "DPS International is about 300 m away, CK Birla Hospital about 1.8 km and the nearest metro station about 4.6 km, as listed on a public property site."
+    ]
+   ],
+   "extraChecked": "2026-12-28: size bands and rents = medians of our saved broker ads (Apr to Dec 2026, implausible prices and repeats out); 4,550 sq ft 11 rent, 7 sale; 6,050 sq ft 12 rent, 11 sale ads; double height and private lift in 4 public listings; distances jllhomes.co.in. Left out: servant room"
   },
   "emaar-mgf-marbella": {
    "home": "villa",
@@ -1864,7 +2100,33 @@
    "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
    "fullFaq": true,
    "sizesText": "As listed: 4 BHK about 2,410 sq ft and 5 BHK penthouses about 3,670 sq ft.",
-   "amenitiesChecked": "2026-12-24: the two sources in factSources agree on each point"
+   "amenitiesChecked": "2026-12-24: the two sources in factSources agree on each point",
+   "title": "Emaar MGF Palm Terraces Select Rent & Resale | Gurgaon",
+   "desc": "Emaar MGF Palm Terraces Select, Sector 66 Gurgaon: 4 BHK typically ₹85k a month to rent and ₹4.4 Cr to buy, from 34 broker ads of 2026.",
+   "ownerAnswer": "Yes. We start from what similar flats in Palm Terraces Select are asking now, then look at the floor, the open sides, the terrace or balcony and the furnishing, and tell you honestly what to ask. A price far above the others usually means a flat that stays empty. We take the photos and video, bring tenants or buyers, handle the visits and the paperwork, and you deal with one person.",
+   "extraFaqs": [
+    [
+     "Is Palm Terraces Select the same as The Palm Drive?",
+     "They belong together but feel different. Both are by Emaar in Sector 66. The Palm Drive is mostly high towers. Palm Terraces Select is low-rise: many small buildings of about 4 to 5 floors, with few families in each."
+    ],
+    [
+     "Who is a low-rise flat in Palm Terraces Select good for?",
+     "Families who want a 4 BHK but do not like high towers. You wait less for a lift and are quickly on the ground. The view is lower than from a tower, so look at the light in the flat when you visit."
+    ],
+    [
+     "Do 4 BHK flats in Palm Terraces Select have a servant room and a lift?",
+     "They are advertised with both. The 4 BHK has about 2,410 sq ft, which is compact for four bedrooms, so check the room sizes on the plan."
+    ],
+    [
+     "How much do I need to move in to Palm Terraces Select on rent?",
+     "For a 4 BHK at ₹85,000: the first rent, usually ₹1.7 L as deposit for the owner, and our service fee. Maintenance is extra in most cases, and we get the latest amount from the owner."
+    ],
+    [
+     "Which school is closest to Palm Terraces Select?",
+     "St. Xavier's High School, about 700 m away. Two hospitals are about 1.1 km away and the Sector 55-56 Rapid Metro station about 5.5 km, as listed on a public property site."
+    ]
+   ],
+   "extraChecked": "2026-12-28: buildings, floors, school and hospitals on the housing.com project page; servant room and lift in a housing.com ad (4 floors). Left out: maintenance amount"
   },
   "emaar-mgf-the-palm-drive": {
    "name": "Emaar MGF The Palm Drive",
@@ -1881,7 +2143,7 @@
    ],
    "kind": "apartments",
    "size": null,
-   "rera": null,
+   "rera": "GGM/408/140/2020/24 (part of the township)",
    "photos": [
     [
      "source-2.jpg",
@@ -1931,7 +2193,34 @@
    "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
    "fullFaq": true,
    "sizesText": "As listed: 2 BHK about 1,125 to 1,200 sq ft, 3 BHK about 1,900 to 2,000 sq ft, and larger 4 BHK homes. The township also has terrace homes, studios and villas.",
-   "amenitiesChecked": "2026-12-24: the two sources in factSources agree on each point"
+   "amenitiesChecked": "2026-12-24: the two sources in factSources agree on each point",
+   "title": "Emaar MGF The Palm Drive Rent & Resale | Sector 66 Gurgaon",
+   "desc": "Emaar MGF The Palm Drive, Sector 66 Gurgaon: typical rents ₹55k (2 BHK) and ₹70k (3 BHK) a month, asking prices ₹2.4 Cr and ₹4 Cr, from 133 ads.",
+   "reraChecked": "2026-12-28: Haryana RERA (Gurugram) list, entry Palm Drive & Palm Terrace Select, not marked lapsed",
+   "ownerAnswer": "Yes. We start from what similar flats in The Palm Drive are asking now, then look at which part of the township it is in, and at the size, floor, view and furnishing, and tell you honestly what to ask. A price far above the others usually means a flat that stays empty. We take the photos and video, bring tenants or buyers, handle the visits and the paperwork, and you deal with one person.",
+   "extraFaqs": [
+    [
+     "What are the Sky Terraces and the Premier Terraces in The Palm Drive?",
+     "They are names of parts of the same township, not other societies. As listed, the Sky Terraces have about 170 homes, with 3 BHK flats of about 1,950 sq ft and a servant room. The Premier Terraces have 3 and 4 BHK flats. An ad may show only the part name, so ask us if you are not sure."
+    ],
+    [
+     "Why do 3 BHK rents in The Palm Drive differ?",
+     "Size decides most of it. In 2026 ads, 3 BHK flats of about 1,950 to 2,000 sq ft were asked at about ₹71,000 to ₹75,000 a month and those of about 2,200 sq ft at about ₹83,000. Furnished flats in good condition ask more."
+    ],
+    [
+     "Do flats in The Palm Drive come with a servant room?",
+     "Many 3 BHK and 4 BHK flats are advertised with one. For the 2 BHK flats of about 1,125 to 1,200 sq ft we check the plan first."
+    ],
+    [
+     "Is maintenance in The Palm Drive included in the rent?",
+     "Usually it comes on top, but some owners include it, so two rents are only comparable when you know this. We always tell you both amounts."
+    ],
+    [
+     "How is the location of The Palm Drive for school and metro?",
+     "St. Xavier's High School is about 1.5 km away. The Sector 55-56 Rapid Metro station is about 9 km away by road, so most families use a car. Distances are as listed on a public property site."
+    ]
+   ],
+   "extraChecked": "2026-12-28: size bands and rents = medians of our saved broker ads (Apr to Dec 2026, implausible prices and repeats out); 1,950 sq ft 30, 2,000 sq ft 18, 2,200 sq ft 17 rent ads; Sky and Premier Terraces on squareyards.com; school and metro (8.8 km) on housing.com. Left out: maintenance amount"
   },
   "ireo-uptown": {
    "name": "IREO Uptown",
@@ -2314,7 +2603,7 @@
    ],
    "kind": "apartments",
    "size": "About 3 acres, 1 tower of 20 floors, 80 apartments (4 per floor)",
-   "rera": "18 of 2019",
+   "rera": "18 of 2019 (registration period ended in December 2023)",
    "photos": [],
    "brochure": "Tulip-Leaf-Family-and-Flats.pdf",
    "amenities": [
@@ -2339,12 +2628,13 @@
      "Sector 69, on Golf Course Extension Road."
     ]
    ],
-   "aboutExtra": "A single 20-floor tower of 80 three-bedroom apartments (about 1,812 and 1,929 sq. ft.) on the 60-metre road in Sector 69, near Tulip Chowk. Haryana RERA registration 18 of 2019.",
+   "aboutExtra": "A single 20-floor tower of 80 three-bedroom apartments (about 1,812 and 1,929 sq. ft.) on the 60-metre road in Sector 69, near Tulip Chowk. It is registered with Haryana RERA as 18 of 2019, under the name Tulip Purple Phase 2.",
    "desc": "Tulip Leaf, Sector 69, Golf Course Extension Road, Gurgaon: 3 BHK flats in one 20-floor tower by Tulip Infratech, near Tulip Chowk. Rent and resale.",
    "photoNote": "Photos after our next visit",
    "fullFaq": true,
    "sizesText": "Three-bedroom flats of about 1,812 and 1,929 sq ft.",
-   "amenitiesChecked": "2026-12-24: nobroker, housing.com, developer brochure"
+   "amenitiesChecked": "2026-12-24: nobroker, housing.com, developer brochure",
+   "reraChecked": "2026-12-28: GGM/324/56/2019/18 in the full HARERA list, marked lapsed, valid to 30 Dec 2023; said openly on the page"
   },
   "m3m-polo-suites": {
    "photos": [],
@@ -3393,8 +3683,8 @@
    ],
    "aboutExtra": "Flats run from about 1,296 sq ft (2 BHK) to about 2,740 sq ft (4 BHK), as listed.",
    "inventory": "ads",
-   "title": "IREO The Corridors Rent & Resale | Sector 67A, Gurgaon",
-   "desc": "IREO The Corridors, Sector 67A, Southern Peripheral Road, Gurgaon: ready-to-move 2, 3 and 4 BHK flats to rent or buy. Real photos, checked with owners.",
+   "title": "IREO The Corridors Rent & Resale Prices | Sector 67A Gurgaon",
+   "desc": "IREO The Corridors, Sector 67A Gurgaon: typical rents ₹50k (2 BHK) and ₹59k (3 BHK) a month, asking prices ₹2.23 Cr and ₹3.15 Cr, from 59 ads.",
    "factSources": [
     "https://www.squareyards.com/gurgaon-residential-property/ireo-the-corridors/309/project",
     "https://www.nobroker.in/ireo-the-corridors-sector-67a_gurgaon-prjt-8a9fae8395f0dd410195f0e092120009"
@@ -3403,7 +3693,31 @@
    "nearby": true,
    "fullFaq": true,
    "sizesText": "As listed: from about 1,296 sq ft for a 2 BHK to about 2,740 sq ft for a 4 BHK. Our own listed flat is a 2 BHK with a study, about 1,480 sq ft. Layouts and servant or study rooms differ from flat to flat, so we send the floor plan or photos first.",
-   "reraChecked": "2026-12-27: Haryana RERA (Gurugram) list of registered projects"
+   "reraChecked": "2026-12-27: Haryana RERA (Gurugram) list of registered projects",
+   "ownerAnswer": "Yes. We start from what similar flats in IREO The Corridors are asking now, then look at the size, the servant or study room, the tower, the view of the greens and the furnishing, and tell you honestly what to ask. A price far above the others usually means a flat that stays empty. We take the photos and video, bring tenants or buyers, handle the visits and the paperwork, and you deal with one person.",
+   "extraFaqs": [
+    [
+     "How do the two common 3 BHK sizes in IREO The Corridors compare?",
+     "The one of about 1,727 sq ft was asked at about ₹56,000 a month or ₹2.8 Cr in 2026 ads. The one of about 1,920 sq ft was asked at about ₹60,000 or ₹3.15 to 3.25 Cr. For a tenant the larger one is often the better deal."
+    ],
+    [
+     "How much maintenance do 3 BHK flats in IREO The Corridors pay?",
+     "Public ads of 2024 and 2025 quoted about ₹4,500 to ₹6,000 a month for a 3 BHK. We confirm the current amount from the latest bill."
+    ],
+    [
+     "Is there a servant room in the 3 BHK flats of IREO The Corridors?",
+     "Several 3 BHK flats of about 1,727 and 1,920 sq ft are advertised with one. Not every layout has it, so we send the plan first."
+    ],
+    [
+     "Does IREO The Corridors have phases?",
+     "Yes, three. The Haryana RERA list shows Phases 1 and 2 with their numbers as given on this page. The registration of Phase 3 (379 of 2017) is marked lapsed there. Before you buy, we check in which phase the flat is and see its papers."
+    ],
+    [
+     "What is near IREO The Corridors?",
+     "A Delhi Public School branch is about 600 m away and Sohna Road about 1.7 km, as listed on a public property site. The towers have about 11 to 19 floors, with large connected greens between them."
+    ]
+   ],
+   "extraChecked": "2026-12-28: size bands and rents = medians of our saved broker ads (Apr to Dec 2026, implausible prices and repeats out); maintenance = 7 housing.com ads (₹4,500 to ₹6,000); servant room in 3 ads; floors in ads; phases in the full HARERA list 28 Dec; school on squareyards.com"
   },
   "emaar-the-serenity-hills": {
    "name": "Emaar Serenity Hills",
@@ -3675,7 +3989,7 @@
    ],
    "noindex": true,
    "factsChecked": "2026-12-27 (two sources; conflicting figures left out)",
-   "rera": "13 of 2019; Vilasa 2.0: GGM/647/379/2022/122",
+   "rera": "13 of 2019 (first phase, registration period ended in September 2023); Vilasa 2.0: GGM/647/379/2022/122",
    "aboutExtra": "Vilasa 2.0 is a later phase with larger homes. The developer lists both as sold out, so homes here come from owners.",
    "name": "Adani Samsara Vilasa",
    "developer": "Adani Realty",
@@ -3699,7 +4013,7 @@
    "home": "floor",
    "amenitiesChecked": "2026-12-27: only points found on the register or in the listings; no pool, club or gym claimed",
    "phased": true,
-   "reraChecked": "2026-12-27: Haryana RERA (Gurugram) list of registered projects"
+   "reraChecked": "2026-12-28: GGM/319/51/2019/13 (Samsara Part V) marked lapsed, valid to 30 Sep 2023; 122 of 2022 valid to 31 Dec 2026, look again in January"
   },
   "adani-samsara-arya": {
    "photos": [],
