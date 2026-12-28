@@ -102,6 +102,11 @@
   color: #101828;
 }
 
+/* 28 Dec 2026: the labels were white on white */
+.reviews-stat span {
+  color: #475467;
+}
+
 .reviews-stat {
   display: flex;
   justify-content: space-between;

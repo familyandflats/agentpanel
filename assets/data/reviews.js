@@ -1,11 +1,11 @@
 /* Family&Flats Google reviews (Arun 30 Nov 2026). Rating and count from our Google Business Profile
    "Family & Flats – Real Estate Consultants" (place id below). Quotes are real Google reviews, shortened with "…".
-   Update the numbers when they change (checked 30 Nov 2026: 5.0 from 111, 110 five-star). */
+   Update the numbers when they change (2026-12-28: 5.0 from 113, 112 five-star; scripts/set-review-number.py). */
 window.FF_REVIEWS = {
   rating: 5.0,
-  count: 111,
-  five: 110,
-  checked: "2026-11-30",
+  count: 113,
+  five: 112,
+  checked: "2026-12-28",
   readUrl: "https://search.google.com/local/reviews?placeid=ChIJb8AKtO0jDTkRE4GWvUA_n0I",
   writeUrl: "https://search.google.com/local/writereview?placeid=ChIJb8AKtO0jDTkRE4GWvUA_n0I",
   quotes: [
