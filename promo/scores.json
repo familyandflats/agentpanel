@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-28T19:16+05:30",
+ "updatedAt": "2026-12-29T18:41+05:30",
  "source": "Nightly promotion robot (ops/promo/collect.py): Search Console 28 days + post numbers from YouTube, Instagram, Facebook, Threads",
  "flats": {
   "FF-IVV-SALE-002": {
    "mark": "red",
    "name": "Victory Valley",
    "label": "Needs you",
-   "reason": "No Google views yet · 39 days",
+   "reason": "No Google views yet · 40 days",
    "handles": {
     "youtube": "g",
     "instagram": "a",
@@ -44,7 +44,7 @@
    "mark": "red",
    "name": "Princeton",
    "label": "Needs you",
-   "reason": "No Google views yet · 40 days",
+   "reason": "No Google views yet · 41 days",
    "handles": {
     "youtube": "a",
     "instagram": "a",
@@ -63,7 +63,7 @@
    "mark": "red",
    "name": "Corridors",
    "label": "Needs you",
-   "reason": "No Google views yet · 39 days",
+   "reason": "No Google views yet · 40 days",
    "handles": {
     "youtube": "a",
     "instagram": "g",
@@ -120,7 +120,7 @@
    "mark": "amber",
    "name": "Enclave",
    "label": "Watch",
-   "reason": "No Google views yet · 17 days",
+   "reason": "No Google views yet · 18 days",
    "handles": {
     "youtube": "g",
     "instagram": "g",
@@ -139,7 +139,7 @@
    "mark": "amber",
    "name": "Palm Drive",
    "label": "Watch",
-   "reason": "No Google views yet · 16 days",
+   "reason": "No Google views yet · 17 days",
    "handles": {
     "youtube": "g",
     "instagram": "g",
@@ -196,7 +196,7 @@
    "mark": "red",
    "name": "Tulip Leaf",
    "label": "Needs you",
-   "reason": "New · waiting for Google (9 days) · YouTube + Instagram + Facebook + Threads post missing",
+   "reason": "New · waiting for Google (10 days) · YouTube + Instagram + Facebook + Threads post missing",
    "handles": {
     "youtube": "r",
     "instagram": "r",
@@ -215,8 +215,8 @@
  "totals": {
   "live": 11,
   "onGoogle": 5,
-  "igViews": 1418,
-  "ytViews": 1066,
+  "igViews": 1422,
+  "ytViews": 1069,
   "enquiries": null,
   "autoFixed": null
  },
