@@ -442,11 +442,13 @@ window.FF_LISTINGS = [
   },
   {
     id: "FF-SKY-RENT-A14271",
+    social: {"youtube":"https://www.youtube.com/shorts/rKIIcrH4Je4"},
     story: {"card":"Main furnished 4 BHK hoon.","labels":["Living room","Living room","Dining","Bedroom","Lounge","Kitchen","Kitchen","Bathroom","Balcony","Balcony"],"hook":{"label":"Badi family ke liye","text":"Badi family, suno. Living room mein sabke liye sofa, alag kamre mein badi screen, aur balcony mein jhoola. Bas jhoole ki baari aap log khud tay kar lena."}},
     captions: ["Sofa yahan, bada TV theek saamne.","Teen taraf sofa, poori family saath.","Dining table, kitchen ke paas hi.","Bada bed aur wooden panel wali wall.","Badi screen wala alag kamra bhi hai.","Fridge ke dono taraf lambe cabinets.","Chaar burner, neeche teen drawers.","Bathtub bhi hai, aur black fittings.","Balcony mein jhoola, sofa aur plants.","Do bar stool, aur door tak khula view."],
     wa: "919319305800",
     bhk: "4 BHK",
     ref: "14271",
+    video: {"src":"/projects/ireo-skyon/videos/14271-reel.mp4","poster":"/projects/ireo-skyon/videos/14271-reel-poster.jpg"},
     size: "3,155 Sq. Ft.",
     type: "Lease",
     floor: "",
