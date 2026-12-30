@@ -27,9 +27,8 @@ def css():
     return c.replace('</style>', '.ffpr .ask td{color:#4b5563}.ffpr .ask a{color:#13804A;font-weight:700}</style>')
 
 
-def table(kind, old, labels, uc=False):
-    """uc (Arun 24 Dec 2026 11:54): under-construction and new-launch societies show the same two tables; nobody can rent
-    a flat that is not built, so every rent row says "After possession"."""
+def table(kind, old, labels):
+    """Under-construction and new-launch societies have no rent table (founder 30 Dec 2026 15:53: a flat that is not built has no rent)."""
     title, heads = HEAD[kind]
     n = len(heads)
     real = {}
@@ -43,9 +42,6 @@ def table(kind, old, labels, uc=False):
         if num(lab) != '99' and any(num(r) == num(lab) for r in real):
             continue
         mid = '<td>On request</td>' + ('<td>–</td>' if n == 5 else '')
-        if uc and kind == 'rent':
-            rows.setdefault(lab, f'<tr class="ask"><td>{E(lab)}</td><td>After possession</td><td>–</td><td class="sz">–</td></tr>')
-            continue
         rows.setdefault(lab, f'<tr class="ask"><td>{E(lab)}</td><td><a href="#enquire">Ask us</a></td>{mid}<td class="sz">–</td></tr>')
     order = sorted(rows, key=lambda x: (int(num(x)), x))
     th = ''.join(f'<th class="sz">{h}</th>' if i == n - 1 else f'<th>{h}</th>' for i, h in enumerate(heads))
@@ -72,8 +68,8 @@ def section(s, P):
                'broker is shown. We confirm the current figure with the owner before any visit.</p>')
     part = old.split('<h3>Asking price to buy</h3>')
     return ('<!-- ff-prices:start (scripts/society-price-section.py + society-price-fill.py; private ads, published as medians only) -->'
-            f'<section class="ffpr" id="prices" aria-labelledby="ffpr-title">{css()}<div class="wrap"><h2 id="ffpr-title">Rent and prices in {E(name)}</h2>'
-            + note + table('rent', part[0] if not uc else '', rent_l, uc) + table('sale', part[1] if len(part) > 1 else '', sale_l) + how
+            f'<section class="ffpr" id="prices" aria-labelledby="ffpr-title">{css()}<div class="wrap"><h2 id="ffpr-title">{"Prices" if uc else "Rent and prices"} in {E(name)}</h2>'
+            + note + ('' if uc else table('rent', part[0], rent_l)) + table('sale', part[1] if len(part) > 1 else '', sale_l) + how
             + '</div></section><!-- ff-prices:end -->')
 
 

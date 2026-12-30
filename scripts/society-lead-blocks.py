@@ -43,7 +43,7 @@ def rent_strip(s, name, bhk=(), home='flat', uc=False):
         sale = {r[0]: r[2] for r in rows(sec, 'Asking price to buy')}
         cards = ''.join(card(b, sale.get(b, 'Ask for today\u2019s price'), 'to buy, most ads' if b in sale else 'checked for you') for b in bhk)
         cards = cards.replace('data-lead-type="LEASE"', 'data-lead-type="BUY"')
-        note = ('This project is not ready yet, so there is no rent until possession. We check the current price and payment plan before you book. '
+        note = ('We check the current price and payment plan before you book. '
                 + ('<a href="#prices">See all prices</a>' if sale else '<a href="#enquire">Ask for the current price</a>'))
         return ('<!-- ff-rent-strip:start -->\n  <section class="ffl-rents" aria-labelledby="ffl-rents-h"><div class="ffl-wrap">'
                 f'<h2 id="ffl-rents-h">What {home}s in {E(name)} cost</h2><ul>{cards}</ul><p>{note}</p>'

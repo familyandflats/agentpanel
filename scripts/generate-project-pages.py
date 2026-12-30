@@ -394,7 +394,7 @@ def price_faqs(slug, P):
     else:
         out.append([f"What is the price of {P.get('home', 'flat')}s in {name}?", f"We do not have enough recent ads to publish a fair price for {name} yet, and we never guess. Tell us the size you want and we check today's " + ("price with the developer, or with an owner reselling a booking." if uc else "asking price with the owner.")])
     if uc:
-        out.append([f"What is the rent for a {P.get('home', 'flat')} in {name}?", f"There is no rent yet, because {name} is not ready. Homes can be rented out only after possession, expected: {P['possession']}. We share rents in ready societies nearby if you want to compare."])
+        pass  # no rent question before the society is ready (founder 30 Dec 2026 15:53)
     elif rent:
         out.append([f"What is the rent for a {P.get("home", "flat")} in {name}?", '; '.join(f'{r[0]} typically about {r[1]} a month, most ads {r[2]}' for r in rent) + ". Furnishing, floor and view change the rent. Ask us and we confirm the current figure with the owner."])
         out += monthly_cost(name, P, rent)
