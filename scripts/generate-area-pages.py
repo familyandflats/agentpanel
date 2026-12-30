@@ -349,7 +349,7 @@ def price_answers(live):
         size = (f'{S1}<nav aria-label="Flats by size" style="max-width:1180px;margin:0 auto 8px;padding:0 max(16px,env(safe-area-inset-left,0px))"><style>.ffbl{{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;margin:6px 8px 0 0;border:1px solid #d9dee5;border-radius:999px;font-weight:700;color:#0b1b33;text-decoration:none;background:#fff}}</style>'
                 f'<h2 style="font-size:20px;margin:0 0 4px">Flats by size</h2>{chips}</nav>{E1}\n')
         qa = [(f'Which flats does Family&Flats have in {name} right now?', 'None is listed on our website today. <a href="#enquire">Tell us your size and budget</a> and we check current homes with ' + ('the developer and with owners reselling a booking.' if uc else 'owners.')),
-              (f'Where can I see similar flats near {name}?', f'See our verified <a href="/flats/rent/{key}/">flats for rent on {E(lrd)}</a> and <a href="/flats/sale/{key}/">flats for sale on {E(lrd)}</a>.')]
+              (f'Where can I see similar flats near {name}?', 'See our verified ' + ' and '.join(f'<a href="/flats/{k}/{key}/">flats for {k} on {E(lrd)}</a>' for k in (('rent', 'sale') if key == 'golf-course-extension-road' else [x for x in ('rent', 'sale') if os.path.exists(os.path.join(ROOT, 'flats', x, key, 'index.html'))])) + '.')]
         t = re.sub(re.escape(S1) + r'.*?' + re.escape(E1) + r'\n? *', '', t, flags=re.S)
         t = faq_answers(t, qa)
         assert t.count(FAQ_SEC) == 1

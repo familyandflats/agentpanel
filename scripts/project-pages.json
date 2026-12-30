@@ -4916,6 +4916,72 @@
    "factsChecked": "2026-12-30 (public listings; conflicting figures left out)",
    "amenitiesChecked": "2026-12-30: only points in two listings or builder material; nothing seen on site",
    "founderListed": "30 Dec 2026, 14:59, \"all three\": ready to move, list it"
+  },
+  "signature-global-cloverdale-spr": {
+   "name": "Signature Global Cloverdale SPR",
+   "sector": "71",
+   "developer": "Signature Global",
+   "road": "Southern Peripheral Road",
+   "stage": "new-launch",
+   "stageResearched": "new-launch",
+   "possession": "May 2031 (RERA)",
+   "bhk": [
+    "3 BHK",
+    "4 BHK"
+   ],
+   "kind": "apartments",
+   "size": "8.12 acres, 6 towers of ground plus 35 floors, about 770 homes",
+   "home": "flat",
+   "aboutExtra": "It was registered with Haryana RERA in June 2025 and stands on part of a 22.5 acre licensed site. Three towers have 3 BHK flats, two have 3 BHK flats with a utility room, and one tower, called Iconic, has only 4 BHK flats with a utility room, two on each floor.",
+   "desc": "Signature Global Cloverdale SPR, Sector 71 Gurgaon: new launch 3 and 4 BHK flats, 6 towers, RERA registered, possession May 2031. Current price on WhatsApp.",
+   "rera": "GGM/955/687/2025/58",
+   "noindex": true,
+   "photosApproved": false,
+   "photos": [],
+   "fullFaq": true,
+   "nearby": true,
+   "nearbyTitle": "Also compare on Golf Course Extension Road",
+   "sizesText": "Carpet area in the RERA filing: 3 BHK about 1,168 sq ft, 3 BHK with utility about 1,276 sq ft and 4 BHK with utility about 1,807 sq ft. The builder advertises the 3 BHK as 2,095 sq ft and the 3 BHK with utility as 2,280 sq ft. These are larger figures than the carpet area, so always ask for the carpet area before you compare prices.",
+   "extraFaqs": [
+    [
+     "Is this the official website of Signature Global Cloverdale SPR?",
+     "No. The developer is Signature Global (India) Limited. Family&Flats is an independent, RERA registered real estate consultant in Gurgaon. We help you compare, visit and book, and we share the developer's own price list and payment plan."
+    ]
+   ],
+   "amenities": [
+    [
+     "fa-building",
+     "Clubhouse",
+     "A clubhouse of about 42,000 sq ft, as planned in the builder's brochure."
+    ],
+    [
+     "fa-water-ladder",
+     "Swimming pools",
+     "Lap pool, leisure pool, heated pool and kids' pool, as planned in the builder's brochure."
+    ],
+    [
+     "fa-table-tennis-paddle-ball",
+     "Sports",
+     "Badminton, pickleball, half basketball court and a cricket practice pitch, as planned in the builder's brochure."
+    ],
+    [
+     "fa-tree",
+     "Parks and play areas",
+     "About 3.7 acres of parks and playgrounds in the RERA filing."
+    ]
+   ],
+   "amenitiesChecked": "2026-12-30: builder's brochure sent by Signature Global on 3 Dec 2026 and the RERA filing",
+   "factsChecked": "2026-12-30 (RERA filing REP-I and builder's brochure; portals differ on homes: 700 to 766)",
+   "reraChecked": "2026-12-30: complete Haryana RERA (Gurugram) list, valid to 31 May 2031, not marked lapsed",
+   "possessionChecked": "2026-12-30: completion date in the RERA filing, 31 May 2031",
+   "extraChecked": "2026-12-30: RERA filing REP-I Part B and C",
+   "factSources": [
+    "https://haryanarera.gov.in/view_project/project_preview_open/3498",
+    "https://haryanarera.gov.in/admincontrol/registered_projects/2",
+    "Builder's brochure, 3 Dec 2026"
+   ],
+   "leftOut": "price (Rs per sq ft of 3 Dec 2026 waits for a founder), payment plan, Armani/Casa claim (message only, not in the brochure), township hotel, mall, school and golf course (proposed, outside the project)",
+   "brochure": "Signature-Global-Cloverdale-SPR-Family-and-Flats.pdf"
   }
  }
 }
