@@ -36,7 +36,7 @@ function projects() {
     if (!fs.existsSync(f) || skip.has(slug) || NOT_PROJECTS.has(slug)) continue;
     const h = fs.readFileSync(f, "utf8");
     // 27 Dec 2026 (Arun: "list each and every residential project ... 58 to 67A"): pages still kept off Google are listed here too. But a hidden page without a RERA number is not (Arun, 27 Dec: "we will not publish anything without rera").
-    if (/name="robots" content="[^"]*noindex/i.test(h) && !((RERA[slug] || {}).rera || (RERA[slug] || {}).reraBefore)) // reraBefore = finished before RERA started (Haryana rules, 28 July 2017)
+    if (/name="robots" content="[^"]*noindex/i.test(h) && !((RERA[slug] || {}).rera || (RERA[slug] || {}).reraBefore || (RERA[slug] || {}).founderListed)) // reraBefore = finished before RERA started (Haryana rules, 28 July 2017); founderListed = ready society a founder wants listed although its RERA registration has lapsed (30 Dec 2026)
       continue;
     const canon = (h.match(/rel="canonical" href="([^"]+)"/) || [])[1] || "";
     if (canon && !canon.endsWith(`/projects/${slug}/`)) continue;

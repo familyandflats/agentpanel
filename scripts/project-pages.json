@@ -4729,6 +4729,191 @@
    "stageResearched": "ready",
    "contacts": false,
    "brochure": "Pyramid-Urban-67A-Family-and-Flats.pdf"
+  },
+  "ansal-esencia": {
+   "name": "Ansal Esencia",
+   "developer": "Ansal API",
+   "sector": "67",
+   "photos": [],
+   "noindex": true,
+   "rera": null,
+   "reraChecked": "2026-12-30: marked lapsed in the Haryana RERA (Gurugram) list (read 27 and 28 Dec); said openly on the page, no number shown as valid. Founder, 30 Dec 2026: ready to move, build the page",
+   "contacts": false,
+   "stage": "ready",
+   "stageResearched": "ready",
+   "phased": true,
+   "fullFaq": true,
+   "possession": "Completed in phases",
+   "bhk": [
+    "3 BHK",
+    "4 BHK"
+   ],
+   "kind": "independent floors and villas",
+   "size": "About 140 acres (as listed)",
+   "home": "floor",
+   "amenities": [
+    [
+     "fa-child",
+     "Play areas",
+     "Children's play areas, as listed."
+    ],
+    [
+     "fa-shield-halved",
+     "Security",
+     "Round-the-clock security, as listed."
+    ],
+    [
+     "fa-building",
+     "Low-rise homes",
+     "Independent floors and villas instead of towers."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 67, close to Golf Course Extension Road and Sohna Road."
+    ]
+   ],
+   "aboutExtra": "It is a plotted township of independent floors and villas. Parts of it have their own names, such as Sovereign Floors, Mulberry Homes and Amara Villas.",
+   "sizesText": "As listed: 3 BHK floors from about 1,320 to 1,800 sq ft and 4 BHK floors from about 1,500 to 2,400 sq ft. The villas are larger. Sizes differ from floor to floor, so we confirm the exact one before you visit.",
+   "extraFaqs": [
+    [
+     "What is the RERA status of Ansal Esencia?",
+     "The Haryana RERA (Gurugram) list marks the builder's registration as lapsed. That mark is about the registration, not about whether a home is finished. Homes here are resales and rentals from their owners. Before you buy, we ask for the occupation certificate and the ownership papers of the exact floor or villa, so that you see them first."
+    ]
+   ],
+   "factSources": [
+    "https://www.squareyards.com/gurgaon-residential-property/ansal-api-esencia/100066/project",
+    "https://www.squareyards.com/gurgaon-residential-property/ansal-esencia-sovereign-floors/764/project",
+    "https://www.housing.com/in/buy/projects/page/330425-ansal-esencia-sector-67-by-ansal-api-in-sector-67"
+   ],
+   "brochure": "Ansal-Esencia-Family-and-Flats.pdf",
+   "factsChecked": "2026-12-30 (public listings; conflicting figures left out)",
+   "amenitiesChecked": "2026-12-30: only points in two listings or builder material; nothing seen on site",
+   "founderListed": "30 Dec 2026, 14:59, \"all three\": ready to move, list it"
+  },
+  "ansal-versalia": {
+   "name": "Ansal Versalia",
+   "developer": "Ansal API",
+   "sector": "67A",
+   "photos": [],
+   "noindex": true,
+   "rera": null,
+   "reraChecked": "2026-12-30: marked lapsed in the Haryana RERA (Gurugram) list (read 27 and 28 Dec); said openly on the page, no number shown as valid. Founder, 30 Dec 2026: ready to move, build the page",
+   "contacts": false,
+   "stage": "ready",
+   "stageResearched": "ready",
+   "phased": true,
+   "fullFaq": true,
+   "possession": "Completed in phases",
+   "bhk": [
+    "3 BHK",
+    "4 BHK"
+   ],
+   "kind": "independent floors and villas",
+   "size": null,
+   "home": "floor",
+   "amenities": [
+    [
+     "fa-building",
+     "Clubhouse",
+     "Clubhouse with a multipurpose hall, as listed."
+    ],
+    [
+     "fa-person-swimming",
+     "Swimming pool",
+     "Swimming pool, as listed."
+    ],
+    [
+     "fa-shield-halved",
+     "Security",
+     "Round-the-clock security, as listed."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 67A, close to Golf Course Extension Road and Sohna Road."
+    ]
+   ],
+   "aboutExtra": "It is a low-rise township of independent floors, villas and plots, built in several phases.",
+   "sizesText": "As listed: 3 BHK floors of about 1,600 to 1,950 sq ft and 4 BHK floors of about 2,200 to 2,500 sq ft. Sizes differ from floor to floor, so we confirm the exact one before you visit.",
+   "extraFaqs": [
+    [
+     "What is the RERA status of Ansal Versalia?",
+     "The Haryana RERA (Gurugram) list marks the builder's registration as lapsed. That mark is about the registration, not about whether a home is finished. Homes here are resales and rentals from their owners. Before you buy, we ask for the occupation certificate and the ownership papers of the exact floor or villa, so that you see them first."
+    ]
+   ],
+   "factSources": [
+    "https://squareyards.com/gurgaon-residential-property/ansal-api-versalia/394/project",
+    "https://architizer.com/projects/ansal-versalia-gurgaon",
+    "https://houssed.com/gurgaon/ansal-api/ansal-versalia-4398",
+    "https://www.realestateindia.com/projects/ansal-versalia-by-ansal-api-in-gurgaon/"
+   ],
+   "brochure": "Ansal-Versalia-Family-and-Flats.pdf",
+   "factsChecked": "2026-12-30 (public listings; conflicting figures left out)",
+   "amenitiesChecked": "2026-12-30: only points in two listings or builder material; nothing seen on site",
+   "founderListed": "30 Dec 2026, 14:59, \"all three\": ready to move, list it"
+  },
+  "4s-aradhya-homes": {
+   "name": "4S Aradhya Homes",
+   "developer": "4S Developers",
+   "sector": "67A",
+   "photos": [],
+   "noindex": true,
+   "rera": null,
+   "reraChecked": "2026-12-30: marked lapsed in the Haryana RERA (Gurugram) list (read 27 and 28 Dec); said openly on the page, no number shown as valid. Founder, 30 Dec 2026: ready to move, build the page",
+   "contacts": false,
+   "stage": "ready",
+   "stageResearched": "ready",
+   "phased": true,
+   "fullFaq": true,
+   "possession": "In phases; Phase 3 ready since February 2023",
+   "bhk": [
+    "3 BHK",
+    "4 BHK"
+   ],
+   "kind": "independent floors",
+   "size": null,
+   "home": "floor",
+   "amenities": [
+    [
+     "fa-building",
+     "Low-rise floors",
+     "Four floors above stilt parking, as listed."
+    ],
+    [
+     "fa-elevator",
+     "Lift and parking",
+     "Lift in the building and car parking, as listed."
+    ],
+    [
+     "fa-shield-halved",
+     "Security",
+     "Round-the-clock security, as listed."
+    ],
+    [
+     "fa-road",
+     "Golf Course Extension Road",
+     "Sector 67A, close to Golf Course Extension Road and Sohna Road."
+    ]
+   ],
+   "aboutExtra": "The floors are inside the Ansal Versalia township.",
+   "sizesText": "As listed: 3 and 4 BHK floors of about 2,100 to 2,700 sq ft. Sizes differ from floor to floor, so we confirm the exact one before you visit.",
+   "extraFaqs": [
+    [
+     "What is the RERA status of 4S Aradhya Homes?",
+     "The Haryana RERA (Gurugram) list marks the builder's registration as lapsed. That mark is about the registration, not about whether a home is finished. Homes here are resales and rentals from their owners. Before you buy, we ask for the occupation certificate and the ownership papers of the exact floor, so that you see them first."
+    ]
+   ],
+   "factSources": [
+    "https://www.symbiosisinfra.com/properties/aradhya-homes",
+    "https://realtynmore.com/?p=83742",
+    "https://housing.com/in/buy/3bhk-flat-for-sale-in-4s-aradhya-homes-AG5eopC8",
+    "https://www.nobroker.in/aradhya-homes-sector-67_gurgaon-prjt-8a9fb0827bc51bd6017bc550997f1408"
+   ],
+   "brochure": "4S-Aradhya-Homes-Family-and-Flats.pdf",
+   "factsChecked": "2026-12-30 (public listings; conflicting figures left out)",
+   "amenitiesChecked": "2026-12-30: only points in two listings or builder material; nothing seen on site",
+   "founderListed": "30 Dec 2026, 14:59, \"all three\": ready to move, list it"
   }
  }
 }
