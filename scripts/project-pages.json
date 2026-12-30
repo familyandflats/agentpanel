@@ -4917,8 +4917,8 @@
    "amenitiesChecked": "2026-12-30: only points in two listings or builder material; nothing seen on site",
    "founderListed": "30 Dec 2026, 14:59, \"all three\": ready to move, list it"
   },
-  "signature-global-cloverdale-spr": {
-   "name": "Signature Global Cloverdale SPR",
+  "signature-global-cloverdale": {
+   "name": "Signature Global Cloverdale",
    "sector": "71",
    "developer": "Signature Global",
    "road": "Southern Peripheral Road",
@@ -4932,8 +4932,8 @@
    "kind": "apartments",
    "size": "8.12 acres, 6 towers of ground plus 35 floors, about 770 homes",
    "home": "flat",
-   "aboutExtra": "It was registered with Haryana RERA in June 2025 and stands on part of a 22.5 acre licensed site. Three towers have 3 BHK flats, two have 3 BHK flats with a utility room, and one tower, called Iconic, has only 4 BHK flats with a utility room, two on each floor.",
-   "desc": "Signature Global Cloverdale SPR, Sector 71 Gurgaon: new launch 3 and 4 BHK flats, 6 towers, RERA registered, possession May 2031. Current price on WhatsApp.",
+   "aboutExtra": "It was registered with Haryana RERA in June 2025 under the name “Signatureglobal Cloverdale SPR” and stands on part of a 22.5 acre licensed site. Three towers have 3 BHK flats, two have 3 BHK flats with a utility room, and one tower, called Iconic, has only 4 BHK flats with a utility room, two on each floor.",
+   "desc": "Signature Global Cloverdale, Sector 71 Gurgaon: new launch 3 and 4 BHK flats, 6 towers, RERA registered, possession May 2031. Current price on WhatsApp.",
    "rera": "GGM/955/687/2025/58",
    "noindex": true,
    "photosApproved": false,
@@ -4944,7 +4944,7 @@
    "sizesText": "Carpet area in the RERA filing: 3 BHK about 1,168 sq ft, 3 BHK with utility about 1,276 sq ft and 4 BHK with utility about 1,807 sq ft. The builder advertises the 3 BHK as 2,095 sq ft and the 3 BHK with utility as 2,280 sq ft. These are larger figures than the carpet area, so always ask for the carpet area before you compare prices.",
    "extraFaqs": [
     [
-     "Is this the official website of Signature Global Cloverdale SPR?",
+     "Is this the official website of Signature Global Cloverdale?",
      "No. The developer is Signature Global (India) Limited. Family&Flats is an independent, RERA registered real estate consultant in Gurgaon. We help you compare, visit and book, and we share the developer's own price list and payment plan."
     ]
    ],
@@ -4981,7 +4981,7 @@
     "Builder's brochure, 3 Dec 2026"
    ],
    "leftOut": "price (Rs per sq ft of 3 Dec 2026 waits for a founder), payment plan, Armani/Casa claim (message only, not in the brochure), township hotel, mall, school and golf course (proposed, outside the project)",
-   "brochure": "Signature-Global-Cloverdale-SPR-Family-and-Flats.pdf"
+   "brochure": "Signature-Global-Cloverdale-Family-and-Flats.pdf"
   }
  }
 }

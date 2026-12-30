@@ -64,6 +64,7 @@ RewriteRule ^project-detail\.html$ /projects/ireo-skyon/ [R=301,L]
 
 # Mahindra Luminare canonical project URL
 RewriteRule ^projects/mahindraluminare/?$ /projects/mahindra-luminare/ [R=301,L]
+RewriteRule ^projects/signature-global-cloverdale-spr(/.*)?$ /projects/signature-global-cloverdale/ [R=301,L]
 
 # Duplicate project folders -> canonical project pages (2026-11-09)
 RewriteRule ^projects/ireoskyon(/.*)?$ /projects/ireo-skyon/ [R=301,L]
