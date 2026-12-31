@@ -15,7 +15,6 @@ SITEMAP = ROOT / "sitemap.xml"
 HOST = "familyandflats.com"
 NS = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
 ROUTE_ALIASES = {
-    "/projects/emaar-digi-homes/": Path("projects/emaar-digihomes/index.html"),
 }
 
 

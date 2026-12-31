@@ -760,7 +760,7 @@
    "ownerAnswer": "Yes. Send us the size, what you have paid and what is still due. We compare it with other bookings on offer in Puri The Aravallis, look at the tower and the side it faces, and tell you honestly what a buyer will pay on top. Then we find the buyer and go with you through the transfer at the builder's office.",
    "reraChecked": "2026-12-28: full Haryana RERA (Gurugram) list"
   },
-  "smart-world-orchard": {
+  "smartworld-orchard": {
    "name": "SmartWorld Orchard",
    "sector": "61",
    "developer": "Smartworld Developers",
@@ -1034,7 +1034,7 @@
    "ownerAnswer": "Yes. Send us the size, what you have paid and what is still due. We compare it with other bookings on offer in Emaar Amaris, look at the size and the open sides, and tell you honestly what a buyer will pay on top. Then we find the buyer and go with you through the transfer at the builder's office.",
    "reraChecked": "2026-12-28: full Haryana RERA (Gurugram) list"
   },
-  "emaar-digi-homes": {
+  "emaar-digihomes": {
    "name": "Emaar DigiHomes",
    "sector": "62",
    "developer": "Emaar India",
@@ -2522,7 +2522,7 @@
    ],
    "extraChecked": "2026-12-28: 4 BHK of 2,010 and 2,026 sq ft and 3 BHK of 1,871 with servant room in housing.com and our saved ads; maintenance: one ad only; club charges in one saved ad; metro 8.4 km, school 1 km. Left out: tower heights (18 to 23 floors) and handover year (2012 or 2015)"
   },
-  "smart-world-the-edition": {
+  "smartworld-the-edition": {
    "name": "SmartWorld The Edition",
    "sector": "66",
    "developer": "Smartworld Developers",
@@ -2773,7 +2773,7 @@
    "amenitiesChecked": "2026-12-24: nobroker, jllhomes, squareyards; a resident review on housing.com says there is no pool, club or gym inside, so those are left out",
    "reraBefore": "2002"
   },
-  "smart-world-sky-arc": {
+  "smartworld-sky-arc": {
    "name": "SmartWorld Sky Arc",
    "sector": "69",
    "developer": "Smartworld Developers",
@@ -3671,7 +3671,7 @@
   },
   "conscient-hines-elevate-vista": {
    "photos": [],
-   "brochure": "Elevate-Vista-Family-and-Flats.pdf",
+   "brochure": "Conscient-Hines-Elevate-Vista-Family-and-Flats.pdf",
    "amenities": [
     [
      "fa-house",
@@ -3698,7 +3698,7 @@
    "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
    "rera": "GGM/1097/829/2026/69",
    "aboutExtra": "By Elevate Homes, the Hines and Conscient venture behind Hines Elevate; first phase on about 7.8 acres, homes of about 1,600 to 2,250 sq ft carpet area.",
-   "name": "Elevate Vista",
+   "name": "Conscient Hines Elevate Vista",
    "developer": "Hines & Conscient (Elevate Homes)",
    "sector": "63A",
    "stage": "new-launch",
@@ -3955,7 +3955,7 @@
    ],
    "extraChecked": "2026-12-28: size bands and rents = medians of our saved broker ads (Apr to Dec 2026, implausible prices and repeats out); maintenance = 7 housing.com ads (₹4,500 to ₹6,000); servant room in 3 ads; floors in ads; phases in the full HARERA list 28 Dec; school on squareyards.com"
   },
-  "emaar-the-serenity-hills": {
+  "emaar-serenity-hills": {
    "name": "Emaar Serenity Hills",
    "sector": "86",
    "developer": "Emaar India",
