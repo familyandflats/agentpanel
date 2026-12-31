@@ -376,7 +376,7 @@ window.FF_PROJECTS = [
         "mobileCtaText": "Enquire"
       },
       "disclaimer": {
-        "footerDisclaimer": "This website is for informational purposes only and does not claim to be the official site. All property details are for reference and may vary. We are an independent real estate consultancy and an authorized channel partner."
+        "footerDisclaimer": "This website is for informational purposes only and does not claim to be the official site. All property details are for reference and may vary. We are an independent, RERA registered real estate consultancy. We act as a channel partner only for developers who have authorised us."
       }
     },
     "badgeText": "Ready To Move In | Sector 67",
