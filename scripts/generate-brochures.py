@@ -88,8 +88,11 @@ def doc(slug, P):
             price += '<h3>Asking price to buy</h3>' + rows_html(('Home', 'Typical price', 'Most ads', 'Per sq ft', 'Typical size'), sale)
     elif ready:
         price = '<p>We do not print a figure without enough recent ads. Tell us the size you want and we check today\'s rent or asking price with the owner.</p>'
+    elif P.get('resaleOnly'):
+        price = '<p>The developers have sold all homes here. We find owners who resell a booking and share the asking price on WhatsApp.</p>'
     else:
         price = '<p>We share the current price and payment plan for the home you want on WhatsApp, from the developer or from an owner reselling a booking.</p>'
+    price = f'<p><b>{E(P["saleNote"])}</b></p>' + price if P.get('saleNote') else price
     ask = ('Looking for a home, or own one here?', 'Tell us your size and budget. We check with the owner and send photos before you visit.') if ready else ('Looking for a home, or booked one here?', 'Tell us your size and budget. We check the current price, payment plan and possession date before you book.')
     am = ''.join(f'<div><b>{E(a[1])}</b><span>{E(a[2].replace('in the facts beside this box', 'on the first page'))}</span></div>' for a in P.get('amenities') or [])
     return f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>{E(P["name"])} brochure, Family&amp;Flats</title><style>

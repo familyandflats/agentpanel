@@ -392,7 +392,7 @@ def price_faqs(slug, P):
     if sale:
         out.append([f"What is the price of {P.get("home", "flat")}s in {name}?", '; '.join(f'{r[0]} typically about {r[1]}, most ads {r[2]}' for r in sale) + psf_text(sale) + f". These are asking prices from broker ads read between {when}; the final price depends on floor, view, condition and negotiation."])
     else:
-        out.append([f"What is the price of {P.get('home', 'flat')}s in {name}?", f"We do not have enough recent ads to publish a fair price for {name} yet, and we never guess. Tell us the size you want and we check today's " + ("price with the developer, or with an owner reselling a booking." if uc else "asking price with the owner.")])
+        out.append([f"What is the price of {P.get('home', 'flat')}s in {name}?", f"We do not have enough recent ads to publish a fair price for {name} yet, and we never guess. Tell us the size you want and we check today's " + ("asking price with owners reselling a booking." if P.get('resaleOnly') else "price with the developer, or with an owner reselling a booking." if uc else "asking price with the owner.")])
     if uc:
         pass  # no rent question before the society is ready (founder 30 Dec 2026 15:53)
     elif rent:
@@ -441,7 +441,8 @@ def page(slug, P, road):
                      desc=P.get('desc') or (f"{n_s} flats for sale & {n_r} for rent in {name}, Sector {sector} Gurgaon"
                                             + (f", from \u20b9{min(cr) / 1e7:.2f} Cr" if cr else "") + (f", rent from \u20b9{min(rn):,}/month" if rn else "")
                                             + ". Every enquiry handled by Family&Flats."))
-    none_text = ("We share the developer's current price list and payment plan, and any bookings being resold (transfers), with what is still due. Tell us the BHK and budget." if uc else ("" if P.get("contacts") is False else f"We have contacts in {E(name)}. ") + "Tell us the BHK and budget, and we check current homes with owners, then send photos, floor and final price on WhatsApp before any visit.")
+    none_text = ("The developers have sold all homes here. We look for owners who resell a booking, and check what is paid, what is still due and the transfer charges. Tell us the BHK and budget." if P.get("resaleOnly") else "We share the developer's current price list and payment plan, and any bookings being resold (transfers), with what is still due. Tell us the BHK and budget." if uc else ("" if P.get("contacts") is False else f"We have contacts in {E(name)}. ") + "Tell us the BHK and budget, and we check current homes with owners, then send photos, floor and final price on WhatsApp before any visit.")
+    none_text = E(P["saleNote"]) + " " + none_text if P.get("saleNote") else none_text  # what is sold out, 31 Dec 2026
     extra = price_faqs(slug, P)
     if extra:  # after the first question; the size answer replaces the short 'What homes are there'
         # 26 Dec 2026: "extraFaqs" in project-pages.json = checked answers for this society; "ownerAnswer" = its own answer for owners

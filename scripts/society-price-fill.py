@@ -63,7 +63,7 @@ def section(s, P):
         note, how = note.group(0), re.search(r'<p class="ffpr-how">.*?</p>', old, re.S).group(0)
     else:
         note = (f'<p class="ffpr-note">We do not have enough recent ads for {E(name)} to publish a fair figure yet. Tell us the size you want and '
-                + ('we check today’s price with the developer, or with an owner reselling a booking.</p>' if uc else 'we check today’s asking rent or price with the owner.</p>'))
+                + ('we check today’s asking price with owners reselling a booking.</p>' if P.get('resaleOnly') else 'we check today’s price with the developer, or with an owner reselling a booking.</p>' if uc else 'we check today’s asking rent or price with the owner.</p>'))
         how = ('<p class="ffpr-how">We publish a figure only when enough recent ads support it, and we never guess. No flat number, tower, floor or '
                'broker is shown. We confirm the current figure with the owner before any visit.</p>')
     part = old.split('<h3>Asking price to buy</h3>')

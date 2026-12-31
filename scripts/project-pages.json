@@ -4982,6 +4982,711 @@
    ],
    "leftOut": "price (Rs per sq ft of 3 Dec 2026 waits for a founder), payment plan, Armani/Casa claim (message only, not in the brochure), township hotel, mall, school and golf course (proposed, outside the project)",
    "brochure": "Signature-Global-Cloverdale-Family-and-Flats.pdf"
+  },
+  "trump-residences": {
+   "name": "Trump Residences",
+   "sector": "69",
+   "developer": "SmartWorld and Tribeca",
+   "road": "Southern Peripheral Road",
+   "stage": "under-construction",
+   "stageResearched": "under-construction",
+   "possession": "September 2032 (RERA)",
+   "bhk": [
+    "3 BHK",
+    "4 BHK"
+   ],
+   "kind": "apartments",
+   "size": "2 towers of 51 floors, 298 homes",
+   "home": "flat",
+   "resaleOnly": true,
+   "rera": "GGM/925/657/2025/28",
+   "title": "Trump Residences Sector 69 Gurgaon | Resale Flats",
+   "desc": "Trump Residences, Sector 69 Gurgaon: all 298 flats were sold on launch day in May 2025. We help you buy or sell a booking of a 3 or 4 BHK flat on resale.",
+   "lead": "An under-construction SmartWorld and Tribeca project in Sector 69, Southern Peripheral Road: 3 and 4 BHK apartments. The developers sold all homes on launch day in May 2025, so a flat here is a resale from someone who has booked. We find it and check it for you.",
+   "aboutExtra": "The developers announced in May 2025 that all 298 homes were sold on launch day, so today you buy from an owner who resells a booking. It is registered with Haryana RERA as “Trump Residences Gurgaon”. It is not the same project as Trump Towers in Sector 65.",
+   "readyAnswer": "The Haryana RERA registration is valid to 30 September 2032. The developer's own filing also names April 2033. Dates can move, so we check the latest date before you buy a booking.",
+   "sizesText": "Carpet area in the RERA filing: most homes about 1,243 to 2,894 sq ft, the largest about 3,877 sq ft. Ask for the carpet area before you compare prices, because advertised sizes are larger.",
+   "extraFaqs": [
+    [
+     "Can I still buy a flat in Trump Residences from the developer?",
+     "No new flats are on offer as far as we know: the developers announced in May 2025 that all 298 homes were sold on launch day. You can buy a booking from an owner who wants to sell. We check what he has paid, what is still due and the transfer charges."
+    ],
+    [
+     "Is Trump Residences the same as Trump Towers?",
+     "No. Trump Residences is in Sector 69 and under construction. Trump Towers is an older project in Sector 65."
+    ],
+    [
+     "Is this the official website of Trump Residences?",
+     "No. The developers are SmartWorld and Tribeca; the company in the RERA list is Riverday Infrastructure. Family&Flats is an independent, RERA registered real estate consultant in Gurgaon. We help with resale: buying a booking or selling yours."
+    ]
+   ],
+   "noindex": true,
+   "photosApproved": false,
+   "photos": [],
+   "fullFaq": true,
+   "nearby": true,
+   "nearbyTitle": "Also compare on Golf Course Extension Road",
+   "amenities": [
+    [
+     "fa-water-ladder",
+     "Indoor swimming pool",
+     "An indoor pool, as announced by the developers."
+    ],
+    [
+     "fa-spa",
+     "Wellness centre",
+     "A wellness centre with spa, as announced and listed."
+    ],
+    [
+     "fa-champagne-glasses",
+     "Lounge and dining",
+     "Residents' lounge and private dining spaces, as announced by the developers."
+    ],
+    [
+     "fa-children",
+     "Children's zones",
+     "Play zones for children, as announced by the developers."
+    ]
+   ],
+   "amenitiesChecked": "2026-12-31: developers' press release on assets.trump.com and squareyards.com",
+   "factsChecked": "2026-12-31 (RERA filing REP-I; conflicting figures left out)",
+   "reraChecked": "2026-12-31: complete Haryana RERA (Gurugram) list, valid to 30 Sep 2032, not marked lapsed",
+   "possessionChecked": "2026-12-31: valid to 30 Sep 2032 in the RERA list",
+   "extraChecked": "2026-12-31: RERA filing and builder papers",
+   "factSources": [
+    "https://haryanarera.gov.in/view_project/project_preview_open/3283",
+    "https://haryanarera.gov.in/admincontrol/registered_projects/2",
+    "https://assets.trump.com/website/media/FOR_IMMEDIATE_RELEASE.pdf",
+    "https://www.businesstoday.in/personal-finance/real-estate/story/trump-towers-gurugram-hits-rs-3250-crore-on-launch-day-indias-luxury-boom-is-real-476237-2025-05-14",
+    "https://housing.com/news/smartworld-tribeca-developers-announce-trump-residences-in-gurgaon"
+   ],
+   "leftOut": "all prices, clubhouse size (one source)",
+   "brochure": "Trump-Residences-Family-and-Flats.pdf"
+  },
+  "godrej-samaris": {
+   "name": "Godrej Samaris",
+   "sector": "53",
+   "developer": "Godrej Properties",
+   "road": "Golf Course Road",
+   "stage": "new-launch",
+   "stageResearched": "new-launch",
+   "possession": "August 2033 (RERA)",
+   "bhk": [
+    "3 BHK",
+    "4 BHK"
+   ],
+   "kind": "apartments",
+   "size": "7.41 acres, 5 towers, 488 homes",
+   "home": "flat",
+   "rera": "GGM/1059/791/2026/31",
+   "desc": "Godrej Samaris, Sector 53, Golf Course Road, Gurgaon: new launch 3 and 4 BHK flats, 5 towers, RERA registered to August 2033. Current price on WhatsApp.",
+   "aboutExtra": "It was registered with Haryana RERA in May 2026. The filing shows five towers, a community building, duplex homes on the lower floors and penthouses at the top.",
+   "sizesText": "Carpet area in the RERA filing: most homes about 1,368 to 2,401 sq ft, larger ones up to about 3,901 sq ft. Ask for the carpet area before you compare prices, because advertised sizes are larger.",
+   "extraFaqs": [
+    [
+     "Is this the official website of Godrej Samaris?",
+     "No. The developer is Godrej Properties Limited. Family&Flats is an independent, RERA registered real estate consultant in Gurgaon. We help you compare, visit and book, and we share the developer's own price list and payment plan."
+    ]
+   ],
+   "noindex": true,
+   "photosApproved": false,
+   "photos": [],
+   "fullFaq": true,
+   "nearby": true,
+   "nearbyTitle": "Also compare on Golf Course Extension Road",
+   "amenities": [
+    [
+     "fa-building",
+     "Clubhouse",
+     "Two clubhouses, as shown on the builder's website."
+    ],
+    [
+     "fa-water-ladder",
+     "Swimming pool",
+     "Swimming pool, as listed for the project."
+    ],
+    [
+     "fa-dumbbell",
+     "Gym",
+     "Gym, as listed for the project."
+    ],
+    [
+     "fa-road",
+     "Golf Course Road",
+     "Sector 53, on Golf Course Road."
+    ]
+   ],
+   "amenitiesChecked": "2026-12-31: godrejproperties.com (two clubhouses); pool and gym in squareyards.com and nobroker.in",
+   "factsChecked": "2026-12-31 (RERA filing REP-I; conflicting figures left out)",
+   "reraChecked": "2026-12-31: complete Haryana RERA (Gurugram) list, valid to 31 Aug 2033, not marked lapsed",
+   "possessionChecked": "2026-12-31: valid to 31 Aug 2033 in the RERA list",
+   "extraChecked": "2026-12-31: RERA filing and builder papers",
+   "factSources": [
+    "https://haryanarera.gov.in/view_project/project_preview_open/4069",
+    "https://haryanarera.gov.in/admincontrol/registered_projects/2",
+    "https://godrejproperties.com/gurugram/residential/godrej-samaris",
+    "https://www.squareyards.com/godrej-samaris-sector-53-gurgaon-npd-344109",
+    "https://www.nobroker.in/godrej-samaris-sector-53_gurgaon-prjt-6a02955e76864a65daddb66e"
+   ],
+   "leftOut": "price, advertised sizes (portals call them carpet area), floors",
+   "brochure": "Godrej-Samaris-Family-and-Flats.pdf"
+  },
+  "signature-global-tonino-lamborghini-residences": {
+   "name": "Signature Global Tonino Lamborghini Residences",
+   "sector": "71",
+   "developer": "Signature Global",
+   "road": "Southern Peripheral Road",
+   "stage": "new-launch",
+   "stageResearched": "new-launch",
+   "possession": "January 2033 (RERA)",
+   "bhk": [
+    "3 BHK",
+    "4 BHK"
+   ],
+   "kind": "apartments",
+   "size": "12.40 acres, 5 towers, 812 homes",
+   "home": "flat",
+   "rera": "GGM/1056/788/2026/28",
+   "title": "Tonino Lamborghini Residences Sector 71 | Family&Flats",
+   "saleNote": "Phase 1 is sold out (developer, October 2026); phase 2 is announced.",
+   "desc": "Tonino Lamborghini Residences by Signature Global, Sector 71 Gurgaon: 3 and 4 BHK flats. Phase 1 is sold out, ask us about phase 2 and resale.",
+   "lead": "A newly launched Signature Global project in Sector 71, Southern Peripheral Road: 3 and 4 BHK apartments. Signature Global announced in October 2026 that phase 1 is sold out and phase 2 comes next. We tell you what is on sale today, new or resale.",
+   "aboutExtra": "It was registered with Haryana RERA in April 2026 as “Tonino Lamborghini Residences Gurugram”. The 812 homes are both phases together. On 29 October 2026 the developer announced that phase 1 is sold out and that phase 2, with about the same number of homes, will follow.",
+   "sizesText": "Carpet area in the RERA filing: about 894 to 1,516 sq ft. Ask for the carpet area before you compare prices, because advertised sizes are larger.",
+   "extraFaqs": [
+    [
+     "Are flats still available in Tonino Lamborghini Residences?",
+     "Phase 1 is sold out, as the developer announced in October 2026. Phase 2 was announced as coming soon. Ask us on WhatsApp: we check with the developer whether phase 2 is open, and we look for bookings on resale."
+    ],
+    [
+     "Is this the official website of Signature Global Tonino Lamborghini Residences?",
+     "No. The developer is Signatureglobal (India) Limited. Family&Flats is an independent, RERA registered real estate consultant in Gurgaon. We help you compare, visit and book, and we share the developer's own price list and payment plan."
+    ]
+   ],
+   "noindex": true,
+   "photosApproved": false,
+   "photos": [],
+   "fullFaq": true,
+   "nearby": true,
+   "nearbyTitle": "Also compare on Golf Course Extension Road",
+   "amenities": [
+    [
+     "fa-building",
+     "Clubhouse",
+     "Clubhouse with lobby, café bar and game area, as shown on the builder's website."
+    ],
+    [
+     "fa-water-ladder",
+     "Swimming pool",
+     "Outdoor swimming pool and a kids' area, as shown on the builder's website."
+    ],
+    [
+     "fa-table-tennis-paddle-ball",
+     "Tennis court",
+     "Tennis court, as shown on the builder's website."
+    ],
+    [
+     "fa-spa",
+     "Gym, yoga and spa",
+     "Gym, yoga and meditation area, sauna and spa, as shown on the builder's website."
+    ]
+   ],
+   "amenitiesChecked": "2026-12-31: the builder's own project website",
+   "factsChecked": "2026-12-31 (RERA filing REP-I; conflicting figures left out)",
+   "reraChecked": "2026-12-31: complete Haryana RERA (Gurugram) list, valid to 1 Jan 2033, not marked lapsed",
+   "possessionChecked": "2026-12-31: valid to 1 Jan 2033 in the RERA list",
+   "extraChecked": "2026-12-31: RERA filing and builder papers",
+   "factSources": [
+    "https://haryanarera.gov.in/view_project/project_preview_open/3994",
+    "https://haryanarera.gov.in/admincontrol/registered_projects/2",
+    "https://toninolamborghiniresidences.signatureglobal.in/",
+    "https://www.businesstoday.in/real-estate/story/gurugrams-southern-peripheral-road-gets-luxury-boost-as-tonino-lamborghini-phase-1-sells-out-564270-2026-10-29"
+   ],
+   "leftOut": "price, floors (40 or 41), clubhouse size",
+   "brochure": "Signature-Global-Tonino-Lamborghini-Residences-Family-and-Flats.pdf"
+  },
+  "bptp-gaia-residences": {
+   "name": "BPTP Gaia Residences",
+   "sector": "102",
+   "developer": "BPTP",
+   "road": "Dwarka Expressway",
+   "stage": "new-launch",
+   "stageResearched": "new-launch",
+   "possession": "July 2032 (RERA)",
+   "bhk": [
+    "3 BHK"
+   ],
+   "kind": "apartments",
+   "size": "1.68 acres, 3 towers of ground plus 45 floors, 531 homes",
+   "home": "flat",
+   "rera": "GGM/963/695/2025/66",
+   "desc": "BPTP Gaia Residences, Sector 102, Dwarka Expressway, Gurgaon: new launch 3 BHK flats, 3 towers, 531 homes, RERA registered. Current price on WhatsApp.",
+   "aboutExtra": "It was registered with Haryana RERA in June 2025 as “Gaia Residences at Amstoria 102”. It stands on part of a 12.05 acre licensed site, which it shares with BPTP Amstoria Verti-Greens. Some advertisements name 12 acres, but that is the whole site.",
+   "readyAnswer": "The Haryana RERA registration is valid to 31 July 2032. The developer's own filing also names December 2032. Dates can move, so we share the latest before you book.",
+   "sizesText": "All homes are 3 BHK. The RERA filing gives only the total carpet area of all homes together, not of one flat, so ask us and we get the carpet area of the exact flat in writing.",
+   "extraFaqs": [
+    [
+     "Is BPTP Gaia Residences the same as BPTP Amstoria Verti-Greens?",
+     "No. They stand on the same 12.05 acre site in Sector 102, but each has its own RERA number. Gaia has only 3 BHK flats, Verti-Greens has 2 and 3 BHK flats."
+    ],
+    [
+     "Is this the official website of BPTP Gaia Residences?",
+     "No. The developer is BPTP Limited. Family&Flats is an independent, RERA registered real estate consultant in Gurgaon. We help you compare, visit and book, and we share the developer's own price list and payment plan."
+    ]
+   ],
+   "noindex": true,
+   "photosApproved": false,
+   "photos": [],
+   "fullFaq": true,
+   "nearby": true,
+   "nearbyTitle": "Also compare on Golf Course Extension Road",
+   "amenities": [
+    [
+     "fa-building",
+     "Clubhouse",
+     "Clubhouse with banquet and games room. BPTP advertises it for its Sector 102 homes."
+    ],
+    [
+     "fa-water-ladder",
+     "Swimming pool and spa",
+     "Pool and spa, as listed for the project."
+    ],
+    [
+     "fa-dumbbell",
+     "Gym",
+     "Gym, as listed for the project."
+    ],
+    [
+     "fa-tree",
+     "Sky gardens",
+     "Sky gardens with a yoga deck. BPTP advertises it for its Sector 102 homes."
+    ]
+   ],
+   "amenitiesChecked": "2026-12-31: bptp.com/official (one page for Gaia and Verti-Greens) and housing.com, nobroker.in",
+   "factsChecked": "2026-12-31 (RERA filing REP-I; conflicting figures left out)",
+   "reraChecked": "2026-12-31: complete Haryana RERA (Gurugram) list, valid to 31 Jul 2032, not marked lapsed",
+   "possessionChecked": "2026-12-31: valid to 31 Jul 2032 in the RERA list",
+   "extraChecked": "2026-12-31: RERA filing and builder papers",
+   "factSources": [
+    "https://haryanarera.gov.in/view_project/project_preview_open/3491",
+    "https://haryanarera.gov.in/admincontrol/registered_projects/2",
+    "https://www.bptp.com/official",
+    "https://www.housing.com/in/buy/projects/page/347276-bptp-gaia-residences-at-amstoria-102-by-bptp-limited-in-sector-102",
+    "https://www.nobroker.in/bptp-gaia-residences-at-amstoria-sector-102_gurgaon-prjt-8a9fb086984fde63019850376e72286c"
+   ],
+   "leftOut": "price, carpet area per home, clubhouse size (1.75 or 1.85 lakh)",
+   "brochure": "BPTP-Gaia-Residences-Family-and-Flats.pdf"
+  },
+  "bptp-amstoria-verti-greens": {
+   "name": "BPTP Amstoria Verti-Greens",
+   "sector": "102",
+   "developer": "BPTP",
+   "road": "Dwarka Expressway",
+   "stage": "new-launch",
+   "stageResearched": "new-launch",
+   "possession": "December 2031 (RERA)",
+   "bhk": [
+    "2 BHK",
+    "3 BHK"
+   ],
+   "kind": "apartments",
+   "size": "9.43 acres, 5 towers, 885 homes",
+   "home": "flat",
+   "rera": "GGM/910/642/2025/13",
+   "desc": "BPTP Amstoria Verti-Greens, Sector 102, Dwarka Expressway, Gurgaon: new launch 2 and 3 BHK flats, 885 homes, RERA registered. Current price on WhatsApp.",
+   "aboutExtra": "It was registered with Haryana RERA in February 2025 and stands on part of a 12.05 acre licensed site, which it shares with BPTP Gaia Residences. Some advertisements name 7 towers; the RERA registration covers 885 homes.",
+   "readyAnswer": "The Haryana RERA registration is valid to 14 December 2031. The developer's own filing also names June 2032. Dates can move, so we share the latest before you book.",
+   "sizesText": "2 and 3 BHK flats. The RERA filing gives only the total carpet area of all homes of a type, not of one flat, so ask us and we get the carpet area of the exact flat in writing.",
+   "extraFaqs": [
+    [
+     "Is BPTP Amstoria Verti-Greens the same as BPTP Gaia Residences?",
+     "No. They stand on the same 12.05 acre site in Sector 102, but each has its own RERA number. Verti-Greens has 2 and 3 BHK flats, Gaia has only 3 BHK flats."
+    ],
+    [
+     "Is this the official website of BPTP Amstoria Verti-Greens?",
+     "No. The developer is BPTP Limited. Family&Flats is an independent, RERA registered real estate consultant in Gurgaon. We help you compare, visit and book, and we share the developer's own price list and payment plan."
+    ]
+   ],
+   "noindex": true,
+   "photosApproved": false,
+   "photos": [],
+   "fullFaq": true,
+   "nearby": true,
+   "nearbyTitle": "Also compare on Golf Course Extension Road",
+   "amenities": [
+    [
+     "fa-building",
+     "Clubhouse",
+     "Clubhouse with banquet and games room. BPTP advertises it for its Sector 102 homes."
+    ],
+    [
+     "fa-water-ladder",
+     "Swimming pool",
+     "Swimming pool, as listed for the project."
+    ],
+    [
+     "fa-dumbbell",
+     "Gym and yoga",
+     "Gym and yoga area, as listed for the project."
+    ],
+    [
+     "fa-tree",
+     "Sky gardens",
+     "Sky gardens with a yoga deck, as listed for the project."
+    ]
+   ],
+   "amenitiesChecked": "2026-12-31: bptp.com/official (one page for both) and squareyards.com",
+   "factsChecked": "2026-12-31 (RERA filing REP-I; conflicting figures left out)",
+   "reraChecked": "2026-12-31: complete Haryana RERA (Gurugram) list, valid to 14 Dec 2031, not marked lapsed",
+   "possessionChecked": "2026-12-31: valid to 14 Dec 2031 in the RERA list",
+   "extraChecked": "2026-12-31: RERA filing and builder papers",
+   "factSources": [
+    "https://haryanarera.gov.in/view_project/project_preview_open/3246",
+    "https://haryanarera.gov.in/admincontrol/registered_projects/2",
+    "https://www.bptp.com/official",
+    "https://www.squareyards.com/gurgaon-residential-property/bptp-amstoria-verti-greens/325205/project"
+   ],
+   "leftOut": "price, carpet area per home, clubhouse size (1.55 to 2 lakh)",
+   "brochure": "BPTP-Amstoria-Verti-Greens-Family-and-Flats.pdf"
+  },
+  "hcbs-twin-horizon": {
+   "name": "HCBS Twin Horizon",
+   "sector": "102",
+   "developer": "HCBS",
+   "road": "Dwarka Expressway",
+   "stage": "new-launch",
+   "stageResearched": "new-launch",
+   "possession": "October 2028 (RERA)",
+   "bhk": [
+    "3 BHK",
+    "4 BHK"
+   ],
+   "kind": "apartments",
+   "size": "5.29 acres, 2 towers of ground plus 34 floors, 268 homes",
+   "home": "flat",
+   "rera": "GGM/948/680/2025/51",
+   "desc": "HCBS Twin Horizon, Sector 102, Dwarka Expressway, Gurgaon: new launch 3 and 4 BHK flats, 2 towers, 268 homes, possession October 2028. Price on WhatsApp.",
+   "aboutExtra": "It is registered with Haryana RERA as “Twin Horizon”. The developer names Morphogenesis as the architect.",
+   "sizesText": "Carpet area in the RERA filing: most homes about 1,298 to 2,155 sq ft, the largest about 4,407 sq ft. Ask for the carpet area before you compare prices, because advertised sizes are larger.",
+   "extraFaqs": [
+    [
+     "Is this the official website of HCBS Twin Horizon?",
+     "No. The developer is HCBS Promoters & Developers. Family&Flats is an independent, RERA registered real estate consultant in Gurgaon. We help you compare, visit and book, and we share the developer's own price list and payment plan."
+    ]
+   ],
+   "noindex": true,
+   "photosApproved": false,
+   "photos": [],
+   "fullFaq": true,
+   "nearby": true,
+   "nearbyTitle": "Also compare on Golf Course Extension Road",
+   "amenities": [
+    [
+     "fa-building",
+     "Clubhouse",
+     "About 1.15 lakh sq ft of club and recreation space, as shown on the builder's website."
+    ],
+    [
+     "fa-water-ladder",
+     "Swimming pools",
+     "Half Olympic-size pool and kids' pool, as shown on the builder's website."
+    ],
+    [
+     "fa-table-tennis-paddle-ball",
+     "Sports",
+     "Pickleball, padel, basketball, volleyball and a cricket pitch, as shown on the builder's website."
+    ],
+    [
+     "fa-tree",
+     "Open space",
+     "Amphitheatre, pet park and outdoor play area, as shown on the builder's website."
+    ]
+   ],
+   "amenitiesChecked": "2026-12-31: the builder's own project website",
+   "factsChecked": "2026-12-31 (RERA filing REP-I; conflicting figures left out)",
+   "reraChecked": "2026-12-31: complete Haryana RERA (Gurugram) list, valid to 15 Oct 2028, not marked lapsed",
+   "possessionChecked": "2026-12-31: valid to 15 Oct 2028 in the RERA list",
+   "extraChecked": "2026-12-31: RERA filing and builder papers",
+   "factSources": [
+    "https://haryanarera.gov.in/view_project/project_preview_open/3362",
+    "https://haryanarera.gov.in/admincontrol/registered_projects/2",
+    "https://twinhorizon.hcbs.co.in/",
+    "https://www.squareyards.com/gurgaon-residential-property/hcbs-twin-horizon/339186/project"
+   ],
+   "leftOut": "price",
+   "brochure": "HCBS-Twin-Horizon-Family-and-Flats.pdf"
+  },
+  "signature-global-sarvam": {
+   "name": "Signature Global Sarvam",
+   "sector": "37D",
+   "developer": "Signature Global",
+   "road": "Dwarka Expressway",
+   "stage": "new-launch",
+   "stageResearched": "new-launch",
+   "possession": "December 2032 (RERA)",
+   "bhk": [
+    "3 BHK",
+    "4 BHK"
+   ],
+   "kind": "apartments",
+   "size": "13.57 acres, 11 towers, 1,798 homes",
+   "home": "flat",
+   "rera": "GGM/1008/740/2025/111",
+   "desc": "Signature Global Sarvam, Sector 37D, Dwarka Expressway, Gurgaon: new launch 3 and 4 BHK flats, 11 towers, RERA registered. Current price on WhatsApp.",
+   "aboutExtra": "It is registered with Haryana RERA as “Signature Global Sarvam at DXP Estate”.",
+   "sizesText": "Carpet area in the RERA filing: about 891 to 1,420 sq ft. Ask for the carpet area before you compare prices, because advertised sizes are larger.",
+   "extraFaqs": [
+    [
+     "Is this the official website of Signature Global Sarvam?",
+     "No. The developer is Signatureglobal Homes Limited. Family&Flats is an independent, RERA registered real estate consultant in Gurgaon. We help you compare, visit and book, and we share the developer's own price list and payment plan."
+    ]
+   ],
+   "noindex": true,
+   "photosApproved": false,
+   "photos": [],
+   "fullFaq": true,
+   "nearby": true,
+   "nearbyTitle": "Also compare on Golf Course Extension Road",
+   "amenities": [
+    [
+     "fa-building",
+     "Clubhouse",
+     "Clubhouse, as shown in the RERA filing."
+    ],
+    [
+     "fa-water-ladder",
+     "Swimming pool",
+     "Swimming pool, as listed for the project."
+    ],
+    [
+     "fa-film",
+     "Mini theatre",
+     "Mini theatre, as listed for the project."
+    ],
+    [
+     "fa-person-running",
+     "Jogging track",
+     "Jogging track, as listed for the project."
+    ]
+   ],
+   "amenitiesChecked": "2026-12-31: RERA filing (club plans); 100acress.com and megarealtymax.com agree on each point",
+   "factsChecked": "2026-12-31 (RERA filing REP-I; conflicting figures left out)",
+   "reraChecked": "2026-12-31: complete Haryana RERA (Gurugram) list, valid to 31 Dec 2032, not marked lapsed",
+   "possessionChecked": "2026-12-31: valid to 31 Dec 2032 in the RERA list",
+   "extraChecked": "2026-12-31: RERA filing and builder papers",
+   "factSources": [
+    "https://haryanarera.gov.in/view_project/project_preview_open/3750",
+    "https://haryanarera.gov.in/admincontrol/registered_projects/2",
+    "https://www.100acress.com/signature-global-dxp-estate-37d/",
+    "https://megarealtymax.com/residential-property/signature-global-sarvam-dxp-estate-sector-37d-gurgaon"
+   ],
+   "leftOut": "price, floors, branded spa and swimming academy (one source)",
+   "brochure": "Signature-Global-Sarvam-Family-and-Flats.pdf"
+  },
+  "ss-quadro": {
+   "name": "SS Quadro",
+   "sector": "83",
+   "developer": "SS Group",
+   "road": "New Gurgaon",
+   "stage": "new-launch",
+   "stageResearched": "new-launch",
+   "possession": "January 2032 (RERA)",
+   "bhk": [
+    "3 BHK",
+    "4 BHK"
+   ],
+   "kind": "apartments",
+   "size": "2.55 acres, 3 towers, 372 homes",
+   "home": "flat",
+   "rera": "GGM/1108/840/2026/80",
+   "desc": "SS Quadro, Sector 83, New Gurgaon: new launch 3 and 4 BHK flats with study, 3 towers, 372 homes, RERA registered. Current price on WhatsApp.",
+   "aboutExtra": "It stands on part of a 15.16 acre licensed site of SS Group. The company in the RERA list is A & D Estates. The builder names good access to NH-48, Dwarka Expressway and Southern Peripheral Road.",
+   "sizesText": "Carpet area in the RERA filing and the builder's brochure: 3 BHK with study about 1,180 to 1,190 sq ft, 4 BHK with study about 1,450 sq ft. A few homes are smaller, from about 978 sq ft. Ask for the carpet area before you compare prices, because advertised sizes are larger.",
+   "extraFaqs": [
+    [
+     "Is this the official website of SS Quadro?",
+     "No. The developer is SS Group. Family&Flats is an independent, RERA registered real estate consultant in Gurgaon. We help you compare, visit and book, and we share the developer's own price list and payment plan."
+    ]
+   ],
+   "noindex": true,
+   "photosApproved": false,
+   "photos": [],
+   "fullFaq": true,
+   "nearby": true,
+   "nearbyTitle": "Also compare on Golf Course Extension Road",
+   "amenities": [
+    [
+     "fa-building",
+     "Club 83",
+     "Multipurpose hall, café, restaurant, reading lounge and mini theatre, as planned in the builder's brochure."
+    ],
+    [
+     "fa-water-ladder",
+     "Pool, gym and spa",
+     "Swimming pool, gym, spa and sauna, as planned in the builder's brochure."
+    ],
+    [
+     "fa-table-tennis-paddle-ball",
+     "Sports",
+     "Pickleball, volleyball and sports pitches, as planned in the builder's brochure."
+    ],
+    [
+     "fa-tree",
+     "Podium garden",
+     "Yoga pavilion, herbal garden, lawn and play area, as planned in the builder's brochure."
+    ]
+   ],
+   "amenitiesChecked": "2026-12-31: builder's draft brochure in the RERA filing, 20 Nov 2026, page 17",
+   "factsChecked": "2026-12-31 (RERA filing REP-I; conflicting figures left out)",
+   "reraChecked": "2026-12-31: complete Haryana RERA (Gurugram) list, valid to 31 Jan 2032, not marked lapsed",
+   "possessionChecked": "2026-12-31: valid to 31 Jan 2032 in the RERA list",
+   "extraChecked": "2026-12-31: RERA filing and builder papers",
+   "factSources": [
+    "https://haryanarera.gov.in/view_project/project_preview_open/4342",
+    "https://haryanarera.gov.in/admincontrol/registered_projects/2",
+    "Builder's draft brochure in the RERA filing, 20 Nov 2026"
+   ],
+   "leftOut": "price",
+   "brochure": "SS-Quadro-Family-and-Flats.pdf"
+  },
+  "experion-emerelle-reserve": {
+   "name": "Experion Emerelle Reserve",
+   "sector": "88A",
+   "developer": "Experion",
+   "road": "Dwarka Expressway",
+   "stage": "new-launch",
+   "stageResearched": "new-launch",
+   "possession": "September 2034 (RERA)",
+   "bhk": [
+    "3 BHK",
+    "4 BHK"
+   ],
+   "kind": "apartments",
+   "size": "7.10 acres, 320 homes",
+   "home": "flat",
+   "rera": "GGM/1104/836/2026/76",
+   "desc": "Experion Emerelle Reserve, Sector 88A, Dwarka Expressway, Gurgaon: new launch 3 and 4 BHK flats with utility room, RERA registered. Price on WhatsApp.",
+   "aboutExtra": "The builder's brochure shows 3 BHK flats in two sizes and 4 BHK flats, all with a utility room, four homes on a floor. Experion has a second registration next to it, called Experion Emerelle, with its own RERA number.",
+   "sizesText": "Carpet area in the RERA filing: about 970 to 1,577 sq ft. All flats in the builder's brochure have a utility room. Ask for the carpet area before you compare prices, because advertised sizes are larger.",
+   "extraFaqs": [
+    [
+     "Is Experion Emerelle Reserve the same as Experion Emerelle?",
+     "No. They are two registrations in the Haryana RERA list: Emerelle Reserve is GGM/1104/836/2026/76, Emerelle is GGM/1111/843/2026/83. Check which number stands on your papers before you book."
+    ],
+    [
+     "Is this the official website of Experion Emerelle Reserve?",
+     "No. The developer is Experion Developers. Family&Flats is an independent, RERA registered real estate consultant in Gurgaon. We help you compare, visit and book, and we share the developer's own price list and payment plan."
+    ]
+   ],
+   "noindex": true,
+   "photosApproved": false,
+   "photos": [],
+   "fullFaq": true,
+   "nearby": true,
+   "nearbyTitle": "Also compare on Golf Course Extension Road",
+   "amenities": [
+    [
+     "fa-building",
+     "Clubhouse",
+     "Clubhouse, as planned in the RERA filing."
+    ],
+    [
+     "fa-water-ladder",
+     "Swimming pool",
+     "Swimming pool, as listed for the project."
+    ],
+    [
+     "fa-dumbbell",
+     "Gym",
+     "Gym, as listed for the project."
+    ],
+    [
+     "fa-tree",
+     "Parks and play areas",
+     "About 1.1 acres of parks and playgrounds in the RERA filing."
+    ]
+   ],
+   "amenitiesChecked": "2026-12-31: RERA filing (club 0.363 acre, parks 1.116 acres); pool and gym in squareyards.com and homebazaar.com",
+   "factsChecked": "2026-12-31 (RERA filing REP-I; conflicting figures left out)",
+   "reraChecked": "2026-12-31: complete Haryana RERA (Gurugram) list, valid to 30 Sep 2034, not marked lapsed",
+   "possessionChecked": "2026-12-31: valid to 30 Sep 2034 in the RERA list",
+   "extraChecked": "2026-12-31: RERA filing and builder papers",
+   "factSources": [
+    "https://haryanarera.gov.in/view_project/project_preview_open/4367",
+    "https://haryanarera.gov.in/admincontrol/registered_projects/2",
+    "Builder's brochure in the RERA filing, 5 Nov 2026",
+    "https://www.squareyards.com/experion-emrelle-reserve-sector-88a-gurgaon-npd-347142",
+    "https://www.homebazaar.com/under-construction-projects-in-dwarka-expressway-road-sector-88a-gurgaon-gurgaon"
+   ],
+   "leftOut": "price, number of towers (3, 4 or 5), earlier possession dates of portals",
+   "brochure": "Experion-Emerelle-Reserve-Family-and-Flats.pdf"
+  },
+  "origen-the-oryza": {
+   "name": "Origen The Oryza",
+   "sector": "88A",
+   "developer": "Origen Realty",
+   "road": "Dwarka Expressway",
+   "stage": "new-launch",
+   "stageResearched": "new-launch",
+   "possession": "September 2033 (RERA)",
+   "bhk": [
+    "3 BHK"
+   ],
+   "kind": "apartments",
+   "size": "4.65 acres, 2 towers, 344 homes",
+   "home": "flat",
+   "rera": "GGM/1043/775/2026/15",
+   "desc": "Origen The Oryza, Sector 88A, Dwarka Expressway, Gurgaon: new launch 3 BHK flats, 2 towers, 344 homes, RERA registered. Current price on WhatsApp.",
+   "aboutExtra": "It is registered with Haryana RERA as “The Oryza” and stands on part of an 8.26 acre licensed site. The company in the RERA list is Aura Builders and Developers. The filed plans also show eight 2 BHK flats.",
+   "readyAnswer": "The Haryana RERA registration is valid to 30 September 2033. The developer's own filing also names December 2033, and some advertisements say November 2030. We go by the RERA date and share the latest before you book.",
+   "sizesText": "Carpet area in the brochure filed with RERA: 3 BHK about 1,138 or 1,313 sq ft, 3 BHK with a staff room about 1,357 sq ft, and eight 2 BHK flats of about 908 sq ft. A later sales brochure names slightly larger figures, so ask for the carpet area in your agreement.",
+   "extraFaqs": [
+    [
+     "Is this the official website of Origen The Oryza?",
+     "No. The developer is Origen Realty (Aura Builders and Developers). Family&Flats is an independent, RERA registered real estate consultant in Gurgaon. We help you compare, visit and book, and we share the developer's own price list and payment plan."
+    ]
+   ],
+   "noindex": true,
+   "photosApproved": false,
+   "photos": [],
+   "fullFaq": true,
+   "nearby": true,
+   "nearbyTitle": "Also compare on Golf Course Extension Road",
+   "amenities": [
+    [
+     "fa-building",
+     "Clubhouse",
+     "A clubhouse of about 1 lakh sq ft, as planned in the builder's brochure."
+    ],
+    [
+     "fa-water-ladder",
+     "Swimming pools",
+     "Temperature-controlled pool, leisure pool and kids' splash pool, as planned in the builder's brochure."
+    ],
+    [
+     "fa-table-tennis-paddle-ball",
+     "Sports",
+     "Tennis, squash, badminton, half basketball court and box cricket, as planned in the builder's brochure."
+    ],
+    [
+     "fa-spa",
+     "Gym and wellness",
+     "Gym, yoga space, spa and jacuzzi, as planned in the builder's brochure."
+    ]
+   ],
+   "amenitiesChecked": "2026-12-31: builder's sales brochure, 2026",
+   "factsChecked": "2026-12-31 (RERA filing REP-I; conflicting figures left out)",
+   "reraChecked": "2026-12-31: complete Haryana RERA (Gurugram) list, valid to 30 Sep 2033, not marked lapsed",
+   "possessionChecked": "2026-12-31: valid to 30 Sep 2033 in the RERA list",
+   "extraChecked": "2026-12-31: RERA filing and builder papers",
+   "factSources": [
+    "https://haryanarera.gov.in/view_project/project_preview_open/3931",
+    "https://haryanarera.gov.in/admincontrol/registered_projects/2",
+    "Builder's brochure in the RERA filing, 6 Mar 2026",
+    "https://winworldrealty.in/wp-content/uploads/2026/05/Oryza-Brochure_DIGITAL.pdf"
+   ],
+   "leftOut": "price, possession November 2030 (advertisements)",
+   "brochure": "Origen-The-Oryza-Family-and-Flats.pdf"
   }
  }
 }
