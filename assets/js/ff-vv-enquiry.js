@@ -91,7 +91,7 @@
     var lines = ["New enquiry from familyandflats.com"];
     function add(label, v) { if (v) lines.push(label + ": " + v); }
     add("Name", p.name); add("Mobile", p.phone); add("Email", p.email);
-    add("Looking to", p.transactionType === "LEASE" ? "Rent" : (p.transactionType ? "Buy" : ""));
+    add("Looking to", ({ BUY: "Buy", LEASE: "Rent", SELL: "Sell", LET: "Lease out" })[p.transactionType] || p.transactionType);
     add("Project", p.project); add("Configuration", p.configuration); add("Flat", p.listingRef);
     add("Budget", p.budget); add("Timeline", p.timeline); add("Message", p.message);
     lines.push("Page: " + window.location.href);
