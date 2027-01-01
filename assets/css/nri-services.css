@@ -848,3 +848,25 @@
     .nri-check i{flex:0 0 28px;}
     .nri-hero h1,.nri-cta h2,.ff-head h2{letter-spacing:-0.035em;}
     @media(max-width:760px){.service-card{min-height:0;padding:24px 22px;}}
+
+    /* WHO IS WHO + FOUR CASES (1 Jan 2027) */
+    .nri-card{background:#fff;border:1px solid var(--ff-border);border-radius:20px;padding:26px;}
+    .nri-card p:last-child{margin-bottom:0;}
+    .nri-guide .nri-who{gap:24px;margin-bottom:0;}
+    .nri-guide .nri-next{margin-top:52px;}
+    .nri-guide .nri-two.nri-next{margin-top:40px;margin-bottom:0;}
+    .nri-cases{background:#fff;border:1px solid var(--ff-border);border-radius:20px;padding:6px 18px;}
+    .nri-cases td,.nri-cases td:last-child{font-weight:400;vertical-align:top;line-height:1.5;}
+    .nri-cases tbody th{font-size:16.5px;font-weight:800;color:var(--ff-dark);vertical-align:top;line-height:1.5;width:30%;}
+    .nri-cases tbody tr:last-child>*{border-bottom:0;}
+    @media(max-width:760px){
+      .nri-cases{padding:4px 18px;}
+      .nri-cases thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);}
+      .nri-cases tr{display:block;padding:16px 0;border-bottom:1px solid var(--ff-border);}
+      .nri-cases tbody tr:last-child{border-bottom:0;}
+      .nri-cases tbody th,.nri-cases td{display:block;width:auto;border:0;padding:0;}
+      .nri-cases tbody th{font-size:18px;margin-bottom:8px;}
+      .nri-cases td{margin-top:8px;}
+      .nri-cases td::before{content:attr(data-label);display:block;font-size:14px;color:#475569;}
+      .nri-card{padding:22px;}
+    }
