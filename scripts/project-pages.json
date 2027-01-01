@@ -3290,27 +3290,37 @@
    ],
    "noindex": true,
    "factsChecked": "2026-12-22 (two sources; conflicting figures left out)",
-   "rera": "GGM/648/380/2022/123",
-   "aboutExtra": "Part of Adani Realty's Samsara township; 4 BHK floors of up to about 2,090 sq ft carpet area.",
+   "rera": "GGM/648/380/2022/123 (registered up to 31 December 2026)",
+   "aboutExtra": "Part of Adani Realty's Samsara township. The Haryana RERA list holds occupation certificates for 16 of its 17 buildings.",
    "name": "Adani Samsara Avasa",
    "developer": "Adani Realty",
    "sector": "63",
-   "stage": "under-construction",
-   "possession": "Dec 2026 (developer)",
+   "stage": "ready",
+   "possession": "Occupation certificates of October 2025 for 64 of 68 homes",
    "bhk": [
     "4 BHK"
    ],
    "kind": "low-rise floors",
-   "size": "Stilt + 4 floors, 64 homes",
+   "size": "Stilt + 4 floors, 68 homes in the RERA filing",
    "factSources": [
     "https://adanirealty.com/residential-projects/gurugram/samsara-avasa",
     "https://www.jllhomes.co.in/apartments-new/gurgaon/adani-samsara-avasa"
    ],
-   "stageResearched": "under-construction",
-   "sizesText": "4 BHK floors with a RERA carpet area of about 1,361 to 2,089 sq ft; advertised at about 2,700 sq ft.",
+   "stageResearched": "ready",
+   "sizesText": "4 BHK floors with a RERA carpet area of about 1,356 to 2,089 sq ft; advertised at about 2,700 sq ft. The filing also names four larger homes of about 3,670 sq ft carpet area.",
    "fullFaq": true,
    "home": "floor",
-   "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out"
+   "amenitiesChecked": "2026-12-24: public listings and developer pages; claims found in only one listing say \"as listed\" or are left out",
+   "phased": true,
+   "contacts": false,
+   "readyAnswer": "Yes, for most homes. The Haryana RERA list shows occupation certificates for 16 of the 17 buildings, which is 64 of 68 homes. For the last building we found no certificate there on 1 January 2027. We confirm with the owner that the home is handed over before you visit.",
+   "extraFaqs": [
+    [
+     "What is the RERA status of Adani Samsara Avasa?",
+     "It is registered as GGM/648/380/2022/123, up to 31 December 2026. On 1 January 2027 the Haryana RERA (Gurugram) list showed no longer date and no lapsed mark. Before you buy, we ask for the occupation certificate and the ownership papers of the exact floor, so that you see them first."
+    ]
+   ],
+   "reraChecked": "2027-01-01: complete HARERA Gurugram list (1,108 rows): valid to 31 Dec 2026, no extension shown, not marked lapsed; occupation certificates (Form BRS-V, dated Oct 2025, uploaded 5 Feb 2026) for 16 of 17 plots, 4 homes each; filing project_preview_open/2102"
   },
   "oberoi-three-sixty-north": {
    "photos": [],
@@ -4211,8 +4221,8 @@
    "amenities": [
     [
      "fa-shield-halved",
-     "RERA registered",
-     "The number is in the facts beside this box, so you can check it on HARERA."
+     "RERA record",
+     "The number and its end date are in the facts beside this box, so you can check them on HARERA."
     ],
     [
      "fa-house",
@@ -4227,13 +4237,13 @@
    ],
    "noindex": true,
    "factsChecked": "2026-12-27 (two sources; conflicting figures left out)",
-   "rera": "13 of 2019 (first phase, registration period ended in September 2023); Vilasa 2.0: GGM/647/379/2022/122",
+   "rera": "13 of 2019 (first phase, registration period ended in September 2023); Vilasa 2.0: GGM/647/379/2022/122 (registered up to 31 December 2026)",
    "aboutExtra": "Vilasa 2.0 is a later phase with larger homes. The developer lists both as sold out, so homes here come from owners.",
    "name": "Adani Samsara Vilasa",
    "developer": "Adani Realty",
    "sector": "63",
    "stage": "ready",
-   "possession": "First phase completed; ask us for Vilasa 2.0",
+   "possession": "First phase completed; Vilasa 2.0 has occupation certificates of October 2025",
    "bhk": [
     "3 BHK",
     "4 BHK"
@@ -4251,16 +4261,22 @@
    "home": "floor",
    "amenitiesChecked": "2026-12-27: only points found on the register or in the listings; no pool, club or gym claimed",
    "phased": true,
-   "reraChecked": "2026-12-28: GGM/319/51/2019/13 (Samsara Part V) marked lapsed, valid to 30 Sep 2023; 122 of 2022 valid to 31 Dec 2026, look again in January",
-   "brochure": "Adani-Samsara-Vilasa-Family-and-Flats.pdf"
+   "reraChecked": "2027-01-01: GGM/319/51/2019/13 (Samsara Part V) marked lapsed, valid to 30 Sep 2023; GGM/647/379/2022/122 valid to 31 Dec 2026, no extension shown, not marked lapsed; occupation certificates of 6 Oct 2025 for 6 of 21 plots (4 homes each), all named Samsara Vilasa, Sector 60",
+   "brochure": "Adani-Samsara-Vilasa-Family-and-Flats.pdf",
+   "extraFaqs": [
+    [
+     "What is the RERA status of Adani Samsara Vilasa?",
+     "The registration of the first phase (13 of 2019) is marked lapsed in the Haryana RERA (Gurugram) list. Vilasa 2.0 is registered as GGM/647/379/2022/122, up to 31 December 2026; on 1 January 2027 the list showed no longer date and no lapsed mark, and it holds occupation certificates for 24 homes named Samsara Vilasa. Before you buy, we ask for the occupation certificate and the ownership papers of the exact floor, so that you see them first."
+    ]
+   ]
   },
   "adani-samsara-arya": {
    "photos": [],
    "amenities": [
     [
      "fa-shield-halved",
-     "RERA registered",
-     "The number is in the facts beside this box, so you can check it on HARERA."
+     "RERA record",
+     "The number and its end date are in the facts beside this box, so you can check them on HARERA."
     ],
     [
      "fa-house",
@@ -4275,13 +4291,13 @@
    ],
    "noindex": true,
    "factsChecked": "2026-12-27 (two sources; conflicting figures left out)",
-   "rera": "GGM/647/379/2022/122",
+   "rera": "GGM/647/379/2022/122 (registered up to 31 December 2026)",
    "aboutExtra": "The developer lists Samsara Arya as sold out, so homes here are bookings that owners resell.",
    "name": "Adani Samsara Arya",
    "developer": "Adani Realty",
    "sector": "60",
    "stage": "under-construction",
-   "possession": "Around Dec 2026 to Jan 2027 (as listed)",
+   "possession": "Around January 2027 as listed, not confirmed",
    "bhk": [
     "3 BHK",
     "4 BHK"
@@ -4297,7 +4313,11 @@
    "fullFaq": true,
    "home": "floor",
    "amenitiesChecked": "2026-12-27: only points found on the register or in the listings; no pool, club or gym claimed",
-   "brochure": "Adani-Samsara-Arya-Family-and-Flats.pdf"
+   "brochure": "Adani-Samsara-Arya-Family-and-Flats.pdf",
+   "readyAnswer": "Listings name December 2026 to January 2027, but this is not confirmed. On 1 January 2027 the Haryana RERA list held no occupation certificate in the name of Samsara Arya, and showed no date later than 31 December 2026 for the registration. It is not marked lapsed. We check the latest stage and the papers before you buy a booking.",
+   "reraChecked": "2027-01-01: complete HARERA Gurugram list: valid to 31 Dec 2026, no extension shown, not marked lapsed; occupation certificates uploaded there are all named Samsara Vilasa, none for Arya",
+   "resaleOnly": true,
+   "lead": "An under-construction Adani Realty project in Sector 60 on Golf Course Extension Road: 3 and 4 BHK independent floors. The developer lists it as sold out, so you take over an existing booking from its owner; we check the papers and what is still due."
   },
   "anant-raj-the-estate-one": {
    "photos": [],
