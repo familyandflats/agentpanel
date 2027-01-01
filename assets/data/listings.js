@@ -176,7 +176,7 @@ window.FF_LISTINGS = [
     features: ["Park / clubhouse view"],
     image: "/projects/ireo-the-corridors/images/s14261-v5-01.jpg",
     photoFit: "whole",
-    photoCount: 12,
+    photoCount: 11,
     gallery: [
       "/projects/ireo-the-corridors/images/s14261-v5-01.jpg",
       "/projects/ireo-the-corridors/images/s14261-v5-02.jpg",
@@ -188,11 +188,10 @@ window.FF_LISTINGS = [
       "/projects/ireo-the-corridors/images/s14261-v5-08.jpg",
       "/projects/ireo-the-corridors/images/s14261-v5-09.jpg",
       "/projects/ireo-the-corridors/images/s14261-v5-10.jpg",
-      "/projects/ireo-the-corridors/images/s14261-v5-11.jpg",
-      "/projects/ireo-the-corridors/images/s14261-v5-12.jpg"
+      "/projects/ireo-the-corridors/images/s14261-v5-11.jpg"
     ],
-    captions: ["Mera living room, sofa aur lamp.", "Do kursi, ek table, chai wala kona.", "Pehla bedroom, bed aur parde ready.", "Alag study room, kaam yahin se hoga.", "Doosra bedroom, mehmaan ke liye.", "Chimney, hob aur poore cabinets.", "Fridge ki jagah, kitchen ke andar hi.", "Saaf bathroom, badi frosted khidki.", "Balcony se saamne lawn aur sheher.", "Bedroom ki balcony, neeche lawn.", "Ek aur balcony, roz ke kaam ke liye.", "Mera main darwaza. Aapka swagat hai."],
-    story: {"card": "Main 2 BHK hoon, plus study.", "labels": ["Living room", "Sitting corner", "Bedroom", "Study room", "Second bedroom", "Kitchen", "Kitchen and fridge space", "Bathroom", "Balcony view", "Bedroom balcony view", "Balcony", "Entrance"], "hook": {"label": "2 BHK + Study", "text": "Main 2 BHK hoon, plus ek alag study room. Ghar se kaam ho ya padhai, apna ek kamra. Aur balcony se saamne khula lawn."}},
+    captions: ["Mera living room, sofa aur lamp.", "Do kursi, ek table, chai wala kona.", "Pehla bedroom, bed aur parde ready.", "Alag study room, kaam yahin se hoga.", "Doosra bedroom, mehmaan ke liye.", "Chimney, hob aur poore cabinets.", "Fridge ki jagah, kitchen ke andar hi.", "Saaf bathroom, badi frosted khidki.", "Balcony se saamne lawn aur sheher.", "Bedroom ki balcony, neeche lawn.", "Ek aur balcony, roz ke kaam ke liye."],
+    story: {"card": "Main 2 BHK hoon, plus study.", "labels": ["Living room", "Sitting corner", "Bedroom", "Study room", "Second bedroom", "Kitchen", "Kitchen and fridge space", "Bathroom", "Balcony view", "Bedroom balcony view", "Balcony"], "hook": {"label": "2 BHK + Study", "text": "Main 2 BHK hoon, plus ek alag study room. Ghar se kaam ho ya padhai, apna ek kamra. Aur balcony se saamne khula lawn."}},
     detailUrl: "/sale/ireo-the-corridors-2-bhk-14261",
     description: "A 2BHK with a separate study room for sale in IREO The Corridors, Sector 67A, Gurugram, ready to move. About 1,480 sq. ft. with two bathrooms, two balconies, a modular kitchen and a park and clubhouse view.",
     highlights: ["2 BHK + study room", "2 bathrooms, 2 balconies", "Park / clubhouse view", "Ready to move"]
