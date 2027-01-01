@@ -364,7 +364,9 @@ def quick_answers(fl_all, keys):
     """Our live flats and similar flats, inside the question list of each project page that has a live flat, as plain facts
     that search engines and AI assistants can quote (Arun 19 Dec 2026, "how to rank on ChatGPT"). Rebuilt on every run, so prices stay current."""
     import datetime
-    month = datetime.date.today().strftime('%B %Y')
+    # The month in which the owners were really asked, never the day this script runs (Nidhi, 1 Jan 2027: pages said
+    # "Checked January 2027" and nobody had checked). Change it only after a real check of our flats and prices.
+    month = 'December 2026'
     by_proj = {}
     for l in fl_all:
         if l.get('projectUrl'):
