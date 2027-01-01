@@ -1,0 +1,53 @@
+/* Family&Flats company look for the older information pages: white, green, navy
+   (Arun, 1 Jan 2027: "you decide"; same colours as the home, flat and project pages).
+   How to use: load this file LAST and put class="ff-green" on <body>.
+   First page: nri-services.html. Next, each only after a preview: services, whyus, contact-us, faqs, blogs. */
+body.ff-green{
+  --ink:#0B1B33;--mut:#4A5B73;--line:#E6EAF0;--green:#13804A;--green-d:#0C5E36;--mint:#EAF5EF;--soft:#F6F8FB;
+  --ff-dark:#0B1B33;--ff-text:#4A5B73;--ff-bg:#F6F8FB;--ff-border:#E6EAF0;--ff-indigo:#13804A;--ff-purple:#13804A;--ff-blue:#13804A;
+  background:#fff;color:var(--ink);
+}
+/* hero: white, like the guides and project pages */
+.ff-green .nri-hero{background:#fff;color:var(--ink);padding:72px 20px 64px;}
+.ff-green .nri-hero::after{display:none;}
+.ff-green .nri-eyebrow{padding:0;border:0;background:none;color:var(--green);letter-spacing:.14em;font-weight:800;}
+.ff-green .nri-hero h1{color:var(--ink);font-size:clamp(34px,4.6vw,58px);font-weight:800;line-height:1.08;letter-spacing:-.035em;}
+.ff-green .nri-hero h1 span{color:var(--green);}
+.ff-green .nri-hero p{color:var(--mut);line-height:1.7;}
+.ff-green .nri-hero-card{background:var(--soft);border:1px solid var(--line);border-radius:20px;box-shadow:none;backdrop-filter:none;}
+.ff-green .nri-hero-card h3,.ff-green .nri-check strong{color:var(--ink);}
+.ff-green .nri-hero-card h3{font-weight:800;}
+.ff-green .nri-check{border-color:var(--line);}
+.ff-green .nri-check i{background:var(--mint);color:var(--green);}
+.ff-green .nri-check span{color:var(--mut);font-size:14px;}
+/* buttons */
+.ff-green .ff-btn-primary,.ff-green .ff-btn-secondary{border-radius:10px;font-weight:800;font-size:15px;min-height:50px;}
+.ff-green .ff-btn-primary{background:var(--green) !important;color:#fff !important;box-shadow:none !important;}
+.ff-green .ff-btn-primary:hover{background:var(--green-d) !important;transform:none;}
+.ff-green .ff-btn-secondary{background:#fff;color:var(--ink) !important;border:1px solid #C9D3DF;backdrop-filter:none;}
+.ff-green .ff-btn-secondary:hover{background:var(--soft);transform:none;}
+/* links on this page, small labels, cards */
+.ff-green .nri-jump{border-top:1px solid var(--line);}
+.ff-green .nri-jump a,.ff-green .ff-head .mini{background:var(--mint);border-color:#CFE7DA;color:var(--green-d);}
+.ff-green .nri-jump a:hover{background:#DCEFE4;}
+.ff-green .ff-head h2{font-size:clamp(28px,3.2vw,42px);font-weight:800;letter-spacing:-.03em;line-height:1.15;}
+.ff-green .service-card,.ff-green .process-card{border-radius:16px;box-shadow:none;border-color:var(--line);}
+.ff-green .service-card{min-height:0;}
+.ff-green .service-card:hover,.ff-green .process-card:hover{transform:none;box-shadow:none;border-color:#B9D9C7;}
+.ff-green .service-card h3,.ff-green .process-card h3{font-weight:800;letter-spacing:-.02em;}
+.ff-green .service-card .service-icon,.ff-green .service-card:nth-child(n) .service-icon{background:var(--mint);color:var(--green);border-radius:12px;width:48px;height:48px;font-size:19px;}
+.ff-green .service-card p,.ff-green .process-card p{font-size:15.5px;line-height:1.65;}
+.ff-green .process-section{background:var(--soft);}
+.ff-green .step-no{background:var(--green);color:#fff;box-shadow:none;}
+/* guide parts */
+.ff-green .nri-guide p a{color:var(--green);}
+.ff-green .nri-example,.ff-green .nri-guide .nri-note{background:var(--mint);}
+.ff-green .nri-guide p,.ff-green .nri-guide li{color:#33445C;}
+/* closing band: our navy */
+.ff-green .nri-cta{background:var(--ink);}
+.ff-green .nri-cta::before,.ff-green .nri-cta::after{display:none;}
+.ff-green .nri-cta h2{font-weight:800;letter-spacing:-.03em;font-size:clamp(28px,3.4vw,44px);line-height:1.15;}
+.ff-green .nri-cta .ff-btn-secondary{background:transparent;color:#fff !important;border-color:rgba(255,255,255,.4);}
+.ff-green a:focus-visible,.ff-green summary:focus-visible{outline:3px solid #facc15;outline-offset:2px;}
+@media(max-width:760px){.ff-green .nri-hero{padding:40px 16px 40px;}}
+.ff-green .ffg-links{padding-bottom:56px !important;}
