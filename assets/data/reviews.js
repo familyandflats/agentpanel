@@ -3,9 +3,9 @@
    Update the numbers when they change (2026-12-28: 5.0 from 113, 112 five-star; scripts/set-review-number.py). */
 window.FF_REVIEWS = {
   rating: 5.0,
-  count: 118,
-  five: 117,
-  checked: "2026-12-31",
+  count: 117,
+  five: 116,
+  checked: "2027-01-01",
   readUrl: "https://search.google.com/local/reviews?placeid=ChIJb8AKtO0jDTkRE4GWvUA_n0I",
   writeUrl: "https://search.google.com/local/writereview?placeid=ChIJb8AKtO0jDTkRE4GWvUA_n0I",
   quotes: [
