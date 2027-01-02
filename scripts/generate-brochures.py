@@ -31,7 +31,8 @@ def table(slug):
                 for r in re.findall(r'<tr[^>]*>\s*(<td.*?)</tr>', s[0], re.S)] if s else []
         out.append([r for r in rows if len(r) > 2 and '\u20b9' in r[1]])
     when = (re.search(r'read between (.+?)\. ', m[0]) or ['', ''])[1] if m else ''
-    return out[0], out[1], when
+    newer = re.search(r'The figures for [^.]+ are newer: \d+ broker ads of ([^.]+)\.', m[0]) if m else None
+    return out[0], out[1], when + (f'; some newer, from {newer[1]}' if newer else '')
 
 
 def facts(P):

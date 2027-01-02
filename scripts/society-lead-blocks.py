@@ -50,6 +50,8 @@ def rent_strip(s, name, bhk=(), home='flat', uc=False):
                 '</div></section>\n<!-- ff-rent-strip:end -->\n')
     if rent:
         upto = re.search(r' and ((?:\d+ )?\w+ \d{4})\.', sec)
+        newer = re.search(r'are newer: \d+ broker ads of (?:\w+ and )?(\w+ \d{4})\.', sec)   # 2 Jan 2027: some rows read later than the rest
+        upto = newer or upto
         cards = ''.join(card(b, r, 'a month') for b, _, r in rent)
         note = (f'What most ads ask{", up to " + upto.group(1) if upto else ""}. We confirm the current rent with the owner before you visit. '
                 '<a href="#prices">See all rents and sale prices</a>')

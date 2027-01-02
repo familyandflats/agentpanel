@@ -602,11 +602,17 @@ def society_prices(purl, label, kind):
     part = block.split('<h3>Asking price to buy</h3>')
     part = part[0] if kind == 'rent' else (part[1] if len(part) > 1 else '')
     row = re.search(r'<tr><td>' + re.escape(label) + r'</td>(.*?)</tr>', part, re.S)
+    newer = re.search(r'are newer: (\d+) broker ads of ([^.]+)\.', block)
+    if not row and newer:   # 2 Jan 2027: this size is split by area, e.g. "4 BHK over 3,000 sq ft"; the approved part is the plain row
+        row = re.search(r'<tr><td>' + re.escape(label) + r' <small>([^<]+)</small></td>(.*?)</tr>', part, re.S)
+        if row:
+            cells = [html.unescape(re.sub(r'<[^>]+>', '', c)).strip() for c in re.findall(r'<td[^>]*>(.*?)</td>', row.group(2), re.S)]
+            return cells, f' in broker ads of {newer.group(2)}', f'{label} {row.group(1)}'
     if not row:
         return None
     cells = [html.unescape(re.sub(r'<[^>]+>', '', c)).strip() for c in re.findall(r'<td[^>]*>(.*?)</td>', row.group(1), re.S)]
     ads = re.search(r'from (\d+) broker ads that Family&amp;Flats read between ([^.]+)\.', block)
-    return cells, (ads.group(1), ads.group(2)) if ads else None
+    return cells, f' from {ads.group(1)} broker ads read between {ads.group(2)}' if ads else '', label
 
 
 def society_bhk_pages(tpl, fl_all):
@@ -642,12 +648,11 @@ def society_bhk_pages(tpl, fl_all):
                     f'      <p class="ffloc-note">{"Under construction, direct from the owner. We confirm the price and availability with the owner for you." if uc else "Checked by our team with the owner side, with real photos. We confirm the " + ("rent" if kind == "rent" else "price") + " and availability again before your visit."}</p>\n'
                     f'      <div class="ffloc-flats">{cards}</div>\n    </section>\n')
         if sp:
-            cells, ads = sp
+            cells, when, of = sp
             typical, most = cells[0], cells[1]
             per = (f' (about {cells[2]} per sq ft)' if kind == 'sale' and len(cells) > 2 and cells[2] != '–' else '')
-            when = f' from {ads[0]} broker ads read between {ads[1]}' if ads else ''
             sections += (f'    <section class="ffloc-sec" aria-labelledby="ffb-mkt">\n      <h2 id="ffb-mkt">What a {E(label)} {"rents" if kind == "rent" else "sells"} for in {E(name)}</h2>\n'
-                         f'      <p style="line-height:1.6;max-width:760px">Across the society, a {E(label)} typically asks <b>{E(typical)}</b>{per}; most ads ask {E(most)}{E(when)}. '
+                         f'      <p style="line-height:1.6;max-width:760px">Across the society, a {E(of)} typically asks <b>{E(typical)}</b>{per}; most ads ask {E(most)}{E(when)}. '
                          f'These are asking figures, not final deal prices: floor, view, furnishing and negotiation decide the final number. '
                          f'<a href="{E(purl)}#prices" style="color:#0f7a4f;font-weight:700;text-decoration:underline">All rents and prices in {E(name)}</a></p>\n    </section>\n')
         sections += (f'    <section class="ffloc-sec" aria-labelledby="ffb-more">\n      <h2 id="ffb-more">More in {E(name)}</h2>\n'
@@ -669,7 +674,7 @@ def society_bhk_pages(tpl, fl_all):
         crumbs = [('Home', '/'), (names[0], purl), (f'{label} for {word}', path)]
         faqs = [(f'What is the {"rent" if kind == "rent" else "price"} of a {label} in {names[0]}?',
                  (f'Our verified {label} for {word} is at {rng[0]}{" a month" if kind == "rent" else ""}. ' if money(fl[0]) else f'Our {"owner-direct" if uc else "verified"} {label} for {word} is priced on request. ')
-                 + (f'Across the society, a {label} typically asks {sp[0][0]}; most ads ask {sp[0][1]}.' if sp else ('We confirm the latest figure with the owner for you.' if uc else 'We confirm the latest figure with the owner before your visit.')))]
+                 + (f'Across the society, a {sp[2]} typically asks {sp[0][0]}; most ads ask {sp[0][1]}.' if sp else ('We confirm the latest figure with the owner for you.' if uc else 'We confirm the latest figure with the owner before your visit.')))]
         faqs += faqs_for(kind, names[0], None)[1:]
         written += page(tpl, path, title, desc, crumbs, f'{label} Flats for {"Rent" if kind == "rent" else "Sale"} in {name}', f'Gurugram · {where}',
                         lede, facts, sections, faqs, f'Hi Family&Flats, I am looking for a {label} for {word} in {names[0]}. ', None)

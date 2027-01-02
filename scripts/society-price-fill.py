@@ -32,10 +32,11 @@ def table(kind, old, labels):
     title, heads = HEAD[kind]
     n = len(heads)
     real = {}
-    for row in re.findall(r'<tr><td.*?</tr>', old, re.S):
+    for row in [r for r in re.findall(r'<tr[^>]*><td.*?</tr>', old, re.S) if 'class="ask"' not in r or '<small>' in r.split('</td>')[0]]:
         cells = re.findall(r'<td[^>]*>(.*?)</td>', row, re.S)
         cells = cells + ['–'] * (n - len(cells))
-        real[cells[0]] = '<tr>' + ''.join(f'<td class="sz">{c}</td>' if i == n - 1 else f'<td>{c}</td>' for i, c in enumerate(cells)) + '</tr>'
+        # 2 Jan 2027: a size split by area ("4 BHK <small>up to 3,000 sq ft</small>") keeps its "Ask us" row too
+        real[cells[0]] = ('<tr class="ask">' if 'Ask us' in cells[1] else '<tr>') + ''.join(f'<td class="sz">{c}</td>' if i == n - 1 else f'<td>{c}</td>' for i, c in enumerate(cells)) + '</tr>'
     num = lambda x: (re.match(r'(\d+)', x) or [None, '99'])[1]
     rows = dict(real)
     for lab in labels:
@@ -43,7 +44,7 @@ def table(kind, old, labels):
             continue
         mid = '<td>On request</td>' + ('<td>–</td>' if n == 5 else '')
         rows.setdefault(lab, f'<tr class="ask"><td>{E(lab)}</td><td><a href="#enquire">Ask us</a></td>{mid}<td class="sz">–</td></tr>')
-    order = sorted(rows, key=lambda x: (int(num(x)), x))
+    order = sorted(rows, key=lambda x: (int(num(x)), '>over ' in x, x))
     th = ''.join(f'<th class="sz">{h}</th>' if i == n - 1 else f'<th>{h}</th>' for i, h in enumerate(heads))
     return f'<h3>{title}</h3><div class="ffpr-scroll"><table><thead><tr>{th}</tr></thead><tbody>{"".join(rows[k] for k in order)}</tbody></table></div>'
 
@@ -67,8 +68,9 @@ def section(s, P):
         how = ('<p class="ffpr-how">We publish a figure only when enough recent ads support it, and we never guess. No flat number, tower, floor or '
                'broker is shown. We confirm the current figure with the owner before any visit.</p>')
     part = old.split('<h3>Asking price to buy</h3>')
+    split = '@media (max-width:600px){.ffpr td:first-child small{display:block}.ffpr th{white-space:normal}.ffpr th,.ffpr td{padding:10px 4px}}</style>' if 'sq ft</small>' in old else '</style>'   # a size split by area: second line on a phone
     return ('<!-- ff-prices:start (scripts/society-price-section.py + society-price-fill.py; private ads, published as medians only) -->'
-            f'<section class="ffpr" id="prices" aria-labelledby="ffpr-title">{css()}<div class="wrap"><h2 id="ffpr-title">{"Prices" if uc else "Rent and prices"} in {E(name)}</h2>'
+            f'<section class="ffpr" id="prices" aria-labelledby="ffpr-title">{css().replace("</style>", split)}<div class="wrap"><h2 id="ffpr-title">{"Prices" if uc else "Rent and prices"} in {E(name)}</h2>'
             + note + ('' if uc else table('rent', part[0], rent_l)) + table('sale', part[1] if len(part) > 1 else '', sale_l) + how
             + '</div></section><!-- ff-prices:end -->')
 
