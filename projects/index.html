@@ -337,12 +337,12 @@
     const cards=[...document.querySelectorAll(".project-card")];
     const noResults=document.getElementById("noResults");
     function runFilter(){
-      const q=(searchInput.value||"").toLowerCase();
+      const q=(searchInput.value||"").toLowerCase().trim();const words=q.split(/[^a-z0-9]+/).filter(Boolean);const tight=words.join("");
       const f=filter.value;
       let count=0;
       cards.forEach(card=>{
-        const key=card.dataset.keywords.toLowerCase();
-        const ok=(!q||key.includes(q))&&(f==="all"||key.includes(f));
+        const key=card.dataset.keywords.toLowerCase();const title=card.querySelector("h3");const text=key+" "+(title?title.textContent.toLowerCase():"");
+        const ok=(!words.length||words.every(w=>text.includes(w))||text.replace(/[^a-z0-9]+/g,"").includes(tight))&&(f==="all"||key.includes(f));
         card.style.display=ok?"":"none";
         if(ok) count++;
       });

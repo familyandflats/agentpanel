@@ -8,3 +8,4 @@ _to_delete/
 website-design-lab/
 _backup*/
 **/_backup*/
+__pycache__/
