@@ -29,7 +29,7 @@ def table(slug):
         s = re.search(h + r'</h3>.*?</table>', m[0], re.S) if m else None
         rows = [[re.sub(r'\s+', ' ', html.unescape(re.sub('<[^>]+>', '', c))).strip() for c in re.findall(r'<td[^>]*>(.*?)</td>', r, re.S)]
                 for r in re.findall(r'<tr[^>]*>\s*(<td.*?)</tr>', s[0], re.S)] if s else []
-        out.append([r for r in rows if len(r) > 2 and '\u20b9' in r[1]])
+        out.append([r for r in rows if len(r) > 2 and ('\u20b9' in r[1] or r[1] == 'Ask us' and 'sq ft' in r[0])])
     when = (re.search(r'read between (.+?)\. ', m[0]) or ['', ''])[1] if m else ''
     newer = re.search(r'The figures for [^.]+ are newer: \d+ broker ads of ([^.]+)\.', m[0]) if m else None
     return out[0], out[1], when + (f'; some newer, from {newer[1]}' if newer else '')
