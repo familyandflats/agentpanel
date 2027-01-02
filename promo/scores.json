@@ -1,12 +1,12 @@
 {
- "updatedAt": "2027-01-01T18:46+05:30",
+ "updatedAt": "2027-01-02T17:19+05:30",
  "source": "Nightly promotion robot (ops/promo/collect.py): Search Console 28 days + post numbers from YouTube, Instagram, Facebook, Threads",
  "flats": {
   "FF-IVV-SALE-002": {
    "mark": "red",
    "name": "Victory Valley",
    "label": "Needs you",
-   "reason": "No Google views yet · 43 days",
+   "reason": "No Google views yet · 44 days",
    "handles": {
     "youtube": "g",
     "instagram": "a",
@@ -63,7 +63,7 @@
    "mark": "red",
    "name": "Corridors",
    "label": "Needs you",
-   "reason": "No Google views yet · 43 days",
+   "reason": "No Google views yet · 44 days",
    "handles": {
     "youtube": "a",
     "instagram": "g",
@@ -139,7 +139,7 @@
    "mark": "amber",
    "name": "Palm Drive",
    "label": "Watch",
-   "reason": "No Google views yet · 20 days",
+   "reason": "No Google views yet · 21 days",
    "handles": {
     "youtube": "g",
     "instagram": "g",
@@ -196,7 +196,7 @@
    "mark": "red",
    "name": "Tulip Leaf",
    "label": "Needs you",
-   "reason": "New · waiting for Google (13 days) · YouTube + Instagram + Facebook + Threads post missing",
+   "reason": "No Google views yet · 14 days · YouTube + Instagram + Facebook + Threads post missing",
    "handles": {
     "youtube": "r",
     "instagram": "r",
@@ -215,7 +215,7 @@
    "mark": "red",
    "name": "Skyon",
    "label": "Needs you",
-   "reason": "New · waiting for Google (2 days) · Instagram + Facebook + Threads post missing",
+   "reason": "New · waiting for Google (3 days) · Instagram + Facebook + Threads post missing",
    "handles": {
     "youtube": "a",
     "instagram": "r",
@@ -235,7 +235,7 @@
   "live": 12,
   "onGoogle": 6,
   "igViews": 1424,
-  "ytViews": 1156,
+  "ytViews": 1164,
   "enquiries": null,
   "autoFixed": null
  },
