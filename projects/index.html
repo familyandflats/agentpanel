@@ -342,7 +342,7 @@
       let count=0;
       cards.forEach(card=>{
         const key=card.dataset.keywords.toLowerCase();const title=card.querySelector("h3");const text=key+" "+(title?title.textContent.toLowerCase():"");
-        const ok=(!words.length||words.every(w=>text.includes(w))||text.replace(/[^a-z0-9]+/g,"").includes(tight))&&(f==="all"||key.includes(f));
+        const ok=(!words.length||words.every(w=>text.includes(w))||text.replace(/[^a-z0-9]+/g,"").includes(tight))&&(f==="all"||text.replace(/[^a-z0-9]+/g,"").includes(f.replace(/[^a-z0-9]+/g,"")));
         card.style.display=ok?"":"none";
         if(ok) count++;
       });
