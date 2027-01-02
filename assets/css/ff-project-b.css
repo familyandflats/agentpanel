@@ -1,7 +1,7 @@
 /* Family&Flats project pages (scripts/generate-project-pages.py): the few parts the IREO Victory Valley
    styles don't cover. Same colours and type as ff-vv-*-b.css. */
 .vvb-pills .vvb-pill-new{background:#FDF3E1;color:#8A5A00}
-.vvb-pills .vvb-pill-uc{background:#EAF0FB;color:#1E4B8F}
+.vvb-pills .vvb-pill-uc{background:#EEF1F5;color:#0B1B33}
 .pjb-ask .vvb-go{white-space:nowrap}
 
 #Ready-to-move .pjb-none{display:flex;flex-wrap:wrap;gap:20px 32px;align-items:center;justify-content:space-between;background:#fff;border:1px solid #E6EAF0;border-radius:20px;padding:28px;font-family:Manrope,Arial,sans-serif;color:#0B1B33}
@@ -54,7 +54,7 @@
 .pjb-info-n{margin:auto 0 0;font-size:13px;color:#5A6B82}
 .pjb-c-ready.pjb-info{background:#E8F5EE;border-color:#CBE8D7}.pjb-c-ready .pjb-info-k{color:#13804A}
 .pjb-c-possession.pjb-info{background:#F1ECFB;border-color:#DED3F5}.pjb-c-possession .pjb-info-k{color:#5B3FA8}
-.pjb-c-under-construction.pjb-info{background:#EAF0FB;border-color:#D2DEF4}.pjb-c-under-construction .pjb-info-k{color:#1E4B8F}
+.pjb-c-under-construction.pjb-info{background:#EEF1F5;border-color:#DCE3EB}.pjb-c-under-construction .pjb-info-k{color:#0B1B33}
 .pjb-c-new-launch.pjb-info{background:#FDF3E1;border-color:#F3DDB2}.pjb-c-new-launch .pjb-info-k{color:#8A5A00}
 .pjb-info-wa{background:#fff;border-color:#CBE8D7;cursor:pointer}.pjb-info-wa .pjb-info-k{color:#13804A}.pjb-info-wa:hover{border-color:#13804A}
 .pjb-info-wa:focus-visible{outline:3px solid #facc15;outline-offset:3px}

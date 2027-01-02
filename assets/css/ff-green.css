@@ -191,3 +191,41 @@ body.ff-green{
 .ff-green .policy-card a[style]{color:var(--green-d) !important;}
 /* Founders on a phone: the top part had a fixed height and covered Arun's photo */
 @media(max-width:900px){.ff-green .team-hero{height:auto !important;min-height:0 !important;max-height:none !important;overflow:visible !important;}.ff-green .team-hero *{max-height:none !important;}}
+
+/* ---- 2 Jan 2027, second group: All projects, Anand's certificates ---- */
+.ff-green :is(.projects-hero,.cert-hero){background:#fff !important;color:var(--ink) !important;border-bottom:1px solid var(--line);}
+.ff-green .cert-hero::before,.ff-green .cert-hero::after{display:none !important;}
+.ff-green :is(.projects-hero,.cert-hero) h1{color:var(--ink) !important;font-size:clamp(34px,4.6vw,58px) !important;font-weight:800 !important;line-height:1.08 !important;letter-spacing:-.035em !important;}
+.ff-green :is(.projects-hero,.cert-hero) h1 span{color:var(--green) !important;}
+.ff-green :is(.projects-hero,.cert-hero) p{color:var(--mut) !important;}
+.ff-green .projects-hero .hero-badge,.ff-green .cert-eyebrow{padding:0 !important;border:0 !important;background:none !important;color:var(--green) !important;letter-spacing:.14em;font-weight:800 !important;text-transform:uppercase;font-size:12px;}
+.ff-green .projects-hero .hero-badge{margin-bottom:16px;}
+.ff-green :is(.projects-hero .hero-panel,.cert-hero-card){background:var(--soft) !important;border:1px solid var(--line) !important;border-radius:20px !important;box-shadow:none !important;backdrop-filter:none !important;}
+.ff-green .cert-hero-card h3{color:var(--ink) !important;font-weight:800 !important;}
+.ff-green .stat-row{border-color:var(--line);}
+.ff-green .stat-row span{color:var(--mut);font-weight:600;}
+.ff-green .stat-row strong{color:var(--green-d);font-weight:800;}
+.ff-green .cert-trust-item{background:#fff;border-color:var(--line);}
+.ff-green .cert-trust-item i{background:var(--mint);color:var(--green);}
+.ff-green .cert-trust-item strong{color:var(--ink);}
+.ff-green .cert-trust-item span{color:var(--mut);}
+.ff-green .projects-wrap .section-head .mini,.ff-green .cert-head .mini{background:var(--mint);border-color:#CFE7DA;color:var(--green-d);}
+.ff-green .cert-section{background:#fff !important;}
+.ff-green .cert-head h2{color:var(--ink);font-size:clamp(28px,3.2vw,42px);font-weight:800;letter-spacing:-.03em;}
+.ff-green :is(.project-card,.cert-card){border:1px solid var(--line);border-radius:16px;box-shadow:none;}
+.ff-green .cert-card:hover{transform:none;box-shadow:none;border-color:#B9D9C7;}
+.ff-green .cert-body,.ff-green .cert-card.featured .cert-body{background:#fff;}
+.ff-green .cert-open,.ff-green .cert-open i{color:var(--green-d) !important;}
+.ff-green .project-card h3{font-weight:800;color:var(--ink);}
+.ff-green .project-tags span{background:var(--mint);color:var(--green-d);font-weight:700;}
+.ff-green .project-actions .primary{background:var(--green);color:#fff;border-radius:10px;font-weight:800;}
+.ff-green .project-actions .primary:hover{background:var(--green-d);}
+.ff-green .project-actions .secondary{background:#fff;color:var(--ink);border-color:#C9D3DF;border-radius:10px;font-weight:700;}
+.ff-green .project-tools :is(input,select):focus{border-color:var(--green);outline:0;box-shadow:0 0 0 3px rgba(19,128,74,.14);}
+.ff-green .cert-cta{background:var(--ink) !important;}
+.ff-green .cert-cta h2{font-weight:800;letter-spacing:-.03em;font-size:clamp(28px,3.4vw,44px);}
+.ff-green .cert-cta .ff-btn-secondary{background:transparent;color:#fff !important;border-color:rgba(255,255,255,.4);}
+.ff-green .projects-wrap .section-head .mini{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border:1px solid #CFE7DA;border-radius:999px;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;}
+.ff-green .projects-wrap .section-head h2{margin:14px 0 8px;font-size:clamp(28px,3.2vw,42px);font-weight:800;letter-spacing:-.03em;}
+.ff-green .projects-wrap .section-head p{margin:0;color:var(--mut);}
+.ff-green .cert-open{background:var(--mint) !important;}

@@ -582,7 +582,7 @@ def page(slug, P, road):
 <link rel="stylesheet" href="/assets/css/ff-vv-lower-b.css?v=2">
 <link rel="stylesheet" href="/assets/css/ff-vv-collage.css?v=1">
 <link rel="stylesheet" href="/assets/css/ff-vv-hero-b.css?v=1">
-<link rel="stylesheet" href="/assets/css/ff-project-b.css?v={V}">
+<link rel="stylesheet" href="/assets/css/ff-project-b.css?v=pj5">
 {VV_STYLES}
 {f'<link rel="preload" as="image" href="{big["src"]}" imagesrcset="{big["sm"]} 800w, {big["src"]} {big["w"]}w" imagesizes="(max-width:900px) 100vw, 680px">' if big else ''}
 <meta property="og:type" content="website">
